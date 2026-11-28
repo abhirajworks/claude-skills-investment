@@ -1,0 +1,1233 @@
+{
+ "arc_stats": {
+  "name": "Arcs from a statement",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "segment": "The part of the stage left of an arc, with the stage's own rounded corners.",
+   "ring_pt": "(values)",
+   "arc_stats": "(s, d)"
+  }
+ },
+ "before_after": {
+  "name": "From and To diagrams",
+  "parts": {
+   "diagram": "(n, gates)",
+   "disc": "(g, role, cx, cy, d, fill, name, mark, line)",
+   "draw_diagram": "Roof outline with two layers joined by a bus, a gate on the boundary, and an outside node below.",
+   "panel": "(s, p, role, x, y, w, h, fill, ink, node, mark, gate, gate_mark)"
+  }
+ },
+ "blade_stack": {
+  "name": "Split page with blade stack",
+  "parts": {
+   "blade": "(head, ic, n)",
+   "cubic": "(p0, p1, p2, p3, n)",
+   "tall": "(t, pt, w, bold)",
+   "side_panel": "(s, p)",
+   "one_blade": "(s, i, b, y, h, last)"
+  }
+ },
+ "calendar_grid": {
+  "name": "Calendar grid",
+  "parts": {
+   "wx": "Page x of a position measured in week columns from the first week.",
+   "row": "(name, marks, count, span, aud)",
+   "alt_rows": "(n, weeks)",
+   "marker": "(g, kind, cx, cy, size, name)",
+   "callouts": "(s, cs)",
+   "leader": "(s, pts, name, dot)",
+   "header": "(s, weeks, ww, rep, content)",
+   "grid": "(s, content, ww, rep, nw)",
+   "key": "(s, content, ww, rep, nw, rh)",
+   "notes": "(s, content)",
+   "split": "(s, content)"
+  }
+ },
+ "chevron_from_to": {
+  "name": "From and To by stage",
+  "parts": {
+   "stage": "(i, heading, hero)",
+   "fit_pt_": "Heading size when the value fits its slot on one line, else body size on two lines.",
+   "poly": "A straight sided shape from inch points. Edit Points in PowerPoint reshapes it.",
+   "arrow_cell": "Points right.",
+   "notch_cell": "Takes the point of the cell to its left."
+  }
+ },
+ "clustered_list": {
+  "name": "Clustered list",
+  "parts": {
+   "item": "(t, v)",
+   "cluster": "(i, n, t)",
+   "heights": "(c)"
+  }
+ },
+ "deliverable_cards": {
+  "name": "Six deliverable cards into a statement",
+  "parts": {
+   "card": "(lead, rest, ic, points)",
+   "one_card": "(s, i, cd, x, y, w, h)",
+   "size_for": "(v, room)",
+   "statement": "The wedge and the one statement it points at."
+  }
+ },
+ "dot_columns": {
+  "name": "Columns on one line",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "size_for": "The largest kit size at which the longest value fits its slot.",
+   "feet": "(s, c)",
+   "base": "()",
+   "long_page": "(c)",
+   "build_all": "(name, draw, label_text, main, alts, long)"
+  }
+ },
+ "era_timeline": {
+  "name": "Era timeline with ringed dates",
+  "parts": {
+   "era": "(head, year, label, ic, hero, n)",
+   "chevron": "(g, x, y, w, h, first, fill, name)",
+   "size_for": "(values, room)",
+   "hero_room": "Left edge and width of the number beside the disc.",
+   "hero_heights": "The number may wrap to two lines in a narrow era; the line under it follows.",
+   "one_era": "(s, i, e, x, w, last, first, hero_pt, end, line_end, pts_y)"
+  }
+ },
+ "flow_map": {
+  "name": "Flow map",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "size_for": "The largest kit size at which the longest value fits its slot.",
+   "feet": "(s, c)",
+   "base": "()",
+   "long_page": "(c)",
+   "build_all": "(name, draw, label_text, main, alts, long)",
+   "at": "(spot)",
+   "curve": "A curved arrow from p to q, trimmed clear of both region labels. Returns its mid point."
+  }
+ },
+ "funnel_blades": {
+  "name": "Funnel blades with ring icons",
+  "parts": {
+   "blade": "(head, ic, value, k)",
+   "shades": "Deep to light down the funnel, in clear steps. Direct values, so soften.py leaves them as they are.",
+   "size_for": "(values, room)",
+   "one": "(s, i, b, n, col, pitch, bh, vpt)"
+  }
+ },
+ "harvey_grid": {
+  "name": "Harvey ball grid",
+  "parts": {
+   "option": "(i, balls, hero, points)",
+   "ball": "q quarters filled, clockwise from twelve o'clock.",
+   "card": "(s, o, i, x, y, w, h, fill)",
+   "takeaway": "The number box is a fixed slot: a range prints at 16 pt on two lines in the same box."
+  }
+ },
+ "hub_fan": {
+  "name": "Hub with a fan of ribbons",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "ribbon": "One flat freeform: slice of the hub, flat stem, flare, ribbon, round end.",
+   "hub": "White disc on the slices, then number, heading and small stats. No stats: the number and heading centre.",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "hero_size": "One size for every number on the slide: the largest kit size that fits the longest value and the capsule.",
+   "finish": "(s, c)",
+   "hub_fan": "(s, d)"
+  }
+ },
+ "layered_waves": {
+  "name": "Layered waves over time",
+  "parts": {
+   "wave": "(name, start, value)",
+   "shades": "Pale to deep, in time order. Pale waves carry ink text, deep waves carry white.",
+   "rise": "Soft start off the baseline, steep middle, long flat crest.",
+   "wave_pts": "Outline of one wave: up from the baseline at xs, flattening to top before the right edge, then down and back.",
+   "size_for": "(values, room)",
+   "header": "(s, c, per, pw)",
+   "ladder": "(s, c)"
+  }
+ },
+ "level_spine_org": {
+  "name": "Level grid org redesign",
+  "parts": {
+   "n": "(label, tier)",
+   "is_marks": "(r)",
+   "first_row": "(t)",
+   "stacked": "(t, j)",
+   "row_needs": "(trees, k)",
+   "rows_geom": "(need)",
+   "areas": "(k)",
+   "layout": "Box rectangles for one tree row: a list of (x, w), plus the side box.",
+   "centres": "(g)",
+   "node_box": "(g, x, y, w, h, label, tier, name, pt)",
+   "italic": "(tb)",
+   "headers": "(s, trees, ar, level_label)",
+   "level_column": "Numbers down one half, a cross where that half drops a level, and the item row label at the foot.",
+   "links": "Thin lines from a parent box down to a bus, then into every box of the next live row.",
+   "marks_row": "Small marks hung under each box of the last live level row.",
+   "tree": "(s, i, t, ar, rs)",
+   "foot": "(s, c)"
+  }
+ },
+ "loop_callouts": {
+  "name": "Two node loop",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "size_for": "The largest kit size at which the longest value fits its slot.",
+   "feet": "(s, c)",
+   "base": "()",
+   "long_page": "(c)",
+   "build_all": "(name, draw, label_text, main, alts, long)",
+   "arc_arrow": "A thick curved arrow along the loop, from angle a0 to a1 in degrees.",
+   "block": "(s, name, y, h, d, first, ly, pt)"
+  }
+ },
+ "map_hubs": {
+  "name": "Map with hub callouts",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "size_for": "The largest kit size at which the longest value fits its slot.",
+   "feet": "(s, c)",
+   "base": "()",
+   "long_page": "(c)",
+   "build_all": "(name, draw, label_text, main, alts, long)"
+  }
+ },
+ "mosaic_cells": {
+  "name": "Named cell mosaic",
+  "parts": {
+   "cells": "()",
+   "long_cells": "()",
+   "cell_ink": "(fill)"
+  }
+ },
+ "nested_circles": {
+  "name": "Nested circles",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "spot": "Item centres and radius: n discs round a circle, clear of each other.",
+   "band_label": "Icon beside a heading, centred in the band a circle leaves above the next one.",
+   "nested_circles": "(s, d)"
+  }
+ },
+ "network_from_to": {
+  "name": "Two stacked flows",
+  "parts": {
+   "flow": "Panel with heading, tiles and links, then the reading in its own blue block, level with the flow."
+  }
+ },
+ "orbit_flywheel": {
+  "name": "Orbit flywheel",
+  "parts": {
+   "seg": "(name, ic, value)",
+   "angles": "(n)",
+   "size_for": "(values, room, sizes)",
+   "statement": "(s, c)",
+   "hub": "(s, h)",
+   "ring_label": "Segment name set along the ring: rotated to the tangent, upright on the lower half.",
+   "segment": "(s, i, sg, a, step, vpt)"
+  }
+ },
+ "overlap_map": {
+  "name": "Overlap on two axes",
+  "parts": {
+   "it": "(i, hero, area, points)",
+   "statement": "(s, role, x, w, t)",
+   "item": "(s, k, i, x, y, w, h, fill)"
+  }
+ },
+ "people_map": {
+  "name": "People on a map",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "size_for": "The largest kit size at which the longest value fits its slot.",
+   "feet": "(s, c)",
+   "base": "()",
+   "long_page": "(c)",
+   "build_all": "(name, draw, label_text, main, alts, long)",
+   "people": "(n)",
+   "person": "(s, q, x, y, w, p)",
+   "column": "(s, name, x, y, h, d)"
+  }
+ },
+ "quadrants": {
+  "name": "Four blocks round a white star",
+  "parts": {
+   "named": "(sh, name)",
+   "fit": "Role name, and shrink on overflow: the box never grows over its neighbour.",
+   "mark": "(s, name, x, y, size, color, role, weight)",
+   "rule": "(s, x1, y1, x2, y2, name)",
+   "star": "The main shape of the page: one freeform with concave sides, holding the centre message.",
+   "foot": "One line at the foot of the block, kept short of the star. Only the main risk gets a shape.",
+   "words": "Label over its detail, in one box so a longer label pushes the detail down.",
+   "hero": "Two numbers a block: icon and number on one line, label and detail below, straight on the block colour.",
+   "hero_wide": "One number a block: a large icon on the left, number and words beside it.",
+   "number_pt": "One number size for the block, so a long value fits its column without moving the grid.",
+   "fill": "(s, i)",
+   "block": "(s, i, b)",
+   "make": "(content, name)"
+  }
+ },
+ "rank_ladders": {
+  "name": "Ranked ladders",
+  "parts": {
+   "overall": "(n, value)",
+   "new": "(t)",
+   "rung": "A ring holds the rank. The bar runs out from behind it."
+  }
+ },
+ "rating_causes": {
+  "name": "Rated rows into causes",
+  "parts": {
+   "level_mark": "Disc and glyph colour. The ramp deepens with the level.",
+   "symbol": "(s, name, x, y, size, k, n, role)",
+   "number": "(g, role, c, x, y, w)",
+   "cause": "(s, c, i, x, y, w, h)",
+   "statement": "(s, role, x, w, t)"
+  }
+ },
+ "rating_rows": {
+  "name": "Grouped rating rows with takeaways",
+  "parts": {
+   "rr": "(s, x, y, w, h, r)",
+   "named": "(sh, name)",
+   "group": "(s, name)",
+   "rule": "(s, x1, y, x2, color, w, name)",
+   "rating_mark": "Disc and glyph colour. Strongest is navy, weakest is pale, so the strong ratings form the pattern at a squint.",
+   "symbol": "(s, name, x, y, size, disc, mark, role)",
+   "not_rated": "(s, x, y, size, role)",
+   "bullets": "Native bullets, so a point is one paragraph an analyst can type over.",
+   "row_heights": "One row height. Only a group of one row gets a floor, so its takeaway panel fits.",
+   "panel": "Takeaway: icon and heading, then the large number beside its line, then points. Number column is shared by all panels.",
+   "header": "(s, x, w, count, name, line, role)",
+   "row_text": "(g, row, role, x, y, w, h, pad)",
+   "rating_rows": "(s, d)",
+   "finish": "Role names for what the kit adds, names for icon strokes, and shrink on overflow on every text frame.",
+   "make": "(contents, name)"
+  }
+ },
+ "responsibility_matrix": {
+  "name": "Who holds what, by level",
+  "parts": {
+   "field": "Build the groups and their rows from a list of group sizes.",
+   "owner_w": "()",
+   "hero_box": "()",
+   "rows_of": "(groups)",
+   "in_house": "(p)",
+   "counts": "One count per owner, read off the field.",
+   "level_totals": "(groups)",
+   "odd_rows": "(groups)",
+   "heads": "The owner header band, the hero ground and the three level sub heads under each owner.",
+   "group_block": "(s, gi, name, y, h)",
+   "one_row": "One activity: its name, its cells across the three owners, and its dot if it matches neither peer.",
+   "grid_rules": "Thin rules between rows, a firmer one at each group break.",
+   "totals": "(s, groups, fy, n)",
+   "bar_row": "(g, role, label, value, x, y, tone, pitch, lead)",
+   "panel": "The right hand read back: a heading band, three observation blocks, the key and the closing block."
+  }
+ },
+ "ribbon_rows": {
+  "name": "Ribbon rows",
+  "parts": {
+   "row": "(i, facts, badge, marks)"
+  }
+ },
+ "ring_chain": {
+  "name": "Linked rings",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "fit_size": "One size for every hero number: the largest kit size that fits the longest value and the row.",
+   "ring_chain": "(s, d)"
+  }
+ },
+ "ring_facts": {
+  "name": "Large rings with lists",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "size_for": "The largest kit size at which the longest value fits its slot.",
+   "feet": "(s, c)",
+   "base": "()",
+   "long_page": "(c)",
+   "build_all": "(name, draw, label_text, main, alts, long)"
+  }
+ },
+ "role_split": {
+  "name": "One node splits",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "hero_pt": "(values, room)",
+   "role_split": "(s, d)"
+  }
+ },
+ "s7_d10p16": {
+  "name": "Sum of the parts build",
+  "parts": {
+   "seg": "(name, weight, note, share)",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area."
+  }
+ },
+ "s7_d10p5": {
+  "name": "Term sheet rows",
+  "parts": {
+   "term": "(label, ic, points, value, line)",
+   "real_leads": "Placeholder lead words become short real-sounding phrases, each one different.",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area.",
+   "tall": "(t, pt, w, bold)",
+   "flat": "Points as (text, level) pairs.",
+   "body_h": "(points)",
+   "value_pt": "One figure size for every row outside the hero; the hero figure is a clear step larger.",
+   "levels": "Hanging bullets: a round dot for points, a dash for sub-points one step in.",
+   "one_term": "(s, i, t, y, h, lead, last)"
+  }
+ },
+ "s7_d10p6": {
+  "name": "Offer ladder table",
+  "parts": {
+   "col": "(kind, party, date)",
+   "row": "(label, vals, stat)",
+   "cells": "(n, v)",
+   "sections": "(n)",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the table.",
+   "key_line": "Colour key and units, top left, level with the column heads and directly above section one."
+  }
+ },
+ "s7_d10p60": {
+  "name": "Phased roadmap with key questions",
+  "parts": {
+   "ws": "(head, n, k)",
+   "phase_bar": "(s, k, label, name, x, w, tone, last)",
+   "stream": "(s, k, st, x, w, tone, qbottom)",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area."
+  }
+ },
+ "s7_d11p7": {
+  "name": "Annotated price path",
+  "parts": {
+   "path": "A placeholder price path: replace with the real series, in the chart's own units (0 to 100 here).",
+   "ev": "(i, kind, text, date)",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area."
+  }
+ },
+ "s7_d12p29": {
+  "name": "Process timeline",
+  "parts": {
+   "bar": "(a, b, t, label)",
+   "dates": "(t)",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area.",
+   "upright": "Text reads upward in its tab, and the box stays inside the tab."
+  }
+ },
+ "s7_d14p16": {
+  "name": "Highlights to value drivers",
+  "parts": {
+   "hl": "(t, s, driver)",
+   "dr": "(icon, name, line)",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area.",
+   "badge": "The highlight number as plain bold text in the tile's top left corner."
+  }
+ },
+ "s7_d14p20": {
+  "name": "Market wheel and regions",
+  "parts": {
+   "sub": "(name, players)",
+   "sector": "(name, subs, weight, hero)",
+   "region": "(name, players, hot)",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area.",
+   "wedge": "(s, a0, a1, r0, r1, fill, name)",
+   "polar": "(a, r)",
+   "initials": "(g, x, y, d, fill, ink, role)"
+  }
+ },
+ "s7_d14p23": {
+  "name": "Options with recommendation",
+  "parts": {
+   "opt": "(name)",
+   "trow": "(label, kind, cells)",
+   "rate": "(label, vals)",
+   "real_leads": "Placeholder lead words become short real-sounding phrases, each one different.",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area.",
+   "marks": "Hanging marks: a square dot, a plus or a minus, in blue.",
+   "need": "(points, w)"
+  }
+ },
+ "s7_d15p12": {
+  "name": "Statistics cascade",
+  "parts": {
+   "fig": "(value, head, line)",
+   "cut": "(name, count, weights)",
+   "finding": "(value, text)",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area.",
+   "wedge": "(s, y, name)",
+   "bold_key": "Bold the one key figure in each line."
+  }
+ },
+ "s7_d16p9": {
+  "name": "Alternatives tree",
+  "parts": {
+   "alt": "(name, letter, kids, note, stand, line, lead)",
+   "kid": "(name, line, stand)",
+   "clear_art": "A white field behind the content, under every other shape, so the template's pale art stays out of the content area.",
+   "upright": "(tb)"
+  }
+ },
+ "s7_d1p10": {
+  "name": "Voices behind each challenge",
+  "parts": {
+   "row": "(head, n_small, pts, hero)"
+  }
+ },
+ "s7_d1p23": {
+  "name": "Voices into players",
+  "parts": {
+   "player": "(name, icon, outlier)",
+   "voices": "(n)",
+   "turn": "Stand a text box on end, reading up the page. The box is laid out flat, then the shape itself is turned."
+  }
+ },
+ "s7_d1p3": {
+  "name": "Option spectrum",
+  "parts": {
+   "opt": "(head, n_pts)",
+   "tall": "(t, pt, w, bold)",
+   "cell_h": "(c, w)"
+  }
+ },
+ "s7_d1p4": {
+  "name": "Band cycle",
+  "parts": {
+   "arc": "(right, bottom, left)",
+   "chevron": "ONE arc arrow, drawn from one set of numbers so every segment of the ring is the same shape: the outer edge is",
+   "straight": "A straight chevron: pointed at one end, notched at the other."
+  }
+ },
+ "s7_d1p5": {
+  "name": "Metric chains",
+  "parts": {
+   "st": "A step. metric True means it is tracked: solid fill, numbered badge, a bold lead on its note.",
+   "tall": "(t, pt, w, bold)",
+   "step_pts": "(x, y, w, h, first, last_open)"
+  }
+ },
+ "s7_d1p6": {
+  "name": "Maturity profile",
+  "parts": {
+   "rows": "(names)",
+   "spin": "Turn a text box on its side, reading bottom to top, and set it back on its real rectangle."
+  }
+ },
+ "s7_d2p25": {
+  "name": "Momentum grid",
+  "parts": {
+   "ev": "(q, icon, value, n, line)"
+  }
+ },
+ "s7_d2p29": {
+  "name": "Outlook verdicts",
+  "parts": {
+   "row": "(name, icon, left, right, verdict, word, hero)",
+   "arrow": "A broad block arrow around a centre, pointing up the page by deg degrees from level."
+  }
+ },
+ "s7_d2p36": {
+  "name": "Temple",
+  "parts": {
+   "pillar": "(head, pts)",
+   "turn": "Stand a text box on end, reading up the page. The box is laid out flat, then the shape itself is turned."
+  }
+ },
+ "s7_d2p38": {
+  "name": "Issue to action",
+  "parts": {
+   "row": "(name, icon, facts, acts)"
+  }
+ },
+ "s7_d2p4": {
+  "name": "Scope boundary",
+  "parts": {
+   "part": "(n)",
+   "fam": "(head, icon, a, b)",
+   "tab": "(s, g, x, y, w, h, fill, name)"
+  }
+ },
+ "s7_d3p13": {
+  "name": "Triangle in ring",
+  "parts": {
+   "tone": "A soft two-stop tone, so each part of the wheel has depth.",
+   "ground": "A white page ground under the content, so the template corner art stays out of the text.",
+   "page": "()",
+   "pol": "(a, d)",
+   "panel": "Navy panel: a sub-head and its text at the top, the key number at the foot, so the panel is full without a second headline.",
+   "arch_text": "A name curved along the ring: a square text box round the wheel centre with the Arch text effect, turned to its segment.",
+   "wheel": "(s, c)",
+   "key": "(s, c)"
+  }
+ },
+ "s7_d3p17": {
+  "name": "Two-layer stair",
+  "parts": {
+   "step": "(k, nu, nl)",
+   "page": "(ups, nl)",
+   "item_h": "(t, w)",
+   "layer_h": "(items, w)",
+   "items": "(g, role, its, x, y, w)",
+   "ground": "A white page ground under the content, so the template's corner art stays out of the steps and text."
+  }
+ },
+ "s7_d3p5": {
+  "name": "Maturity curve",
+  "parts": {
+   "stg": "(name, k)",
+   "s_curve": "0..1 to 0..1, a soft S."
+  }
+ },
+ "s7_d3p6": {
+  "name": "Pillar numbers",
+  "parts": {
+   "pillar": "(k, n, item)",
+   "page": "(cols, n)",
+   "ground": "A white page ground under the content, so the template corner art stays out of the text.",
+   "one_pillar": "(s, k, p, x, w, start, hero)"
+  }
+ },
+ "s7_d4p12": {
+  "name": "Spectrum wedge",
+  "parts": {
+   "case": "(k, p, hero, value, text)",
+   "pole": "(k)",
+   "page": "(at, hero)",
+   "tone": "(sh, c0, c1, angle)",
+   "ground": "A white page ground under the content, so the template's corner art stays out of the text.",
+   "spectrum": "(s, c)",
+   "pole_block": "(s, k, p, x, w, right)",
+   "chevrons": "(s, x, y)",
+   "rows": "(s, c)",
+   "label_rule": "(s)",
+   "axis": "(s, c)",
+   "cases": "(s, c)"
+  }
+ },
+ "s7_d4p13": {
+  "name": "Contents tracker",
+  "parts": {
+   "sec": "(k, active)",
+   "page": "(n, active)",
+   "ground": "A white page ground under the content, so the template's corner art stays out.",
+   "side_word": "(s, c)",
+   "section": "(s, k, q, x, w, active)"
+  }
+ },
+ "s7_d4p23": {
+  "name": "Ranked wedge columns",
+  "parts": {
+   "col": "(k, pts)",
+   "page": "(n)",
+   "ground": "A white page ground under the content, so the template's corner art stays out of the text.",
+   "points": "(g, role, pts, x, y, w, h, pt, color)",
+   "column": "(s, k, q, x, w, n, unit_w)"
+  }
+ },
+ "s7_d4p25": {
+  "name": "Horizon stair",
+  "parts": {
+   "step": "(k, n_act)",
+   "page": "(n)",
+   "ground": "A white page ground under the content, so the template's corner art stays out of the text.",
+   "one_step": "(s, k, q, x, w, y, tone, hero, c)"
+  }
+ },
+ "s7_d4p27": {
+  "name": "Concern to ideas rows",
+  "parts": {
+   "row": "(k, ideas, hero, split)",
+   "page": "(rows)",
+   "ground": "A white page ground under the content, so the template's corner art stays out of the text.",
+   "rows_hero": "(k)",
+   "lines": "(q)",
+   "idea_box": "(g, role, its, x, y, w, h, color, lead)",
+   "one_row": "(s, k, q, y, h)"
+  }
+ },
+ "s7_d4p31": {
+  "name": "option schedules",
+  "parts": {
+   "opt": "(name, lanes, n)",
+   "tall": "(t, pt, w, bold)",
+   "col_x": "()",
+   "day_row": "(g, role, x, y, w, days, dark)",
+   "schedule": "Day labels on top (once per page for the options), then one track per lane with pointed bars on it.",
+   "current": "(s, c, days)",
+   "heads": "(s, h, days)",
+   "option": "(s, i, o, y, h, days, last)"
+  }
+ },
+ "s7_d4p36": {
+  "name": "bubble priority map",
+  "parts": {
+   "b": "(x, y, size, cat, pos, label)",
+   "tall": "(t, pt, w, bold)",
+   "px": "(v)",
+   "py": "(v)",
+   "dia": "(size)",
+   "axes": "(s, c)",
+   "tag": "(g, x, y, z, name)",
+   "zones": "(s, zs)",
+   "bubble": "(s, i, bb)",
+   "legend": "Both keys on one line above the plot: fill types from the left, size ending on the plot's right edge.",
+   "right": "(s, c)"
+  }
+ },
+ "s7_d4p38": {
+  "name": "watch then act",
+  "parts": {
+   "row": "(label, ic, pts, lead)",
+   "boxes": "Check box bullets: a hollow square from Wingdings, coloured, hanging.",
+   "head": "(s, k, st, x, w, y, fill, num_fill, num_ink, ink, sub)",
+   "rows": "Rows share out the height of their stage, so neither stage leaves a hole.",
+   "panel": "One solid shape: straight on three sides, cut on the left where the gate wedge enters.",
+   "wedge": "(s, text, mid)"
+  }
+ },
+ "s7_d4p44": {
+  "name": "density columns",
+  "parts": {
+   "col": "(n, dots, share, value, mode, owns, inputs)",
+   "tall": "(t, pt, w, bold)",
+   "dot_field": "(g, role, cx, n, fill)",
+   "column": "(s, i, c, x, w, by, grid, hero)"
+  }
+ },
+ "s7_d4p45": {
+  "name": "governance with workstreams",
+  "parts": {
+   "ws": "(n, ic, k)",
+   "tall": "(t, pt, w, bold)",
+   "dashed": "(sh)",
+   "nodes": "Two command boxes, one under the other, joined by a short arrow: the body that decides and the team that runs it.",
+   "decide": "(s, d)",
+   "advise": "(s, a)",
+   "stream": "One real card of the same size as its neighbours: a short drop from the spine, an icon, a heading, a hairline, its points inside.",
+   "phases": "A labelled bracket under the workstreams each phase covers: a hairline with a short tick turned up at each end."
+  }
+ },
+ "s7_d4p46": {
+  "name": "rising phase steps (source layout)",
+  "parts": {
+   "step": "(name, ic, text, carry)",
+   "arrow": "(c)"
+  }
+ },
+ "s7_d4p48": {
+  "name": "chain impact grid",
+  "parts": {
+   "e": "(rating, metric, text, hero)",
+   "tall": "(t, pt, w, bold)",
+   "entries": "(s, role, ents, x, y, w, h)"
+  }
+ },
+ "s7_d4p50": {
+  "name": "grouped world map",
+  "parts": {
+   "grp": "(n, countries, at, disc, value, text)",
+   "tall": "(t, pt, w, bold)",
+   "fit_pt": "(t, w)",
+   "marker": "(g, k, x, y, name, fill, col, d)",
+   "panel": "(s, p, h, note)",
+   "readouts": "(s, gs, y0)"
+  }
+ },
+ "s7_d4p6": {
+  "name": "Region map",
+  "parts": {
+   "pos": "(lon, lat)",
+   "region": "(lon, lat, name)",
+   "tones": "A tone per country: its region's band, moved one step either way so the map keeps its grain. Recolour any country by hand.",
+   "reg": "(key, n, trend)",
+   "page": "(keys, sea)",
+   "ring": "(g, role, x, y, trend, dark)",
+   "dot": "(g, role, ax, ay)",
+   "lead": "The lead region: its key number stands on the field, with a line to the region.",
+   "scale": "(s, c)",
+   "measures": "(g, role, r, x, y, w, ink, val)",
+   "at_sea": "One callout on the field itself, in open sea beside its region.",
+   "callout": "(s, k, r, x, w)",
+   "foot": "Foot left: the trend key and the note.",
+   "ground": "A white page ground under the content, so the template corner art stays out of the map."
+  }
+ },
+ "s7_d5p11": {
+  "name": "flow network map",
+  "parts": {
+   "reg": "(tag, name, lon, lat, size)",
+   "at": "(r)",
+   "rad": "(r)",
+   "bow": "A bowed line between two bubbles, cut to stop at each edge.",
+   "totals": "Then and now, side by side, with an arrow: one total does not sit on the other.",
+   "network": "(s, c)",
+   "multiple": "(s, m, note)",
+   "keys": "(s, c)",
+   "readings": "(s, rs)"
+  }
+ },
+ "s7_d5p18": {
+  "name": "Honeycomb callouts",
+  "parts": {
+   "cell": "(head, ic)",
+   "hexagon": "(cx, cy, r)",
+   "tall": "(t, pt, w, bold)",
+   "one_cell": "(s, i, n, c, ang)",
+   "centre": "(s, c)",
+   "foot": "(s, f)"
+  }
+ },
+ "s7_d5p3": {
+  "name": "nested share ladder",
+  "parts": {
+   "bar": "(label, share, value, flag)",
+   "tall": "(t, pt, w, bold)",
+   "circles": "(s, cs)",
+   "callouts": "Number and text on the left, a leader running into the circle's edge.",
+   "ladder": "(s, c, bars, geo)"
+  }
+ },
+ "s7_d5p4": {
+  "name": "icon panels plus more",
+  "parts": {
+   "it": "(label, ic)",
+   "panel": "(s, k, p, x, y, w, h, hero)",
+   "more": "(s, m, y0)"
+  }
+ },
+ "s7_d5p9": {
+  "name": "haves and have-mores",
+  "parts": {
+   "tile": "(text, ic)",
+   "tall": "(t, pt, w, bold)",
+   "figure": "A drawn figure: head, shoulders, legs, holding a data stack. over lifts the stack above the shoulders.",
+   "block": "(s, role, b, x, w, ink)",
+   "frame": "A block arrow rises from the tile row into the second figure.",
+   "tiles": "(s, ts, more)"
+  }
+ },
+ "s7_d6p5": {
+  "name": "Mirrored then and now",
+  "parts": {
+   "rows": "(n, old, new, dim)",
+   "grad": "Two stop linear fill across the shape, so the row changes tone instead of sitting in cells.",
+   "capsule": "(g, x, y, w, h, a, b, name, line)",
+   "heads": "Two large period heads that face each other across the axis, with the axis label between them.",
+   "axis": "(s, n)",
+   "one_row": "One pair of capsules facing each other across the axis, an icon disc over each outer end.",
+   "close": "(s, t)"
+  }
+ },
+ "s7_d6p6": {
+  "name": "Twin flow maps",
+  "parts": {
+   "proj": "(x0, y0, lon, lat)",
+   "arc": "(s, a, b, cls, bow, name)",
+   "key": "Two tight rows at the left: the region codes, then the flow sizes.",
+   "one_map": "(s, i, m, x0, y0, nodes, names, hero)"
+  }
+ },
+ "s7_d6p7": {
+  "name": "Core and four tabs",
+  "parts": {
+   "grp": "(head, ic, n, hero)",
+   "field": "The dark page behind the content, with a clear strip left at the foot for the source line.",
+   "pt_on": "(r, deg)",
+   "orbit": "A thin light line that crosses the hero from one point on the rim to another.",
+   "spark": "A small bright dot where an orbit line meets the rim.",
+   "core": "(s, c)",
+   "node": "(g, x, y, role)",
+   "one_group": "(s, i, gdat, left, upper)"
+  }
+ },
+ "s7_d6p9": {
+  "name": "Nested arc bands",
+  "parts": {
+   "mix": "(f)",
+   "lum": "(col)",
+   "tone": "Outer band darkest, inner band palest, so each driver reads as its own band. The ramp jumps the mid tones that hold neither white nor dark text well.",
+   "ink_on": "(col)",
+   "band": "One freeform per driver: a rounded tongue at the top, the sweep round the core, and the run out to an arrow tip.",
+   "core": "(s, c, r)",
+   "enabler": "A slanted navy tag laid across every band: the bands show on both sides of it.",
+   "destination": "The arrow tips touch one navy bracket rule; the bold outcome heading after it is where every band ends.",
+   "measures": "The measures sit in the top right beside the driver lines: one hero figure, then the others a size down, side by side."
+  }
+ },
+ "s7_d7p12": {
+  "name": "Two ways on one line",
+  "parts": {
+   "arrow": "(s, x1, y1, x2, y2, name, color, w, both)",
+   "one_way": "(s)",
+   "many_way": "(s)",
+   "words": "(s, role, d, x, w, strong)"
+  }
+ },
+ "s7_d7p13": {
+  "name": "Tree with a spine",
+  "parts": {
+   "person": "A figure from two shapes: a head and a shouldered body. x is the centre, y the top."
+  }
+ },
+ "s7_d7p16": {
+  "name": "Finding to multipliers",
+  "parts": {
+   "panel": "(s, p, cy)",
+   "row": "(s, i, r, y, h, vmax, cy, top, rows)"
+  }
+ },
+ "s7_d7p8": {
+  "name": "Statement and snake path",
+  "parts": {
+   "beliefs": "(n, t)",
+   "panel": "(s, p)",
+   "corner": "(cx, cy, a0, a1)"
+  }
+ },
+ "s7_d7p9": {
+  "name": "S curve through phases",
+  "parts": {
+   "stages": "(n, hero, q, name)",
+   "f": "Height on the curve, 0 to 1, for a place along it, 0 to 1. A logistic S scaled to run from 0 to 1.",
+   "at": "(t)",
+   "inv": "(v)",
+   "strata": "(s, bands)",
+   "stem": "(st)",
+   "box_h": "(st)",
+   "flag_text": "prev is the stage before (or None). The words never reach back over that stage's stem.",
+   "flag": "(s, i, st)"
+  }
+ },
+ "s7_d9p3": {
+  "name": "Climbing line",
+  "parts": {
+   "items": "(n, t, h)",
+   "top_at": "(x)",
+   "wedge": "A slim wedge under the line that thickens as it climbs."
+  }
+ },
+ "scenario_grid": {
+  "name": "Scenario grid",
+  "parts": {
+   "cells": "(values, grid)",
+   "poly": "A straight sided shape from inch points.",
+   "tile_style": "(k)",
+   "vertical_label": "(s, role, x, y, w, h, t, color)",
+   "callout_head": "(g, c, role, x, y, w, fill)",
+   "number": "(g, c, role, x, y, w)"
+  }
+ },
+ "segment_lanes": {
+  "name": "Items in lanes",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "size_for": "The largest kit size at which the longest value fits its slot.",
+   "feet": "(s, c)",
+   "base": "()",
+   "long_page": "(c)",
+   "build_all": "(name, draw, label_text, main, alts, long)",
+   "arrow_end": "(c)"
+  }
+ },
+ "split_page": {
+  "name": "Split page",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "size_for": "The largest kit size at which the longest value fits its slot.",
+   "feet": "(s, c)",
+   "base": "()",
+   "long_page": "(c)",
+   "build_all": "(name, draw, label_text, main, alts, long)",
+   "right_field": "The right half of the stage, square at the seam and round at the outer corners."
+  }
+ },
+ "stage_lanes": {
+  "name": "Growing stages over lanes",
+  "parts": {
+   "ramp": "Stage colours deepen with growth.",
+   "stage_block": "Plant, heading and line, then the number, all on one base line across the stages. The number box is a fixed slot:",
+   "card": "Heading, line and a value slot, on the card's own fill."
+  }
+ },
+ "system_map": {
+  "name": "System landscape",
+  "parts": {
+   "modules": "(n)",
+   "outside": "(n, stem)",
+   "linked": "(n)",
+   "sysbox": "(s, x, y, w, h, label, st, name, bold, dash, line, align, inset)",
+   "arrow": "A glued connector between two shapes. ai and bi: 0 top, 1 left, 2 bottom, 3 right. Shapes that line up take a straight one.",
+   "sample": "A free standing arrow for the key.",
+   "tiles": "Three counted status tiles and one dashed note tile. The tiles are also the key to the fills.",
+   "column": "The outside systems, down the left margin, under a light heading.",
+   "suite": "The hero: one tall panel holding the suite name, a stack of modules and a named group of modules under it.",
+   "linked_row": "The linked systems that sit above the first group, on the heaviest fill.",
+   "frame": "(s, x, y, w, h, name)",
+   "chip": "The frame's name, on a white chip that breaks the dashed line, as a label on a bracket.",
+   "group_a": "The first grouped set: a lead band over a row of modules, all inside a dashed frame.",
+   "group_b": "The second grouped set: two stacked modules inside their own dashed frame.",
+   "store": "(s, c)",
+   "key": "The links key: four arrow samples, two styles, named.",
+   "counts": "A real PowerPoint table splitting the same population two ways.",
+   "close": "(s, c)",
+   "links": "Every link is a glued connector: drag an end on to another shape and the arrow follows."
+  }
+ },
+ "twin_stake": {
+  "name": "Questions against a ring",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "size_for": "The largest kit size at which the longest value fits its slot.",
+   "feet": "(s, c)",
+   "base": "()",
+   "long_page": "(c)",
+   "build_all": "(name, draw, label_text, main, alts, long)",
+   "arc_arrow": "(s, name, cx, cy, rx, ry, a0, a1, fill, w)"
+  }
+ },
+ "venn_callouts": {
+  "name": "Venn with callouts",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "hit": "The two points where equal circles a and b cross.",
+   "inside": "(p, c, r)",
+   "arc": "Points along the short arc of the circle at c from p to q.",
+   "region": "(s, name, pts, fill)",
+   "lobe": "Icon over the short name, in the part of a circle that overlaps nothing.",
+   "hero_pt": "(values, room)",
+   "rails": "One full height rule on each side of the circles.",
+   "tag": "(g, name, x, y, t, fill, color)",
+   "block": "One text block, centred in its height: tag and heading, hero with its label, support. join is the leader, from the rule to its dot.",
+   "venn_callouts": "(s, d)"
+  }
+ },
+ "wedge_grid": {
+  "name": "Panels on wedge axes",
+  "parts": {
+   "mix": "Colour t of the way from a to b.",
+   "ramp": "n flat steps from navy through blue to mid. All carry white text.",
+   "named": "(sh, name)",
+   "hold": "Text shrinks on overflow; the shape never grows over its neighbours.",
+   "round_ends": "(sh)",
+   "label": "(s, name, x, y, w, h, paras, pt, color, align, anchor)",
+   "words": "Fixed size text inside a shape, centred, with no margins.",
+   "panel": "(s, name, x, y, w, h, fill)",
+   "oval": "(g, name, cx, cy, r, fill, line, lw)",
+   "rule": "(g, name, x1, y1, x2, y2, color, w)",
+   "freeform": "(s, name, pts, fill, line, lw)",
+   "icon_named": "(g, name, kind, x, y, size, color, weight)",
+   "foot": "Pale capsule holding a solid head pill and a line of text.",
+   "finish": "(s, c)",
+   "hero_pt": "(values, room)",
+   "axes": "Two wedges, wide where the axis is high, each with its heading set inside and the low end named at the thin tip.",
+   "wedge_grid": "(s, d)"
+  }
+ },
+ "zoom_resource_stack": {
+  "name": "Asset overview with a called out part",
+  "parts": {
+   "tall": "Height a text box needs for a number of lines at a size, so nothing is clipped.",
+   "mid_write": "A centred text box that grows around the middle of its slot rather than clipping inside it.",
+   "head_strip": "One pale head strip over a panel or a column.",
+   "labelled_block": "A pale block opened by a colour bar: on the left edge, or as a head rule across the top.",
+   "star": "A star mark: solid where a count is listed, open where none is.",
+   "map_panel": "A plain editable shape map: a water field, one angular land shape, a shelf band, scatter marks and star marks.",
+   "map_key": "The two star types, named, inside the right panel head strip.",
+   "callouts": "Callout blocks down the right margin, each joined back to a star mark by a thin leader.",
+   "named_list": "The bottom left list: item, detail, measure and a row of small blocks that repeats the measure.",
+   "pie": "The hero object: the whole, with one thin slice called out and fanned open into the table band.",
+   "table": "The wide numbers table, with a pale label band down its left that the fan opens into.",
+   "close": "(s, t)"
+  }
+ }
+}

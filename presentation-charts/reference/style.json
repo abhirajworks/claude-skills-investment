@@ -1,0 +1,1762 @@
+{
+ "slide": {
+  "cx_emu": 9144000,
+  "cy_emu": 6858000,
+  "type": "screen4x3",
+  "background": "FFFFFF (bg1 via master bgRef 1001)",
+  "cite": "ppt/presentation.xml p:sldSz; slideMaster1.xml p:bg"
+ },
+ "theme": {
+  "name_colors": "Clarity",
+  "colors": {
+   "dk1": "292934",
+   "lt1": "FFFFFF",
+   "dk2": "D2533C",
+   "lt2": "F3F2DC",
+   "accent1": "93A299",
+   "accent2": "AD8F67",
+   "accent3": "726056",
+   "accent4": "4C5A6A",
+   "accent5": "808DA0",
+   "accent6": "79463D",
+   "hlink": "0000FF",
+   "folHlink": "800080"
+  },
+  "major_font": "Arial",
+  "minor_font": "Arial",
+  "cite": "ppt/theme/theme1.xml a:clrScheme, a:fontScheme \"Office Classic 2\""
+ },
+ "layouts_used": {
+  "slideLayout11.xml \"Custom Layout\"": 217,
+  "slideLayout12.xml \"1_Title Only\"": 67,
+  "slideLayout14.xml \"2_Title Only\"": 3,
+  "slideLayout13.xml \"Custom Slide\"": 2,
+  "slideLayout5.xml \"Title Only\"": 1
+ },
+ "title": {
+  "x": 457200,
+  "y": 381000,
+  "cx": 8229600,
+  "cy": 990600,
+  "anchor": "ctr",
+  "font": "Arial (+mj-lt)",
+  "size_pt": 40,
+  "spc": -100,
+  "kern": 1200,
+  "bold": false,
+  "italic": false,
+  "color": "5C697C",
+  "color_def": "accent5 lumMod 75000",
+  "insets_emu": [
+   91440,
+   45720,
+   91440,
+   45720
+  ],
+  "autofit": "normAutofit (master); 96 slides set noAutofit",
+  "cite": "slideLayout11/12.xml Title 1 xfrm + lstStyle; slideMaster1.xml titleStyle lvl1pPr; bodyPr"
+ },
+ "subtitle": {
+  "layout11": {
+   "x": 457200,
+   "y": 1143000,
+   "cx": 8229600,
+   "cy": 685800,
+   "size_pt": 16
+  },
+  "layout12": {
+   "x": 457200,
+   "y": 1371600,
+   "cx": 8229600,
+   "cy": 685800,
+   "size_pt": 18
+  },
+  "italic": true,
+  "font": "Arial (+mn-lt)",
+  "align": "l",
+  "marL": 0,
+  "indent": 0,
+  "bullet": "none",
+  "color": "57576E",
+  "color_def": "tx1 lumMod 75000 lumOff 25000",
+  "autofit": "normAutofit",
+  "line_spacing": "spcBef 20% (bodyStyle)",
+  "cite": "slideLayout11.xml/slideLayout12.xml Subtitle 2 (ph subTitle idx 1)"
+ },
+ "source_box": {
+  "typical": {
+   "x": 408738,
+   "y": 6489709,
+   "cy": 230832
+  },
+  "size_pt": 9,
+  "font": "Arial (+mn-lt) on 170 slides, Century Gothic on 93",
+  "color": "292934 (tx1 via presentation defaultTextStyle)",
+  "link_color": "0000FF underlined (hlink)",
+  "bodyPr": "wrap=square, spAutoFit, default insets",
+  "text_pattern": "\"Source: <name>\" (or \"Notes: ...\")",
+  "cite": "slideN.xml TextBox \"Source...\"; presentation.xml defaultTextStyle",
+  "counts": {
+   "definition": "non-placeholder text box whose text starts with Source/Sources/Note/Notes",
+   "boxes": 271,
+   "slides_without": [
+    45,
+    135,
+    165,
+    187,
+    199,
+    206,
+    273,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290
+   ],
+   "first_nonblank_run_size": {
+    "9": 220,
+    "10": 21,
+    "10.5": 9,
+    "11": 7,
+    "8": 7,
+    "12": 7
+   },
+   "variants": {
+    "Source|Sources|Note|Notes, first non-blank run 9 pt": 220,
+    "Source|Sources|Notes (no \"Note:\"), 9 pt": 217,
+    "starts \"Source\", 9 pt": 212,
+    "every run 9 pt": 219
+   },
+   "round1_207": "not reproducible; withdrawn",
+   "cite": "_native_shapes.json role=source; src/native_shapes.py"
+  }
+ },
+ "chart_box": {
+  "typical": {
+   "x": 455930,
+   "y": 1598930,
+   "cx": 8232140,
+   "cy": 4879340,
+   "pt": [
+    35.9,
+    125.9,
+    648.2,
+    384.2
+   ]
+  },
+  "cite": "Chart Picture = a p:sp whose spPr/a:blipFill/a:blip r:embed targets a .emf part (grill Q14; src/chart_pictures.py). 350 Chart Pictures on 289 slides; 303 carry title=\"Chart picture\", 47 (slides 206-246, 289, 290) have no title. Slide 205 holds 19 EMF icons inside table cells (graphicFrame) = Table Icons, not Chart Pictures.",
+  "no_title_slides": [
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   246,
+   289,
+   290
+  ]
+ },
+ "emf_units": {
+  "pt_per_world_unit": 1.0,
+  "evidence": "first EmfPlusSetClipRect of every Chart Picture == (0, 0, picture_w_pt, picture_h_pt) on 350/350 EMFs; the only world transforms are ScaleWorldTransform(1,1) and per-string SetWorldTransform (rotation/translation)",
+  "round1_error": "round 1 used 1.0016 (EMF header rclFrame / device units). That is the GDI fallback scale, not the EMF+ world scale PowerPoint renders."
+ },
+ "chart_text": {
+  "families_by_slide_count": {
+   "Arial": 145,
+   "Century Gothic": 97,
+   "Calibri": 36,
+   "Verdana": 11
+  },
+  "sizes_pt": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "most_common_size_pt": 10,
+  "weight": "regular (bold only for emphasised rows/totals)",
+  "colors": {
+   "counts_nonblank_strings": {
+    "000000": 11441,
+    "FFFFFF": 1457,
+    "FF0000": 37,
+    "00B050": 24,
+    "33CC33": 6,
+    "008000": 6,
+    "A50021": 1,
+    "EA4D34": 13,
+    "27717A": 10
+   },
+   "colored_text_slides": {
+    "7": {
+     "FF0000": 24,
+     "00B050": 24
+    },
+    "43": {
+     "FF0000": 5,
+     "33CC33": 6
+    },
+    "60": {
+     "FF0000": 4
+    },
+    "116": {
+     "FF0000": 4,
+     "008000": 6
+    },
+    "186": {
+     "A50021": 1
+    },
+    "257": {
+     "EA4D34": 13
+    },
+    "281": {
+     "27717A": 10
+    }
+   },
+   "rule_rebuild": "label colour is an explicit per-label field copied from the DrawString brush (all brushes are inline ARGB)",
+   "rule_generate": "per fill hex: the majority text colour seen on that fill in the gallery (True = white); unseen fills: white iff WCAG luminance < 0.2752",
+   "lookup_errors": "35 of 12738 strings (0.27%); threshold-only errors 413 (3.24%)",
+   "lookup_table": {
+    "000000": "FFFFFF",
+    "00294D": "FFFFFF",
+    "00539B": "FFFFFF",
+    "014358": "FFFFFF",
+    "022F32": "FFFFFF",
+    "11214B": "FFFFFF",
+    "123C1C": "FFFFFF",
+    "124D5B": "FFFFFF",
+    "13442E": "FFFFFF",
+    "1358A1": "FFFFFF",
+    "156475": "FFFFFF",
+    "164145": "FFFFFF",
+    "193746": "FFFFFF",
+    "1E2729": "FFFFFF",
+    "1E4F5B": "FFFFFF",
+    "1E6477": "FFFFFF",
+    "1F6665": "FFFFFF",
+    "22977C": "FFFFFF",
+    "231F20": "FFFFFF",
+    "240046": "FFFFFF",
+    "247A99": "FFFFFF",
+    "248458": "FFFFFF",
+    "27717A": "FFFFFF",
+    "284A67": "FFFFFF",
+    "292929": "FFFFFF",
+    "294347": "FFFFFF",
+    "2A6366": "FFFFFF",
+    "2A9CFF": "000000",
+    "2B303D": "FFFFFF",
+    "2B4D63": "FFFFFF",
+    "2F343B": "FFFFFF",
+    "318C7F": "FFFFFF",
+    "328484": "FFFFFF",
+    "3399FF": "000000",
+    "35873E": "FFFFFF",
+    "35C483": "000000",
+    "373737": "FFFFFF",
+    "379CB7": "FFFFFF",
+    "395C6A": "FFFFFF",
+    "39637E": "FFFFFF",
+    "3AA6B3": "000000",
+    "3B4254": "FFFFFF",
+    "3C6F9B": "FFFFFF",
+    "3D2532": "FFFFFF",
+    "3D3D3D": "FFFFFF",
+    "3D6267": "FFFFFF",
+    "3DAF76": "000000",
+    "3DE097": "000000",
+    "3F3F3F": "FFFFFF",
+    "405019": "FFFFFF",
+    "42826C": "FFFFFF",
+    "4292A8": "000000",
+    "43C2D1": "000000",
+    "444B50": "FFFFFF",
+    "45FFAA": "000000",
+    "46216A": "FFFFFF",
+    "465C1F": "FFFFFF",
+    "474430": "FFFFFF",
+    "477793": "FFFFFF",
+    "4A6E7C": "FFFFFF",
+    "4C9045": "FFFFFF",
+    "4D6B4D": "FFFFFF",
+    "4E5870": "FFFFFF",
+    "511D3E": "FFFFFF",
+    "52C3DD": "FFFFFF",
+    "535861": "FFFFFF",
+    "555555": "FFFFFF",
+    "55565A": "FFFFFF",
+    "555E68": "FFFFFF",
+    "558BA7": "FFFFFF",
+    "578589": "000000",
+    "581D00": "FFFFFF",
+    "586B22": "FFFFFF",
+    "59808E": "FFFFFF",
+    "5B3C4C": "FFFFFF",
+    "5C5737": "FFFFFF",
+    "5CB1C6": "000000",
+    "5E1F15": "FFFFFF",
+    "607582": "FFFFFF",
+    "6094C1": "000000",
+    "622442": "FFFFFF",
+    "639DBB": "000000",
+    "66BC46": "FFFFFF",
+    "685D48": "FFFFFF",
+    "69EAFA": "000000",
+    "6A939F": "000000",
+    "6ABABA": "FFFFFF",
+    "6D7741": "FFFFFF",
+    "6E7A9C": "000000",
+    "702A2A": "FFFFFF",
+    "708E71": "000000",
+    "71B1CF": "000000",
+    "71BDFF": "000000",
+    "72A5A5": "FFFFFF",
+    "777777": "FFFFFF",
+    "77777A": "FFFFFF",
+    "77787C": "FFFFFF",
+    "79A4A5": "000000",
+    "7A6A2E": "FFFFFF",
+    "7A7753": "000000",
+    "7A913A": "FFFFFF",
+    "7AA4B1": "000000",
+    "7B854A": "FFFFFF",
+    "7C3D58": "FFFFFF",
+    "7C8E93": "000000",
+    "7C9930": "FFFFFF",
+    "7D2428": "FFFFFF",
+    "80403A": "FFFFFF",
+    "808080": "FFFFFF",
+    "80C6E4": "000000",
+    "827258": "000000",
+    "844210": "FFFFFF",
+    "8695BD": "000000",
+    "86EEFA": "000000",
+    "8AAA8C": "000000",
+    "8AB7C3": "000000",
+    "8BC8D3": "000000",
+    "8C506E": "FFFFFF",
+    "8CB93F": "FFFFFF",
+    "90A7AF": "000000",
+    "90C73E": "FFFFFF",
+    "915649": "FFFFFF",
+    "923520": "FFFFFF",
+    "94CAC2": "000000",
+    "95925F": "000000",
+    "97B546": "FFFFFF",
+    "989F5C": "000000",
+    "990000": "FFFFFF",
+    "990033": "FFFFFF",
+    "9933FF": "000000",
+    "99873A": "FFFFFF",
+    "99999A": "000000",
+    "99C5E7": "000000",
+    "99C9D5": "000000",
+    "9BB8CC": "000000",
+    "9E3423": "FFFFFF",
+    "9E4D42": "FFFFFF",
+    "9EC6BE": "FFFFFF",
+    "9FBED9": "000000",
+    "A08D70": "000000",
+    "A0CDB1": "000000",
+    "A16C59": "FFFFFF",
+    "A1A1A1": "000000",
+    "A1C6A3": "000000",
+    "A36026": "FFFFFF",
+    "A5BC52": "000000",
+    "A6F2FB": "000000",
+    "A8AE64": "000000",
+    "A9A9A9": "000000",
+    "A9CF41": "000000",
+    "AAAAAA": "000000",
+    "AACF9F": "000000",
+    "AEC45F": "000000",
+    "AF3E2B": "FFFFFF",
+    "AF6B87": "000000",
+    "B08167": "000000",
+    "B09B46": "FFFFFF",
+    "B1BF57": "000000",
+    "B2B2B2": "000000",
+    "B3B2B1": "000000",
+    "B4D28E": "000000",
+    "B5F4FC": "000000",
+    "B6CC6F": "000000",
+    "B7703B": "FFFFFF",
+    "B7A285": "000000",
+    "B7DDB5": "000000",
+    "B8D87A": "FFFFFF",
+    "B8DEFF": "000000",
+    "BAD789": "000000",
+    "BB902D": "000000",
+    "BBC15B": "000000",
+    "BCF5FC": "000000",
+    "BDBBBB": "000000",
+    "BDF5FC": "000000",
+    "BED73C": "FFFFFF",
+    "C0C0C0": "000000",
+    "C0D67E": "000000",
+    "C19777": "000000",
+    "C2A626": "000000",
+    "C4C976": "000000",
+    "C4E599": "000000",
+    "C4EB5E": "000000",
+    "C55141": "000000",
+    "C7C560": "000000",
+    "C8CDD9": "000000",
+    "C9B86F": "FFFFFF",
+    "C9C38D": "000000",
+    "CAC8C8": "000000",
+    "CACACA": "000000",
+    "CACBCB": "000000",
+    "CC0000": "FFFFFF",
+    "CDE3E0": "000000",
+    "CDEE77": "000000",
+    "CE675D": "000000",
+    "D0DBDD": "000000",
+    "D2AE87": "000000",
+    "D2C663": "000000",
+    "D2D0CD": "000000",
+    "D38884": "000000",
+    "D3C0A9": "000000",
+    "D4D880": "000000",
+    "D4D8B2": "000000",
+    "D4F8FD": "000000",
+    "D89C00": "FFFFFF",
+    "D8D8D8": "000000",
+    "D98545": "000000",
+    "D9DCE4": "000000",
+    "DAF29B": "000000",
+    "DBD9D6": "000000",
+    "DC1F29": "000000",
+    "DCDCDC": "000000",
+    "DDBD79": "000000",
+    "DDDDDD": "000000",
+    "DEA075": "000000",
+    "DECA68": "000000",
+    "E0202C": "FFFFFF",
+    "E0A565": "000000",
+    "E0B343": "000000",
+    "E0E8C8": "000000",
+    "E0F4AC": "000000",
+    "E6F6BB": "000000",
+    "E7E3DE": "000000",
+    "E9F7C6": "000000",
+    "EA4D34": "000000",
+    "EACD6C": "000000",
+    "EFF1F6": "000000",
+    "EFFCFE": "000000",
+    "F3C74C": "000000",
+    "F44F00": "FFFFFF",
+    "F47421": "000000",
+    "F4FBE2": "000000",
+    "F5CF66": "000000",
+    "F6D479": "000000",
+    "F9F46C": "000000",
+    "FF0000": "FFFFFF",
+    "FF664D": "000000",
+    "FF7171": "000000",
+    "FF8673": "000000",
+    "FF9900": "000000",
+    "FF9C52": "000000",
+    "FFB706": "000000",
+    "FFB885": "000000",
+    "FFC221": "000000",
+    "FFE4A4": "000000",
+    "FFFFFF": "000000"
+   },
+   "cite": "EmfPlusDrawString brushId (flag 0x8000 = inline ARGB) in _prims; src/style_stats.py"
+  },
+  "underline": "column-header labels such as CAGR / % Change are underlined (EMF+ font style 4)",
+  "cite": "EMF EMR_EXTCREATEFONTINDIRECTW + EMR_SETTEXTCOLOR; EMF+ Font objects"
+ },
+ "chart_lines": {
+  "segment_separator": {
+   "color": "FFFFFF",
+   "drawn_as": "EmfPlusDrawLines (and EmfPlusDrawPath outlines) with a solid white pen along every shared segment/column edge (Separator Stroke)",
+   "dominant_width_pt_by_slide": {
+    "1.27": 102,
+    "1.5": 61,
+    "1.0": 27,
+    "0.75": 12,
+    "0.5": 7,
+    "0.99": 6,
+    "0.1": 5,
+    "1.18": 5,
+    "1.22": 5,
+    "1.21": 4,
+    "1.23": 4,
+    "0.6": 3,
+    "1.25": 3,
+    "1.16": 3,
+    "1.26": 3,
+    "1.2": 2,
+    "1.17": 2,
+    "0.25": 2,
+    "1.09": 1,
+    "0.56": 1,
+    "1.13": 1,
+    "1.11": 1,
+    "1.19": 1,
+    "1.31": 1,
+    "1.43": 1,
+    "0.64": 1,
+    "0.59": 1
+   },
+   "rule": "width = nominal x scale, nominal in {1.5, 1.27, 1.0, 0.75, 0.5, 0.25, 0.1}; scale = 1 (247 charts) or picture_h_pt / 384.2 (58 charts) or picture_w_pt / 648.2 (4 charts); 6 charts unexplained (52 x2, 69, 131, 151, 157); 35 charts have no white pen. The reference-tool add-in scales stroke widths when a chart is resized and bakes the result into the EMF.",
+   "rebuild": "use the exact per-chart value per_slide[n].charts[k].separator_width_pt; never a binned default",
+   "generate": "nominal 1.27 x picture_h_pt / 384.2",
+   "charts_without_white_lines": 35,
+   "cite": "_prims/<emf>.json lines with color FFFFFF and dash solid; src/style_stats.py"
+  },
+  "axis_and_ticks": {
+   "color": "000000",
+   "width_pt_by_slide_count": {
+    "1.25-1.27": 92,
+    "1.5": 53,
+    "0.75": 12,
+    "1.0": 7
+   }
+  },
+  "dashed_pens": {
+   "styles": {
+    "dash": "EMF+ DashStyleDash (preset, [3, 1] x width in GDI+)",
+    "dot": "EMF+ DashStyleDot (preset, [1, 1] x width)",
+    "custom": "EMF+ DashStyleCustom with DashPattern (x width): [7, 4] long dash, [3, 3] dot-like, [4, 6] crosshair"
+   },
+   "rule": "Data furniture (average / reference / marker lines) uses custom patterns; the legend sample of the same series uses the preset style (dash or dot). Each line is drawn once: the custom and the preset entry of one colour are different records (40: i=70..76 custom markers, i=137 the 13.7 pt legend sample).",
+   "pens": [
+    {
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 21,
+     "slides": [
+      81,
+      85,
+      113,
+      116,
+      120,
+      128,
+      132,
+      136,
+      143,
+      144,
+      146,
+      152,
+      170,
+      174,
+      184,
+      186,
+      190,
+      192,
+      197,
+      202,
+      282
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 14,
+     "slides": [
+      20,
+      42,
+      251,
+      254,
+      255,
+      262,
+      263,
+      264,
+      265,
+      268,
+      269,
+      272,
+      273,
+      276
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 13,
+     "slides": [
+      10,
+      22,
+      49,
+      70,
+      216,
+      217,
+      226,
+      228,
+      229,
+      232,
+      236,
+      243,
+      246
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 5,
+     "slides": [
+      46,
+      239,
+      251,
+      263,
+      275
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "custom",
+     "pattern_x_width": [
+      4.0,
+      6.0,
+      4.0,
+      6.0
+     ],
+     "role": "crosshair",
+     "charts": 5,
+     "slides": [
+      83,
+      104,
+      115,
+      189,
+      196
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 2.54,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 4,
+     "slides": [
+      66,
+      179,
+      188,
+      200
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.5,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 3,
+     "slides": [
+      107,
+      209,
+      211
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 3,
+     "slides": [
+      16,
+      271,
+      276
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 3,
+     "slides": [
+      264,
+      272,
+      273
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.6,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 2,
+     "slides": [
+      29,
+      43
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 2,
+     "slides": [
+      5,
+      274
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 2,
+     "slides": [
+      47,
+      143
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 2,
+     "slides": [
+      54,
+      102
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.1,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 1,
+     "slides": [
+      76
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.42,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 1,
+     "slides": [
+      139
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.5,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      209
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 1,
+     "slides": [
+      219
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      219
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.59,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 1,
+     "slides": [
+      166
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      263
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      274
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.78,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 1,
+     "slides": [
+      182
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.8,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      43
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      143
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      239
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.16,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 1,
+     "slides": [
+      148
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.25,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      222
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.26,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "connector",
+     "charts": 1,
+     "slides": [
+      124
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      190
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "custom",
+     "pattern_x_width": [
+      4.0,
+      6.0,
+      4.0,
+      6.0
+     ],
+     "role": "crosshair",
+     "charts": 1,
+     "slides": [
+      244
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      232
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 1.78,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      68
+     ]
+    },
+    {
+     "color": "000000",
+     "width_pt": 2.35,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      137
+     ]
+    },
+    {
+     "color": "27717A",
+     "width_pt": 2.5,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      40
+     ]
+    },
+    {
+     "color": "27717A",
+     "width_pt": 2.5,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      40
+     ]
+    },
+    {
+     "color": "3AA6B3",
+     "width_pt": 1.5,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      290
+     ]
+    },
+    {
+     "color": "3AA6B3",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      290
+     ]
+    },
+    {
+     "color": "3AA6B3",
+     "width_pt": 2.0,
+     "dash": "custom",
+     "pattern_x_width": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      289
+     ]
+    },
+    {
+     "color": "3AA6B3",
+     "width_pt": 2.0,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      279
+     ]
+    },
+    {
+     "color": "3AA6B3",
+     "width_pt": 2.0,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      279
+     ]
+    },
+    {
+     "color": "3AA6B3",
+     "width_pt": 3.0,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      281
+     ]
+    },
+    {
+     "color": "3AA6B3",
+     "width_pt": 3.0,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      281
+     ]
+    },
+    {
+     "color": "3B4254",
+     "width_pt": 2.0,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      25
+     ]
+    },
+    {
+     "color": "474430",
+     "width_pt": 2.54,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      160
+     ]
+    },
+    {
+     "color": "55565A",
+     "width_pt": 1.2,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      29
+     ]
+    },
+    {
+     "color": "55565A",
+     "width_pt": 1.2,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      29
+     ]
+    },
+    {
+     "color": "55565A",
+     "width_pt": 2.25,
+     "dash": "custom",
+     "pattern_x_width": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      228
+     ]
+    },
+    {
+     "color": "55565A",
+     "width_pt": 2.25,
+     "dash": "dot",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      228
+     ]
+    },
+    {
+     "color": "808080",
+     "width_pt": 1.5,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      18
+     ]
+    },
+    {
+     "color": "808080",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      18
+     ]
+    },
+    {
+     "color": "97B546",
+     "width_pt": 2.54,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      145
+     ]
+    },
+    {
+     "color": "9BB8CC",
+     "width_pt": 2.54,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      160
+     ]
+    },
+    {
+     "color": "CACBCB",
+     "width_pt": 1.69,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      203
+     ]
+    },
+    {
+     "color": "F3C74C",
+     "width_pt": 2.49,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      100
+     ]
+    },
+    {
+     "color": "F6D479",
+     "width_pt": 2.54,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      142
+     ]
+    },
+    {
+     "color": "FF664D",
+     "width_pt": 1.5,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      105
+     ]
+    },
+    {
+     "color": "FF664D",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "pattern_x_width": null,
+     "role": "dashed_mark",
+     "charts": 1,
+     "slides": [
+      105
+     ]
+    },
+    {
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "custom",
+     "pattern_x_width": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "role": "ref_line",
+     "charts": 1,
+     "slides": [
+      44
+     ]
+    }
+   ],
+   "cite": "src/dash_scan.py over the Rebuild Specs of all 350 charts (pens from EMF+ Pen objects: width, ARGB, DashStyle, DashPattern)"
+  },
+  "cite": "EMF+ Pen objects (width, ARGB, DashStyle, DashPattern) used by DrawLines; GDI EMR_EXTCREATEPEN mirrors them"
+ },
+ "palettes": {
+  "ref_default": {
+   "lime": [
+    "C4EB5E",
+    "A9CF41",
+    "7C9930",
+    "586B22",
+    "405019"
+   ],
+   "cyan": [
+    "69EAFA",
+    "43C2D1",
+    "3AA6B3",
+    "27717A",
+    "164145"
+   ],
+   "slate": [
+    "8695BD",
+    "6E7A9C",
+    "4E5870",
+    "3B4254",
+    "2B303D"
+   ],
+   "orange": [
+    "FFB885",
+    "FF9C52",
+    "D98545",
+    "B7703B",
+    "844210"
+   ],
+   "coral": [
+    "FF8673",
+    "FF664D",
+    "EA4D34",
+    "9E3423",
+    "5E1F15"
+   ],
+   "mint": [
+    "45FFAA",
+    "3DE097",
+    "35C483",
+    "248458",
+    "13442E"
+   ],
+   "grey": [
+    "DDDDDD",
+    "CAC8C8",
+    "BDBBBB",
+    "99999A",
+    "77777A",
+    "55565A"
+   ],
+   "extra_light_cyan": [
+    "BCF5FC"
+   ]
+  },
+  "blue_classic": [
+   "80C6E4",
+   "71B1CF",
+   "639DBB",
+   "558BA7",
+   "477793",
+   "39637E",
+   "2B4D63",
+   "94CAC2",
+   "AACF9F",
+   "B1BF57",
+   "B6CC6F",
+   "C0D67E",
+   "EACD6C",
+   "915649",
+   "702A2A"
+  ],
+  "earth_classic": [
+   "4D6B4D",
+   "708E71",
+   "8AAA8C",
+   "A1C6A3",
+   "3D6267",
+   "F3C74C",
+   "BB902D",
+   "AF3E2B",
+   "923520",
+   "827258",
+   "A08D70",
+   "FFE4A4",
+   "CE675D",
+   "D38884"
+  ],
+  "sage_classic": [
+   "72A5A5",
+   "CDE3E0",
+   "9EC6BE",
+   "6ABABA",
+   "328484",
+   "1F6665",
+   "B8D87A",
+   "97B546",
+   "7A913A",
+   "7A6A2E",
+   "C9B86F",
+   "B09B46",
+   "99873A",
+   "8C506E",
+   "7C3D58",
+   "511D3E"
+  ],
+  "highlight": [
+   "FF0000",
+   "990033",
+   "660033"
+  ]
+ },
+ "text_calibration": {
+  "base_metrics_em": {
+   "ARIAL": {
+    "gdi_pad": 0.16666666666666666,
+    "gdi_ascent": 0.9053,
+    "ppt_left": 0.0788,
+    "ppt_baseline": 0.9675
+   },
+   "CENTURY GOTHIC": {
+    "gdi_pad": 0.16666666666666666,
+    "gdi_ascent": 0.9712,
+    "ppt_left": 0.09,
+    "ppt_baseline": 0.9787
+   },
+   "CALIBRI": {
+    "gdi_pad": 0.16666666666666666,
+    "gdi_ascent": 0.9521,
+    "ppt_left": 0.0788,
+    "ppt_baseline": 0.945
+   },
+   "VERDANA": {
+    "gdi_pad": 0.16666666666666666,
+    "gdi_ascent": 1.0054,
+    "ppt_left": 0.1013,
+    "ppt_baseline": 0.99
+   }
+  },
+  "per_face_size_bold": {
+   "ARIAL|10|0": {
+    "dx": -0.826,
+    "dy": -0.24,
+    "spc": -0.0953,
+    "n": 471,
+    "resid_dl_mean": 0.005,
+    "resid_db_mean": -0.017,
+    "resid_gap": 0.0098
+   },
+   "ARIAL|10|1": {
+    "dx": -1.087,
+    "dy": 0.338,
+    "spc": -0.1298,
+    "n": 12,
+    "resid_dl_mean": 0.263,
+    "resid_db_mean": -0.075,
+    "resid_gap": 0.0016
+   },
+   "ARIAL|11|0": {
+    "dx": -1.101,
+    "dy": 0.095,
+    "spc": -0.1894,
+    "n": 124,
+    "resid_dl_mean": 0.018,
+    "resid_db_mean": -0.029,
+    "resid_gap": 0.0204
+   },
+   "ARIAL|12|0": {
+    "dx": -0.924,
+    "dy": 0.723,
+    "spc": 0.0555,
+    "n": 38,
+    "resid_dl_mean": -0.059,
+    "resid_db_mean": -0.166,
+    "resid_gap": 0.0127
+   },
+   "ARIAL|9|0": {
+    "dx": -0.728,
+    "dy": 0.814,
+    "spc": -0.0007,
+    "n": 110,
+    "resid_dl_mean": 0.016,
+    "resid_db_mean": 0.0,
+    "resid_gap": -0.0045
+   },
+   "CALIBRI|10|0": {
+    "dx": -0.896,
+    "dy": 0.19,
+    "spc": -0.0118,
+    "n": 116,
+    "resid_dl_mean": 0.019,
+    "resid_db_mean": -0.043,
+    "resid_gap": -0.0071
+   },
+   "CALIBRI|11|0": {
+    "dx": -0.845,
+    "dy": -0.035,
+    "spc": -0.1544,
+    "n": 114,
+    "resid_dl_mean": 0.008,
+    "resid_db_mean": -0.02,
+    "resid_gap": 0.0117
+   },
+   "CALIBRI|8|0": {
+    "dx": -0.226,
+    "dy": -0.169,
+    "spc": -0.0226,
+    "n": 8,
+    "resid_dl_mean": 0.113,
+    "resid_db_mean": 0.056,
+    "resid_gap": 0.0346
+   },
+   "CALIBRI|9|0": {
+    "dx": -0.652,
+    "dy": -0.075,
+    "spc": 0.0359,
+    "n": 60,
+    "resid_dl_mean": 0.105,
+    "resid_db_mean": 0.03,
+    "resid_gap": -0.0105
+   },
+   "CENTURY GOTHIC|10|0": {
+    "dx": -0.94,
+    "dy": 0.066,
+    "spc": -0.0674,
+    "n": 34,
+    "resid_dl_mean": -0.026,
+    "resid_db_mean": -0.013,
+    "resid_gap": -0.0362
+   },
+   "CENTURY GOTHIC|11|0": {
+    "dx": -0.9,
+    "dy": 1.059,
+    "spc": -0.0768,
+    "n": 17,
+    "resid_dl_mean": 0.0,
+    "resid_db_mean": -0.344,
+    "resid_gap": -0.0032
+   },
+   "CENTURY GOTHIC|8|0": {
+    "dx": -0.572,
+    "dy": -0.012,
+    "spc": -0.0664,
+    "n": 37,
+    "resid_dl_mean": -0.024,
+    "resid_db_mean": 0.0,
+    "resid_gap": 0.0188
+   },
+   "VERDANA|9|0": {
+    "dx": -0.533,
+    "dy": 0.39,
+    "spc": 0.0142,
+    "n": 38,
+    "resid_dl_mean": 0.071,
+    "resid_db_mean": -0.118,
+    "resid_gap": -0.0021
+   }
+  },
+  "width_ratio_ppt_over_gdi": {
+   "ARIAL|9.0|False": {
+    "n": 4,
+    "ratio_median": 0.9647,
+    "ratio_min": 0.9495,
+    "ratio_max": 1.0367,
+    "left_off_median_pt": 0.582
+   },
+   "ARIAL|10.0|False": {
+    "n": 70,
+    "ratio_median": 0.9568,
+    "ratio_min": 0.9214,
+    "ratio_max": 1.1631,
+    "left_off_median_pt": 0.613
+   },
+   "ARIAL|10.0|True": {
+    "n": 5,
+    "ratio_median": 0.9402,
+    "ratio_min": 0.9287,
+    "ratio_max": 0.9604,
+    "left_off_median_pt": 0.717
+   },
+   "ARIAL|11.0|False": {
+    "n": 10,
+    "ratio_median": 0.958,
+    "ratio_min": 0.9529,
+    "ratio_max": 0.964,
+    "left_off_median_pt": 0.552
+   },
+   "ARIAL|12.0|False": {
+    "n": 7,
+    "ratio_median": 0.9941,
+    "ratio_min": 0.9673,
+    "ratio_max": 1.0057,
+    "left_off_median_pt": 0.684
+   },
+   "CALIBRI|9.0|False": {
+    "n": 3,
+    "ratio_median": 0.991,
+    "ratio_min": 0.9858,
+    "ratio_max": 1.0012,
+    "left_off_median_pt": 0.659
+   },
+   "CALIBRI|10.0|False": {
+    "n": 21,
+    "ratio_median": 0.9747,
+    "ratio_min": 0.9598,
+    "ratio_max": 0.9964,
+    "left_off_median_pt": 0.7
+   },
+   "CALIBRI|11.0|False": {
+    "n": 24,
+    "ratio_median": 0.9455,
+    "ratio_min": 0.9219,
+    "ratio_max": 1.1487,
+    "left_off_median_pt": 0.729
+   },
+   "CENTURY GOTHIC|10.0|False": {
+    "n": 18,
+    "ratio_median": 0.9635,
+    "ratio_min": 0.8923,
+    "ratio_max": 1.1497,
+    "left_off_median_pt": 0.745
+   },
+   "VERDANA|9.0|False": {
+    "n": 5,
+    "ratio_median": 0.9594,
+    "ratio_min": 0.831,
+    "ratio_max": 0.9971,
+    "left_off_median_pt": 0.994
+   }
+  },
+  "fallback_unseen_size": "dx -0.8 pt, dy 0, spc = (floor(ppem)/ppem - 1) x 0.4 x size, ppem = size x 96/72",
+  "status": "fitted in-sample on the 27 rebuilt slides of proto/rebuild/deckA; scored on the Validation Set deckH in round 4 (S2 285/361 = 78.9%, below the 95% bar); Test Set frozen in round 5, unscored (ADR-0014)",
+  "cite": "src/rebuild.py text_anchor() and add_label(); src/fit_text_anchor.py; proto/calib/"
+ }
+}

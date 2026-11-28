@@ -1,0 +1,51 @@
+# Claude skills for investment work
+
+Three skills I built for Claude (Claude Code and claude.ai) to speed up the slide, chart and research work behind
+investment decisions. Each folder is a self-contained skill: a `SKILL.md` that tells Claude when and how to use
+it, plus the scripts and reference files it runs.
+
+| Skill | What it does | Built with |
+|---|---|---|
+| [`presentation-slides`](presentation-slides) | Turns deal data into one investor-ready, fully editable PowerPoint slide at a time, picked from a library of 96 slide design forms, with four alternative designs beside it for comparison. | Python (`python-pptx`, `lxml`, `Pillow`, `PyMuPDF`), Markdown instructions |
+| [`presentation-charts`](presentation-charts) | Makes consulting-style charts (mosaic, waterfall, bubble, gantt, harvey balls, dashboards and more) as native, editable PowerPoint shapes from raw numbers. | Python (`python-pptx`, `lxml`), PowerShell for PNG previews |
+| [`research-storm`](research-storm) | Stress-tests a topic through six expert perspectives, maps where they disagree, writes a briefing, then reviews its own conclusions with confidence scores and blind spots. | Markdown instructions |
+
+## How they work
+
+- **Scripts do the drawing, not the model.** Claude picks the form and fills in the content; Python scripts place
+  every shape, so layouts are exact and repeatable, and every bar, label and box stays editable in PowerPoint.
+- **Checks are built in.** The slide tool flags text that does not fit its box, text under 11 pt, weak colour
+  contrast and too much bold before a slide is handed over. The chart tool refuses impossible data, such as
+  negative values in a 100 % chart.
+- **Brands are swappable.** Slides ship with a neutral `standard` brand (navy, Calibri, plain 16:9 template).
+  Add your own by copying `presentation-slides/tool/vendor/presentations/brands/standard`.
+
+## Install
+
+Each skill is also packaged as a ready-to-upload zip in [`downloads/`](downloads):
+
+| Skill | Download |
+|---|---|
+| presentation-slides | [`presentation-slides.zip`](downloads/presentation-slides.zip) |
+| presentation-charts | [`presentation-charts.zip`](downloads/presentation-charts.zip) |
+| research-storm | [`research-storm.zip`](downloads/research-storm.zip) |
+
+Upload a zip as a skill in Claude's settings on claude.ai, or copy the skill folder into `~/.claude/skills/` for
+Claude Code. The Python skills need:
+
+```
+pip install python-pptx lxml Pillow PyMuPDF
+```
+
+PNG previews need PowerPoint (Windows) or LibreOffice.
+
+## Example
+
+```
+python presentation-charts/scripts/gen/mosaic.py page.json
+python presentation-slides/tool/fill.py --show hub_fan
+```
+
+See each skill's `SKILL.md` for the full procedure and input format.
+
+Built by Abhiraj Jamwal.

@@ -1,0 +1,147 @@
+{
+ "_note": "Measured on 4,938 pages of professional consulting and bank decks. Points on a 960 wide slide. Bands run from the lowest p25 to the highest p75 across the measured decks.",
+ "slide": {
+  "title_size": {
+   "low": 20,
+   "high": 26,
+   "label": "Title size",
+   "fix": "Set the title to 20 to 26 pt. The measured median is 25 pt in consulting decks."
+  },
+  "title_words": {
+   "low": 8,
+   "high": 17,
+   "label": "Title length in words",
+   "fix": "Write a full-sentence message of 8 to 17 words, usually two lines."
+  },
+  "body_p50": {
+   "low": 10,
+   "high": 14,
+   "label": "Typical body text size",
+   "fix": "Set most body text to 10 to 14 pt."
+  },
+  "words": {
+   "low": 60,
+   "high": 190,
+   "label": "Words on the slide",
+   "fix": "Keep slides at 60 to 190 words. Clean beats dense: the partner likes white space."
+  },
+  "fills": {
+   "low": 2,
+   "high": 8,
+   "label": "Fill colours",
+   "fix": "Use 2 to 8 fill colours."
+  },
+  "left": {
+   "low": 16,
+   "high": 60,
+   "label": "Left margin",
+   "fix": "Keep the left margin at 16 to 60 pt."
+  },
+  "bottom": {
+   "low": 8,
+   "high": 40,
+   "label": "Bottom margin",
+   "fix": "Keep the bottom margin at 8 to 40 pt."
+  },
+  "max_size": {
+   "low": 20,
+   "high": 40,
+   "label": "Largest text",
+   "fix": "Keep the largest text at 40 pt or below."
+  },
+  "bold_share": {
+   "low": 0.06,
+   "high": 0.45,
+   "label": "Share of bold text",
+   "fix": "Bold about 6% to 45% of the text. Bold the key words only."
+  },
+  "ink": {
+   "low": 0.05,
+   "high": 0.35,
+   "label": "Share of slide covered",
+   "fix": "Cover 5% to 35% of the slide. White space comes first."
+  },
+  "lines": {
+   "low": 15,
+   "high": 50,
+   "label": "Lines of text",
+   "fix": "Keep slides at 15 to 50 lines of text."
+  },
+  "n_sizes": {
+   "low": 3,
+   "high": 6,
+   "label": "Number of font sizes",
+   "fix": "Use 3 to 6 font sizes. Real decks use 4 to 6. Our first decks used 7."
+  },
+  "draws": {
+   "low": 15,
+   "high": 80,
+   "label": "Drawn elements",
+   "fix": "Real slides have 15 to 80 drawn elements."
+  }
+ },
+ "source": {
+  "size": {
+   "low": 8,
+   "high": 10.7,
+   "label": "Source line size",
+   "fix": "Set the source line to 8 to 10 pt."
+  },
+  "from_bottom": {
+   "low": 14,
+   "high": 40,
+   "label": "Source line position",
+   "fix": "Sit the source line 14 to 40 pt above the slide bottom."
+  }
+ },
+ "title_rule": {
+  "width_low": 0.5,
+  "width_high": 2.9,
+  "gap_low": 0,
+  "gap_high": 23,
+  "label": "Line under the title",
+  "fix": "Put a 0.5 to 2.9 pt line under the title, up to 23 pt below it."
+ },
+ "deck": {
+  "agenda": {
+   "pattern": "agenda|contents|what you will find",
+   "label": "Agenda near the front",
+   "fix": "Add an agenda slide straight after the cover."
+  },
+  "summary": {
+   "pattern": "executive summary|investment highlights|summary",
+   "label": "Executive summary",
+   "fix": "Add an executive summary early in the deck."
+  },
+  "dividers": {
+   "min": 3,
+   "label": "Section dividers",
+   "fix": "Add a divider slide for each major section."
+  },
+  "tracker": {
+   "min_share": 0.5,
+   "label": "Section tracker on slides",
+   "fix": "Show the section number and name at the top of each slide."
+  },
+  "returns": {
+   "pattern": "moic|irr|exit|returns|equity value",
+   "label": "Returns and exit",
+   "fix": "Show exit routes and investor returns."
+  },
+  "ask": {
+   "pattern": "invite|the ask|why now|right partner|target raise|check size|use of (funds|proceeds)",
+   "label": "A clear close and ask",
+   "fix": "End with why now, the ask, and the numbers an investor must remember."
+  },
+  "disclaimer": {
+   "pattern": "disclaimer|confidential basis",
+   "label": "Disclaimer at the end",
+   "fix": "End with a disclaimer slide."
+  },
+  "page_numbers": {
+   "min_share": 0.7,
+   "label": "Page numbers",
+   "fix": "Show a page number on each slide."
+  }
+ }
+}
