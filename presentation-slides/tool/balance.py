@@ -5,17 +5,17 @@
 Three measures of the content area (between the title and the source line):
   band   the tallest strip across the page with nothing on it, as a share of the content height
   corner how much of the emptiest quarter of the page is used
-  dark   the share of the area covered by dark ink (text, lines, solid shapes)
+  dark   the share of the area covered by thin dark ink (text and lines; solid bars and panels do not count)
   hues   how many strong colours (not white, grey or black) each cover more than 1.5% of the area
 Limits come from 330 pages of McKinsey, BCG, Bain, JP Morgan and Goldman Sachs decks: 9 in 10 of those pages have a
-band under 0.12, an emptiest quarter over 0.06, and dark ink under 0.33; 116 of 120 use three strong colours
+band under 0.12, an emptiest quarter over 0.06, and thin dark ink under 0.09; 116 of 120 use three strong colours
 or fewer.
 """
 import sys
 
 from PIL import Image
 
-LIMITS = dict(band=0.15, corner=0.06, dark=0.35, hues=3)
+LIMITS = dict(band=0.15, corner=0.06, dark=0.10, hues=3)
 
 
 def measure(png):
@@ -24,7 +24,12 @@ def measure(png):
     a = im.crop((int(w * .03), int(h * .17), int(w * .97), int(h * .91))).resize((240, 130))
     px = a.load()
     used = [[px[x, y] < 245 for x in range(240)] for y in range(130)]
-    dark = sum(1 for y in range(130) for x in range(240) if px[x, y] < 170) / (240 * 130)
+    # dark ink = text and lines: dark pixels that are not part of a solid filled area (a bar or a panel is not clutter)
+    from PIL import ImageFilter, ImageChops
+    big = im.crop((int(w * .03), int(h * .17), int(w * .97), int(h * .91))).resize((480, 260))
+    mask = big.point(lambda v: 255 if v < 170 else 0)
+    solid = mask.filter(ImageFilter.MinFilter(5)).filter(ImageFilter.MaxFilter(5))
+    dark = ImageChops.subtract(mask, solid).histogram()[255] / (480 * 260)
     run = band = 0
     for row in used:
         run = run + 1 if sum(row) < 2 else 0
@@ -55,7 +60,7 @@ def faults(png):
         out.append(f"EMPTY CORNER: one quarter of the page is almost bare ({m['corner']:.0%} used). Spread the form "
                    f"over the page or move the so-what into that space")
     if m["dark"] > LIMITS["dark"]:
-        out.append(f"CROWDED: dark ink covers {m['dark']:.0%} of the page. Cut words, give the form more air, or split "
+        out.append(f"CROWDED: text and lines cover {m['dark']:.0%} of the page. Cut words, give the form more air, or split "
                    f"the slide")
     if m["hues"] > LIMITS["hues"]:
         out.append(f"TOO MANY COLOURS: {m['hues']} strong hues on the page. Keep the brand colour and one accent; "

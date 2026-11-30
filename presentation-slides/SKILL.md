@@ -229,25 +229,41 @@ section's answer, a disclaimer) around 12 to 25 designed slides, every one a lib
 ### Chart slides: real charts inside a designed slide
 
 A deck needs real charts, and `presentation-charts` makes them. Never leave a chart out because rule 6 forbids a
-chart page: put it in a chart slide. Build the chart with `presentation-charts` as usual (its `.pptx`), then add
-it to `deck.json`:
+chart page: put it in a chart slide.
+
+**Use the chart forms first.** `presentation-charts` holds 72 chart forms copied from McKinsey, BCG, Bain and
+bank pages (`python scripts/gen/extra_make.py --list`, pictures in its chart library from page 47): column runs
+with a growth arrow and an insights panel, breakout columns, P&L and factor bridges, cost curves, heat grids,
+maps, football fields. Each is already a designed consulting page: its heading, notes, call-outs and insight
+panel are part of the design. A plain gallery column or bar is the last choice, used only when no form fits the
+data. Pick the form whose structure is the message (a total and what makes it up: a breakout column; a number
+that moves from A to B: a bridge; growth over time: columns with a growth arrow). Fill it only with real data;
+if a form needs numbers the deal does not have, choose another form, never invent them. A form also needs data
+of the shape it was drawn for: a breakout column needs four or more parts of similar size (when one part is
+most of the whole, it shows almost nothing; use a bridge or plain ranked bars); a growth arrow needs three or more
+periods; an insight panel needs three points that each add something the chart does not show.
+
+Build the form with `presentation-charts`, then add it to `deck.json`:
 
 ```
 {"chart": "charts/revenue.pptx", "name": "c01_revenue", "tracker": "Financials",
- "title": "Revenue more than tripled in two years, to Rs 132 Cr in FY26",
- "source": "Source: ...", "highlight": [2], "accent": [],
- "points": [{"lead": "FY26: Rs 131.7 Cr", "text": "Up 83% on FY25", "at": [80, 4]},
-            {"lead": "FY24: Rs 40.7 Cr", "text": "The base two years earlier", "at": [20, 62]}],
- "so_what": "growth is real, but the size must be restated to net revenue"}
+ "title": "Revenue grew about 80% a year to Rs 132 Cr in FY26",
+ "source": "Source: ...", "so_what": "optional, one line"}
 ```
 
-`deck.py` drops the chart's own title and source, places the chart on the left two thirds of a slide with the
-message title and tracker, puts a numbered marker on the data for each point that has `at` (per cent across and
-down the chart), lists the points in a panel on the right, adds the so-what line and the source. It recolours
-the chart to the brand: the categories in `highlight` (counted from 0) in the brand colour, the rest grey,
-those in `accent` in the accent colour (a loss or a risk); every chart word takes the brand font. Without
-`points`, the chart takes the full width. Two to four points is right. `SMALL LABELS` means the chart had to
-shrink: give it fewer categories, or drop the panel.
+`deck.py` places the chart page on the brand template at full size, as the designed page it is: the chart's own
+title, subtitle and source give way to the message title, tracker and source line; everything else (the chart,
+its heading, notes, call-outs, insight panel) is kept as drawn and scaled into the content band. A part that runs
+the full height of the page, like an insight panel, is trimmed to the band so it clears the template title and
+logo; a full-height insight panel at the right edge bleeds to the top, right and bottom edges, keeps its text as
+drawn, and the title stops before it (for a short panel, set `"insights": {"size": 14, "title_size": 20, "gap":
+28, "valign": "middle"}` in the form's spec so its text fills the panel). The chart's main bars take the brand
+colour, so title and chart share one blue. `"estimate": [3]` gives a plan or forecast bar a pale tint so it does
+not read as a result; `"no_legend": true` drops the legend of a one-series chart. `highlight` and `accent`
+(category numbers from 0) recolour a plain gallery chart: the lit category in the brand colour, the rest grey,
+losses in the accent. `SMALL LABELS` means the chart had to shrink: give it fewer
+categories or a shorter footnote. Look at every chart slide next to the form's picture in the chart library; it
+must hold up beside the page it was copied from.
 
 ## The eight design moves
 

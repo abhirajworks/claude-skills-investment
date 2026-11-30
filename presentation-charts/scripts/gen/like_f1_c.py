@@ -80,16 +80,27 @@ def _insight_panel(job, ins, px, H_):
     x0, x1 = px + pad, xr - pad
     ln(job, [(x0, t_ + ph * 0.17), (x1, t_ + ph * 0.17)], '8C96B4', 0.75, key='prule')
     hy = t_ + ph * 0.28
-    T(job, ins.get('title', 'Key insights'), x0, hy, 13, True, 'FFFFFF', align='l', key='phead')
+    if ins.get('valign') == 'middle':              # the heading and bullets as one block, centred between the rules
+        bs_ = ins.get('size', 11.5)
+        st0 = B.s_(job, bs_)
+        need = 0
+        for b in ins.get('bullets', []):
+            runs = [(b[0], True)] + ([(b[1], False)] if len(b) > 1 and b[1] else [])
+            need += len(IC.rich_lines(job, runs, x1 - x0 - 14, st0)) * B.pitch(job, bs_) + ins.get('gap', 12)
+        need -= ins.get('gap', 12)
+        top_, bot_ = t_ + ph * 0.17, t_ + ph * 0.94
+        hy = max(top_ + 30, (top_ + bot_) / 2 - (need + 20) / 2)
+    T(job, ins.get('title', 'Key insights'), x0, hy, ins.get('title_size', 13), True, 'FFFFFF', align='l', key='phead')
     IC.icon(job, 'target', x1 - 16, hy - 7, 24, 'FFFFFF', '0F2766', 1.0)
     ln(job, [(x0, hy + 12), (x1, hy + 12)], '8C96B4', 0.75, key='prule')
-    st = B.s_(job, 11.5)
+    bs = ins.get('size', 11.5)                     # a short panel can take larger text (size, title_size, gap)
+    st = B.s_(job, bs)
     y = hy + 20
     for b in ins.get('bullets', []):
         runs = [(b[0], True)] + ([(b[1], False)] if len(b) > 1 and b[1] else [])
         lines = IC.rich_lines(job, runs, x1 - x0 - 14, st)
-        T(job, '•', x0 + 2, y + B.pitch(job, 11.5) / 2, 11.5, True, 'FFFFFF', align='l', key='pbul')
-        y += IC.draw_rich(job, lines, x0 + 14, y, st, 'FFFFFF', key='pbul') + 12
+        T(job, '•', x0 + 2, y + B.pitch(job, bs) / 2, bs, True, 'FFFFFF', align='l', key='pbul')
+        y += IC.draw_rich(job, lines, x0 + 14, y, st, 'FFFFFF', key='pbul') + ins.get('gap', 12)
     ln(job, [(x0, t_ + ph * 0.94), (x1, t_ + ph * 0.94)], '8C96B4', 0.75, key='prule')
     return px
 

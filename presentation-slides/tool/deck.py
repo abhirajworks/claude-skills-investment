@@ -577,9 +577,11 @@ def overview(pngs, out):
 
 
 def chart_pages(plan, items, brand, out, base):
-    """Chart slides: a chart made by presentation-charts, placed inside a designed slide. The chart's own title and
-    source are dropped; the slide gets a message title, the section tracker, the chart on the left two thirds with
-    numbered markers on the data, a panel of numbered points on the right, a so-what line and the source.
+    """Chart slides: a chart page made by presentation-charts (a chart form copied from a consulting or bank deck,
+    or a gallery chart) placed on the brand template at full size, as the designed page it already is. Its own
+    title, subtitle and source are replaced by the deck's message title, tracker and source line; its chart,
+    headings, notes and insight panels are kept as drawn. A part that runs the full height of the page (an insight
+    panel) is trimmed to the content band so it stays clear of the template title and logo.
     Returns one list of faults per chart."""
     import re as _re
     import io as _io
@@ -587,7 +589,6 @@ def chart_pages(plan, items, brand, out, base):
     from pptx.util import Inches, Emu, Pt
     from pptx.oxml.ns import qn
     from pptx.enum.shapes import MSO_SHAPE
-    from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
     os.environ["PRESENTATION_SLIDES_BRAND"] = brand
     import build_slides as bs
     import kit as K
@@ -605,32 +606,61 @@ def chart_pages(plan, items, brand, out, base):
             die(f"no chart file {path}")
         src = Presentation(path)
         ss = src.slides[it.get("slide", 1) - 1]
-        sh_h = Emu(src.slide_height).inches
+        SW, SH = src.slide_width, src.slide_height
         keep = []
         for sh in ss.shapes:
-            if sh.is_placeholder or _re.match(r"gen_(title|subtitle|source)", sh.name or ""):
+            nm = sh.name or ""
+            if sh.is_placeholder or _re.match(r"gen_(title|subtitle|source)\b", nm):
                 continue
             top = Emu(sh.top).inches
-            if sh.has_text_frame and sh.text_frame.text.strip() and (top < 1.25 or top > sh_h - 0.65):
-                continue                                      # a title or source line the chart drew as plain text
+            if sh.has_text_frame and sh.text_frame.text.strip().lower().startswith("source") and \
+                    top > Emu(SH).inches - 0.8:
+                continue                                      # the chart's own source line: the slide has one
             if getattr(sh, "has_chart", False) and sh.has_chart:
-                faults.append("NATIVE CHART: this chart is a PowerPoint chart object, not drawn shapes; rebuild it "
-                              "with presentation-charts")
+                faults.append("NATIVE CHART: a PowerPoint chart object, not drawn shapes; rebuild it with "
+                              "presentation-charts")
                 continue
             keep.append(sh)
+        if it.get("no_legend"):                              # one series needs no legend
+            keep = [sh for sh in keep if "_leg" not in (sh.name or "")]
         if not keep:
             die(f"chart file {path} has no chart shapes on slide {it.get('slide', 1)}")
-        bx = min(sh.left for sh in keep)
-        by = min(sh.top for sh in keep)
-        bw = max(sh.left + sh.width for sh in keep) - bx
-        bh = max(sh.top + sh.height for sh in keep) - by
-        points = it.get("points", [])
-        x0, y0 = 0.35, 1.35
-        w = 8.25 if points else 12.6
-        h = (6.05 if it.get("so_what") else 6.55) - y0
-        f = min(Inches(w) / bw, Inches(h) / bh, 1.35)
-        ox = Inches(x0) + (Inches(w) - bw * f) / 2
-        oy = Inches(y0) + (Inches(h) - bh * f) / 2
+
+        def bleed(sh):                                       # runs (almost) the full height of the page
+            return sh.height > SH * 0.8
+        # a full-height panel at the right edge (an insight panel) keeps its own layout: it bleeds to the right, top and
+        # bottom edges of the slide as on the page it was copied from, its text keeps its place and size, and the
+        # title stops before it. The rest of the chart is scaled into the content band to the panel's left.
+        side = [sh for sh in keep if bleed(sh) and sh.left + sh.width >= SW * 0.97]
+        panel_x = min(sh.left for sh in side) if side else None
+
+        def inside(sh):
+            return panel_x is not None and not bleed(sh) and sh.left >= panel_x - Inches(0.05)
+        body = [sh for sh in keep if not bleed(sh) and not inside(sh)] or keep
+        bx = min(sh.left for sh in body)
+        bx1 = max(sh.left + sh.width for sh in body)
+        by = min(sh.top for sh in body)
+        by1 = max(sh.top + sh.height for sh in body)
+        bw, bh = bx1 - bx, by1 - by
+        # the content band of the template: under the title line, over the source line
+        PW = Emu(prs.slide_width).inches
+        x0, x1 = 0.29, 13.12
+        panel_l = None
+        if panel_x is not None:
+            panel_l = PW - Emu(SW - panel_x).inches          # the panel keeps its width, flush to the right edge
+            x1 = panel_l - 0.3
+        y0 = 1.22
+        y1 = 6.35 if it.get("so_what") else 6.78
+        # width sets the scale; the height may stretch a little more, so a wide chart form also fills the band
+        # (bars and lines stretch well; text keeps the width scale)
+        f = min(Inches(x1 - x0) / bw, Inches(y1 - y0) / bh, 1.15)
+        fy = min(Inches(y1 - y0) / bh, f * 1.35)
+        ox = Inches(x0) + (Inches(x1 - x0) - bw * f) / 2
+        oy = Inches(y0)
+        if panel_l is not None:                              # the title and tracker stop before the panel
+            for shp in s.shapes:
+                if shp.left < Inches(panel_l) and shp.left + shp.width > Inches(panel_l - 0.25) and shp.top < Inches(1.2):
+                    shp.width = Inches(panel_l - 0.25) - shp.left
         smallest = 99.0
         for sh in keep:
             el = copy.deepcopy(sh._element)
@@ -644,93 +674,87 @@ def chart_pages(plan, items, brand, out, base):
             if xf is None:
                 continue
             off, ext = xf.find(qn("a:off")), xf.find(qn("a:ext"))
-            off.set("x", str(int(ox + (sh.left - bx) * f)))
-            off.set("y", str(int(oy + (sh.top - by) * f)))
-            ext.set("cx", str(max(0, int(sh.width * f))))
-            ext.set("cy", str(max(0, int(sh.height * f))))
+            if sh in side:                                    # the panel: flush right, full height
+                off.set("x", str(int(Inches(panel_l))))
+                off.set("y", "0")
+                ext.set("cx", str(int(Inches(PW - panel_l))))
+                ext.set("cy", str(int(prs.slide_height)))
+            elif inside(sh):                                  # panel text and rules: same place and size in the panel
+                off.set("x", str(int(Inches(panel_l) + (sh.left - panel_x))))
+                off.set("y", str(int(sh.top * prs.slide_height / SH)))
+                s.shapes._spTree.insert_element_before(el, "p:extLst")
+                continue
+            elif bleed(sh):                                   # another full-height part: trimmed to the band
+                off.set("x", str(int(ox + (sh.left - bx) * f)))
+                ext.set("cx", str(max(0, int(sh.width * f))))
+                off.set("y", str(int(Inches(y0 - 0.05))))
+                ext.set("cy", str(int(Inches(y1 - y0 + 0.1))))
+            else:
+                off.set("x", str(int(ox + (sh.left - bx) * f)))
+                ext.set("cx", str(max(0, int(sh.width * f))))
+                off.set("y", str(int(oy + (sh.top - by) * fy)))
+                ext.set("cy", str(max(0, int(sh.height * fy))))
             for node in el.iter(qn("a:rPr"), qn("a:defRPr"), qn("a:endParaRPr")):
                 if node.get("sz"):
-                    new = max(900, int(int(node.get("sz")) * f))   # never under 9 pt
                     smallest = min(smallest, int(node.get("sz")) * f / 100)
-                    node.set("sz", str(new))
+                    node.set("sz", str(max(800, int(int(node.get("sz")) * f))))
             for blip in el.iter("{http://schemas.openxmlformats.org/drawingml/2006/main}blip"):
                 rid = blip.get(qn("r:embed"))
                 if rid and rid in ss.part.rels:
                     _, nr = s.part.get_or_add_image_part(_io.BytesIO(ss.part.rels[rid]._target.blob))
                     blip.set(qn("r:embed"), nr)
             s.shapes._spTree.insert_element_before(el, "p:extLst")
-        # colour by meaning, not by habit: the category that carries the message is lit in the brand colour, the
-        # rest stay a quiet grey, a loss can take the accent; every chart word takes the brand font
+        if smallest < 8:
+            faults.append("SMALL LABELS: the chart had to shrink, so some labels were raised to 8 pt and may crowd. "
+                          "Give the chart fewer categories")
+        # one blue on the page: the chart's main bars take the brand colour, as the title does (library/color_theory.md).
+        # The chart's words keep the font they were measured in: its bold-and-plain lines are placed piece by piece.
+        if it.get("brand_bars", True):
+            for el in s.shapes._spTree.iterchildren():
+                cn = el.find(".//" + qn("p:cNvPr"))
+                if cn is not None and _re.match(r"gen_seg_seg(_\d+)?$", cn.get("name", "")):
+                    for c in el.iter(qn("a:srgbClr")):
+                        if c.getparent().tag == qn("a:solidFill") and c.getparent().getparent().tag == qn("p:spPr"):
+                            c.set("val", K.BLUE)
+        # a plan or forecast must not look like a result: the bars of the categories in "estimate" (counted from 0,
+        # left to right) take a pale tint of their own colour
+        est = set(it.get("estimate", []))
+        if est:
+            bars = []
+            for el in s.shapes._spTree.iterchildren():
+                cn = el.find(".//" + qn("p:cNvPr"))
+                if cn is not None and _re.match(r"gen_seg_seg(_\d+)?$", cn.get("name", "")):
+                    off = el.find(".//" + qn("a:off"))
+                    bars.append((int(off.get("x")), el))
+            xs = sorted({x for x, _ in bars})
+            for x, el in bars:
+                if xs.index(x) in est:
+                    for c in el.iter(qn("a:srgbClr")):
+                        v = c.get("val")
+                        r_, g_, b_ = (int(v[i:i + 2], 16) for i in (0, 2, 4))
+                        c.set("val", "%02X%02X%02X" % tuple(int(255 - (255 - q) * 0.4) for q in (r_, g_, b_)))
+        # a gallery chart in plain colours can light the category the title talks about (library/color_theory.md)
         lit = set(it.get("highlight", []))
-        lit_col, rest_col, neg_col = K.BLUE, it.get("rest_colour", "B8C2CC"), K.RED
-        for el in s.shapes._spTree.iterchildren():
-            name = el.find(".//" + qn("p:cNvPr"))
-            nm = name.get("name", "") if name is not None else ""
-            m = _re.match(r"gen_seg_s(\d+)_(\d+)", nm)
-            if m:
-                cat = int(m.group(1))                    # presentation-charts names bars gen_seg_s<category>_<series>
-                col = lit_col if (not lit or cat in lit) else rest_col
-                if cat in set(it.get("accent", [])):     # a loss or a risk, named in the plan
-                    col = neg_col
+        acc = set(it.get("accent", []))
+        if lit or acc:
+            for el in s.shapes._spTree.iterchildren():
+                cn = el.find(".//" + qn("p:cNvPr"))
+                m = _re.match(r"gen_seg_s(\d+)_(\d+)", cn.get("name", "") if cn is not None else "")
+                if not m:
+                    continue
+                cat = int(m.group(1))                         # presentation-charts names bars gen_seg_s<category>_<series>
+                col = K.RED if cat in acc else (K.BLUE if (not lit or cat in lit) else it.get("rest_colour", "B8C2CC"))
                 for c in el.iter(qn("a:srgbClr")):
                     if c.getparent().tag == qn("a:solidFill") and c.getparent().getparent().tag == qn("p:spPr"):
                         c.set("val", col)
-            for latin in el.iter(qn("a:latin")):
-                latin.set("typeface", K.FONT)
-            for rpr in el.iter(qn("a:rPr"), qn("a:defRPr")):
-                if rpr.find(qn("a:latin")) is None:
-                    lt = rpr.makeelement(qn("a:latin"), {"typeface": K.FONT})
-                    fill = rpr.find(qn("a:solidFill"))
-                    (fill.addnext(lt) if fill is not None else rpr.insert(0, lt))
-        if smallest < 9:
-            faults.append(f"SMALL LABELS: the chart had to shrink, so some labels were raised to 9 pt and may crowd. "
-                          f"Give the chart fewer categories or no side panel")
-
-        def disc(x, y, num, d=0.34):
-            c = K.shape(s, MSO_SHAPE.OVAL, x, y, d, d, fill=K.NAVY, line="FFFFFF", lw=1.25)
-            tf = c.text_frame
-            tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
-            r = tf.paragraphs[0].add_run()
-            r.text = str(num)
-            r.font.size, r.font.bold, r.font.name = Pt(12), True, K.FONT
-            r.font.color.rgb = K.rgb("FFFFFF")
-            tf.paragraphs[0].alignment = PP_ALIGN.CENTER
-            tf.vertical_anchor = MSO_ANCHOR.MIDDLE
-            return c
-
-        # numbered markers on the data, where the plan says the point sits (per cent of the chart's width and height)
-        for j, p in enumerate(points):
-            if p.get("at"):
-                px, py = p["at"]
-                disc(Emu(int(ox + bw * f * px / 100)).inches - 0.17, Emu(int(oy + bh * f * py / 100)).inches - 0.17, j + 1)
-        # the panel of points on the right
-        if points:
-            px0 = 8.95
-            K.text(s, px0, 1.4, 3.95, 0.4, [(it.get("panel_title", "What the chart shows"), 1, True)], pt=14,
-                   color=K.NAVY)
-            K.shape(s, MSO_SHAPE.RECTANGLE, px0, 1.85, 3.95, 0.02, fill=K.BLUE)
-            top, bottom = 2.05, (6.05 if it.get("so_what") else 6.55)
-            row = (bottom - top) / len(points)
-            for j, p in enumerate(points):
-                y = top + j * row
-                disc(px0, y + 0.04, j + 1)
-                paras = [(p.get("lead", ""), 1, True)] if p.get("lead") else []
-                paras.append((p.get("text", ""), 1, False))
-                K.text(s, px0 + 0.48, y, 3.45, row - 0.1, paras, pt=13, color=K.INK, floor=11)
         if it.get("so_what"):
-            K.shape(s, MSO_SHAPE.RECTANGLE, 0.35, 6.15, 12.6, 0.015, fill=K.LGREY)
-            K.text(s, 0.35, 6.22, 12.6, 0.5, [("So what: " + it["so_what"], 1, False)], pt=13, color=K.NAVY, floor=11)
+            K.shape(s, MSO_SHAPE.RECTANGLE, 0.29, 6.42, 12.83, 0.015, fill=K.LGREY)
+            K.text(s, 0.29, 6.47, 12.83, 0.4, [("So what: " + it["so_what"], 1, False)], pt=13, color=K.NAVY, floor=11)
             r = s.shapes[-1].text_frame.paragraphs[0].runs
             if r:
                 r[0].font.bold = True
         allfaults.append(faults)
     prs.save(out)
-    if brand not in ("kaizenvest",):
-        try:
-            from rebrand import rebrand_pptx
-            rebrand_pptx(out, brand)
-        except KeyError:
-            pass
     return allfaults
 
 
