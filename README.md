@@ -1,6 +1,6 @@
 # Claude skills for investment work
 
-Three skills I built for Claude (Claude Code and claude.ai) to speed up the slide, chart and research work behind
+Four skills I built for Claude (Claude Code and claude.ai) to speed up the slide, chart and research work behind
 investment decisions. Each folder is a self-contained skill: a `SKILL.md` that tells Claude when and how to use
 it, plus the scripts and reference files it runs.
 
@@ -8,6 +8,7 @@ it, plus the scripts and reference files it runs.
 |---|---|---|
 | [`presentation-slides`](presentation-slides) | Turns deal data into one investor-ready, fully editable PowerPoint slide at a time, picked from a library of 96 slide design forms, with four alternative designs beside it for comparison. | Python (`python-pptx`, `lxml`, `Pillow`, `PyMuPDF`), Markdown instructions |
 | [`presentation-charts`](presentation-charts) | Makes consulting-style charts (mosaic, waterfall, bubble, gantt, harvey balls, dashboards and more) as native, editable PowerPoint shapes from raw numbers. | Python (`python-pptx`, `lxml`), PowerShell for PNG previews |
+| [`research-report-builder`](research-report-builder) | Builds a long, photo-led A4 research report and a one-pager on any industry: cover, welcome letter, contents, chapter openers, numbered exhibits, live page links and an appendix, written in plain full sentences with a number check after every rewrite. | Python (`pypdf`, `beautifulsoup4`), HTML and CSS, Node with Playwright for the PDF, charts from `presentation-charts` |
 | [`research-storm`](research-storm) | Stress-tests a topic through six expert perspectives, maps where they disagree, writes a briefing, then reviews its own conclusions with confidence scores and blind spots. | Markdown instructions |
 
 ## How they work
@@ -28,6 +29,7 @@ Each skill is also packaged as a ready-to-upload zip in [`downloads/`](downloads
 |---|---|
 | presentation-slides | [`presentation-slides.zip`](downloads/presentation-slides.zip) |
 | presentation-charts | [`presentation-charts.zip`](downloads/presentation-charts.zip) |
+| research-report-builder | [`research-report-builder.zip`](downloads/research-report-builder.zip) |
 | research-storm | [`research-storm.zip`](downloads/research-storm.zip) |
 
 Upload a zip as a skill in Claude's settings on claude.ai, or copy the skill folder into `~/.claude/skills/` for
@@ -38,6 +40,9 @@ pip install python-pptx lxml Pillow PyMuPDF
 ```
 
 PNG previews need PowerPoint (Windows) or LibreOffice.
+
+The report builder also needs `pip install pypdf beautifulsoup4`, Node with `playwright` and Chromium, LibreOffice and
+poppler, and the `presentation-charts` skill installed next to it.
 
 ## Example
 

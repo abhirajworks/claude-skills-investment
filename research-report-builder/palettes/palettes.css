@@ -1,0 +1,32 @@
+/* Colour schemes for the report builder. Copy ONE :root block over the :root block at the top of style.css.
+   Every scheme keeps the same 5 roles so the classes, heatmap cells and charts all work:
+   --navy  (darkest: titles, table headers, the main series)
+   --blue  (accent: pull quotes, page numbers, links, the highlight series)
+   --sky   (second series)
+   --cyan  (pale fill, heatmap low)
+   --grey  (neutral series)
+   Use the same 5 hex codes in the chart specs (tools/mk.py "colors") so charts match the page. */
+
+/* 1. Harbour - navy and royal blue. Calm, institutional. */
+:root { --navy:#0A1F2E; --blue:#2243D3; --sky:#00A2E8; --cyan:#A9E5F1; --grey:#B3B3B3;
+  --ink:#1b1f23; --mid:#5c6670; --rule:#d5d9dd; --panel:#f0f2f4; }
+
+/* 2. Forest - deep green and teal. Fits agriculture, healthcare, ESG, India landscapes. */
+:root { --navy:#0F2A22; --blue:#1E7A5A; --sky:#3FB58A; --cyan:#BFE8D6; --grey:#B5B9B3;
+  --ink:#1a1f1c; --mid:#5b665f; --rule:#d4dbd6; --panel:#f0f3f1; }
+
+/* 3. Terracotta - charcoal and burnt orange. Fits consumer, real estate, retail, hospitality. */
+:root { --navy:#2B2321; --blue:#C4552B; --sky:#E8955E; --cyan:#F6D9C4; --grey:#B9B2AD;
+  --ink:#221c1a; --mid:#6b605b; --rule:#e0d8d3; --panel:#f6f2ef; }
+
+/* 4. Graphite - near black and electric violet. Fits technology, software, fintech. */
+:root { --navy:#16161D; --blue:#5B3DF5; --sky:#9C8BFF; --cyan:#DAD4FF; --grey:#B4B4BC;
+  --ink:#16161d; --mid:#5f6070; --rule:#dcdce3; --panel:#f2f2f6; }
+
+/* 5. Burgundy - deep wine and gold. Fits financial services, luxury, legal, family offices. */
+:root { --navy:#3A0F1E; --blue:#9E1F45; --sky:#C9A227; --cyan:#F1E3B5; --grey:#B8B0B2;
+  --ink:#241a1d; --mid:#6a5a5f; --rule:#e3d9dc; --panel:#f6f1f2; }
+
+/* 6. Slate and coral - blue grey with a warm coral accent. Fits public sector, education, social. */
+:root { --navy:#1F2D3D; --blue:#E0604F; --sky:#5B8DB8; --cyan:#C9DCEC; --grey:#B3B8BE;
+  --ink:#1c232b; --mid:#5c6773; --rule:#d6dce2; --panel:#f0f3f6; }

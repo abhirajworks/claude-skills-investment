@@ -1,0 +1,51 @@
+<!-- raw -->
+<!-- Front matter: cover, welcome letter, contents and "The story in 6 charts".
+     Copy to <project>/sections/FRONT.html and replace every {{...}} except {{photo:...}}.
+     The [[key]] markers become page numbers when rendered. Keep each finding in words here: the numbers live in the chapters. -->
+<div class="bleed cover" id="cover">
+  <div class="photo">{{photo:cover}}</div>
+  <div class="scrim"></div>
+  <div class="brand">{{brand}}</div>
+  <div class="titlebox">
+    <h1>{{report title}}</h1>
+    <div class="sub">{{one-line subtitle, for example the scope and the source}}</div>
+  </div>
+  <div class="month">{{month year}}</div>
+</div>
+
+<div class="newpage"><div class="flow letter" id="welcome">
+<h2>{{Welcome heading in plain words}}</h2>
+<p>{{The question the report answers, and the sources it uses.}} <b>The answer in one line</b> {{is ... (one full sentence).}}</p>
+<p><b>{{Finding of chapter 1, as a lead-in.}}</b> {{One short paragraph with the cause, in words, without repeating the chapter's numbers.}} Page <a class="xref" href="#part-a">[[part-a]]</a>.</p>
+<p><b>{{Finding of chapter 2.}}</b> {{...}} Page <a class="xref" href="#part-b">[[part-b]]</a>.</p>
+<p><b>{{Finding of chapter 3.}}</b> {{...}} Page <a class="xref" href="#part-c">[[part-c]]</a>.</p>
+<p class="sign">{{brand}} Research</p>
+</div></div>
+
+<div class="contents-page" id="contents">
+  <div class="inner"><div class="flow">
+    <h1 class="page-title">Contents</h1>
+    <div class="toc">
+      <a class="te" href="#part-a"><span class="pn">[[part-a]]</span><span class="tn">{{Chapter 1 title as a full plain statement}}</span><span class="ts">{{One grey sentence that states the chapter's finding.}}</span></a>
+      <a class="te" href="#part-b"><span class="pn">[[part-b]]</span><span class="tn">{{Chapter 2 title}}</span><span class="ts">{{Finding sentence.}}</span></a>
+      <a class="te" href="#part-c"><span class="pn">[[part-c]]</span><span class="tn">{{Chapter 3 title}}</span><span class="ts">{{Finding sentence.}}</span></a>
+      <a class="te" href="#bench"><span class="pn">[[bench]]</span><span class="tn">Appendix: {{all the data on one basis}}</span><span class="ts">{{One sentence on what the table holds.}}</span></a>
+      <a class="te" href="#about"><span class="pn">[[about]]</span><span class="tn">About the research</span><span class="ts">How the figures are calculated and where they come from.</span></a>
+    </div>
+  </div></div>
+  <div class="photostrip">{{photo:contents_strip}}</div>
+</div>
+
+<div class="newpage"><div class="flow" id="story">
+<h2 style="margin-top:0">The story in 6 charts</h2>
+<div class="exgrid">
+  <!-- Repeat this exhibit block 6 times, one per step of the argument. -->
+  <div class="exhibit"><div class="ex-label">Exhibit</div>
+    <div class="ex-title">{{One full sentence that says what the chart shows.}}</div>
+    <div class="ex-sub"><b>{{Measure}}</b>, {{unit and basis}}.</div>
+    <img class="ex-chart" src="FRONT/charts/s1.svg" alt="">
+    <div class="ex-note">More on page <a class="xref" href="#{{key}}">[[{{key}}]]</a>.</div></div>
+</div>
+<div class="ex-source" style="margin-top:4mm">Source: {{the original published sources by name}}.</div>
+<div class="ex-brand">{{brand}}</div>
+</div></div>

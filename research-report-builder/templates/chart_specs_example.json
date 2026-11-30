@@ -1,0 +1,11 @@
+[
+  {"id": "c1", "family": "bar_horizontal", "box_pt": [36, 100, 440, 170],
+   "chart": {"type": "bar_horizontal", "label_pt": 7.5, "fmt": {"suffix": "%", "decimals": 1},
+     "rows": [["Company A (owns its sites)", [31.4]], ["Company B (rents its sites)", [18.2]], ["Company C (franchise)", [12.7]], ["Company D (rents its sites)", [-6.5]]],
+     "colors": ["0A1F2E"], "row_colors": ["0A1F2E", "0A1F2E", "0A1F2E", "2243D3"],
+     "cats": [["Company A", "owns its sites"], ["Company B", "rents its sites"], ["Company C", "franchise"], ["Company D", "rents its sites"]]}},
+  {"id": "c2", "family": "bar_horizontal", "box_pt": [36, 100, 440, 200],
+   "chart": {"type": "bar_horizontal", "label_pt": 7.5, "fmt": {"suffix": "%", "decimals": 0},
+     "rows": [["Staff", [48]], ["Rent", [22]], ["Head office", [11]], ["Other", [9]]],
+     "colors": ["00A2E8"]}}
+]
