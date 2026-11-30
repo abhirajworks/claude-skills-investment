@@ -1,6 +1,6 @@
 ---
 name: presentation-slides
-description: Turns deal data and an idea into one investor ready slide at a time, always with four other designs for the same data and an offer of a custom design. ALWAYS starts with a short interview (about five questions), which only the user can waive in words, and ONLY builds slides from its library of 96 design templates or new forms drawn from what that library teaches, never plain chart or table slides. Picks the form, fills it with the deal's facts, checks it, and returns editable PowerPoint plus an A to E options picture. Works slide by slide, never a whole deck in one go. Use when the user says make a slide for this, make a deck, investor slide, make slides for this deal, which slide design fits this data, show me slide options, or design a new slide form. The default brand is standard (navy, Calibri); users can add their own. For plain data charts use presentation-charts.
+description: Turns deal data and an idea into one investor ready slide at a time, always with four other designs for the same data and an offer of a custom design. ALWAYS starts with a short interview (about five questions), which only the user can waive in words, and ONLY builds slides from its library of 96 design templates or new forms drawn from what that library teaches, never plain chart or table slides. Picks the form, fills it with the deal's facts, checks it, and returns editable PowerPoint plus an A to E options picture. Works slide by slide, and at the end of every hand over offers to turn the work into a full consulting-style deck (cover, contents, section dividers, every section) built in one run. Use when the user says make a slide for this, make a deck, investor slide, make slides for this deal, which slide design fits this data, show me slide options, or design a new slide form. The default brand is standard (navy, Calibri); users can add their own. For plain data charts use presentation-charts.
 ---
 
 # Presentation slides
@@ -25,8 +25,11 @@ over offers a custom design, and you build one whenever the user says yes or no 
 5. Show **five options**: A is your pick, B, C, D and E back it up with other designs for the same data.
 6. Under the options, **offer a custom design** made for this data from what the library teaches.
 7. The user picks. Then, and only then, the next slide.
+8. **At the end of every hand over, offer the full deck**: "I can turn this into a full deck now: cover,
+   contents, a divider for each section and every section's slides, built in one run like a consulting deck."
+   On a yes, follow "Full deck in one run" below.
 
-## Read this first: five rules, no exceptions
+## Read this first: six rules, no exceptions
 
 1. **Ask before you build.** Your first action is the interview in `QUESTIONS.md`: about five
    questions. Do it for every request, even when the request looks clear. The only way out of the five questions
@@ -47,7 +50,11 @@ over offers a custom design, and you build one whenever the user says yes or no 
    - The template handling this skill uses is bundled in `tool/vendor`.
    - No way to make pictures at all? Build the `.pptx` files anyway, say pictures could not be made, and ask.
 5. **One slide at a time, and every slide ends with five options and the custom offer**: the chosen slide as A,
-   four other designs as B, C, D, E, then one line that offers a custom design. This holds for a deck too.
+   four other designs as B, C, D, E, then one line that offers a custom design. The one exception is the full
+   deck mode, and only after the user says yes to it in words.
+6. **A plain chart is never a slide.** Not a bar chart, a pie or a table on its own page, not even in a deck. When
+   a point needs a chart, use a library form that holds a chart, or draw a new form around the chart
+   (`NEW_DESIGN.md`), with a message title, a callout on the data and a so-what.
 
 ## What is in this folder
 
@@ -60,7 +67,7 @@ over offers a custom design, and you build one whenever the user says yes or no 
 - `NEW_DESIGN.md`: how to draw a form the library does not hold.
 - `tool/pick.py`: shortlists forms. `tool/peek.py`: gives the preview picture of a form.
   `tool/fill.py`: puts deal content into a form and checks it. `tool/options.py`: the A to E picture.
-  `tool/join.py`: joins slides into one deck.
+  `tool/join.py`: joins slides into one deck. `tool/deck.py`: builds a full deck in one run from a deck plan.
 - `tool/kits/`: the shared drawing kit and a starter file for new forms.
 - `tool/gate.py`, `tool/render_check.py`: the 9 check gate and the picture maker.
 - `library/design_thinking.md`, `library/deck_blueprint.md`, `library/final_bar.md`: design rules, deck order
@@ -143,23 +150,83 @@ and a line at the foot that offers a custom design.
   six homes with the fullest on top"). Say it every time, even when A fits well;
 - every gap and every number marked "To confirm";
 - what you did not check.
+- **the full deck offer, as the very last line**: "I can turn this into a full deck now: cover, contents, a divider for each section and every section's slides, built in one run like a consulting deck."
 Then ask which one they want: A, B, C, D, E or a custom one. Write the pick into `slide_brief.md`. If they pick
 custom, follow `NEW_DESIGN.md` and show the new form as A with the user's two best library options beside it.
 
-## A deck is built one slide at a time
+## A deck, slide by slide
 
-Never build a whole deck in one go. The five rules apply to every slide.
+The default. The rules apply to every slide.
 
 1. Interview once: the deck questions in `QUESTIONS.md`. Wait for the answers.
-2. Plan the story. Sections in this order, skipping any with no data: Deal at a glance, Why this deal, Market,
-   Business model, Proof, Financials, Competition, Growth plan, Risks and scenarios, Transaction. One action
-   title per slide: a full sentence that states the message.
+2. Plan the story with `library/deck_blueprint.md`: sections in this order, skipping any with no data: Deal at a
+   glance, Why this deal, Market, Business model, Proof, Financials, Competition, Growth plan, Risks and scenarios,
+   Transaction. One action title per slide: a full sentence that states the message. Reading the titles alone
+   must tell the whole story.
 3. Show the plan as a short list of titles. Wait for a yes.
 4. Build **slide 1 only**, with steps 2 to 7: five options and the custom offer. Wait for the pick.
 5. Then the next slide, the same way. Pass `--avoid` so no form repeats within three slides, and vary the pattern:
    not four column forms in a row. Ask only what is new for that slide; the brief holds the rest.
-6. When every slide has a pick, join them: `python "<skill>/tool/join.py" --out "<deck>.pptx" <a>.pptx <b>.pptx`.
-7. Where a slide's shape is a plain chart, build it with `presentation-charts` and join it in.
+6. When every slide has a pick, build the full deck with `deck.py` (below), so it gets its cover, contents and
+   dividers. The slides already picked are kept as they are.
+
+## Full deck in one run
+
+Use this when the user says yes to the full deck offer, or asks for "a full deck", "the whole deck", "a deck like
+McKinsey or BCG". It makes what a consulting or bank deck is: a frame (cover, contents, a divider that states each
+section's answer, a disclaimer) around 12 to 25 designed slides, every one a library form or a new form.
+
+1. **Interview once** (the deck questions in `QUESTIONS.md`) unless it is already done. Read every file given.
+2. **Plan the deck** with `library/deck_blueprint.md`: the deal on one page first, then one section per investor
+   question, each with 2 to 4 slides, then risks, the transaction, and the ask with next steps. For each slide
+   write the action title, the shape of the data (the `--idea` words) and the numbers it will use. A section
+   with no real data is cut, not padded. Show the plan as numbered titles under their sections and wait for a yes.
+3. **Choose a form for every slide**, as in steps 2 and 3 for one slide: `pick.py` with `--avoid` set to the forms
+   already used, then judge by eye. No form twice in the deck. Vary the kind from slide to slide (a ring, then
+   columns, then a flow, then tiles), the way a consulting deck never shows the same page twice in a row.
+4. **Fill every slide**: `fill.py --show <id>`, then a `content_<name>.json` per slide with the deal's words and
+   numbers. Same rules as a single slide: never invent, "To confirm" for a gap, change the icons to the deal.
+5. **Find the photos.** The frame pages carry full-bleed photos, as in a printed bank or consulting report: one
+   for the cover, one for each divider, one strip for the contents page and one for the closing page. Pick one
+   theme that runs through the deck (the places where the business happens, or the work itself) and give each
+   divider a different subject and framing (aerial, street, detail). Use only free licences:
+   `python "<skill>/tool/pexels.py" get <id> <work>/photos/<name>.jpg` (find ids with a web search on pexels.com)
+   or `python "<skill>/tool/photo.py" search|get` (Wikimedia Commons, it refuses non-free licences). Both log the
+   credit in `photos/credits.tsv`, which stays out of the deck. Never take a photo, logo or art from another
+   firm's deck. No faces of patients or vulnerable people. Ask the user before downloading, and if no photo can
+   be had, say so: the frame pages then fall back to a plain dark field.
+6. **Write `deck.json`** (`python "<skill>/tool/deck.py" --example` prints the shape): the title, subtitle,
+   output path, `photos` (`cover`, `strip`, `closing`), an optional `brand_line` and disclaimer, and the slides in
+   order. A section starts with a divider: `{"divider": "02 | The market", "word": "Market", "question": "Why
+   will this grow?", "answer": "<the section's answer in one sentence>", "photo": "photos/market.jpg"}`. `word` is
+   the one giant word on the divider; `question` is the investor question the section answers. The contents page
+   is made from the dividers by itself.
+   **Let the user pick the frame design**: `python "<skill>/tool/deck.py" --plan deck.json --frames` writes
+   `frame_options.png`, the cover and a section opener in each of the seven frame styles: `photo` (full photo
+   with a dark wash), `navy` (navy field, the picture fading in from the right), `chevron` (full photo with a
+   see-through arrow), `diagonal` (colour panel with a slanted edge over a photo), `split` (white half and photo
+   half), `band` (photo band over a white page), `card` (white card on a full photo). Read
+   `library/frame_taste.md` first: it records which frame pages the user liked from McKinsey, BCG, Bain and the
+   banks, and why. Show the picture, give your pick and why it suits this deal, and set `"frame_style"` in
+   `deck.json` to the one chosen. Options that go with it:
+   - `"contents_style": "tracker"`: the dark contents page with "Contents" up the left side and the sections
+     across the page (the default with `navy`); `"list"` is the white page with a photo strip.
+   - `"divider_style": "tracker"`: each divider is that contents page with its section lit, plus its question
+     and answer. `"frame"` (default) draws the divider in the frame style.
+   - `"stats": [["Rs 132 Cr", "FY26 revenue"], ...]` on a divider: three big numbers in a dark box on the photo.
+   - `"thank_you": true` (and `"contact"`): a closing page that mirrors the cover. The disclaimer comes last.
+7. **Build**: `python "<skill>/tool/deck.py" --plan deck.json [--brand <brand>]`. It fills every slide, draws
+   the cover, contents and dividers on the brand template, joins them, and writes the `.pptx`, a PDF, an
+   overview picture of every slide and a report. It prints CLEAN or the fault for every slide, including `SPARSE`, `EMPTY CORNER` and `CROWDED` from the balance check. Fix each fault in
+   that slide's content file and run again: only the changed slides are rebuilt.
+8. **Look at the overview picture and at every slide yourself** (step 5 of one slide). Then read only the titles
+   in order: they must tell the story. Fix and rebuild until the deck prints `DECK CLEAN`.
+9. **Hand over**: the overview picture, the `.pptx` and the PDF, the list of numbers to confirm, and what you
+   did not check. Then offer: "Name any slide to see four other designs for it, or a custom one." For a swap,
+   build the options for that slide as for one slide, put the chosen form in `deck.json`, and run `deck.py`
+   again.
+
+Charts from `presentation-charts` go inside a designed slide, never on a page of their own (rule 6).
 
 ## The eight design moves
 
@@ -175,6 +242,12 @@ Never build a whole deck in one go. The five rules apply to every slide.
 ## House rules
 
 - Design is the test. Never make a lean or thin slide, and never cut to a word limit. Rich, layered slides win.
+- **A slide must look designed for its content, never like a form with words pasted in.** The form gives the
+  shapes; the slide must still sit well on the page. Look at every picture for balance: no blank band or bare
+  quarter of the page, and no page so packed it has no air. `fill.py` and `deck.py` measure this against real
+  consulting and bank pages (`tool/balance.py`) and print `SPARSE`, `EMPTY CORNER` or `CROWDED`. Fix it by
+  giving the form more or fewer items, moving the so-what into the empty space, or choosing another form; never
+  by stretching text or adding a decorative box.
 - No needless boxes. One hero object. No dark colour over the whole slide. White space is good.
 - No dark blue background boxes. A panel, field or card is white with a thin outline or a pale tint; blue stays
   on the shapes, diagrams, charts and small marks. `tool/lighten.py` does this, and `fill.py` runs it for you.

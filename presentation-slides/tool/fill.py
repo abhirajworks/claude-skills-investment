@@ -190,6 +190,8 @@ def fill(a):
             png = os.path.splitext(final)[0] + ".png"
             shutil.copyfile(p1, png)
             print("picture", png)
+            from balance import faults as balance_faults      # too empty or too full reads as a pasted template
+            notes.extend(balance_faults(png)[0])
         else:
             print("NO PICTURE: PowerPoint did not render. Wait a minute and run again.", (rr.stderr or "")[-300:])
     report = dict(template=a.template, pptx=final, picture=png, fit_warnings=notes,

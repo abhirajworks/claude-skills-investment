@@ -46,6 +46,12 @@ not hold the numbers: when a number changes, change the JSON and run the script 
    run with `extra_make.py --kinds`). Offer it as one of the 5 options when it would show the data best. Never draw a
    chart by hand or as a picture.
 6. Render, check the picture, give the user the deck (Procedure, steps 4 to 6).
+7. **Offer the full deck, as the last line of every hand over**: "I can turn this into a full deck now: cover,
+   contents, a divider for each section and designed slides around these charts, like a consulting deck." On a
+   yes, hand over to the `presentation-slides` skill ("Full deck in one run" in its SKILL.md), with the charts
+   made so far and the data. There each chart sits inside a designed slide with a message title and a so-what,
+   never on a page of its own. If `presentation-slides` is not installed, say so and stop: do not build a deck of
+   plain chart pages.
 
 ## The chart library and the gallery: 290 example slides (use them)
 - **Chart library: `reference/chart-library.pdf`** (46 pages). Page 2 lists the 25 chart types with the page of each;
@@ -80,6 +86,7 @@ not hold the numbers: when a number changes, change the JSON and run the script 
    tell the user.
 5. Look at the PNG. Check: no text on text, nothing cut at the slide edge, numbers right. If wrong, fix the JSON and run again.
 6. Give the user the .pptx path.
+7. Offer the full deck (step 7 of "How to work with the user").
 
 | family | types | command (from this skill's folder) | reference |
 |---|---|---|---|

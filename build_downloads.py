@@ -1,0 +1,82 @@
+"""Rebuild the upload zips in downloads/ from the skill folders.
+
+  python build_downloads.py
+
+Each zip holds the files git tracks in that skill's folder (plus new files not yet committed), under one top
+folder with the skill's name. Folder entries are left out, so the zip's entry count is its file count.
+claude.ai takes at most 200 files per skill: the script stops if a skill goes over.
+"""
+import os
+import subprocess
+import sys
+import zipfile
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+SKILLS = ["presentation-slides", "presentation-charts", "research-report-builder", "research-storm"]
+LIMIT = 200
+SKIP = ("__pycache__", ".pyc", ".DS_Store", "Thumbs.db")
+
+
+TEXT = (".md", ".py", ".json", ".txt", ".ps1", ".js", ".html", ".css", ".csv", ".yml", ".yaml", ".svg")
+
+
+def read(path):
+    """File bytes as the repo stores them: a Windows checkout turns LF into CRLF, so text goes back to LF."""
+    data = open(path, "rb").read()
+    return data.replace(b"\r\n", b"\n") if path.lower().endswith(TEXT) else data
+
+
+def files(skill):
+    out = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", skill], cwd=ROOT,
+                         capture_output=True, text=True, check=True).stdout.splitlines()
+    return sorted(f for f in out if not any(s in f for s in SKIP) and os.path.isfile(os.path.join(ROOT, f)))
+
+
+def main():
+    os.makedirs(os.path.join(ROOT, "downloads"), exist_ok=True)
+    bad = []
+    for skill in SKILLS:
+        fs = files(skill)
+        out = os.path.join(ROOT, "downloads", skill + ".zip")
+        if len(fs) > LIMIT:
+            # a skill whose folder is larger than the limit ships a packed zip (pictures joined into sheets and
+            # similar); keep that zip's layout and only refresh the entries whose file changed in the folder
+            if not os.path.isfile(out):
+                bad.append(f"{skill}: {len(fs)} files, over the {LIMIT} file limit, and no packed zip to refresh")
+                continue
+            # the packed copies of some files differ from the folder on purpose, so only files changed since the
+            # last commit are carried into the zip
+            touched = set(subprocess.run(["git", "diff", "--name-only", "HEAD", "--", skill], cwd=ROOT,
+                                         capture_output=True, text=True, check=True).stdout.split())
+            subprocess.run(["git", "checkout", "HEAD", "--", f"downloads/{skill}.zip"], cwd=ROOT, check=True)
+            old = zipfile.ZipFile(out)
+            names = [n for n in old.namelist() if not n.endswith("/")]
+            tmp = out + ".new"
+            changed = 0
+            with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as z:
+                for n in names:
+                    src = os.path.join(ROOT, *n.split("/"))
+                    data = old.read(n)
+                    if n in touched and os.path.isfile(src):
+                        new = read(src)
+                        if new != data:
+                            changed += 1
+                            data = new
+                    z.writestr(n, data)
+            old.close()
+            os.replace(tmp, out)
+            if len(names) > LIMIT:
+                bad.append(f"{skill}: packed zip has {len(names)} files")
+            print(f"{skill}.zip: packed, {len(names)} files, {changed} refreshed from the folder")
+            continue
+        with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+            for f in fs:
+                z.writestr(f.replace("\\", "/"), read(os.path.join(ROOT, f)))
+        print(f"{skill}.zip: {len(fs)} files, {os.path.getsize(out) / 1e6:.1f} MB")
+    if bad:
+        print("STOP:", "; ".join(bad))
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
