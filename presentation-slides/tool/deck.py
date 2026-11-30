@@ -589,6 +589,7 @@ def chart_pages(plan, items, brand, out, base):
     from pptx.util import Inches, Emu, Pt
     from pptx.oxml.ns import qn
     from pptx.enum.shapes import MSO_SHAPE
+    from pptx.enum.text import PP_ALIGN
     os.environ["PRESENTATION_SLIDES_BRAND"] = brand
     import build_slides as bs
     import kit as K
@@ -729,6 +730,11 @@ def chart_pages(plan, items, brand, out, base):
             xs = sorted({x for x, _ in bars})
             for x, el in bars:
                 if xs.index(x) in est:
+                    off, ext = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
+                    tag = K.text(s, Emu(int(off.get("x"))).inches, Emu(int(off.get("y"))).inches + 0.08,
+                                 Emu(int(ext.get("cx"))).inches, 0.3, [(it.get("estimate_label", "Plan"), 1, True)],
+                                 pt=11, color=K.NAVY, align=PP_ALIGN.CENTER)
+                    tag.name = "Estimate tag"
                     for c in el.iter(qn("a:srgbClr")):
                         v = c.get("val")
                         r_, g_, b_ = (int(v[i:i + 2], 16) for i in (0, 2, 4))
@@ -747,6 +753,28 @@ def chart_pages(plan, items, brand, out, base):
                 for c in el.iter(qn("a:srgbClr")):
                     if c.getparent().tag == qn("a:solidFill") and c.getparent().getparent().tag == qn("p:spPr"):
                         c.set("val", col)
+        if panel_l is not None:
+            # one grid across the page: the panel heading's rule sits on the chart heading's rule, the bullets follow
+            # straight under it; the panel's loose top and bottom rules go
+            def _named(prefix):
+                out = []
+                for el in s.shapes._spTree.iterchildren():
+                    cn = el.find(".//" + qn("p:cNvPr"))
+                    if cn is not None and _re.match(prefix + r"(_\d+)?$", cn.get("name", "")):
+                        off = el.find(".//" + qn("a:off"))
+                        out.append((int(off.get("y")), int(off.get("x")), el))
+                return sorted(out, key=lambda q: q[0])
+            chart_rule = [q for q in _named("gen_line_rule") if q[1] < Inches(panel_l)]
+            prules = [q for q in _named("gen_line_prule") if q[1] >= Inches(panel_l)]
+            if chart_rule and len(prules) >= 3:
+                delta = chart_rule[0][0] - prules[1][0]
+                for q in (prules[0], prules[-1]):
+                    q[2].getparent().remove(q[2])
+                for pref in ("gen_text_phead", "gen_text_pbul", "gen_fill_icon", "gen_line_icon"):
+                    for y_, x_, el in _named(pref):
+                        if x_ >= Inches(panel_l):
+                            el.find(".//" + qn("a:off")).set("y", str(y_ + delta))
+                prules[1][2].find(".//" + qn("a:off")).set("y", str(prules[1][0] + delta))
         if panel_l is not None and plan.get("keep_logo", KEEP_LOGO):
             # the panel covers the template's logo: put the logo back on top, on a white plate
             for sh in list(s.slide_layout.slide_master.shapes) + list(s.slide_layout.shapes):
