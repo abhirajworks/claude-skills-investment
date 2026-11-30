@@ -576,6 +576,164 @@ def overview(pngs, out):
     sheet.save(out)
 
 
+def chart_pages(plan, items, brand, out, base):
+    """Chart slides: a chart made by presentation-charts, placed inside a designed slide. The chart's own title and
+    source are dropped; the slide gets a message title, the section tracker, the chart on the left two thirds with
+    numbered markers on the data, a panel of numbered points on the right, a so-what line and the source.
+    Returns one list of faults per chart."""
+    import re as _re
+    import io as _io
+    from pptx import Presentation
+    from pptx.util import Inches, Emu, Pt
+    from pptx.oxml.ns import qn
+    from pptx.enum.shapes import MSO_SHAPE
+    from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
+    os.environ["PRESENTATION_SLIDES_BRAND"] = brand
+    import build_slides as bs
+    import kit as K
+    bs.STRUCTURES["x_page"] = _noop
+    spec = [dict(structure="x_page", title=it["title"], tracker=it.get("tracker", ""), source=it.get("source", ""),
+                 no_source=not it.get("source")) for it in items]
+    bs.build(bs.clean(spec), plan["title"], "", out)
+    prs = Presentation(out)
+    pages = list(prs.slides)[1:]
+    allfaults = []
+    for s, it in zip(pages, items):
+        faults = []
+        path = it["chart"] if os.path.isabs(it["chart"]) else os.path.join(base, it["chart"])
+        if not os.path.isfile(path):
+            die(f"no chart file {path}")
+        src = Presentation(path)
+        ss = src.slides[it.get("slide", 1) - 1]
+        sh_h = Emu(src.slide_height).inches
+        keep = []
+        for sh in ss.shapes:
+            if sh.is_placeholder or _re.match(r"gen_(title|subtitle|source)", sh.name or ""):
+                continue
+            top = Emu(sh.top).inches
+            if sh.has_text_frame and sh.text_frame.text.strip() and (top < 1.25 or top > sh_h - 0.65):
+                continue                                      # a title or source line the chart drew as plain text
+            if getattr(sh, "has_chart", False) and sh.has_chart:
+                faults.append("NATIVE CHART: this chart is a PowerPoint chart object, not drawn shapes; rebuild it "
+                              "with presentation-charts")
+                continue
+            keep.append(sh)
+        if not keep:
+            die(f"chart file {path} has no chart shapes on slide {it.get('slide', 1)}")
+        bx = min(sh.left for sh in keep)
+        by = min(sh.top for sh in keep)
+        bw = max(sh.left + sh.width for sh in keep) - bx
+        bh = max(sh.top + sh.height for sh in keep) - by
+        points = it.get("points", [])
+        x0, y0 = 0.35, 1.35
+        w = 8.25 if points else 12.6
+        h = (6.05 if it.get("so_what") else 6.55) - y0
+        f = min(Inches(w) / bw, Inches(h) / bh, 1.35)
+        ox = Inches(x0) + (Inches(w) - bw * f) / 2
+        oy = Inches(y0) + (Inches(h) - bh * f) / 2
+        smallest = 99.0
+        for sh in keep:
+            el = copy.deepcopy(sh._element)
+            xf = None
+            for tag in ("p:spPr", "p:grpSpPr"):
+                node = el.find(qn(tag))
+                if node is not None and node.find(qn("a:xfrm")) is not None:
+                    xf = node.find(qn("a:xfrm"))
+            if xf is None and el.find(qn("p:xfrm")) is not None:
+                xf = el.find(qn("p:xfrm"))
+            if xf is None:
+                continue
+            off, ext = xf.find(qn("a:off")), xf.find(qn("a:ext"))
+            off.set("x", str(int(ox + (sh.left - bx) * f)))
+            off.set("y", str(int(oy + (sh.top - by) * f)))
+            ext.set("cx", str(max(0, int(sh.width * f))))
+            ext.set("cy", str(max(0, int(sh.height * f))))
+            for node in el.iter(qn("a:rPr"), qn("a:defRPr"), qn("a:endParaRPr")):
+                if node.get("sz"):
+                    new = max(900, int(int(node.get("sz")) * f))   # never under 9 pt
+                    smallest = min(smallest, int(node.get("sz")) * f / 100)
+                    node.set("sz", str(new))
+            for blip in el.iter("{http://schemas.openxmlformats.org/drawingml/2006/main}blip"):
+                rid = blip.get(qn("r:embed"))
+                if rid and rid in ss.part.rels:
+                    _, nr = s.part.get_or_add_image_part(_io.BytesIO(ss.part.rels[rid]._target.blob))
+                    blip.set(qn("r:embed"), nr)
+            s.shapes._spTree.insert_element_before(el, "p:extLst")
+        # colour by meaning, not by habit: the category that carries the message is lit in the brand colour, the
+        # rest stay a quiet grey, a loss can take the accent; every chart word takes the brand font
+        lit = set(it.get("highlight", []))
+        lit_col, rest_col, neg_col = K.BLUE, it.get("rest_colour", "B8C2CC"), K.RED
+        for el in s.shapes._spTree.iterchildren():
+            name = el.find(".//" + qn("p:cNvPr"))
+            nm = name.get("name", "") if name is not None else ""
+            m = _re.match(r"gen_seg_s(\d+)_(\d+)", nm)
+            if m:
+                cat = int(m.group(1))                    # presentation-charts names bars gen_seg_s<category>_<series>
+                col = lit_col if (not lit or cat in lit) else rest_col
+                if cat in set(it.get("accent", [])):     # a loss or a risk, named in the plan
+                    col = neg_col
+                for c in el.iter(qn("a:srgbClr")):
+                    if c.getparent().tag == qn("a:solidFill") and c.getparent().getparent().tag == qn("p:spPr"):
+                        c.set("val", col)
+            for latin in el.iter(qn("a:latin")):
+                latin.set("typeface", K.FONT)
+            for rpr in el.iter(qn("a:rPr"), qn("a:defRPr")):
+                if rpr.find(qn("a:latin")) is None:
+                    lt = rpr.makeelement(qn("a:latin"), {"typeface": K.FONT})
+                    fill = rpr.find(qn("a:solidFill"))
+                    (fill.addnext(lt) if fill is not None else rpr.insert(0, lt))
+        if smallest < 9:
+            faults.append(f"SMALL LABELS: the chart had to shrink, so some labels were raised to 9 pt and may crowd. "
+                          f"Give the chart fewer categories or no side panel")
+
+        def disc(x, y, num, d=0.34):
+            c = K.shape(s, MSO_SHAPE.OVAL, x, y, d, d, fill=K.NAVY, line="FFFFFF", lw=1.25)
+            tf = c.text_frame
+            tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
+            r = tf.paragraphs[0].add_run()
+            r.text = str(num)
+            r.font.size, r.font.bold, r.font.name = Pt(12), True, K.FONT
+            r.font.color.rgb = K.rgb("FFFFFF")
+            tf.paragraphs[0].alignment = PP_ALIGN.CENTER
+            tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+            return c
+
+        # numbered markers on the data, where the plan says the point sits (per cent of the chart's width and height)
+        for j, p in enumerate(points):
+            if p.get("at"):
+                px, py = p["at"]
+                disc(Emu(int(ox + bw * f * px / 100)).inches - 0.17, Emu(int(oy + bh * f * py / 100)).inches - 0.17, j + 1)
+        # the panel of points on the right
+        if points:
+            px0 = 8.95
+            K.text(s, px0, 1.4, 3.95, 0.4, [(it.get("panel_title", "What the chart shows"), 1, True)], pt=14,
+                   color=K.NAVY)
+            K.shape(s, MSO_SHAPE.RECTANGLE, px0, 1.85, 3.95, 0.02, fill=K.BLUE)
+            top, bottom = 2.05, (6.05 if it.get("so_what") else 6.55)
+            row = (bottom - top) / len(points)
+            for j, p in enumerate(points):
+                y = top + j * row
+                disc(px0, y + 0.04, j + 1)
+                paras = [(p.get("lead", ""), 1, True)] if p.get("lead") else []
+                paras.append((p.get("text", ""), 1, False))
+                K.text(s, px0 + 0.48, y, 3.45, row - 0.1, paras, pt=13, color=K.INK, floor=11)
+        if it.get("so_what"):
+            K.shape(s, MSO_SHAPE.RECTANGLE, 0.35, 6.15, 12.6, 0.015, fill=K.LGREY)
+            K.text(s, 0.35, 6.22, 12.6, 0.5, [("So what: " + it["so_what"], 1, False)], pt=13, color=K.NAVY, floor=11)
+            r = s.shapes[-1].text_frame.paragraphs[0].runs
+            if r:
+                r[0].font.bold = True
+        allfaults.append(faults)
+    prs.save(out)
+    if brand not in ("kaizenvest",):
+        try:
+            from rebrand import rebrand_pptx
+            rebrand_pptx(out, brand)
+        except KeyError:
+            pass
+    return allfaults
+
+
 def frames_options(plan, dividers, brand, base, work):
     """One picture with the cover and the first divider in every frame style, A to D, for the user to pick."""
     from PIL import Image, ImageDraw, ImageFont
@@ -655,6 +813,11 @@ def main():
     os.makedirs(os.path.dirname(furn), exist_ok=True)
     furniture(plan, dividers, a.brand, furn, base)
 
+    charts = [s for s in slides if "chart" in s]
+    chartfile = os.path.join(work, "_build", "charts.pptx")
+    chart_faults = chart_pages(plan, charts, a.brand, chartfile, base) if charts else []
+    c_i = 0
+
     order = [(furn, 0)]
     report = []
     has_agenda = bool(plan.get("agenda", True) and dividers)
@@ -672,6 +835,13 @@ def main():
             report.append(dict(slide=n, kind="divider", title=s["divider"], status="CLEAN"))
             continue
         n += 1
+        if "chart" in s:                                     # a presentation-charts chart inside a designed slide
+            c_i += 1
+            order.append((chartfile, c_i))
+            fl = chart_faults[c_i - 1]
+            report.append(dict(slide=n, kind="chart", name=s.get("name") or os.path.basename(s["chart"]),
+                               template="chart", how="built", status="CLEAN" if not fl else "NOT CLEAN", faults=fl))
+            continue
         pptx, rep, how = fill_one(s, base, work, a.brand, a.force)
         order.append((pptx, 0))
         faults = rep.get("placeholders_left", []) + rep.get("text_under_11pt", []) + rep.get("fit_warnings", []) \
@@ -697,7 +867,7 @@ def main():
     overview(pngs, os.path.splitext(out)[0] + "_overview.png")
     from balance import faults as balance_faults     # too empty or too full reads as a pasted template
     for x in report:
-        if x["kind"] == "form" and x["slide"] <= len(pngs):
+        if x["kind"] in ("form", "chart") and x["slide"] <= len(pngs):
             bad, m = balance_faults(pngs[x["slide"] - 1])
             x["balance"] = {k: round(v, 2) for k, v in m.items()}
             if bad:
@@ -710,7 +880,7 @@ def main():
     print(f"  1  cover        {plan['title']}")
     for x in report:
         line = f"  {x['slide']:<2} {x['kind']:<12} {x.get('name') or x['title']}"
-        if x["kind"] == "form":
+        if x["kind"] in ("form", "chart"):
             line += f"  ({x['template']}, {x['how']})"
         print(line, " ", x["status"])
         for f in x.get("faults", [])[:6]:

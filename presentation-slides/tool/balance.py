@@ -6,14 +6,16 @@ Three measures of the content area (between the title and the source line):
   band   the tallest strip across the page with nothing on it, as a share of the content height
   corner how much of the emptiest quarter of the page is used
   dark   the share of the area covered by dark ink (text, lines, solid shapes)
+  hues   how many strong colours (not white, grey or black) each cover more than 1.5% of the area
 Limits come from 330 pages of McKinsey, BCG, Bain, JP Morgan and Goldman Sachs decks: 9 in 10 of those pages have a
-band under 0.12, an emptiest quarter over 0.06, and dark ink under 0.33.
+band under 0.12, an emptiest quarter over 0.06, and dark ink under 0.33; 116 of 120 use three strong colours
+or fewer.
 """
 import sys
 
 from PIL import Image
 
-LIMITS = dict(band=0.15, corner=0.06, dark=0.35)
+LIMITS = dict(band=0.15, corner=0.06, dark=0.35, hues=3)
 
 
 def measure(png):
@@ -31,7 +33,16 @@ def measure(png):
     for x0 in (0, 120):
         for y0 in (0, 65):
             quads.append(sum(used[y][x] for y in range(y0, y0 + 65) for x in range(x0, x0 + 120)) / (120 * 65))
-    return dict(band=band / 130, corner=min(quads), dark=dark)
+    # strong hues: saturated pixels grouped into 12 hue buckets; a bucket counts when it covers 1.5% of the area
+    import colorsys
+    rgb = Image.open(png).convert("RGB").crop((int(w * .03), int(h * .17), int(w * .97), int(h * .91))).resize((240, 130))
+    buckets = [0] * 12
+    for r, g, b in rgb.getdata():
+        hh, ll, ss = colorsys.rgb_to_hls(r / 255, g / 255, b / 255)
+        if ss > 0.45 and 0.18 < ll < 0.85:
+            buckets[int(hh * 12) % 12] += 1
+    hues = sum(1 for n in buckets if n > 0.015 * 240 * 130)
+    return dict(band=band / 130, corner=min(quads), dark=dark, hues=hues)
 
 
 def faults(png):
@@ -46,6 +57,9 @@ def faults(png):
     if m["dark"] > LIMITS["dark"]:
         out.append(f"CROWDED: dark ink covers {m['dark']:.0%} of the page. Cut words, give the form more air, or split "
                    f"the slide")
+    if m["hues"] > LIMITS["hues"]:
+        out.append(f"TOO MANY COLOURS: {m['hues']} strong hues on the page. Keep the brand colour and one accent; "
+                   f"grey out the rest (library/color_theory.md)")
     return out, m
 
 

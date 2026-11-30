@@ -217,7 +217,7 @@ section's answer, a disclaimer) around 12 to 25 designed slides, every one a lib
    - `"thank_you": true` (and `"contact"`): a closing page that mirrors the cover. The disclaimer comes last.
 7. **Build**: `python "<skill>/tool/deck.py" --plan deck.json [--brand <brand>]`. It fills every slide, draws
    the cover, contents and dividers on the brand template, joins them, and writes the `.pptx`, a PDF, an
-   overview picture of every slide and a report. It prints CLEAN or the fault for every slide, including `SPARSE`, `EMPTY CORNER` and `CROWDED` from the balance check. Fix each fault in
+   overview picture of every slide and a report. It prints CLEAN or the fault for every slide, including `SPARSE`, `EMPTY CORNER`, `CROWDED` and `TOO MANY COLOURS` from the balance check. Fix each fault in
    that slide's content file and run again: only the changed slides are rebuilt.
 8. **Look at the overview picture and at every slide yourself** (step 5 of one slide). Then read only the titles
    in order: they must tell the story. Fix and rebuild until the deck prints `DECK CLEAN`.
@@ -226,7 +226,28 @@ section's answer, a disclaimer) around 12 to 25 designed slides, every one a lib
    build the options for that slide as for one slide, put the chosen form in `deck.json`, and run `deck.py`
    again.
 
-Charts from `presentation-charts` go inside a designed slide, never on a page of their own (rule 6).
+### Chart slides: real charts inside a designed slide
+
+A deck needs real charts, and `presentation-charts` makes them. Never leave a chart out because rule 6 forbids a
+chart page: put it in a chart slide. Build the chart with `presentation-charts` as usual (its `.pptx`), then add
+it to `deck.json`:
+
+```
+{"chart": "charts/revenue.pptx", "name": "c01_revenue", "tracker": "Financials",
+ "title": "Revenue more than tripled in two years, to Rs 132 Cr in FY26",
+ "source": "Source: ...", "highlight": [2], "accent": [],
+ "points": [{"lead": "FY26: Rs 131.7 Cr", "text": "Up 83% on FY25", "at": [80, 4]},
+            {"lead": "FY24: Rs 40.7 Cr", "text": "The base two years earlier", "at": [20, 62]}],
+ "so_what": "growth is real, but the size must be restated to net revenue"}
+```
+
+`deck.py` drops the chart's own title and source, places the chart on the left two thirds of a slide with the
+message title and tracker, puts a numbered marker on the data for each point that has `at` (per cent across and
+down the chart), lists the points in a panel on the right, adds the so-what line and the source. It recolours
+the chart to the brand: the categories in `highlight` (counted from 0) in the brand colour, the rest grey,
+those in `accent` in the accent colour (a loss or a risk); every chart word takes the brand font. Without
+`points`, the chart takes the full width. Two to four points is right. `SMALL LABELS` means the chart had to
+shrink: give it fewer categories, or drop the panel.
 
 ## The eight design moves
 
@@ -242,10 +263,14 @@ Charts from `presentation-charts` go inside a designed slide, never on a page of
 ## House rules
 
 - Design is the test. Never make a lean or thin slide, and never cut to a word limit. Rich, layered slides win.
+- **Colour carries meaning, not decoration.** Read `library/color_theory.md` before you fill a slide. In short:
+  white ground, the brand colour for the main shapes, one accent only for the thing the reader must not miss; light
+  the one item the title talks about and grey the rest; one meaning per colour through the whole deck; red only for
+  bad news; at most three strong colours on a page (`TOO MANY COLOURS` from the balance check).
 - **A slide must look designed for its content, never like a form with words pasted in.** The form gives the
   shapes; the slide must still sit well on the page. Look at every picture for balance: no blank band or bare
   quarter of the page, and no page so packed it has no air. `fill.py` and `deck.py` measure this against real
-  consulting and bank pages (`tool/balance.py`) and print `SPARSE`, `EMPTY CORNER` or `CROWDED`. Fix it by
+  consulting and bank pages (`tool/balance.py`) and print `SPARSE`, `EMPTY CORNER`, `CROWDED` or `TOO MANY COLOURS`. Fix it by
   giving the form more or fewer items, moving the so-what into the empty space, or choosing another form; never
   by stretching text or adding a decorative box.
 - No needless boxes. One hero object. No dark colour over the whole slide. White space is good.
