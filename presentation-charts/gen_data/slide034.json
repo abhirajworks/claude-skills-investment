@@ -1,0 +1,1616 @@
+{
+ "slide": 34,
+ "chart_type": "bar_horizontal_stacked",
+ "variant": "diverging",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Fear of Job Automation"
+     }
+    ]
+   }
+  ],
+  "text": "Fear of Job Automation",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Many Americans expect certain professions to be dominated by automation in their lifetime, but fewer see their own jobs at risk."
+     }
+    ]
+   }
+  ],
+  "text": "Many Americans expect certain professions to be dominated by automation in their lifetime, but fewer see their own jobs at risk.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Pew Research Center"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Pew Research Center",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   351660,
+   6542717,
+   5234384,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    563510,
+    1799106,
+    8232140,
+    4879340
+   ],
+   "chart_type": "bar_horizontal_stacked",
+   "variant": "diverging",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "bold_text",
+    "labels_inside",
+    "legend",
+    "ref_line",
+    "seg_labels_value",
+    "side_column",
+    "underlined_text"
+   ],
+   "semantic": [
+    "diverging_center_line",
+    "side_column",
+    "seg_labels_value",
+    "bold_row"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "legend": {
+     "n": 4,
+     "position": "top",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 32,
+     "share": 0.58
+    },
+    "bold_text": {
+     "n": 6,
+     "examples": [
+      "23",
+      "7",
+      "30",
+      "40"
+     ],
+     "aliases": [
+      "bold_row"
+     ],
+     "params": {
+      "target": "row"
+     }
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "Net Likely"
+     ]
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "77%",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "66%",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "53%",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "49%",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "42%",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "36%",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "30%",
+         "anchor": {},
+         "bold": true
+        },
+        {
+         "text": "20%",
+         "anchor": {
+          "stack": "s7",
+          "segment": "s7_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "axis_title": {
+     "n": 2,
+     "texts": [
+      "% of U.S. adults who think it is likely that these jobs will be",
+      "replaced by robots or computers in their lifetimes"
+     ]
+    },
+    "ref_line": {
+     "aliases": [
+      "diverging_center_line"
+     ],
+     "params": {
+      "value": 0,
+      "orient": "v"
+     }
+    },
+    "table_columns_right": {
+     "cells": 9,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 95.32,
+     "T": 46.31,
+     "R": 581.02,
+     "B": 343.04,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4998,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Not at all",
+     "color": "7C9930"
+    },
+    {
+     "name": "Not Very",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Somewhat",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Very",
+     "color": "3AA6B3"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Fast food worker"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Not at all",
+       "value": 6.0001,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Not Very",
+       "value": 16.9999,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Somewhat",
+       "value": 39.0,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "39%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Very",
+       "value": 37.9999,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "38%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Not at all",
+       "value": 6.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "7"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Not Very",
+       "value": 27.0002,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "27"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Somewhat",
+       "value": 44.0,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "44"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Very",
+       "value": 22.0002,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "22"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Software engineer"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Not at all",
+       "value": 11.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "12"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Not Very",
+       "value": 35.0002,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "35"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Somewhat",
+       "value": 37.9999,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "38"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Very",
+       "value": 14.9999,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "15"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Legal clerk"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Not at all",
+       "value": 11.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "12"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Not Very",
+       "value": 37.9999,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "38"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Somewhat",
+       "value": 36.0,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "36"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Very",
+       "value": 13.0,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "13"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Not at all",
+       "value": 19.0001,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "19"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Not Very",
+       "value": 39.0,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "39"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Somewhat",
+       "value": 32.0001,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "32"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Very",
+       "value": 10.0,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "10"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Teacher"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Not at all",
+       "value": 26.0,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "26"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Not Very",
+       "value": 37.9999,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "38"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Somewhat",
+       "value": 26.0,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "26"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Very",
+       "value": 10.0,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "10"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Not at all",
+       "value": 29.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "30"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Not Very",
+       "value": 40.0002,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "40"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Somewhat",
+       "value": 23.0,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "23"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "Very",
+       "value": 6.9999,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "7"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Not at all",
+       "value": 34.0001,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "34"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Not Very",
+       "value": 45.9999,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "46"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "Somewhat",
+       "value": 16.0001,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "16"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_3",
+       "series": "Very",
+       "value": 3.9999,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "4"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "segment": [
+     {
+      "target": "s7_2",
+      "lines": [
+       "16"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_3",
+      "lines": [
+       "4"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "34"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "46"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_2",
+      "lines": [
+       "23"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_3",
+      "lines": [
+       "7"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "30"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "26"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "26"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "38"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "32"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "19"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "39"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "36"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "13"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "12"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "38"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "38"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "15"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "12"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "35"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "44"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "22"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "7"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "27"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "39%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "38%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s5",
+      "lines": [
+       "Teacher"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Legal clerk"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Software engineer"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Fast food worker"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Nurse"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "% of U.S. adults who think it is likely that these jobs will be",
+       "replaced by robots or computers in their lifetimes"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Insurance claims processor"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Construction worker"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Own job or profession"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "77%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "66%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "53%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "49%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "42%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 7,
+       "stack": "s7"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Net Likely"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Not at all"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "7C9930"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Not Very"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "C4EB5E"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Somewhat"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "69EAFA"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Very"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3AA6B3"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 128
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "3 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "3 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

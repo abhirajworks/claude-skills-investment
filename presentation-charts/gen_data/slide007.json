@@ -1,0 +1,1654 @@
+{
+ "slide": 7,
+ "chart_type": "bar_horizontal",
+ "variant": "sorted_category_colors",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Cost of a Pint of Beer"
+     }
+    ]
+   }
+  ],
+  "text": "Cost of a Pint of Beer",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The cost of a pint of beer ranged from $1.50 in Manila to $12.00 in Dubai. Chicago had the median price of $5.70."
+     }
+    ]
+   }
+  ],
+  "text": "The cost of a pint of beer ranged from $1.50 in Manila to $12.00 in Dubai. Chicago had the median price of $5.70.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+  "xfrm_emu": [
+   457200,
+   1143000,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Visual Capitalist, Deutsche Bank"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Visual Capitalist, Deutsche Bank",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   455930,
+   6489709,
+   3933718,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    453390,
+    1693886,
+    8232140,
+    4879340
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sorted_category_colors",
+   "features": [
+    "arrows",
+    "axis_title",
+    "color_by_category",
+    "colored_text",
+    "labels_at_end",
+    "legend",
+    "sorted_desc",
+    "table_columns_left",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "sorted_desc",
+    "color_by_category",
+    "value_labels_end",
+    "table_columns_left",
+    "axis_title"
+   ],
+   "options": {
+    "legend": {
+     "n": 4,
+     "position": "inside",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_at_end": {
+     "rows": 29,
+     "labelled": 29
+    },
+    "colored_text": {
+     "colors": {
+      "FF0000": 24,
+      "00B050": 24
+     }
+    },
+    "arrows": {
+     "aliases": [
+      "indicator_triangles"
+     ],
+     "params": {
+      "shape": "triangle",
+      "beside": "labels"
+     },
+     "from": {
+      "indicator_triangles": {
+       "count": 24,
+       "drawn_as": "glyph",
+       "colors": {
+        "FF0000": 12,
+        "00B050": 12
+       }
+      }
+     }
+    },
+    "value_labels_end": {
+     "bars": 25,
+     "labelled": 25,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 25,
+     "derived": true
+    },
+    "color_by_category": {
+     "fills": 5,
+     "derived": true
+    },
+    "table_columns_left": {
+     "cells": 73,
+     "columns": 5,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 134.83,
+     "T": 15.75,
+     "R": 601.53,
+     "B": 369.65,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#3AA6B3",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Europe Asia Middle East Africa Americas",
+     "color": "3B4254"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#2B303D",
+     "color": "2B303D"
+    },
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "▲ 111% Dubai"
+     ],
+     "total": [
+      "$12.00"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#3AA6B3",
+       "value": 12.0,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 0.0,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "▲ 81% Oslo"
+     ],
+     "total": [
+      "$10.30"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 10.3,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "▲ 56% Hong Kong"
+     ],
+     "total": [
+      "$8.90"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#A9CF41",
+       "value": 8.9,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "▲ 46% Singapore"
+     ],
+     "total": [
+      "$8.30"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#A9CF41",
+       "value": 8.3,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "▲ 35% Zurich"
+     ],
+     "total": [
+      "$7.70"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#2B303D",
+       "value": 7.7,
+       "share": null,
+       "color": "2B303D",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "New York City ▲ 35%"
+     ],
+     "total": [
+      "$7.70"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#FF9C52",
+       "value": 7.7,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "San Francisco ▲ 35%"
+     ],
+     "total": [
+      "$7.70"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#FF9C52",
+       "value": 7.7,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "▲ 28% Paris"
+     ],
+     "total": [
+      "$7.30"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 7.3,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "▲ 28% Stockholm"
+     ],
+     "total": [
+      "$7.30"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 7.3,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "London ▲ 26%"
+     ],
+     "total": [
+      "$7.20"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 7.2,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "Dublin ▲ 25%"
+     ],
+     "total": [
+      "$7.10"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 7.1,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": [
+      "Helsinki ▲ 25%"
+     ],
+     "total": [
+      "$7.10"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 7.1,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": [
+      "Chicago"
+     ],
+     "total": [
+      "$5.70"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "#FF9C52",
+       "value": 5.7,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": [
+      "▼ 35% Sao Paulo"
+     ],
+     "total": [
+      "$3.70"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "#FF9C52",
+       "value": 3.7,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": [
+      "Istanbul ▼ 35%"
+     ],
+     "total": [
+      "$3.70"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 3.7,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "category": [
+      "New Delhi ▼ 40%"
+     ],
+     "total": [
+      "$3.40"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s15_0",
+       "series": "#A9CF41",
+       "value": 3.4,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s16",
+     "category": [
+      "Bangalore ▼ 44%"
+     ],
+     "total": [
+      "$3.20"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s16_0",
+       "series": "#A9CF41",
+       "value": 3.2,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s17",
+     "category": [
+      "Rio de Janeiro ▼ 44%"
+     ],
+     "total": [
+      "$3.20"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s17_0",
+       "series": "#FF9C52",
+       "value": 3.2,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s18",
+     "category": [
+      "Lisbon ▼ 51%"
+     ],
+     "total": [
+      "$2.80"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s18_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 2.8,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s19",
+     "category": [
+      "Warsaw ▼ 54%"
+     ],
+     "total": [
+      "$2.60"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s19_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 2.6,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s20",
+     "category": [
+      "Cape Town ▼ 54%"
+     ],
+     "total": [
+      "$2.60"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s20_0",
+       "series": "#3AA6B3",
+       "value": 2.6,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s21",
+     "category": [
+      "Mexico City ▼ 58%"
+     ],
+     "total": [
+      "$2.40"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s21_0",
+       "series": "#FF9C52",
+       "value": 2.4,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s22",
+     "category": [
+      "Johannesburg ▼ 61%"
+     ],
+     "total": [
+      "$2.20"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s22_0",
+       "series": "#3AA6B3",
+       "value": 2.2,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s23",
+     "category": [
+      "Prague ▼ 72%"
+     ],
+     "total": [
+      "$1.60"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s23_0",
+       "series": "Europe Asia Middle East Africa Americas",
+       "value": 1.6,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s24",
+     "category": [
+      "Manila ▼ 74%"
+     ],
+     "total": [
+      "$1.50"
+     ],
+     "width": 0.04,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s24_0",
+       "series": "#A9CF41",
+       "value": 1.5,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_end": [
+     {
+      "target": "s24",
+      "lines": [
+       "$1.50"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s23",
+      "lines": [
+       "$1.60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s22",
+      "lines": [
+       "$2.20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s21",
+      "lines": [
+       "$2.40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s20",
+      "lines": [
+       "$2.60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s19",
+      "lines": [
+       "$2.60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s18",
+      "lines": [
+       "$2.80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s17",
+      "lines": [
+       "$3.20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s16",
+      "lines": [
+       "$3.20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s15",
+      "lines": [
+       "$3.40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s14",
+      "lines": [
+       "$3.70"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13",
+      "lines": [
+       "$3.70"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12",
+      "lines": [
+       "$5.70"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11",
+      "lines": [
+       "$7.10"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "$7.10"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "$7.20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "$7.30"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "$7.30"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$7.70"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$7.70"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$7.70"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$8.30"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$8.90"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$10.30"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "$12.00"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s24",
+      "lines": [
+       "Manila",
+       "▼",
+       "74%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s23",
+      "lines": [
+       "Prague",
+       "▼",
+       "72%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s22",
+      "lines": [
+       "Johannesburg",
+       "▼",
+       "61%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s21",
+      "lines": [
+       "Mexico City",
+       "▼",
+       "58%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s20",
+      "lines": [
+       "Cape Town",
+       "▼",
+       "54%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s19",
+      "lines": [
+       "Warsaw",
+       "▼",
+       "54%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s18",
+      "lines": [
+       "Lisbon",
+       "▼",
+       "51%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s17",
+      "lines": [
+       "Rio de Janeiro",
+       "▼",
+       "44%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s16",
+      "lines": [
+       "Bangalore",
+       "▼",
+       "44%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s15",
+      "lines": [
+       "New Delhi",
+       "▼",
+       "40%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s14",
+      "lines": [
+       "Istanbul",
+       "▼",
+       "35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13",
+      "lines": [
+       "▼",
+       "35%",
+       "Sao Paulo"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "00B050",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12",
+      "lines": [
+       "Chicago"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11",
+      "lines": [
+       "Helsinki",
+       "▲",
+       "25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Dublin",
+       "▲",
+       "25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "London",
+       "▲",
+       "26%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "▲",
+       "28%",
+       "Stockholm"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "▲",
+       "28%",
+       "Paris"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "San Francisco",
+       "▲",
+       "35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "New York City",
+       "▲",
+       "35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "▲",
+       "35%",
+       "Zurich"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "▲",
+       "46%",
+       "Singapore"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "▲",
+       "56%",
+       "Hong Kong"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "▲",
+       "81%",
+       "Oslo"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "▲",
+       "111%",
+       "Dubai"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Local Cost Converted into U.S. Dollars"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Europe",
+       "Asia",
+       "Middle East Africa",
+       "Americas"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3B4254"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 2,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 104
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

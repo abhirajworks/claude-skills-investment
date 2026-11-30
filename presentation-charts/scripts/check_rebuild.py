@@ -423,7 +423,7 @@ def check(n, deck=None):
 
 
 def render_deck(pptx, out, tries=3):
-    """render a multi-slide deck once. If the reference-tool add-in's modal 'Welcome' dialog blocks PowerPoint, this times out; the
+    """render a multi-slide deck once. If the charting add-in's modal 'Welcome' dialog blocks PowerPoint, this times out; the
     caller must press Cancel on it (a licence prompt: never auto-clicked)."""
     import time
     os.makedirs(out, exist_ok=True)
@@ -438,7 +438,7 @@ def render_deck(pptx, out, tries=3):
         if os.path.exists(os.path.join(out, 'slide001.png')):
             return out
         time.sleep(5)
-    raise RuntimeError('deck render failed (is the reference tool welcome dialog open?)')
+    raise RuntimeError('deck render failed (is the the original charting tool welcome dialog open?)')
 
 
 def report(r):

@@ -3,15 +3,15 @@
 Usage:
   python src/gen/picture_test.py <family_id> [slides...] [--phase all|build|render|score] [--lock-timeout 90]
                                  [--budget 95] [--no-overlay]
-  e.g. python src/gen/picture_test.py stub_mosaic 37
-       python src/gen/picture_test.py mosaic                 every slide whose primary chart_type is in mosaic.TYPES
+  e.g. python src/gen/picture_test.py stub_marimekko 37
+       python src/gen/picture_test.py marimekko                 every slide whose primary chart_type is in marimekko.TYPES
 
 Phases (each well under 2 minutes; 'all' runs the three in one call while the time budget lasts):
   build   gen_data/slideNNN.json -> src/gen/<family_id>.py build(prs, job) for every chart -> ONE deck
           PROTO/gen/<family_id>.pptx (overwritten) + PROTO/gen/<family_id>.manifest.json
   render  PowerPoint COM, once per deck, serialised through PROTO/gen/render.lock (render_lock.py)
           -> PROTO/gen/<family_id>/slideNNN.png (k-th deck slide). Exit 3 = lock busy (run again); exit 4 = render
-          failed or blocked (look for the reference tool "Welcome" licence dialog: a person must close it).
+          failed or blocked (look for the the original charting tool "Welcome" licence dialog: a person must close it).
   score   per slide against the original slides/slideNNN.png: the Rebuild gate S1-S5 per element (check_rebuild),
           with S1 matched by content instead of by Primitive index, plus a whole-chart overlay diff (info only).
           Merges into gen_results/<family_id>.json and prints the pass/fail table. Stops when --budget seconds are
@@ -38,7 +38,7 @@ INPUT GUARD: before building, the family code and its data are scanned; position
 original (EMF / spec / slide PNG) are REFUSED (exit 6, the forbidden fields are printed); reading the specs, _prims,
 examples, slides or the original deck inside build() raises; such fields in gen_data are removed before the builder runs.
   ALLOWED USER SETTINGS (ADR-0022): exactly options.plot_area (a template name, or {L, T, R, B[, unit 'pt']}: the plot
-  frame) and options.bar_gap / options.cluster_gap (gap / bar size). They are chart settings a reference-tool user sets, they reach
+  frame) and options.bar_gap / options.cluster_gap (gap / bar size). They are chart settings a gallery user sets, they reach
   a builder only through gen_data (never as a per-slide table in family code), and a malformed one is refused / removed.
   Split pass test (ADR-0022): gallery copies (plot_area given) are judged by this strict test; new data (plot_area
   predicted) is judged by eye with the presentation-charts-check skill.
@@ -155,7 +155,7 @@ USER_SETTINGS = ('plot_area', 'bar_gap', 'cluster_gap')
 # diagnostic (ADR-0022): GEN_WITHHOLD_SETTINGS=1 removes the user settings before the builder runs, so the run shows the
 # new-data path (plot area and bar gap predicted by layout.py). Never use it for a pass count of a gallery copy.
 WITHHOLD_SETTINGS = os.environ.get('GEN_WITHHOLD_SETTINGS') == '1'
-PLOT_TEMPLATES = ('ref_default', 'compact', 'fill')
+PLOT_TEMPLATES = ('mekko_default', 'compact', 'fill')
 
 
 def _isnum(v):
@@ -538,7 +538,7 @@ def render(fid, lock_timeout=90.0, render_timeout=100.0):
     n = len(glob.glob(os.path.join(P['render'], 'slide*.png')))
     man = json.load(open(P['manifest']))
     if n < len(man['slides']):
-        print('RENDER FAILED: %d of %d PNGs after %.0f s. If PowerPoint shows the reference tool "Welcome" dialog, a person '
+        print('RENDER FAILED: %d of %d PNGs after %.0f s. If PowerPoint shows the the original charting tool "Welcome" dialog, a person '
               'must close it (never clicked by script); then run `--phase render` again.' % (n, len(man['slides']), time.time() - t0))
         sys.exit(4)
     print('rendered %d slides in %.0f s (waited %.0f s for the lock) -> %s' % (n, time.time() - t0, waited, P['render']))
@@ -1581,7 +1581,7 @@ def table(fid, rows, man):
 
 
 # ------------------------------------------------------------------------------------------------ summary (all families)
-FAMILIES = ['mosaic', 'bar_mosaic', 'stacked_column', 'stacked_column_100', 'column', 'bar_horizontal', 'waterfall',
+FAMILIES = ['marimekko', 'bar_mekko', 'stacked_column', 'stacked_column_100', 'column', 'bar_horizontal', 'waterfall',
             'bubble_scatter', 'line_area', 'gantt_pie_harvey', 'dashboard']
 
 

@@ -1,0 +1,1032 @@
+{
+ "slide": 103,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Postal Service Volume by Type"
+     }
+    ]
+   }
+  ],
+  "text": "US Postal Service Volume by Type",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The vast majority of volume is standard business mail, particularly advertising letters and flyers."
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "The vast majority of volume is standard business mail, particularly advertising letters and flyers.\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: US Postal Service"
+     }
+    ]
+   }
+  ],
+  "text": "Source: US Postal Service",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   533400,
+   6477000,
+   1569660,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    914400,
+    1905000,
+    7496240,
+    4267200
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "fill_repeats_in_stack",
+    "grand_total",
+    "labels_inside",
+    "rotated_text",
+    "seg_labels_name",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "grand_total",
+    "seg_labels_name"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.11
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 17,
+     "share": 0.53
+    },
+    "rotated_text": {
+     "n": 2,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 6
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "94CAC2"
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.27,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "175B"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Packages"
+     ]
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 6,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 30.23,
+     "T": 35.86,
+     "R": 538.05,
+     "B": 317.96,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.11
+   },
+   "series": [
+    {
+     "name": "C Payments",
+     "color": "2B4D63"
+    },
+    {
+     "name": "C",
+     "color": "477793"
+    },
+    {
+     "name": "Misc C",
+     "color": "39637E"
+    },
+    {
+     "name": "Bills/Invoices",
+     "color": "E7E3DE"
+    },
+    {
+     "name": "General B",
+     "color": "94CAC2"
+    },
+    {
+     "name": "Class Ad Letters",
+     "color": "A0CDB1"
+    },
+    {
+     "name": "Bank Statements",
+     "color": "94CAC2"
+    },
+    {
+     "name": "B /B Payments",
+     "color": "94CAC2"
+    },
+    {
+     "name": "Standard Mail Ad Letters",
+     "color": "D0DBDD"
+    },
+    {
+     "name": "Flyers",
+     "color": "A5BC52"
+    },
+    {
+     "name": "Catalogs",
+     "color": "B1BF57"
+    },
+    {
+     "name": "Newsletters",
+     "color": "C7C560"
+    },
+    {
+     "name": "Large Envelopes",
+     "color": "BBC15B"
+    },
+    {
+     "name": "Postcards",
+     "color": "D2C663"
+    },
+    {
+     "name": "Packages Magazines",
+     "color": "702A2A"
+    },
+    {
+     "name": "#B08167",
+     "color": "B08167"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Consumer"
+     ],
+     "total": null,
+     "width": 10.2859,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "C Payments",
+       "value": 50.0001,
+       "share": 0.5,
+       "color": "2B4D63",
+       "label": [
+        "C2B",
+        "Payments"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "C",
+       "value": 27.7776,
+       "share": 0.27778,
+       "color": "477793",
+       "label": [
+        "C2C"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Misc C",
+       "value": 22.2221,
+       "share": 0.22222,
+       "color": "39637E",
+       "label": [
+        "Misc",
+        "C2B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Business 1st Class"
+     ],
+     "total": null,
+     "width": 37.1426,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Bills/Invoices",
+       "value": 33.8461,
+       "share": 0.33846,
+       "color": "E7E3DE",
+       "label": [
+        "Bills/Invoices"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "General B",
+       "value": 21.5386,
+       "share": 0.21539,
+       "color": "94CAC2",
+       "label": [
+        "General B2C"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Class Ad Letters",
+       "value": 16.923,
+       "share": 0.16923,
+       "color": "A0CDB1",
+       "label": [
+        "1st-Class Ad Letters"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Bank Statements",
+       "value": 12.3079,
+       "share": 0.12308,
+       "color": "94CAC2",
+       "label": [
+        "Bank Statements"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "B /B Payments",
+       "value": 9.2307,
+       "share": 0.09231,
+       "color": "94CAC2",
+       "label": [
+        "B2B/B2C Payments"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "General B",
+       "value": 6.1539,
+       "share": 0.06154,
+       "color": "94CAC2",
+       "label": [
+        "General B2B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Business Standard"
+     ],
+     "total": null,
+     "width": 46.2855,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Standard Mail Ad Letters",
+       "value": 39.5062,
+       "share": 0.39506,
+       "color": "D0DBDD",
+       "label": [
+        "Standard Mail Ad Letters"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Flyers",
+       "value": 29.6296,
+       "share": 0.2963,
+       "color": "A5BC52",
+       "label": [
+        "Flyers"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Catalogs",
+       "value": 14.815,
+       "share": 0.14815,
+       "color": "B1BF57",
+       "label": [
+        "Catalogs"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Newsletters",
+       "value": 6.1727,
+       "share": 0.06173,
+       "color": "C7C560",
+       "label": [
+        "Newsletters"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Large Envelopes",
+       "value": 6.1727,
+       "share": 0.06173,
+       "color": "BBC15B",
+       "label": [
+        "Large Envelopes"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Postcards",
+       "value": 3.7036,
+       "share": 0.03704,
+       "color": "D2C663",
+       "label": [
+        "Postcards"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Magazines"
+     ],
+     "total": null,
+     "width": 4.572,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Packages Magazines",
+       "value": 99.9999,
+       "share": 1.0,
+       "color": "702A2A",
+       "label": [
+        "Packages",
+        "Magazines"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 1.714,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#B08167",
+       "value": 99.9999,
+       "share": 1.0,
+       "color": "B08167",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Consumer"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Business 1st Class"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Business Standard"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Magazines"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "C2B",
+       "Payments"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Misc",
+       "C2B"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "C2C"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "1st-Class Ad Letters"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "General B2B"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "B2B/B2C Payments"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Bank Statements"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "General B2C"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Bills/Invoices"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Postcards"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Newsletters"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Large Envelopes"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Catalogs"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Flyers"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Standard Mail Ad Letters"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Packages",
+       "Magazines"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "175B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Packages"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "C",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.11,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 68
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.11,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.11,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

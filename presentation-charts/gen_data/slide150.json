@@ -1,0 +1,762 @@
+{
+ "slide": 150,
+ "chart_type": "clustered_column",
+ "variant": "dual_axis",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Smartphone Market"
+     }
+    ]
+   }
+  ],
+  "text": "Smartphone Market",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Although Samsung is shipping more units, its margins are 56% lower than Apple’s."
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "Although Samsung is shipping more units, its margins are 56% lower than Apple’s.\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source:  IDC, Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source:  IDC, Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   304800,
+   6477000,
+   1816523,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    381000,
+    1894759,
+    8386793,
+    4887041
+   ],
+   "chart_type": "clustered_column",
+   "variant": "dual_axis",
+   "features": [
+    "arrows",
+    "axis_line",
+    "axis_title",
+    "colored_lines",
+    "dual_axis",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "dual_axis"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 3,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100"
+      ],
+      "position": "left",
+      "reversed": false
+     },
+     {
+      "n": 4,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "10",
+       "20",
+       "30",
+       "40"
+      ],
+      "position": "right",
+      "reversed": false
+     }
+    ],
+    "arrows": {
+     "count": 1,
+     "kinds": {
+      "bracket": 1
+     },
+     "colors": [
+      "A5BC52"
+     ]
+    },
+    "colored_lines": [
+     {
+      "color": "A5BC52",
+      "width_pt": 1.69,
+      "role": "series_line",
+      "count": 1
+     }
+    ],
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "50%"
+     ]
+    },
+    "negatives": {
+     "labels": [
+      "-56%"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "dual_axis": {
+     "encoding": "value_axis_y[position=right]",
+     "derived": true
+    },
+    "gap_columns": {
+     "at": [
+      1,
+      3,
+      5
+     ],
+     "median_pt": 0.0,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 108.63,
+     "T": 61.34,
+     "R": 537.22,
+     "B": 311.69,
+     "unit": "pt"
+    },
+    "cluster_gap": 1.0003,
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#2B4D63",
+     "color": "2B4D63"
+    },
+    {
+     "name": "#558BA7",
+     "color": "558BA7"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Apple"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#2B4D63",
+       "value": 92.9998,
+       "share": null,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#558BA7",
+       "value": 99.9999,
+       "share": null,
+       "color": "558BA7",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Samsung"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#2B4D63",
+       "value": 96.9998,
+       "share": null,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#558BA7",
+       "value": 44.0001,
+       "share": null,
+       "color": "558BA7",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Nokia"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#2B4D63",
+       "value": 77.0002,
+       "share": null,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#558BA7",
+       "value": 1.9998,
+       "share": null,
+       "color": "558BA7",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "HTC"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#2B4D63",
+       "value": 45.0,
+       "share": null,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#558BA7",
+       "value": 13.9998,
+       "share": null,
+       "color": "558BA7",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Apple"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Samsung"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Nokia"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "HTC"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "50%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     }
+    ],
+    "series_start_label": [
+     {
+      "target": null,
+      "lines": [
+       "Shipments M"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "-56%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Operating Margin"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 32
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 12
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "series",
+     "color": "A5BC52",
+     "width_pt": 1.69,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "1 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "1 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

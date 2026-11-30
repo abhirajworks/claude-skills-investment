@@ -1,0 +1,666 @@
+{
+ "slide": 119,
+ "chart_type": "bar_mekko",
+ "variant": "labels_inside",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Tennis Success on Grass"
+     }
+    ]
+   }
+  ],
+  "text": "Tennis Success on Grass",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Roger Federer is the all-time leader in grass court winning percentage. Andy Murray is the only other active player in the all-time Top 30 using this metric."
+     }
+    ]
+   }
+  ],
+  "text": "Roger Federer is the all-time leader in grass court winning percentage. Andy Murray is the only other active player in the all-time Top 30 using this metric.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "800"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: ATP World Tour"
+     }
+    ]
+   }
+  ],
+  "text": "Source: ATP World Tour",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   381000,
+   6496445,
+   1314784,
+   215444
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    609600,
+    1792450,
+    7774940,
+    4608350
+   ],
+   "chart_type": "bar_mekko",
+   "variant": "labels_inside",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "sorted_desc",
+    "value_labels_top",
+    "white_text"
+   ],
+   "semantic": [
+    "seg_labels_inside",
+    "sorted_desc",
+    "value_labels_top"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.2
+     ]
+    },
+    "legend": {
+     "n": 2,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 10,
+     "share": 0.43,
+     "aliases": [
+      "seg_labels_inside"
+     ]
+    },
+    "labels_above": {
+     "stacks": 7,
+     "labelled": 5
+    },
+    "white_text": {
+     "n": 10
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Grass Winnning %"
+     ]
+    },
+    "value_labels_top": {
+     "bars": 5,
+     "labelled": 5,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 5,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "123C1C",
+     "highlight": [
+      "240046"
+     ],
+     "bars": 2,
+     "derived": true
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "value",
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 10,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 34.21,
+     "T": 57.38,
+     "R": 563.74,
+     "B": 305.06,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.2
+   },
+   "series": [
+    {
+     "name": "ns tles)",
+     "color": "123C1C"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Roger Federer"
+     ],
+     "total": [
+      "87%"
+     ],
+     "width": 0.26735,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "ns tles)",
+       "value": null,
+       "share": null,
+       "color": "240046",
+       "label": [
+        "131 Wins",
+        "(14 titles)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "John McEnroe"
+     ],
+     "total": [
+      "86%"
+     ],
+     "width": 0.24286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "ns tles)",
+       "value": null,
+       "share": null,
+       "color": "123C1C",
+       "label": [
+        "119 Wins",
+        "(8 titles)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Bjorn Borg"
+     ],
+     "total": [
+      "85%"
+     ],
+     "width": 0.12449,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "ns tles)",
+       "value": null,
+       "share": null,
+       "color": "123C1C",
+       "label": [
+        "61 Wins",
+        "(6 titles)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Pete Sampras"
+     ],
+     "total": [
+      "84%"
+     ],
+     "width": 0.20612,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "ns tles)",
+       "value": null,
+       "share": null,
+       "color": "123C1C",
+       "label": [
+        "101 Wins",
+        "(10 titles)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Andy Murray"
+     ],
+     "total": [
+      "83%"
+     ],
+     "width": 0.15918,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "ns tles)",
+       "value": null,
+       "share": null,
+       "color": "240046",
+       "label": [
+        "78 Wins",
+        "(5 titles)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Roger Federer"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "John McEnroe"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Bjorn Borg"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Pete Sampras"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Andy Murray"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "131 Wins",
+       "(14 titles)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "119 Wins",
+       "(8 titles)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "61 Wins",
+       "(6 titles)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "101 Wins",
+       "(10 titles)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "78 Wins",
+       "(5 titles)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "87%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "86%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "85%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "84%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "83%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Grass Winnning %"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "active"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "240046"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "inactive"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "123C1C"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": " Wins",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.2,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 20
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.2,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s1_0 has no value",
+     "segment s2_0 has no value",
+     "segment s3_0 has no value",
+     "segment s4_0 has no value",
+     "values recovered for 0 of 5 items",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s1_0 has no value",
+   "segment s2_0 has no value",
+   "segment s3_0 has no value",
+   "segment s4_0 has no value",
+   "values recovered for 0 of 5 items",
+   "spec generate_ok is False"
+  ]
+ }
+}

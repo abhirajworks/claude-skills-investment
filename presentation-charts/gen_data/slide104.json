@@ -1,0 +1,1097 @@
+{
+ "slide": 104,
+ "chart_type": "bubble",
+ "variant": "quadrant",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "European Telco Growth"
+     }
+    ]
+   }
+  ],
+  "text": "European Telco Growth",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Vodafone is projected to have the highest earnings growth while Telenor is the only operator expected to grow revenues by more than 2% per year."
+     }
+    ]
+   }
+  ],
+  "text": "Vodafone is projected to have the highest earnings growth while Telenor is the only operator expected to grow revenues by more than 2% per year.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Bloomberg, company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Bloomberg, company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   381000,
+   6566356,
+   2260600,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1902460,
+    8232140,
+    4879340
+   ],
+   "chart_type": "bubble",
+   "variant": "quadrant",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "bubble_size_key",
+    "curves",
+    "labels_inside",
+    "leader_lines",
+    "plot_lines",
+    "point_labels",
+    "value_axis_x",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "bubble_size_key",
+    "point_labels"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear_rounded",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "-5",
+       "-3",
+       "0",
+       "3",
+       "5",
+       "8%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "-2",
+       "-1",
+       "0",
+       "1",
+       "2",
+       "3%"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 7,
+     "share": 0.24
+    },
+    "white_text": {
+     "n": 5
+    },
+    "curves": {
+     "n": 26
+    },
+    "leader_lines": {
+     "count": 4,
+     "styles": {
+      "straight": 4
+     }
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Forecasted EBITDA Growth (3 Yr Average)"
+     ]
+    },
+    "plot_lines": {
+     "aliases": [
+      "crosshair_lines"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "zero_line",
+       "dash": "custom",
+       "dash_pattern": [
+        4.0,
+        6.0,
+        4.0,
+        6.0
+       ],
+       "width_pt": 1.27,
+       "color": "000000",
+       "value": 0
+      },
+      {
+       "orient": "v",
+       "kind": "zero_line",
+       "dash": "custom",
+       "dash_pattern": [
+        4.0,
+        6.0,
+        4.0,
+        6.0
+       ],
+       "width_pt": 1.27,
+       "color": "000000",
+       "value": 0
+      }
+     ]
+    },
+    "negatives": {
+     "labels": [
+      "-1"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "bubble_size_key": {
+     "captions": [
+      "€40B",
+      "Market",
+      "Cap"
+     ],
+     "derived": true
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 61.47,
+     "R": 525.04,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#2E736C",
+     "color": "2E736C"
+    },
+    {
+     "name": "TDC Orange",
+     "color": "014358"
+    },
+    {
+     "name": "KPN",
+     "color": "156475"
+    },
+    {
+     "name": "#2A6366",
+     "color": "2A6366"
+    },
+    {
+     "name": "Telefonica",
+     "color": "318C7F"
+    },
+    {
+     "name": "Vodafone",
+     "color": "F47421"
+    },
+    {
+     "name": "#3DAF76",
+     "color": "3DAF76"
+    },
+    {
+     "name": "#52C3DD",
+     "color": "52C3DD"
+    },
+    {
+     "name": "Swisscom",
+     "color": "247A99"
+    },
+    {
+     "name": "#1E4F5B",
+     "color": "1E4F5B"
+    },
+    {
+     "name": "#379CB7",
+     "color": "379CB7"
+    },
+    {
+     "name": "Telenor",
+     "color": "F47421"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.06741,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#2E736C",
+       "value": 2.1194,
+       "share": null,
+       "color": "2E736C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.09125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "TDC Orange",
+       "value": 2.869,
+       "share": null,
+       "color": "014358",
+       "label": [
+        "TDC",
+        "Orange"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.05284,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "KPN",
+       "value": 1.6615,
+       "share": null,
+       "color": "156475",
+       "label": [
+        "KPN"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.0387,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#2A6366",
+       "value": 1.2168,
+       "share": null,
+       "color": "2A6366",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "0"
+     ],
+     "total": null,
+     "width": 0.1205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Telefonica",
+       "value": 3.7887,
+       "share": null,
+       "color": "318C7F",
+       "label": [
+        "Telefonica"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "1 Forecasted Revenue Growth (3 Yr Average)"
+     ],
+     "total": null,
+     "width": 0.12806,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Vodafone",
+       "value": 4.0263,
+       "share": null,
+       "color": "F47421",
+       "label": [
+        "Vodafone"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": [
+      "TeliaSonera"
+     ],
+     "width": 0.07756,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#3DAF76",
+       "value": 2.4387,
+       "share": null,
+       "color": "3DAF76",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.04618,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#52C3DD",
+       "value": 1.4519,
+       "share": null,
+       "color": "52C3DD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.11965,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Swisscom",
+       "value": 3.7621,
+       "share": null,
+       "color": "247A99",
+       "label": [
+        "Swisscom"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.07574,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#1E4F5B",
+       "value": 2.3815,
+       "share": null,
+       "color": "1E4F5B",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": null,
+     "width": 0.09963,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#379CB7",
+       "value": 3.1324,
+       "share": null,
+       "color": "379CB7",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": null,
+     "width": 0.08248,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "Telenor",
+       "value": 2.5933,
+       "share": null,
+       "color": "F47421",
+       "label": [
+        "Telenor"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear_rounded",
+    "ticks": [
+     {
+      "text": "-5",
+      "value": -5.0
+     },
+     {
+      "text": "-3",
+      "value": -3.0
+     },
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "3",
+      "value": 3.0
+     },
+     {
+      "text": "5",
+      "value": 5.0
+     },
+     {
+      "text": "8%",
+      "value": 8.0
+     }
+    ]
+   },
+   "labels": {
+    "stack_bottom": [
+     {
+      "target": "s0",
+      "lines": [
+       "-1"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s4",
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "1",
+       "Forecasted Revenue Growth (3 Yr Average)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s5_0",
+      "lines": [
+       "Vodafone"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Telefonica"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "TDC",
+       "Orange"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11_0",
+      "lines": [
+       "Telenor"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "KPN"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "Swisscom"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s6",
+      "lines": [
+       "TeliaSonera"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "8%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "5"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-3"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-5",
+       "-2"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "size_key_caption": [
+     {
+      "target": null,
+      "lines": [
+       "€40B",
+       "Market",
+       "Cap"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Forecasted EBITDA Growth (3 Yr Average)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Deutsche Telecom"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "British Telecom"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Telecom Italia"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ],
+    "point_label": [
+     {
+      "target": null,
+      "lines": [
+       "Belgacom"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 12
+    },
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 12
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "crosshair",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "custom",
+     "dash_pattern": [
+      4.0,
+      6.0,
+      4.0,
+      6.0
+     ],
+     "count": 2
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "size_key",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "F47421",
+     "size": 64.59983802899441
+    },
+    {
+     "fill": "318C7F",
+     "size": 57.19984923715173
+    },
+    {
+     "fill": "247A99",
+     "size": 56.39984450277327
+    },
+    {
+     "fill": "379CB7",
+     "size": 39.099904683404446
+    },
+    {
+     "fill": "014358",
+     "size": 32.79993269580995
+    },
+    {
+     "fill": "F47421",
+     "size": 26.79993895664514
+    },
+    {
+     "fill": "3DAF76",
+     "size": 23.69993671659096
+    },
+    {
+     "fill": "1E4F5B",
+     "size": 22.599946664142184
+    },
+    {
+     "fill": "2E736C",
+     "size": 17.899969421978764
+    },
+    {
+     "fill": "156475",
+     "size": 10.999968916326612
+    },
+    {
+     "fill": "52C3DD",
+     "size": 8.399977004946619
+    },
+    {
+     "fill": "2A6366",
+     "size": 5.899988719027292
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

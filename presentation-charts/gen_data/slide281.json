@@ -1,0 +1,1177 @@
+{
+ "slide": 281,
+ "chart_type": "stacked_column",
+ "variant": "marker_series",
+ "is_dashboard": false,
+ "layout": "slideLayout14.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Actual to Forecast Comparison"
+     }
+    ]
+   }
+  ],
+  "text": "Actual to Forecast Comparison",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Compare YTD actual results by month to forecast and include calculated variance in a data row."
+     }
+    ]
+   }
+  ],
+  "text": "Compare YTD actual results by month to forecast and include calculated variance in a data row.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": null,
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1641134,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column",
+   "variant": "marker_series",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "colored_text",
+    "data_rows",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "marker_labels",
+    "marker_series",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "marker_labels",
+    "data_rows:1",
+    "col_totals"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 5,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0",
+       "200",
+       "400",
+       "600",
+       "$800M"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 3,
+     "position": "top",
+     "swatch": [
+      "line_dash",
+      "square"
+     ],
+     "line_samples": 1
+    },
+    "labels_inside": {
+     "n": 10,
+     "share": 0.24
+    },
+    "labels_above": {
+     "stacks": 7,
+     "labelled": 5
+    },
+    "colored_text": {
+     "colors": {
+      "27717A": 5
+     }
+    },
+    "white_text": {
+     "n": 5
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 3
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "axis_title": {
+     "n": 3,
+     "texts": [
+      "YTD Sales",
+      "Variance to",
+      "Forecast"
+     ]
+    },
+    "marker_series": {
+     "count": 5,
+     "width_pt": [
+      3.0
+     ],
+     "dash": [
+      "custom"
+     ],
+     "color": [
+      "3AA6B3"
+     ],
+     "geometry": {
+      "h": 5
+     },
+     "pen_class": "marker",
+     "legend_sample": true
+    },
+    "negatives": {
+     "labels": [
+      "-10.1%",
+      "-11.3%",
+      "-3.5%",
+      "-7.4%"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "marker_labels": {
+     "n": 2,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 5,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 53.15,
+     "T": 61.65,
+     "R": 573.01,
+     "B": 311.38,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Product",
+     "color": "2B303D"
+    },
+    {
+     "name": "Services",
+     "color": "A9CF41"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Jan"
+     ],
+     "total": [
+      "109"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Product",
+       "value": 80.0,
+       "share": null,
+       "color": "2B303D",
+       "label": [
+        "80"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Services",
+       "value": 29.0009,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "29"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Feb"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Product",
+       "value": 151.0015,
+       "share": null,
+       "color": "2B303D",
+       "label": [
+        "151"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Services",
+       "value": 43.9995,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "44"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Mar"
+     ],
+     "total": [
+      "382"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Product",
+       "value": 309.9988,
+       "share": null,
+       "color": "2B303D",
+       "label": [
+        "310"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Services",
+       "value": 72.001,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "72"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Apr"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Product",
+       "value": 407.999,
+       "share": null,
+       "color": "2B303D",
+       "label": [
+        "408"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Services",
+       "value": 104.0003,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "104"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "May"
+     ],
+     "total": [
+      "675"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Product",
+       "value": 548.9993,
+       "share": null,
+       "color": "2B303D",
+       "label": [
+        "549"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Services",
+       "value": 125.9985,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "126"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "200",
+      "value": 200.0
+     },
+     {
+      "text": "400",
+      "value": 400.0
+     },
+     {
+      "text": "600",
+      "value": 600.0
+     },
+     {
+      "text": "$800M",
+      "value": 800.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Jan"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Feb"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Mar"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Apr"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "May"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "29"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "151"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "44"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "310"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "72"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "408"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "104"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "549"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "126"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "109"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "382"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "675"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "$800M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "600"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "400"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "200"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "YTD Sales"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Variance to",
+       "Forecast"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "marker": [
+     {
+      "target": null,
+      "lines": [
+       "512"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "195"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "-10.1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-11.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-3.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-7.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Forecast"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "725"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "27717A",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "530"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "27717A",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "425"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "27717A",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "195"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "27717A",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "120"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "27717A",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Product"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "2B303D"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Services"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "-",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    },
+    {
+     "role": "dashed_mark",
+     "color": "3AA6B3",
+     "width_pt": 3.0,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 5
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 5
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "dashed_mark",
+     "color": "3AA6B3",
+     "width_pt": 3.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

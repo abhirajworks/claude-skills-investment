@@ -1,0 +1,1056 @@
+{
+ "slide": 129,
+ "chart_type": "bar_mekko",
+ "variant": "category_colors",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Ford Vehicles Fuel Economy"
+     }
+    ]
+   }
+  ],
+  "text": "Ford Vehicles Fuel Economy",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "3 of the 4 top selling (non-hybrid) models have high fuel economy."
+     }
+    ]
+   }
+  ],
+  "text": "3 of the 4 top selling (non-hybrid) models have high fuel economy.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "800"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Company information"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company information",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   838200,
+   6477000,
+   1686680,
+   215444
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    302260,
+    1750060,
+    8232140,
+    4879340
+   ],
+   "chart_type": "bar_mekko",
+   "variant": "category_colors",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "color_by_category",
+    "labels_above",
+    "legend",
+    "rotated_text",
+    "value_axis_y",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "color_by_category",
+    "axis_title",
+    "value_labels_top"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 5,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0",
+       "10",
+       "20",
+       "30",
+       "40"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 3,
+     "position": "top",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_above": {
+     "stacks": 15,
+     "labelled": 12
+    },
+    "rotated_text": {
+     "n": 12,
+     "angles": [
+      -45
+     ],
+     "glyph_runs": 0
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Fuel Economy (Average MPG)"
+     ]
+    },
+    "value_labels_top": {
+     "bars": 12,
+     "labelled": 12,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 12,
+     "derived": true
+    },
+    "color_by_category": {
+     "fills": 3,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 70.01,
+     "T": 61.31,
+     "R": 608.49,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Trucks",
+     "color": "477793"
+    },
+    {
+     "name": "Cars",
+     "color": "2B4D63"
+    },
+    {
+     "name": "Utilities",
+     "color": "639DBB"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "F-150"
+     ],
+     "total": [
+      "19"
+     ],
+     "width": 0.30795,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Trucks",
+       "value": 19.0,
+       "share": null,
+       "color": "477793",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Fusion"
+     ],
+     "total": [
+      "28"
+     ],
+     "width": 0.13205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Cars",
+       "value": 28.0,
+       "share": null,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Escape"
+     ],
+     "total": [
+      "25"
+     ],
+     "width": 0.12624,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Utilities",
+       "value": 25.0,
+       "share": null,
+       "color": "639DBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Focus Explorer"
+     ],
+     "total": [
+      "31"
+     ],
+     "width": 0.10094,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Cars",
+       "value": 31.0,
+       "share": null,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Mustang"
+     ],
+     "total": [
+      "19"
+     ],
+     "width": 0.09441,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Utilities",
+       "value": 19.0,
+       "share": null,
+       "color": "639DBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Edge"
+     ],
+     "total": [
+      "22"
+     ],
+     "width": 0.05888,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Cars",
+       "value": 22.0001,
+       "share": null,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Transit"
+     ],
+     "total": [
+      "22"
+     ],
+     "width": 0.05483,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Utilities",
+       "value": 22.0001,
+       "share": null,
+       "color": "639DBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Fiesta"
+     ],
+     "total": [
+      "24"
+     ],
+     "width": 0.0497,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Trucks",
+       "value": 24.0,
+       "share": null,
+       "color": "477793",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Taurus"
+     ],
+     "total": [
+      "31"
+     ],
+     "width": 0.0306,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Cars",
+       "value": 31.0,
+       "share": null,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": [
+      "17"
+     ],
+     "width": 0.01799,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Utilities",
+       "value": 17.0,
+       "share": null,
+       "color": "639DBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "Flex"
+     ],
+     "total": [
+      "23"
+     ],
+     "width": 0.01727,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "Cars",
+       "value": 23.0,
+       "share": null,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": [
+      "19"
+     ],
+     "width": 0.00913,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "Utilities",
+       "value": 19.0,
+       "share": null,
+       "color": "639DBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "10",
+      "value": 10.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "30",
+      "value": 30.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "F-150"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Fusion"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Escape"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Focus",
+       "Explorer"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Mustang"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Edge"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Transit"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Fiesta"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Taurus"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Flex"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Expedition"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "% of Units Sold"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "19"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "28"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "25"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "31"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "19"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "22"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "22"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "24"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "31"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "17"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "23"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11",
+      "lines": [
+       "19"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Fuel Economy (Average MPG)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Cars"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "2B4D63"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Utilities"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "639DBB"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Trucks"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "477793"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 5
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

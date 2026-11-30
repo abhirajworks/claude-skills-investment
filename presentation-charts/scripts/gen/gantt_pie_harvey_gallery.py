@@ -4,7 +4,7 @@ GANTT and HARVEY were written by gantt_pie_harvey_transcribe.py (its docstring s
 PIE lists only what gen_data scrambles: the slice names in clockwise order from 12 o'clock with the line breaks the user
 typed, which slices are exploded, and the grand total text. Shares and colours come from gen_data at build time.
 Slide 210 has no gen_data slices, so its values and colours are typed from its labels and series (its 7th series,
-164145, is a zero-value slice that the reference tool still draws as an empty wedge).
+164145, is a zero-value slice that gallery still draws as an empty wedge).
 """
 GANTT = {45: {'type': 'gantt',
       'variant': 'table',
@@ -613,7 +613,7 @@ GANTT = {45: {'type': 'gantt',
 HARVEY = {205: {'type': 'harvey_ball_table',
        'columns': ['Strategy', 'Marketing', 'Finance'],
        'rows': [{'label': 'Chart usage:', 'bullet': False, 'cells': ['', '', '']},
-                {'label': 'Mosaic', 'bullet': True, 'cells': ['full', 'half', 'quarter']},
+                {'label': 'Marimekko', 'bullet': True, 'cells': ['full', 'half', 'quarter']},
                 {'label': 'Cascade', 'bullet': True, 'cells': ['three_quarter', 'quarter', 'full']},
                 {'label': 'Bar is most used chart', 'bullet': True, 'cells': ['', '', 'check']},
                 {'label': 'Key enhancements:', 'bullet': False, 'cells': ['', '', '']},
@@ -647,7 +647,7 @@ for _n in (135, 199):
 
 
 # ---- text a user types: one string per cell / label (round 4, critic F6).
-# The transcriber wrote the lines as the ORIGINAL printed them. Most breaks in them are wraps that the reference tool made to fit a column or a
+# The transcriber wrote the lines as the ORIGINAL printed them. Most breaks in them are wraps that gallery made to fit a column or a
 # bar the author had dragged ("Market" / "analysis"), not text the user typed. A wrap depends on a width, which is a position, so it
 # is not user data: the builder wraps by its own rule (a label column wraps beyond 40% of the table, a bar label wraps at the bar
 # width, a milestone label wraps to the room beside it). Only the breaks listed here are hard breaks the user typed: the two-part
@@ -687,7 +687,7 @@ def _unwrap():
 _unwrap()
 
 
-# ---- label column widths (round 5). A reference-tool gantt table has column widths the user drags; they are a table setting, like
+# ---- label column widths (round 5). A gallery gantt table has column widths the user drags; they are a table setting, like
 # plot_area (ADR-0022), given as shares of the table width, one per label column. Measured once from the gallery (offline,
 # gantt_pie_harvey_measure.py). extract_data does not write them (request in gen_status/gantt_pie_harvey.md); a new-data chart omits them
 # and the builder sizes the columns from the text.

@@ -92,7 +92,7 @@ PARAMS = {
     "htitle_t": 1.6
    }
   },
-  "mosaic": {
+  "gallery": {
    "B": {
     "axis_b": 1.0354,
     "bottom_b": 0.2306,
@@ -159,7 +159,7 @@ PARAMS = {
    "R": 0.0,
    "T": 0.0
   },
-  "mosaic": {
+  "gallery": {
    "B": 0.19,
    "L": 0.0,
    "R": 0.07,
@@ -179,7 +179,7 @@ PARAMS = {
    "R": 0.0,
    "T": 0.0
   },
-  "bar_mosaic": {
+  "bar_mekko": {
    "B": 0.19,
    "L": 0.0,
    "R": 0.07,
@@ -209,7 +209,7 @@ PARAMS = {
    "R": 0.0,
    "T": 0.0
   },
-  "mosaic": {
+  "marimekko": {
    "B": 0.19,
    "L": 0.0,
    "R": 0.07,
@@ -251,14 +251,14 @@ PARAMS = {
   "bar_horizontal": 0.5,
   "bar_horizontal_stacked": 0.5,
   "bar_horizontal_stacked_100": 0.5,
-  "bar_mosaic": 0.0,
+  "bar_mekko": 0.0,
   "clustered_column": 0.0,
   "column": 0.5,
   "combo_column_line": 0.5,
   "group:bar": 0.5,
   "group:column": 0.5,
-  "mosaic": 0.0,
-  "stacked_bar_mosaic": 0.0,
+  "marimekko": 0.0,
+  "stacked_bar_mekko": 0.0,
   "stacked_column": 0.43,
   "stacked_column_100": 0.29,
   "stacked_column_breakout": 0.5,
@@ -295,7 +295,7 @@ PARAMS = {
    "R": 27.334,
    "T": 8.204
   },
-  "mosaic": {
+  "gallery": {
    "B": 12.289,
    "L": -0.219,
    "R": 27.03,
@@ -315,7 +315,7 @@ PARAMS = {
    "R": -0.499,
    "T": 4.471
   },
-  "bar_mosaic": {
+  "bar_mekko": {
    "B": 17.048,
    "L": 35.987,
    "R": 6.798,
@@ -345,7 +345,7 @@ PARAMS = {
    "R": 1.456,
    "T": 0.163
   },
-  "mosaic": {
+  "marimekko": {
    "B": 6.531,
    "L": 0.418,
    "R": 35.804,
@@ -413,7 +413,7 @@ PARAMS = {
    "R": 0.0,
    "T": 16.5
   },
-  "mosaic": {
+  "gallery": {
    "B": 0.0,
    "L": 7.5,
    "R": 0.0,
@@ -433,7 +433,7 @@ PARAMS = {
    "R": 11.0,
    "T": 10.0
   },
-  "bar_mosaic": {
+  "bar_mekko": {
    "B": 2.0,
    "L": 3.0,
    "R": 0.0,
@@ -463,7 +463,7 @@ PARAMS = {
    "R": 5.0,
    "T": 7.5
   },
-  "mosaic": {
+  "marimekko": {
    "B": 0.0,
    "L": 8.5,
    "R": 0.0,

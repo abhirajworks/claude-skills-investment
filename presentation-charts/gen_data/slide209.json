@@ -1,0 +1,861 @@
+{
+ "slide": 209,
+ "chart_type": "stacked_column_breakout",
+ "variant": "chained",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Metals Mined"
+     }
+    ]
+   }
+  ],
+  "text": "Metals Mined",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   228600,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Iron ore accounts for 94% of all mined metals. Technology and precious metals account for just 1.3M of the 3,429M "
+     },
+     {
+      "rPr": {},
+      "text": "tonnes"
+     },
+     {
+      "rPr": {},
+      "text": " of minerals mined in 2019."
+     }
+    ]
+   }
+  ],
+  "text": "Iron ore accounts for 94% of all mined metals. Technology and precious metals account for just 1.3M of the 3,429M tonnes of minerals mined in 2019.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1001621,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: British Geological Survey as reported in "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.visualcapitalist.com/all-the-metals-we-mined-in-one-visualization/",
+      "text": "Visual Capitalist"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: British Geological Survey as reported in Visual Capitalist",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6518702,
+   4114800,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457200,
+    1524000,
+    8229600,
+    4882896
+   ],
+   "chart_type": "stacked_column_breakout",
+   "variant": "chained",
+   "features": [
+    "axis_line",
+    "breakout_lines",
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "seg_labels_name_value_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_value_pct"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      0.75
+     ]
+    },
+    "labels_inside": {
+     "n": 17,
+     "share": 0.68
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "white_text": {
+     "n": 9
+    },
+    "leader_lines": {
+     "count": 1,
+     "styles": {
+      "elbow": 1
+     }
+    },
+    "breakout_lines": {
+     "count": 4,
+     "width_pt": [
+      0.5
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "sloped": 3,
+      "h": 1
+     },
+     "pen_class": "breakout_line"
+    },
+    "negatives": {
+     "labels": [
+      "(27%)",
+      "(16%)"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "seg_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 9,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 0.0,
+     "T": 61.52,
+     "R": 647.35,
+     "B": 336.04,
+     "unit": "pt"
+    },
+    "bar_gap": 0.34,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.75
+   },
+   "series": [
+    {
+     "name": "Iron Ore tonnes",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Industrial, Technology and Precious Metals tonnes",
+     "color": "7C9930"
+    },
+    {
+     "name": "Aluminum tonnes",
+     "color": "405019"
+    },
+    {
+     "name": "Manganese Ore tonnes",
+     "color": "586B22"
+    },
+    {
+     "name": "Chromium Ores and Concentrates tonnes",
+     "color": "7C9930"
+    },
+    {
+     "name": "Copper tonnes",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Other tonnes",
+     "color": "DDDDDD"
+    },
+    {
+     "name": "Tin tonnes",
+     "color": "5E1F15"
+    },
+    {
+     "name": "Molybdenum tonnes",
+     "color": "9E3423"
+    },
+    {
+     "name": "Rare Earth Elements tonnes",
+     "color": "EA4D34"
+    },
+    {
+     "name": "Cobalt tonnes",
+     "color": "FF664D"
+    },
+    {
+     "name": "Lithium tonnes",
+     "color": "FF8673"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "All Mined Metals"
+     ],
+     "total": [
+      "3,249M tonnes"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Iron Ore tonnes",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Iron Ore 3,040.0M tonnes (94%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Industrial, Technology and Precious Metals tonnes",
+       "value": null,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Industrial, Technology and Precious Metals 208.8M",
+        "tonnes (6%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Industrial, Technology and Precious Metals"
+     ],
+     "total": [
+      "tonnes (1%) 209M tonnes"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Aluminum tonnes",
+       "value": null,
+       "share": null,
+       "color": "405019",
+       "label": [
+        "Aluminum 62.9M tonnes (30%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Manganese Ore tonnes",
+       "value": null,
+       "share": null,
+       "color": "586B22",
+       "label": [
+        "Manganese Ore 56.6M tonnes",
+        "(27%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Chromium Ores and Concentrates tonnes",
+       "value": null,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Chromium Ores and Concentrates",
+        "38.6M tonnes (18%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Copper tonnes",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Copper 20.7M tonnes (10%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Rare Earth Elements tonnes",
+       "value": null,
+       "share": null,
+       "color": "EA4D34",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Other tonnes",
+       "value": null,
+       "share": null,
+       "color": "DDDDDD",
+       "label": [
+        "Other 28.7M tonnes (14%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Technology and Precious Metals"
+     ],
+     "total": [
+      "1.3M tonnes"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Tin tonnes",
+       "value": null,
+       "share": null,
+       "color": "5E1F15",
+       "label": [
+        "Tin 0.3M tonnes (23%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Molybdenum tonnes",
+       "value": null,
+       "share": null,
+       "color": "9E3423",
+       "label": [
+        "Molybdenum 0.3M tonnes (21%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Rare Earth Elements tonnes",
+       "value": null,
+       "share": null,
+       "color": "EA4D34",
+       "label": [
+        "Rare Earth Elements 0.2M tonnes",
+        "(16%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Cobalt tonnes",
+       "value": null,
+       "share": null,
+       "color": "FF664D",
+       "label": [
+        "Cobalt 0.1M tonnes (9%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Lithium tonnes",
+       "value": null,
+       "share": null,
+       "color": "FF8673",
+       "label": [
+        "Lithium 0.1M tonnes (7%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Other tonnes",
+       "value": null,
+       "share": null,
+       "color": "DDDDDD",
+       "label": [
+        "Other 0.3M tonnes (24%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "All Mined Metals"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Industrial, Technology and Precious Metals"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Technology and Precious Metals"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Iron Ore 3,040.0M tonnes (94%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Industrial, Technology and Precious Metals 208.8M",
+       "tonnes (6%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Aluminum 62.9M tonnes (30%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Manganese Ore 56.6M tonnes",
+       "(27%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Chromium Ores and Concentrates",
+       "38.6M tonnes (18%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Copper 20.7M tonnes (10%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Other 28.7M tonnes (14%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Tin 0.3M tonnes (23%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Molybdenum 0.3M tonnes (21%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Rare Earth Elements 0.2M tonnes",
+       "(16%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Cobalt 0.1M tonnes (9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Lithium 0.1M tonnes (7%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Other 0.3M tonnes (24%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "3,249M tonnes"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "tonnes (1%)",
+       "209M tonnes"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "1.3M tonnes"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Technology and Precious Metals 1.3M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": "(...)"
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M tonnes",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 56
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 0.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "1 free strings (no role)",
+     "segment s0_0 has no value",
+     "segment s0_1 has no value",
+     "segment s1_0 has no value",
+     "segment s1_1 has no value",
+     "segment s1_2 has no value",
+     "segment s1_3 has no value",
+     "segment s1_4 has no value",
+     "segment s1_5 has no value",
+     "segment s2_0 has no value",
+     "segment s2_1 has no value",
+     "segment s2_2 has no value"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "1 free strings (no role)",
+   "segment s0_0 has no value",
+   "segment s0_1 has no value",
+   "segment s1_0 has no value",
+   "segment s1_1 has no value",
+   "segment s1_2 has no value",
+   "segment s1_3 has no value",
+   "segment s1_4 has no value",
+   "segment s1_5 has no value",
+   "segment s2_0 has no value",
+   "segment s2_1 has no value",
+   "segment s2_2 has no value"
+  ]
+ }
+}

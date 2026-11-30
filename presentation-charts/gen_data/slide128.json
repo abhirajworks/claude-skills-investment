@@ -1,0 +1,855 @@
+{
+ "slide": 128,
+ "chart_type": "stacked_column_100",
+ "variant": "connectors",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Facebook’s Geographic Mix"
+     }
+    ]
+   }
+  ],
+  "text": "Facebook’s Geographic Mix",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "While Facebook’s users are distributed around the world, North America and Europe account for a disproportionately large percentage of its revenue."
+     }
+    ]
+   }
+  ],
+  "text": "While Facebook’s users are distributed around the world, North America and Europe account for a disproportionately large percentage of its revenue.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6474768,
+   2819400,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    242868,
+    2034858,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "connectors",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "connectors",
+    "gap_columns",
+    "labels_above",
+    "labels_inside",
+    "legend_inline",
+    "seg_labels_value_pct",
+    "side_column",
+    "underlined_text",
+    "white_text"
+   ],
+   "semantic": [
+    "side_column",
+    "row_labels_left",
+    "gap_columns",
+    "col_totals",
+    "seg_labels_value_pct"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "labels_inside": {
+     "n": 16,
+     "share": 0.53
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "underlined_text": {
+     "n": 2,
+     "examples": [
+      "Revenue",
+      "per User"
+     ]
+    },
+    "white_text": {
+     "n": 16
+    },
+    "col_totals": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": "per User",
+       "cells": [
+        {
+         "text": "$1.53",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "$2.19",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "$4.75",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "$11.87",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "legend_inline": {
+     "aliases": [
+      "row_labels_left"
+     ],
+     "params": {
+      "side": "left"
+     },
+     "side": "left",
+     "names": [
+      {
+       "text": "Rest of World",
+       "anchor": {
+        "stack": "s0",
+        "segment": "s0_3"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Asia-Pacific",
+       "anchor": {
+        "stack": "s0",
+        "segment": "s0_2"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Europe",
+       "anchor": {
+        "stack": "s0",
+        "segment": "s0_1"
+       },
+       "multiline": false
+      },
+      {
+       "text": "US & Canada",
+       "anchor": {
+        "stack": "s0",
+        "segment": "s0_0"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": false,
+     "derived": true
+    },
+    "connectors": {
+     "count": 4,
+     "width_pt": [
+      1.27
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 3
+     },
+     "pen_class": "connector"
+    },
+    "negatives": {
+     "labels": [
+      "(18%)",
+      "(24%)",
+      "(28%)",
+      "(30%)"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "table_columns_right": {
+     "cells": 6,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_value_pct": {
+     "derived": true,
+     "content": [
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 16,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 93.41,
+     "T": 33.8,
+     "R": 545.79,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#72A5A5",
+     "color": "72A5A5"
+    },
+    {
+     "name": "#97B546",
+     "color": "97B546"
+    },
+    {
+     "name": "#B09B46",
+     "color": "B09B46"
+    },
+    {
+     "name": "#8C506E",
+     "color": "8C506E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Daily Active Users (in millions)"
+     ],
+     "total": [
+      "890M"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": 890.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#72A5A5",
+       "value": 157.0049,
+       "share": 0.17641,
+       "color": "72A5A5",
+       "label": [
+        "157M",
+        "(18%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#97B546",
+       "value": 216.9998,
+       "share": 0.24382,
+       "color": "97B546",
+       "label": [
+        "217M",
+        "(24%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "#B09B46",
+       "value": 253.0003,
+       "share": 0.28427,
+       "color": "B09B46",
+       "label": [
+        "253M",
+        "(28%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "#8C506E",
+       "value": 262.995,
+       "share": 0.2955,
+       "color": "8C506E",
+       "label": [
+        "263M",
+        "(30%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Revenue (in millions)"
+     ],
+     "total": [
+      "$3,851M"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": 3851.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#72A5A5",
+       "value": 1863.9995,
+       "share": 0.48403,
+       "color": "72A5A5",
+       "label": [
+        "$1,864M ",
+        "(48%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "#97B546",
+       "value": 1029.9885,
+       "share": 0.26746,
+       "color": "97B546",
+       "label": [
+        "$1,030M ",
+        "(27%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "#B09B46",
+       "value": 554.0049,
+       "share": 0.14386,
+       "color": "B09B46",
+       "label": [
+        "$554M ",
+        "(14%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "#8C506E",
+       "value": 403.0072,
+       "share": 0.10465,
+       "color": "8C506E",
+       "label": [
+        "$403M ",
+        "(10%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Daily Active Users (in millions)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Revenue (in millions)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "157M",
+       "(18%)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "217M",
+       "(24%)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "253M",
+       "(28%)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "263M",
+       "(30%)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "$1,864M ",
+       "(48%)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "$1,030M ",
+       "(27%)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "$554M ",
+       "(14%)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "$403M ",
+       "(10%)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "890M"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$3,851M"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "series_start_label": [
+     {
+      "target": null,
+      "lines": [
+       "Rest of World"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Asia-Pacific"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Europe"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "US & Canada"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "per User"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$1.53"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$2.19"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$4.75"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$11.87"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s1"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Revenue"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": "(...)"
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 32
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

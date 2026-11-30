@@ -18,7 +18,7 @@ Contents of one file (no EMF coordinate or size anywhere; every chart number is 
                              (ADR-0022: a chart SETTING the gallery author set by dragging the plot area)
           options.bar_gap    gap / bar size (the unit of layout.gap_ratio); options.cluster_gap for clustered charts
           options.settings_source  where those came from: 'measured' (the original's frame; the deck's chart settings,
-                             REFXML, are encrypted) | None when not fillable
+                             MEKKOXML, are encrypted) | None when not fillable
       style: {font, label_pt, separator_width_pt}
       series: [{name, color}]
       stacks: [{id, category, total, width, segments: [{id, series, value, share, color, label, hairline}]}]
@@ -284,7 +284,7 @@ def chart_data(ch, sub):
             if g.get('value') is None and g.get('share') is None and not (ch.get('recovery') or {}).get('items')                     and ch['chart_type'] not in ('pie', 'harvey_ball_table', 'gantt'):
                 problems.append('segment %s has no value' % g['id'])
         vals = [x['value'] for x in segs if x['value'] is not None]
-        width = (sum(vals) if ch['chart_type'] == 'mosaic' and len(vals) == len(segs) else None)
+        width = (sum(vals) if ch['chart_type'] == 'marimekko' and len(vals) == len(segs) else None)
         stacks.append(dict(id=s['id'], category=[' '.join(r['lines']) for r in cat] or None,
                            total=[' '.join(r['lines']) for r in top] or None,
                            width=width if width is not None else s.get('width_share'),
@@ -304,10 +304,10 @@ def chart_data(ch, sub):
                 series_fill[g['series']][g['color']] += 1
                 series_fill[old][g['color']] -= 1
     series = [dict(name=n, color=c.most_common(1)[0][0]) for n, c in series_fill.items() if sum(c.values()) > 0]
-    # a mosaic column's width is its own data value. Where the segment values of a column are shares (each column sums to
+    # a gallery column's width is its own data value. Where the segment values of a column are shares (each column sums to
     # about 100) or do not add up to the column's width, the width the user typed is not their sum: take the width from the
     # original column width share (a value-domain number, relative: width_kind 'relative'; ADR-0022)
-    if ch['chart_type'] in ('mosaic', 'bar_mosaic', 'stacked_bar_mosaic') and len(stacks) > 1:
+    if ch['chart_type'] in ('marimekko', 'bar_mekko', 'stacked_bar_mekko') and len(stacks) > 1:
         ws_ = [s_.get('width') for s_ in stacks]
         sh_ = [st_.get('width_share') for st_ in ch['stacks']]
         if all(isinstance(w_, (int, float)) and w_ > 0 for w_ in ws_) and all(isinstance(v_, (int, float)) and v_ > 0 for v_ in sh_):
@@ -380,7 +380,7 @@ COV = {}      # slide -> [coverage record per chart] of this run (written to gen
 # ------------------------------------------------------------------------------------------------ chart settings (ADR-0022)
 def chart_settings(spec_chart, out):
     """{'plot_area': {...}, 'bar_gap': r, 'cluster_gap': r?} for one chart, or ({}, reason) when it cannot be filled.
-    Source: the deck's own chart settings are encrypted (REFXML tag), so the settings are taken from the measured plot
+    Source: the deck's own chart settings are encrypted (MEKKOXML tag), so the settings are taken from the measured plot
     frame of the original chart (layout_truth.chart_truth: the same frame layout.py returns) and the measured bar gap.
     The gap is refined so that layout.compute_slots reproduces the measured bars within the 0.5 pt bar."""
     import layout_truth as LT
@@ -423,13 +423,13 @@ def chart_settings(spec_chart, out):
         r0 = med(base) / max(med(sizes), 1e-6) if base else 0.0
 
     if t in LY.WIDTH_TYPES:
-        # mosaic widths: the stack width in gen_data is not always the original's (a width-encoded chart whose widths are
+        # gallery widths: the stack width in gen_data is not always the original's (a width-encoded chart whose widths are
         # not the sum of its values), so the gap is measured directly (bars normally touch: 0), not fitted to the slots
         mean_size = sum(s_[1] for s_ in slots) / len(slots)
         gg = [g for g in base if g > 0.05]            # base: the gaps between neighbours, breaks excluded
         st['bar_gap'] = round(med(gg) / mean_size, 4) if gg and med(gg) / mean_size >= 0.005 else 0.0
         bg_ = [slots[b_][0] - (slots[a_][0] + slots[a_][1]) for a_, b_ in zip(order, order[1:]) if min(a_, b_) in brk]
-        if bg_:                                  # a gap_columns break in a mosaic: a plain gap (layout.compute_slots)
+        if bg_:                                  # a gap_columns break in a gallery: a plain gap (layout.compute_slots)
             st['cluster_gap'] = round(max(med(bg_), 0.0) / mean_size, 4)
         c = dict(out, options=dict(o, bar_gap=st['bar_gap'], **({'cluster_gap': st['cluster_gap']} if 'cluster_gap' in st else {})))
         sl, _, _ = LY.compute_slots(c, start, ext)

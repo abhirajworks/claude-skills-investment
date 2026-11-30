@@ -1,0 +1,1027 @@
+{
+ "slide": 109,
+ "chart_type": "scatter",
+ "variant": "trend_line",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "European Sector Performance"
+     }
+    ]
+   }
+  ],
+  "text": "European Sector Performance",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "For European stocks, the travel and leisure sector has the highest yield but telecom has the highest growth. "
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "For European stocks, the travel and leisure sector has the highest yield but telecom has the highest growth. \n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Datastream"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: Datastream",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   381000,
+   6477000,
+   1301959,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    530860,
+    1842560,
+    8232140,
+    4879340
+   ],
+   "chart_type": "scatter",
+   "variant": "trend_line",
+   "features": [
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "colored_lines",
+    "plot_lines",
+    "point_labels",
+    "trend_line",
+    "value_axis_x",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "point_labels"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 4,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "trend_line": {
+     "count": 2,
+     "color": [
+      "990033"
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 5,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "-20",
+       "-10",
+       "0",
+       "10",
+       "20%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 6,
+      "scale": "broken",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6%"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "axis_break": {
+     "count": 1,
+     "style": "parallelogram"
+    },
+    "colored_lines": [
+     {
+      "color": "990033",
+      "width_pt": 3.0,
+      "role": "trend_line",
+      "count": 2
+     }
+    ],
+    "axis_title": {
+     "n": 2,
+     "texts": [
+      "Dividend Yield 2012",
+      "Dividend Growth 2013"
+     ]
+    },
+    "plot_lines": {
+     "aliases": [
+      "crosshair_lines"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "quadrant_divider",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.27,
+       "color": "000000",
+       "mid": true
+      },
+      {
+       "orient": "v",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.27,
+       "color": "000000",
+       "value": 3.0
+      }
+     ]
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 62.88,
+     "T": 47.64,
+     "R": 585.97,
+     "B": 316.96,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 11.0,
+    "separator_width_pt": null
+   },
+   "series": [],
+   "stacks": [],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "-20",
+      "value": -20.0
+     },
+     {
+      "text": "-10",
+      "value": -10.0
+     },
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "10",
+      "value": 10.0
+     },
+     {
+      "text": "20%",
+      "value": 20.0
+     }
+    ]
+   },
+   "labels": {
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-10"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-20",
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "5"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Dividend Growth 2013"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Dividend Yield 2012"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Food & Beverage"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Health Care"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Const & Materials"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Automotive"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Insurance"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Retail"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Chemicals"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Fin Svcs"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Basic Resources"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Technology"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "point_label": [
+     {
+      "target": null,
+      "lines": [
+       "Telecom"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Personal & HH Goods"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Banks"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Industrial"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Real Estate"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Oil & Gas"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Travel & Leisure"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Utilities"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Media"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 11
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "arrow_shaft",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "series",
+     "color": "990033",
+     "width_pt": 3.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    },
+    {
+     "fill": "39637E"
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,546 @@
+{
+ "slide": 282,
+ "chart_type": "waterfall",
+ "variant": "axis_break",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Variance Analysis "
+     }
+    ]
+   }
+  ],
+  "text": "Variance Analysis ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1800"
+      },
+      "text": "Explain the variance between two time periods. Highlight positive and negative contributions with red and green bars."
+     }
+    ]
+   }
+  ],
+  "text": "Explain the variance between two time periods. Highlight positive and negative contributions with red and green bars.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1157068,
+   8229600,
+   685800
+  ]
+ },
+ "source": null,
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    150053,
+    1842868,
+    8232140,
+    4879340
+   ],
+   "chart_type": "waterfall",
+   "variant": "axis_break",
+   "features": [
+    "arrows",
+    "axis_break",
+    "connectors",
+    "labels_above",
+    "total_bar",
+    "up_down_colors",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "up_down_colors",
+    "value_labels_top"
+   ],
+   "options": {
+    "axis_break": {
+     "count": 2,
+     "style": "parallelogram",
+     "on": [
+      {
+       "step": 0
+      },
+      {
+       "step": 4
+      }
+     ]
+    },
+    "arrows": {
+     "count": 1,
+     "kinds": {
+      "bracket": 1
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 4
+    },
+    "connectors": {
+     "count": 4,
+     "width_pt": [
+      1.27
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 4
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 5,
+     "kinds": {
+      "start": 1,
+      "delta": 3,
+      "end": 1
+     },
+     "seq": "S+-+E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "up_down_colors": {
+     "up": [
+      "33CC33"
+     ],
+     "down": [
+      "FF0000"
+     ],
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 5,
+     "labelled": 4,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "-$201M"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 59.63,
+     "T": 74.12,
+     "R": 618.29,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#B3B2B1",
+     "color": "B3B2B1"
+    },
+    {
+     "name": "#33CC33",
+     "color": "33CC33"
+    },
+    {
+     "name": "#FF0000",
+     "color": "FF0000"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2020 Sales"
+     ],
+     "total": [
+      "$6,253M"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#B3B2B1",
+       "value": null,
+       "share": null,
+       "color": "B3B2B1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Acquisitions"
+     ],
+     "total": [
+      "$724M"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#33CC33",
+       "value": null,
+       "share": null,
+       "color": "33CC33",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Volume"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Price/Mix"
+     ],
+     "total": [
+      "$348M"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#33CC33",
+       "value": null,
+       "share": null,
+       "color": "33CC33",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "2021 Sales"
+     ],
+     "total": [
+      "$7,124M"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#B3B2B1",
+       "value": null,
+       "share": null,
+       "color": "B3B2B1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2020 Sales"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Acquisitions"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Volume"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Price/Mix"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "2021 Sales"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$6,253M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$724M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$348M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$7,124M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "+$871M (+14%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-$201M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 20
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "bracket_arrow",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s1_0 has no value",
+     "segment s2_0 has no value",
+     "segment s3_0 has no value",
+     "segment s4_0 has no value",
+     "values recovered for 0 of 5 items",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s1_0 has no value",
+   "segment s2_0 has no value",
+   "segment s3_0 has no value",
+   "segment s4_0 has no value",
+   "values recovered for 0 of 5 items",
+   "spec generate_ok is False"
+  ]
+ }
+}

@@ -1,0 +1,1385 @@
+{
+ "slide": 168,
+ "chart_type": "marimekko",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Chocolate Production and Consumption "
+     }
+    ]
+   }
+  ],
+  "text": "Chocolate Production and Consumption ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "While almost ¾ of chocolate is produced in Africa, over ¾ is consumed in Europe and the Americas.  "
+     }
+    ]
+   }
+  ],
+  "text": "While almost ¾ of chocolate is produced in Africa, over ¾ is consumed in Europe and the Americas.  ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "hlink": "http://www.cocoabarometer.org/Resources_and_Data.html",
+      "text": "Cocoa Barometer"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: Cocoa Barometer",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   490570,
+   6518702,
+   3500967,
+   253916
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    304800,
+    1682371,
+    4312920,
+    4794629
+   ],
+   "chart_type": "marimekko",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "one_hue_per_column",
+    "rotated_text",
+    "seg_labels_name_value",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_value"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.25
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 9,
+     "share": 0.39
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "rotated_text": {
+     "n": 1,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 6
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.22,
+     "edges": "top_right"
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "one_hue_per_column": {
+     "stacks": 2,
+     "hues": 2
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 6,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 37.17,
+     "T": 33.79,
+     "R": 322.49,
+     "B": 339.34,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Cote d'Ivoire",
+     "color": "FFB885"
+    },
+    {
+     "name": "Ghana",
+     "color": "D98545"
+    },
+    {
+     "name": "Other",
+     "color": "844210"
+    },
+    {
+     "name": "Brazil",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Ecuador",
+     "color": "7C9930"
+    },
+    {
+     "name": "Indonesia",
+     "color": "CAC8C8"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Africa Cocoa production in 1000 tons 2013/14"
+     ],
+     "total": [
+      "3,185"
+     ],
+     "width": 3184.9999,
+     "width_kind": "value",
+     "total_label_value": 3185.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Cote d'Ivoire",
+       "value": 1741.0165,
+       "share": 0.54663,
+       "color": "FFB885",
+       "label": [
+        "Cote d'Ivoire 1,741"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Ghana",
+       "value": 896.9915,
+       "share": 0.28163,
+       "color": "D98545",
+       "label": [
+        "Ghana 897"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Other",
+       "value": 546.9919,
+       "share": 0.17174,
+       "color": "844210",
+       "label": [
+        "Other 547"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Americas"
+     ],
+     "total": [
+      "696"
+     ],
+     "width": 695.9999,
+     "width_kind": "value",
+     "total_label_value": 696.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Brazil",
+       "value": 228.0026,
+       "share": 0.32759,
+       "color": "C4EB5E",
+       "label": [
+        "Brazil 228"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Ecuador",
+       "value": 209.9971,
+       "share": 0.30172,
+       "color": "7C9930",
+       "label": [
+        "Ecuador",
+        "210"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Other",
+       "value": 258.0002,
+       "share": 0.37069,
+       "color": "405019",
+       "label": [
+        "Other 258"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Asia/Pacific"
+     ],
+     "total": [
+      "484"
+     ],
+     "width": 484.0,
+     "width_kind": "value",
+     "total_label_value": 484.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Indonesia",
+       "value": 405.0015,
+       "share": 0.83678,
+       "color": "CAC8C8",
+       "label": [
+        "Indonesia 405"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Other",
+       "value": 78.9985,
+       "share": 0.16322,
+       "color": "231F20",
+       "label": [
+        "Other",
+        "79"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Africa",
+       "Cocoa production in 1000 tons 2013/14"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Americas"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Asia/Pacific"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_2",
+      "lines": [
+       "Other 547"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Cote d'Ivoire 1,741"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Ghana 897"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Other 258"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Brazil 228"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Ecuador",
+       "210"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Other",
+       "79"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Indonesia 405"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "3,185"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "696"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "484"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Other ",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 32
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.25,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.25,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    4134084,
+    1682371,
+    4312920,
+    4794629
+   ],
+   "chart_type": "marimekko",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "rotated_text",
+    "seg_labels_name_value",
+    "silhouette_outline",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_value"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.25
+     ]
+    },
+    "labels_inside": {
+     "n": 10,
+     "share": 0.5
+    },
+    "labels_above": {
+     "stacks": 4,
+     "labelled": 4
+    },
+    "rotated_text": {
+     "n": 1,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 6
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.25,
+     "edges": "top_right"
+    },
+    "col_totals": {
+     "stacks": 4,
+     "labelled": 4
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 4,
+     "derived": true
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 6,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 37.17,
+     "T": 33.79,
+     "R": 321.24,
+     "B": 339.19,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Europe",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "US",
+     "color": "7C9930"
+    },
+    {
+     "name": "Brazil",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Other",
+     "color": "405019"
+    },
+    {
+     "name": "Japan",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "Australia",
+     "color": "B3B2B1"
+    },
+    {
+     "name": "China",
+     "color": "77777A"
+    },
+    {
+     "name": "India",
+     "color": "55565A"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Europe"
+     ],
+     "total": [
+      "1,812"
+     ],
+     "width": 1812.0,
+     "width_kind": "value",
+     "total_label_value": 1812.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Europe",
+       "value": 1812.0,
+       "share": 1.0,
+       "color": "3AA6B3",
+       "label": [
+        "Europe 1,812"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Americas Domestic consumption of cocoa 2012/13"
+     ],
+     "total": [
+      "1,292"
+     ],
+     "width": 1292.0,
+     "width_kind": "value",
+     "total_label_value": 1292.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "US",
+       "value": 775.0062,
+       "share": 0.59985,
+       "color": "7C9930",
+       "label": [
+        "US 775"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Brazil",
+       "value": 197.999,
+       "share": 0.15325,
+       "color": "C4EB5E",
+       "label": [
+        "Brazil 198"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Other",
+       "value": 318.9948,
+       "share": 0.2469,
+       "color": "405019",
+       "label": [
+        "Other 319"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Asia/Pacific"
+     ],
+     "total": [
+      "639"
+     ],
+     "width": 639.0064,
+     "width_kind": "value",
+     "total_label_value": 639.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Japan",
+       "value": 165.0026,
+       "share": 0.25822,
+       "color": "DBD9D6",
+       "label": [
+        "Japan 165"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Australia",
+       "value": 72.0025,
+       "share": 0.11268,
+       "color": "B3B2B1",
+       "label": [
+        "Australia",
+        "72"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "China",
+       "value": 70.0024,
+       "share": 0.10955,
+       "color": "77777A",
+       "label": [
+        "China 70"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "India",
+       "value": 44.9984,
+       "share": 0.07042,
+       "color": "55565A",
+       "label": [
+        "India 45"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Other",
+       "value": 287.0005,
+       "share": 0.44914,
+       "color": "231F20",
+       "label": [
+        "Other 287"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Africa"
+     ],
+     "total": [
+      "146"
+     ],
+     "width": 146.0,
+     "width_kind": "value",
+     "total_label_value": 146.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Other",
+       "value": 146.0,
+       "share": 1.0,
+       "color": "844210",
+       "label": [
+        "Other 146"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s1",
+      "lines": [
+       "Americas",
+       "Domestic consumption of cocoa 2012/13"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Europe"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Asia/Pacific"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Africa"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Europe 1,812"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Other 319"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Brazil 198"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "US 775"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Other 287"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Japan 165"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Australia",
+       "72"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "China 70"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "India 45"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Other 146"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "1,812"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "1,292"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "639"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "146"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Other ",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.25,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.25,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

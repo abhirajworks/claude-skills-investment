@@ -1,0 +1,862 @@
+{
+ "slide": 10,
+ "chart_type": "waterfall",
+ "variant": "diff_arrows",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3200"
+      },
+      "text": "Immigrants Drive Growth in U.S. Workforce"
+     }
+    ]
+   }
+  ],
+  "text": "Immigrants Drive Growth in U.S. Workforce",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Immigrants and their children are projected to account for all the growth in U.S. working age population 2015 -2035. The rest of the U.S. working-age population will decline."
+     }
+    ]
+   }
+  ],
+  "text": "Immigrants and their children are projected to account for all the growth in U.S. working age population 2015 -2035. The rest of the U.S. working-age population will decline.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1143000,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://www.pewresearch.org/fact-tank/2017/03/08/immigration-projected-to-drive-growth-in-u-s-working-age-population-through-at-least-2035/",
+      "text": "Pew Research"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: Pew Research",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6407932,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457200,
+    1610369,
+    8232140,
+    4879340
+   ],
+   "chart_type": "waterfall",
+   "variant": "diff_arrows",
+   "features": [
+    "arrows",
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "connectors",
+    "highlight_bar",
+    "labels_above",
+    "subtotals",
+    "total_bar",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "subtotals",
+    "value_labels_top",
+    "axis_title"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "axis_break": {
+     "count": 3,
+     "style": "zigzag"
+    },
+    "arrows": {
+     "count": 2,
+     "kinds": {
+      "bracket": 2
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "labels_above": {
+     "stacks": 9,
+     "labelled": 8
+    },
+    "connectors": {
+     "count": 8,
+     "width_pt": [
+      1.5
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 8
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 9,
+     "kinds": {
+      "start": 1,
+      "delta": 6,
+      "subtotal": 1,
+      "end": 1
+     },
+     "seq": "S+++T++-E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "subtotals": {
+     "count": 1,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "27717A",
+     "highlight": [
+      "69EAFA",
+      "A9CF41"
+     ],
+     "steps": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 9,
+     "labelled": 8,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "-8.1M"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 17.5,
+     "T": 73.85,
+     "R": 635.88,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "#B3B2B1",
+     "color": "B3B2B1"
+    },
+    {
+     "name": "#27717A",
+     "color": "27717A"
+    },
+    {
+     "name": "#69EAFA",
+     "color": "69EAFA"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Working Age Population in 1995"
+     ],
+     "total": [
+      "138.0M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#B3B2B1",
+       "value": 17.6344,
+       "share": null,
+       "color": "B3B2B1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Immigrants"
+     ],
+     "total": [
+      "16.9M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#27717A",
+       "value": 16.9001,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "U.S. Born to Immimigrant Parents"
+     ],
+     "total": [
+      "2.7M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#69EAFA",
+       "value": 2.6999,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "U.S. Born with U.S. Born Parents"
+     ],
+     "total": [
+      "15.4M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#A9CF41",
+       "value": 15.4001,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Working Age Population in 2015"
+     ],
+     "total": [
+      "173.0M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#B3B2B1",
+       "value": 52.6347,
+       "share": null,
+       "color": "B3B2B1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Immigrants"
+     ],
+     "total": [
+      "4.7M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#27717A",
+       "value": 4.6999,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "U.S. Born to Immimigrant Parents"
+     ],
+     "total": [
+      "13.6M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#69EAFA",
+       "value": 13.6,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "U.S. Born with U.S. Born Parents"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#A9CF41",
+       "value": 8.1001,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Working Age Population in 2035"
+     ],
+     "total": [
+      "183.2M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#B3B2B1",
+       "value": 62.8349,
+       "share": null,
+       "color": "B3B2B1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Working Age",
+       "Population in",
+       "1995"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Immigrants"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "U.S. Born to",
+       "Immimigrant",
+       "Parents"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "U.S. Born with",
+       "U.S. Born",
+       "Parents"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Working Age",
+       "Population in",
+       "2015"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Immigrants"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "U.S. Born to",
+       "Immimigrant",
+       "Parents"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "U.S. Born with",
+       "U.S. Born",
+       "Parents"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Working Age",
+       "Population in",
+       "2035"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "(projected)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Additions to U.S. Workforce from 1995-2035"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "138.0M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "16.9M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "2.7M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "15.4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "173.0M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "4.7M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "13.6M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "183.2M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "+6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "+25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-8.1M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 36
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 12
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "bracket_arrow",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

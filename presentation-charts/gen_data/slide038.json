@@ -1,0 +1,1120 @@
+{
+ "slide": 38,
+ "chart_type": "stacked_column_100",
+ "variant": "profile",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Profile of America’s Homeless"
+     }
+    ]
+   }
+  ],
+  "text": "Profile of America’s Homeless",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "While the 553,000 homeless in the US are more likely to be over 24, male, and on their own, one third of the homeless are members of families with children."
+     }
+    ]
+   }
+  ],
+  "text": "While the 553,000 homeless in the US are more likely to be over 24, male, and on their own, one third of the homeless are members of families with children.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.novoco.com/sites/default/files/atoms/files/hud_ahar_2018_121718.pdf",
+      "text": "2018 Annual Homeless Assessment Report to Congress "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "released by Department of Housing and Urban Development "
+     }
+    ]
+   }
+  ],
+  "text": "Source: 2018 Annual Homeless Assessment Report to Congress released by Department of Housing and Urban Development ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "profile",
+   "features": [
+    "gap_columns",
+    "labels_inside",
+    "leader_lines",
+    "one_hue_per_column",
+    "profile_columns",
+    "seg_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "profile_columns",
+    "seg_labels_name_pct",
+    "gap_columns"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 29,
+     "share": 0.69
+    },
+    "white_text": {
+     "n": 10
+    },
+    "leader_lines": {
+     "count": 1,
+     "styles": {
+      "elbow": 1
+     }
+    },
+    "one_hue_per_column": {
+     "stacks": 7,
+     "hues": 5
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 10,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 0.0,
+     "T": 35.35,
+     "R": 645.61,
+     "B": 348.09,
+     "unit": "pt"
+    },
+    "bar_gap": 0.11,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.5
+   },
+   "series": [
+    {
+     "name": "Over",
+     "color": "164145"
+    },
+    {
+     "name": "#3AA6B3",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Under",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Individuals",
+     "color": "586B22"
+    },
+    {
+     "name": "Families with Children",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Male",
+     "color": "13442E"
+    },
+    {
+     "name": "Female",
+     "color": "35C483"
+    },
+    {
+     "name": "#45FFAA",
+     "color": "45FFAA"
+    },
+    {
+     "name": "White",
+     "color": "844210"
+    },
+    {
+     "name": "Black or African American",
+     "color": "D98545"
+    },
+    {
+     "name": "Other/Multiple Races",
+     "color": "FFB885"
+    },
+    {
+     "name": "Non-Hispanic/ Latino",
+     "color": "4E5870"
+    },
+    {
+     "name": "Hispanic/Latino",
+     "color": "8695BD"
+    },
+    {
+     "name": "Urban",
+     "color": "231F20"
+    },
+    {
+     "name": "Suburban",
+     "color": "99999A"
+    },
+    {
+     "name": "Rural",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "California",
+     "color": "5E1F15"
+    },
+    {
+     "name": "New York",
+     "color": "9E3423"
+    },
+    {
+     "name": "Florida",
+     "color": "EA4D34"
+    },
+    {
+     "name": "Texas",
+     "color": "FF664D"
+    },
+    {
+     "name": "Other States",
+     "color": "FF8673"
+    },
+    {
+     "name": "Sheltered",
+     "color": "27717A"
+    },
+    {
+     "name": "Unsheltered",
+     "color": "43C2D1"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Age"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Over",
+       "value": 71.0697,
+       "share": 0.71074,
+       "color": "164145",
+       "label": [
+        "Over 24 71%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#3AA6B3",
+       "value": 8.7397,
+       "share": 0.0874,
+       "color": "3AA6B3",
+       "label": [
+        "18 to 24 9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Under",
+       "value": 20.1843,
+       "share": 0.20186,
+       "color": "69EAFA",
+       "label": [
+        "Under 18 20%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Individuals/ Families with Children"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Individuals",
+       "value": 67.3614,
+       "share": 0.67365,
+       "color": "586B22",
+       "label": [
+        "Individuals 67%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Families with Children",
+       "value": 32.6326,
+       "share": 0.32635,
+       "color": "C4EB5E",
+       "label": [
+        "Families with",
+        "Children 33%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Gender"
+     ],
+     "total": [
+      "Transgender/Gender Non-Conforming 1%"
+     ],
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Male",
+       "value": 60.2181,
+       "share": 0.60222,
+       "color": "13442E",
+       "label": [
+        "Male 60%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Female",
+       "value": 39.1076,
+       "share": 0.3911,
+       "color": "35C483",
+       "label": [
+        "Female 39%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "#45FFAA",
+       "value": 0.6682,
+       "share": 0.00668,
+       "color": "45FFAA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Race"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "White",
+       "value": 48.9394,
+       "share": 0.48942,
+       "color": "844210",
+       "label": [
+        "White 49%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Black or African American",
+       "value": 39.7582,
+       "share": 0.39761,
+       "color": "D98545",
+       "label": [
+        "Black or African",
+        "American 40%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Other/Multiple Races",
+       "value": 11.2963,
+       "share": 0.11297,
+       "color": "FFB885",
+       "label": [
+        "Other/Multiple",
+        "Races 11%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Ethnicity"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Non-Hispanic/ Latino",
+       "value": 77.841,
+       "share": 0.77845,
+       "color": "4E5870",
+       "label": [
+        "Non-Hispanic/",
+        "Latino 78%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Hispanic/Latino",
+       "value": 22.1529,
+       "share": 0.22154,
+       "color": "8695BD",
+       "label": [
+        "Hispanic/Latino",
+        "22%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Urban, Suburban, Rural"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Urban",
+       "value": 57.1538,
+       "share": 0.57157,
+       "color": "231F20",
+       "label": [
+        "Urban 57%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Suburban",
+       "value": 24.8234,
+       "share": 0.24825,
+       "color": "99999A",
+       "label": [
+        "Suburban 25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Rural",
+       "value": 18.0168,
+       "share": 0.18018,
+       "color": "BDBBBB",
+       "label": [
+        "Rural 18%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "State"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "California",
+       "value": 23.5089,
+       "share": 0.2351,
+       "color": "5E1F15",
+       "label": [
+        "California 24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "New York",
+       "value": 16.6221,
+       "share": 0.16623,
+       "color": "9E3423",
+       "label": [
+        "New York 17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Florida",
+       "value": 5.6126,
+       "share": 0.05613,
+       "color": "EA4D34",
+       "label": [
+        "Florida 6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "Texas",
+       "value": 4.578,
+       "share": 0.04578,
+       "color": "FF664D",
+       "label": [
+        "Texas 5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_4",
+       "series": "Other States",
+       "value": 49.6726,
+       "share": 0.49676,
+       "color": "FF8673",
+       "label": [
+        "Other States",
+        "50%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Sheltered Status"
+     ],
+     "total": null,
+     "width": 0.125,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Sheltered",
+       "value": 64.8195,
+       "share": 0.64823,
+       "color": "27717A",
+       "label": [
+        "Sheltered 65%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Unsheltered",
+       "value": 35.1745,
+       "share": 0.35177,
+       "color": "43C2D1",
+       "label": [
+        "Unsheltered",
+        "35%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Age"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Individuals/",
+       "Families with",
+       "Children"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Gender"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Race"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Ethnicity"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Urban, Suburban,",
+       "Rural"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "State"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Sheltered Status"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_2",
+      "lines": [
+       "Under 18 20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "18 to 24 9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Over 24 71%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Individuals 67%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Families with",
+       "Children 33%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Male 60%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Female 39%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "White 49%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Black or African",
+       "American 40%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Other/Multiple",
+       "Races 11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Non-Hispanic/",
+       "Latino 78%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Hispanic/Latino",
+       "22%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Urban 57%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "Suburban 25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Rural 18%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "California 24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "New York 17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_2",
+      "lines": [
+       "Florida 6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_3",
+      "lines": [
+       "Texas 5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_4",
+      "lines": [
+       "Other States",
+       "50%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "Sheltered 65%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "Unsheltered",
+       "35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s2",
+      "lines": [
+       "Transgender/Gender",
+       "Non-Conforming 1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 6.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 92
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,1653 @@
+{
+ "slide": 260,
+ "chart_type": "column",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Pedestrian Traffic Fatalities"
+     }
+    ]
+   }
+  ],
+  "text": "Pedestrian Traffic Fatalities",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Pedestrian fatalities have been rising at about 5%/year. They are more likely to occur after dark and there’s a good chance that pedestrian and/or driver is alcohol impaired."
+     }
+    ]
+   }
+  ],
+  "text": "Pedestrian fatalities have been rising at about 5%/year. They are more likely to occur after dark and there’s a good chance that pedestrian and/or driver is alcohol impaired.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.ghsa.org/sites/default/files/2020-02/GHSA-Pedestrian-Spotlight-FINAL-rev2.pdf",
+      "text": "Governors Highway Safety Association"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: Governors Highway Safety Association",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    526718,
+    1598930,
+    4116070,
+    4879340
+   ],
+   "chart_type": "column",
+   "variant": "sub_chart",
+   "features": [
+    "arrows",
+    "axis_line",
+    "chart_titles",
+    "labels_above",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "value_labels_top",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "arrows": {
+     "count": 1,
+     "kinds": {
+      "sloped": 1
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "labels_above": {
+     "stacks": 10,
+     "labelled": 10
+    },
+    "chart_titles": {
+     "texts": [
+      "Pedestrian Fatalities by Year"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 10,
+     "labelled": 10,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 6.48,
+     "T": 104.96,
+     "R": 322.8,
+     "B": 335.79,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4998,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2009"
+     ],
+     "total": [
+      "4,109"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": 4108.9989,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "2010"
+     ],
+     "total": [
+      "4,302"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#43C2D1",
+       "value": 4302.0084,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "2011"
+     ],
+     "total": [
+      "4,457"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#43C2D1",
+       "value": 4456.9931,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "2012"
+     ],
+     "total": [
+      "4,818"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#43C2D1",
+       "value": 4817.9979,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "2013"
+     ],
+     "total": [
+      "4,779"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#43C2D1",
+       "value": 4778.9931,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "2014"
+     ],
+     "total": [
+      "4,910"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#43C2D1",
+       "value": 4909.9979,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "2015"
+     ],
+     "total": [
+      "5,494"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#43C2D1",
+       "value": 5494.0076,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "2016"
+     ],
+     "total": [
+      "6,080"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#43C2D1",
+       "value": 6080.0042,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "2017"
+     ],
+     "total": [
+      "6,075"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#43C2D1",
+       "value": 6074.9959,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "2018"
+     ],
+     "total": [
+      "6,283"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#43C2D1",
+       "value": 6283.0031,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2009"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "2010"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "2011"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "2012"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "2013"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "2014"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "2015"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "2016"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "2018"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "4,109"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "4,302"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "4,457"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "4,818"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "4,779"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "4,910"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "5,494"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "6,080"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "6,075"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "6,283"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Pedestrian Fatalities by Year"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "cagr_cell": [
+     {
+      "target": null,
+      "lines": [
+       "CAGR +4.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "cagr_cell": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "CAGR ",
+     "sign": "+",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    },
+    {
+     "role": "arrow_shaft",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    4779174,
+    1598930,
+    4116070,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "chart_titles",
+    "labels_inside",
+    "one_hue_per_column",
+    "profile_columns",
+    "white_text"
+   ],
+   "semantic": [
+    "profile_columns",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "labels_inside": {
+     "n": 33,
+     "share": 0.72
+    },
+    "white_text": {
+     "n": 18
+    },
+    "one_hue_per_column": {
+     "stacks": 6,
+     "hues": 5
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 18,
+     "derived": true
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 41.88,
+     "R": 322.8,
+     "B": 335.79,
+     "unit": "pt"
+    },
+    "bar_gap": 0.09,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "Dark",
+     "color": "405019"
+    },
+    {
+     "name": "Daylight",
+     "color": "7C9930"
+    },
+    {
+     "name": "Dawn/Dusk",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Yes",
+     "color": "248458"
+    },
+    {
+     "name": "No",
+     "color": "45FFAA"
+    },
+    {
+     "name": "Non- Freeway Arterials",
+     "color": "2B303D"
+    },
+    {
+     "name": "Collectors and Local Streets",
+     "color": "4E5870"
+    },
+    {
+     "name": "Freeways",
+     "color": "8695BD"
+    },
+    {
+     "name": "Not at Intersection",
+     "color": "B7703B"
+    },
+    {
+     "name": "At Intersection",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#FFB885",
+     "color": "FFB885"
+    },
+    {
+     "name": "Passenger Car",
+     "color": "164145"
+    },
+    {
+     "name": "SUV",
+     "color": "27717A"
+    },
+    {
+     "name": "Pickup",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Van/ Truck/Bus",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Other/ Unknown",
+     "color": "69EAFA"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Light Condition"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Dark",
+       "value": 76.0423,
+       "share": 0.76,
+       "color": "405019",
+       "label": [
+        "Dark 76%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Daylight",
+       "value": 20.0113,
+       "share": 0.2,
+       "color": "7C9930",
+       "label": [
+        "Daylight",
+        "20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Dawn/Dusk",
+       "value": 4.0024,
+       "share": 0.04,
+       "color": "C4EB5E",
+       "label": [
+        "Dawn/Dusk 4%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Pedestrian Alcohol Impaired"
+     ],
+     "total": [
+      "2018 Pedestrian Fatalities Profile"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Yes",
+       "value": 32.0885,
+       "share": 0.32071,
+       "color": "248458",
+       "label": [
+        "Yes 32%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "No",
+       "value": 67.9671,
+       "share": 0.67929,
+       "color": "45FFAA",
+       "label": [
+        "No 68%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Driver Alcohol Imparied"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Yes",
+       "value": 15.6541,
+       "share": 0.15645,
+       "color": "248458",
+       "label": [
+        "Yes 16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "No",
+       "value": 84.4015,
+       "share": 0.84355,
+       "color": "45FFAA",
+       "label": [
+        "No 84%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Roadway Function"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Non- Freeway Arterials",
+       "value": 60.8586,
+       "share": 0.60825,
+       "color": "2B303D",
+       "label": [
+        "Non-",
+        "Freeway",
+        "Arterials",
+        "59%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Collectors and Local Streets",
+       "value": 22.6931,
+       "share": 0.22681,
+       "color": "4E5870",
+       "label": [
+        "Collectors",
+        "and Local",
+        "Streets 22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Freeways",
+       "value": 16.5038,
+       "share": 0.16495,
+       "color": "8695BD",
+       "label": [
+        "Freeways",
+        "16%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Location"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Not at Intersection",
+       "value": 74.0413,
+       "share": 0.74,
+       "color": "B7703B",
+       "label": [
+        "Not at",
+        "Intersection",
+        "74%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "At Intersection",
+       "value": 25.0138,
+       "share": 0.25,
+       "color": "FF9C52",
+       "label": [
+        "At",
+        "Intersection",
+        "25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "#FFB885",
+       "value": 1.0005,
+       "share": 0.01,
+       "color": "FFB885",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Vehicle Type"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Passenger Car",
+       "value": 42.1522,
+       "share": 0.42129,
+       "color": "164145",
+       "label": [
+        "Passenger",
+        "Car 42%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "SUV",
+       "value": 19.9217,
+       "share": 0.19911,
+       "color": "27717A",
+       "label": [
+        "SUV 20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Pickup",
+       "value": 16.5518,
+       "share": 0.16543,
+       "color": "3AA6B3",
+       "label": [
+        "Pickup 17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Van/ Truck/Bus",
+       "value": 11.711,
+       "share": 0.11704,
+       "color": "43C2D1",
+       "label": [
+        "Van/",
+        "Truck/Bus",
+        "12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "Other/ Unknown",
+       "value": 9.7188,
+       "share": 0.09713,
+       "color": "69EAFA",
+       "label": [
+        "Other/",
+        "Unknown",
+        "10%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_top": [
+     {
+      "target": "s1",
+      "lines": [
+       "2018 Pedestrian Fatalities Profile"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Light",
+       "Condition"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Pedestrian",
+       "Alcohol",
+       "Impaired"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Driver",
+       "Alcohol",
+       "Imparied"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Roadway",
+       "Function"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Location"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Vehicle Type"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Dark 76%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Daylight",
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Dawn/Dusk 4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Yes 32%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "No 68%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Yes 16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "No 84%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Non-",
+       "Freeway",
+       "Arterials",
+       "59%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Collectors",
+       "and Local",
+       "Streets 22%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Freeways",
+       "16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Not at",
+       "Intersection",
+       "74%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "At",
+       "Intersection",
+       "25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Passenger",
+       "Car 42%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "SUV 20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Pickup 17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "Van/",
+       "Truck/Bus",
+       "12%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_4",
+      "lines": [
+       "Other/",
+       "Unknown",
+       "10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": " Pedestrian Fatalities Profile",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 72
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

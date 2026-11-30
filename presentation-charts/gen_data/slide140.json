@@ -1,0 +1,1289 @@
+{
+ "slide": 140,
+ "chart_type": "bar_horizontal_stacked",
+ "variant": "side_column_order",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Most Valuable College Conferences"
+     }
+    ]
+   }
+  ],
+  "text": "Most Valuable College Conferences",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Led by its TV revenue, the SEC outperforms its peers.TV and bowl appearances are also big revenue generators for the next 4 conferences."
+     }
+    ]
+   }
+  ],
+  "text": "Led by its TV revenue, the SEC outperforms its peers.TV and bowl appearances are also big revenue generators for the next 4 conferences.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.forbes.com/sites/chrissmith/2016/07/18/the-most-valuable-conferences-in-college-sports-can-the-sec-be-caught/#1cfe233f6ecf",
+      "text": "Forbes"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: Forbes\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   490570,
+   6518702,
+   3500967,
+   392415
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    304800,
+    1800225,
+    8229600,
+    4905375
+   ],
+   "chart_type": "bar_horizontal_stacked",
+   "variant": "side_column_order",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "labels_at_end",
+    "legend",
+    "segment_order_varies",
+    "side_column",
+    "sorted_desc",
+    "underlined_text",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "side_column",
+    "value_labels_end",
+    "sort_by:side_column"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "legend": {
+     "n": 3,
+     "position": "inside",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_at_end": {
+     "rows": 13,
+     "labelled": 13
+    },
+    "underlined_text": {
+     "n": 2,
+     "examples": [
+      "Revenue",
+      "Per-School"
+     ]
+    },
+    "segment_order_varies": {
+     "stacks": 13,
+     "key_sources": {
+      "legend": 32
+     },
+     "n_conflicts": 3,
+     "conflicts": [
+      [
+       "Football Bowls/Playoffs",
+       "TV Revenue"
+      ],
+      [
+       "NCAA Basketball",
+       "TV Revenue"
+      ],
+      [
+       "TV Revenue",
+       "NCAA Basketball"
+      ]
+     ]
+    },
+    "col_totals": {
+     "stacks": 10,
+     "labelled": 10
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": "Per-School",
+       "cells": [
+        {
+         "text": "$36.8M",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$30.8M",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$30.2M",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$29.3M",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$21.9M",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$5.7M",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$4.5M",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$3.4M",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$2.6M",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$2.2M",
+         "anchor": {
+          "stack": "s9",
+          "segment": "s9_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "table_columns_right": {
+     "cells": 12,
+     "columns": 1,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 97.1,
+     "T": 34.35,
+     "R": 514.79,
+     "B": 362.23,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 11.0,
+    "separator_width_pt": 0.99
+   },
+   "series": [
+    {
+     "name": "TV Revenue",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Football Bowls/Playoffs",
+     "color": "164145"
+    },
+    {
+     "name": "NCAA Basketball Tournament",
+     "color": "A9CF41"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "SEC"
+     ],
+     "total": [
+      "$515M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "TV Revenue",
+       "value": 375.0006,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Football Bowls/Playoffs",
+       "value": 122.9995,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "NCAA Basketball Tournament",
+       "value": 17.0005,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Big Ten"
+     ],
+     "total": [
+      "$431M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "TV Revenue",
+       "value": 291.0007,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Football Bowls/Playoffs",
+       "value": 118.9997,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "NCAA Basketball Tournament",
+       "value": 21.0003,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Big 12"
+     ],
+     "total": [
+      "$302M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "TV Revenue",
+       "value": 169.9999,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Football Bowls/Playoffs",
+       "value": 112.9999,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "NCAA Basketball Tournament",
+       "value": 19.0004,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Pac 12"
+     ],
+     "total": [
+      "$351M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "TV Revenue",
+       "value": 233.0008,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Football Bowls/Playoffs",
+       "value": 107.0002,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "NCAA Basketball Tournament",
+       "value": 10.9995,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "ACC"
+     ],
+     "total": [
+      "$328M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "TV Revenue",
+       "value": 223.0,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Football Bowls/Playoffs",
+       "value": 84.0,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "NCAA Basketball Tournament",
+       "value": 21.0003,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "American"
+     ],
+     "total": [
+      "$68M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Football Bowls/Playoffs",
+       "value": 29.9999,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "NCAA Basketball Tournament",
+       "value": 19.0004,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "TV Revenue",
+       "value": 19.0004,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Big East"
+     ],
+     "total": [
+      "$45M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "TV Revenue",
+       "value": 34.9997,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "NCAA Basketball Tournament",
+       "value": 9.9996,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Mountain West"
+     ],
+     "total": [
+      "$41M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Football Bowls/Playoffs",
+       "value": 18.0004,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "TV Revenue",
+       "value": 14.0006,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "NCAA Basketball Tournament",
+       "value": 8.9996,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Conference USA"
+     ],
+     "total": [
+      "$36M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Football Bowls/Playoffs",
+       "value": 17.0005,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "TV Revenue",
+       "value": 16.0005,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_2",
+       "series": "NCAA Basketball Tournament",
+       "value": 2.9999,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Mid-American"
+     ],
+     "total": [
+      "$26M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Football Bowls/Playoffs",
+       "value": 20.0003,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "TV Revenue",
+       "value": 3.5005,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_2",
+       "series": "NCAA Basketball Tournament",
+       "value": 2.5005,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s9",
+      "lines": [
+       "Mid-American"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Conference USA"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Mountain West"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Big East"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "American"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "ACC"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Pac 12"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Big 12"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Big Ten"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "SEC"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_end": [
+     {
+      "target": "s9",
+      "lines": [
+       "$26M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "$36M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "$41M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$45M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$68M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$328M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$351M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$302M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$431M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "$515M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "Per-School"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$36.8M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$30.8M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$30.2M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$29.3M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$21.9M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$5.7M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$4.5M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 7,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$3.4M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 8,
+       "stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$2.6M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 9,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$2.2M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 10,
+       "stack": "s9"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Revenue"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "TV Revenue"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3AA6B3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Football Bowls/Playoffs"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "164145"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "NCAA Basketball",
+       "Tournament"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.99,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 116
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

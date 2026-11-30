@@ -1,0 +1,1106 @@
+{
+ "slide": 65,
+ "chart_type": "bubble",
+ "variant": "quadrant",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Top 10 Creative Cities in the US"
+     }
+    ]
+   }
+  ],
+  "text": "Top 10 Creative Cities in the US",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "LA and NY lead the way with creative jobs, while SF and St Louis are your best bets for schools."
+     }
+    ]
+   }
+  ],
+  "text": "LA and NY lead the way with creative jobs, while SF and St Louis are your best bets for schools.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: US Census and BLS"
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: US Census and BLS\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   490570,
+   6477000,
+   5986430,
+   392415
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    694764,
+    1903730,
+    7458636,
+    4420870
+   ],
+   "chart_type": "bubble",
+   "variant": "quadrant",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "bubble_size_key",
+    "curves",
+    "labels_inside",
+    "leader_lines",
+    "plot_lines",
+    "point_labels",
+    "value_axis_x",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "bubble_size_key",
+    "point_labels"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 4,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 10,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10",
+       "11",
+       "12",
+       "13"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 7,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "250",
+       "350",
+       "450",
+       "550",
+       "650",
+       "750",
+       "850"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 4,
+     "share": 0.12
+    },
+    "white_text": {
+     "n": 3
+    },
+    "curves": {
+     "n": 22
+    },
+    "leader_lines": {
+     "count": 6,
+     "styles": {
+      "straight": 6
+     }
+    },
+    "axis_title": {
+     "n": 2,
+     "texts": [
+      "Creative Jobs per 100,000 people",
+      "Creative Schools per 100,000 people"
+     ]
+    },
+    "plot_lines": {
+     "aliases": [
+      "crosshair_lines"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.27,
+       "color": "000000",
+       "value": 6.5
+      },
+      {
+       "orient": "v",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.27,
+       "color": "000000",
+       "value": 449.996
+      }
+     ]
+    },
+    "bubble_size_key": {
+     "captions": [
+      "2,000,000",
+      "pop."
+     ],
+     "derived": true
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 31.75,
+     "T": 38.95,
+     "R": 517.06,
+     "B": 297.17,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#C4EB5E",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#7C9930",
+     "color": "7C9930"
+    },
+    {
+     "name": "#586B22",
+     "color": "586B22"
+    },
+    {
+     "name": "#405019",
+     "color": "405019"
+    },
+    {
+     "name": "#69EAFA",
+     "color": "69EAFA"
+    },
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#3AA6B3",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "New York",
+     "color": "27717A"
+    },
+    {
+     "name": "Los Angeles",
+     "color": "164145"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.05004,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#C4EB5E",
+       "value": 0.7636,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "Milwaukee"
+     ],
+     "width": 0.08596,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#A9CF41",
+       "value": 1.3119,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "Boston"
+     ],
+     "width": 0.07274,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#7C9930",
+       "value": 1.11,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.08282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#586B22",
+       "value": 1.2638,
+       "share": null,
+       "color": "586B22",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.06899,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#405019",
+       "value": 1.0528,
+       "share": null,
+       "color": "405019",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.07081,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#69EAFA",
+       "value": 1.0807,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.05709,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#43C2D1",
+       "value": 0.8712,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": [
+      "Seattle"
+     ],
+     "width": 0.07368,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#3AA6B3",
+       "value": 1.1243,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.2604,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "New York",
+       "value": 3.9739,
+       "share": null,
+       "color": "27717A",
+       "label": [
+        "New York"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.17748,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Los Angeles",
+       "value": 2.7084,
+       "share": null,
+       "color": "164145",
+       "label": [
+        "Los",
+        "Angeles",
+        "850"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "4",
+      "value": 4.0
+     },
+     {
+      "text": "5",
+      "value": 5.0
+     },
+     {
+      "text": "6",
+      "value": 6.0
+     },
+     {
+      "text": "7",
+      "value": 7.0
+     },
+     {
+      "text": "8",
+      "value": 8.0
+     },
+     {
+      "text": "9",
+      "value": 9.0
+     },
+     {
+      "text": "10",
+      "value": 10.0
+     },
+     {
+      "text": "11",
+      "value": 11.0
+     },
+     {
+      "text": "12",
+      "value": 12.0
+     },
+     {
+      "text": "13",
+      "value": 13.0
+     }
+    ]
+   },
+   "labels": {
+    "segment": [
+     {
+      "target": "s9_0",
+      "lines": [
+       "Los",
+       "Angeles",
+       "850"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "New York"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s7",
+      "lines": [
+       "Seattle"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Boston"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Milwaukee"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "13"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "12"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "11"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "9"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "8"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "7"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "5"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4",
+       "250"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "350"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "450"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "550"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "650"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "750"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "size_key_caption": [
+     {
+      "target": null,
+      "lines": [
+       "2,000,000",
+       "pop."
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Creative Schools per 100,000 people"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Creative Jobs per 100,000 people"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s8"
+      }
+     }
+    ],
+    "point_label": [
+     {
+      "target": null,
+      "lines": [
+       "San Francisco"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "St Louis"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Austin"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Portland"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Minneapolis"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 17
+    },
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 10
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.77,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.77,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "size_key",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "27717A",
+     "size": 8550312.159112882
+    },
+    {
+     "fill": "164145",
+     "size": 3971840.4277345166
+    },
+    {
+     "fill": "A9CF41",
+     "size": 931819.5112175479
+    },
+    {
+     "fill": "586B22",
+     "size": 864806.4188842679
+    },
+    {
+     "fill": "3AA6B3",
+     "size": 684443.4909626825
+    },
+    {
+     "fill": "7C9930",
+     "size": 667129.3668486492
+    },
+    {
+     "fill": "69EAFA",
+     "size": 632301.8177094598
+    },
+    {
+     "fill": "405019",
+     "size": 600147.6504400864
+    },
+    {
+     "fill": "43C2D1",
+     "size": 410934.3563043287
+    },
+    {
+     "fill": "C4EB5E",
+     "size": 315681.4220145181
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

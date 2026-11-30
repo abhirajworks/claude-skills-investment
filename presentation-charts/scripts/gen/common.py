@@ -22,7 +22,7 @@ Measured constants (all from the 290 full specs, PROTO/full/specs; script kept i
     exact on Arial 8-12, Calibri 10, Century Gothic 10)
   - legend: swatch 9.59 pt, text layout origin LEG_TEXT_GAP = 2.27 pt right of the swatch, baseline = swatch centre + 0.35 x size,
     pitch 13.42 pt (median over 192 swatches)
-  - totals: gen_mosaic.total_origin_gap (ADR-0015); separator 1.27 x h / 384.2 (style-spec 6)
+  - totals: gen_marimekko.total_origin_gap (ADR-0015); separator 1.27 x h / 384.2 (style-spec 6)
 Line pitch of multi-line labels = PITCH_EM[face] x size (Arial 1.1172, Century Gothic 1.1914, Calibri 1.2207, Verdana 1.2153;
 measured on the specs; Calibri is its GDI+ line spacing, not usWinAscent + usWinDescent).
 Text calibration: every string goes through label_box() = rebuild.add_label + TEXT_RESID (ADR-0020 amendment).
@@ -38,17 +38,16 @@ if SRC_DIR not in sys.path:
 from paths import PROTO                        # noqa: E402  user rule: decks and renders only under PROTO
 import fonts as F                              # noqa: E402
 import rebuild as RB                           # noqa: E402  (primitives and the calibrated text box: add_rect/add_path/add_label)
-import gen_mosaic as GM                     # noqa: E402  (total_origin_gap)
+import gen_marimekko as GM                     # noqa: E402  (total_origin_gap)
 from lxml import etree                         # noqa: E402
 from pptx import Presentation                  # noqa: E402
 from pptx.util import Emu, Pt                  # noqa: E402
 from pptx.enum.shapes import MSO_SHAPE         # noqa: E402
 
-W = os.path.dirname(SRC_DIR)                   # .../mosaic-skill/work
-ROOT = os.path.dirname(W)                      # .../mosaic-skill
+W = os.path.dirname(SRC_DIR)                   # the skill folder
+ROOT = os.path.dirname(W)                      # its parent folder
 SRC_DECK = RB.SRC
-import unpack_data as _UD  # noqa: E402
-GEN_DATA = _UD.gen_data_dir(W)  # upload version: unpacked from reference/gallery_data.json
+GEN_DATA = os.path.join(W, 'gen_data')
 GEN_RESULTS = os.path.join(W, 'gen_results')
 GEN_PROTO = os.path.join(PROTO, 'gen')
 SPECS = os.path.join(PROTO, 'full', 'specs')    # full Rebuild Specs (python src/full_run.py specs) - scoring only, never builder input
@@ -72,7 +71,7 @@ TITLE_RGB, SUBTITLE_RGB, SOURCE_RGB = '5C697C', '57576E', '292934'      # style-
 TITLE_PT, SUBTITLE_PT = 40.0, {'slideLayout11.xml': 16.0, 'slideLayout12.xml': 18.0}
 SOURCE_PT, SOURCE_XFRM = 9.0, (408738, 6489709, None, 230832)          # typical source box (style-spec 5)
 CHART_BOX = (455930, 1598930, 8232140, 4879340)                          # typical Chart Picture box (style-spec 6)
-# the reference tool default ramps, light -> dark, base = index 1 (style-spec 7)
+# gallery default ramps, light -> dark, base = index 1 (style-spec 7)
 RAMPS = {
     'lime': ['C4EB5E', 'A9CF41', '7C9930', '586B22', '405019'],
     'cyan': ['69EAFA', '43C2D1', '3AA6B3', '27717A', '164145'],
@@ -420,7 +419,7 @@ def label_box(slide, ox, oy, L, name):
 
 
 def text(job, s, x, y, st, align='l', valign='baseline', angle=0.0, key=None):
-    """One string (never wrapped) placed like the reference tool's DrawString, through the calibrated Rebuild text box.
+    """One string (never wrapped) placed like gallery's DrawString, through the calibrated Rebuild text box.
     x: pen start (align l), centre of the advance (c) or end of the advance (r).
     y: baseline (valign baseline), visual centre (middle: baseline = y + VK x size), or GDI+ layout top (top).
     angle: degrees (rotation about the layout origin, as GDI+). Returns the text box and its approximate ink extent
@@ -747,7 +746,7 @@ def plot_area(job, left_axis_texts=None, st=None, top_rows=0, bottom_rows=0, rig
     left: widest tick (style st) + AXIS_GAP (+ left_pt); top: top_rows label rows (totals, style top_st) + the totals gap;
     bottom: CAT_TOP_GAP + bottom_rows x pitch (style bottom_st); right: right_pt (legend / side column width).
     Returns (x, y, w, h) in chart pt.
-    Status: blueprint 5.3 'layout computed' is not calibrated (median 38 pt worst-edge error on mosaic)."""
+    Status: blueprint 5.3 'layout computed' is not calibrated (median 38 pt worst-edge error on marimekko)."""
     st = st or job.font()
     ts, bs = top_st or job.font(), bottom_st or job.font()
     L = pad + left_pt + axis_width(left_axis_texts or [], st)

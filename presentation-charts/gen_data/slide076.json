@@ -1,0 +1,1893 @@
+{
+ "slide": 76,
+ "chart_type": "stacked_column_100",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Tesla’s Performance in 3 Charts"
+     }
+    ]
+   }
+  ],
+  "text": "Tesla’s Performance in 3 Charts",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Tesla’s market capitalization is higher than Ford or GM, despite significantly lower sales."
+     }
+    ]
+   }
+  ],
+  "text": "Tesla’s market capitalization is higher than Ford or GM, despite significantly lower sales.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Company information"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company information",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6464300,
+   1710725,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    5932453,
+    1671540,
+    2745740,
+    4879340
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "bold_text",
+    "chart_titles",
+    "highlight_bar",
+    "labels_inside",
+    "white_text"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      0.5
+     ]
+    },
+    "labels_inside": {
+     "n": 10,
+     "share": 0.48
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "Market Cap Top 10"
+     ]
+    },
+    "white_text": {
+     "n": 3
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 10,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 3,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 60.77,
+     "T": 41.28,
+     "R": 189.53,
+     "B": 327.45,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.1
+   },
+   "series": [
+    {
+     "name": "#BDBBBB",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "#FF0000",
+     "color": "FF0000"
+    },
+    {
+     "name": "#164145",
+     "color": "164145"
+    },
+    {
+     "name": "#27717A",
+     "color": "27717A"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Toyota"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#BDBBBB",
+       "value": 166.8002,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$166.8B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Volkswagen"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#BDBBBB",
+       "value": 76.8998,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$76.9B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Daimler"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#BDBBBB",
+       "value": 75.6004,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$75.6B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Tesla"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#FF0000",
+       "value": 58.7002,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "$58.7B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "BMW"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#BDBBBB",
+       "value": 52.8004,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$52.8B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "SAIC"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#BDBBBB",
+       "value": 51.3002,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$51.3B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "GM"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#164145",
+       "value": 50.9996,
+       "share": null,
+       "color": "164145",
+       "label": [
+        "$51.0B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Nissan"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#BDBBBB",
+       "value": 49.3997,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$49.4B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Honda"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#BDBBBB",
+       "value": 49.3997,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$49.4B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Ford"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#27717A",
+       "value": 41.3998,
+       "share": null,
+       "color": "27717A",
+       "label": [
+        "$41.4B"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s9",
+      "lines": [
+       "Ford"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Honda"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Nissan"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "GM"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "SAIC"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "BMW"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Tesla"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Daimler"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Volkswagen"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Toyota"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s9_0",
+      "lines": [
+       "$41.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "$49.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "$49.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "$51.0B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "$51.3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "$52.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "$58.7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "$75.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "$76.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "$166.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "chart_title": [
+     {
+      "target": null,
+      "lines": [
+       "Market Cap Top 10"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.1,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    3165407,
+    1671540,
+    2745740,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "bold_text",
+    "chart_titles",
+    "col_totals",
+    "connectors",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      0.17
+     ]
+    },
+    "legend": {
+     "n": 3,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 9,
+     "share": 0.47
+    },
+    "labels_above": {
+     "stacks": 6,
+     "labelled": 3
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "Rising Market Cap"
+     ]
+    },
+    "white_text": {
+     "n": 9
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "connectors": {
+     "count": 6,
+     "width_pt": [
+      0.1
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 2,
+      "sloped": 4
+     },
+     "pen_class": "connector"
+    },
+    "chart_titles": {
+     "texts": [
+      "Rising Market Cap"
+     ],
+     "bold": true,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 9,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 0.7,
+     "T": 48.98,
+     "R": 215.15,
+     "B": 320.45,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.1
+   },
+   "series": [
+    {
+     "name": "Tesla",
+     "color": "FF0000"
+    },
+    {
+     "name": "GM",
+     "color": "27717A"
+    },
+    {
+     "name": "Ford",
+     "color": "164145"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2013"
+     ],
+     "total": [
+      "Rising Market Cap $98.3B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": 98.3,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Tesla",
+       "value": 3.9005,
+       "share": 0.03968,
+       "color": "FF0000",
+       "label": [
+        "$3.9B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "GM",
+       "value": 40.8004,
+       "share": 0.41506,
+       "color": "27717A",
+       "label": [
+        "$40.8B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Ford",
+       "value": 53.6,
+       "share": 0.54527,
+       "color": "164145",
+       "label": [
+        "$53.6B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "2015"
+     ],
+     "total": [
+      "$141.0B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": 141.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Tesla",
+       "value": 26.5997,
+       "share": 0.18865,
+       "color": "FF0000",
+       "label": [
+        "$26.6B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "GM",
+       "value": 55.7993,
+       "share": 0.39574,
+       "color": "27717A",
+       "label": [
+        "$55.8B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Ford",
+       "value": 58.5996,
+       "share": 0.4156,
+       "color": "164145",
+       "label": [
+        "$58.6B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Today"
+     ],
+     "total": [
+      "$151.1B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": 151.1,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Tesla",
+       "value": 58.7008,
+       "share": 0.38849,
+       "color": "FF0000",
+       "label": [
+        "$58.7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "GM",
+       "value": 51.0008,
+       "share": 0.33753,
+       "color": "27717A",
+       "label": [
+        "$51.0B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Ford",
+       "value": 41.3999,
+       "share": 0.27399,
+       "color": "164145",
+       "label": [
+        "$41.4B"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2013"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "2015"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Today"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_2",
+      "lines": [
+       "$53.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "$40.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "$3.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "$58.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "$55.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "$26.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "$41.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "$51.0B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "$58.7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Rising Market Cap",
+       "$98.3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$141.0B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$151.1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Ford"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "164145"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "GM"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "27717A"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Tesla"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF0000"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.1,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 36
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.1,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.17,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    423760,
+    1671540,
+    2745740,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "bold_text",
+    "chart_titles",
+    "col_totals",
+    "connectors",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      0.17
+     ]
+    },
+    "labels_inside": {
+     "n": 9,
+     "share": 0.5
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "Size and Output"
+     ]
+    },
+    "white_text": {
+     "n": 9
+    },
+    "leader_lines": {
+     "count": 2,
+     "styles": {
+      "elbow": 2
+     }
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "connectors": {
+     "count": 6,
+     "width_pt": [
+      0.1
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 2,
+      "sloped": 4
+     },
+     "pen_class": "connector"
+    },
+    "chart_titles": {
+     "texts": [
+      "Size and Output"
+     ],
+     "bold": true,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 9,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 0.7,
+     "T": 49.68,
+     "R": 215.15,
+     "B": 320.45,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.1
+   },
+   "series": [
+    {
+     "name": "#FF0000",
+     "color": "FF0000"
+    },
+    {
+     "name": "#27717A",
+     "color": "27717A"
+    },
+    {
+     "name": "#164145",
+     "color": "164145"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Vehicle Deliveries (000)"
+     ],
+     "total": [
+      "Size and Output 7,727"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": 7727.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#FF0000",
+       "value": 75.9564,
+       "share": 0.00983,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#27717A",
+       "value": 1000.0283,
+       "share": 0.12942,
+       "color": "27717A",
+       "label": [
+        "1,000",
+        "76"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "#164145",
+       "value": 6651.0153,
+       "share": 0.86075,
+       "color": "164145",
+       "label": [
+        "6,651"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Revenue ($B)"
+     ],
+     "total": [
+      "325"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": 325.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#FF0000",
+       "value": 6.9973,
+       "share": 0.02153,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "#27717A",
+       "value": 166.296,
+       "share": 0.51168,
+       "color": "27717A",
+       "label": [
+        "166",
+        "7"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "#164145",
+       "value": 151.7067,
+       "share": 0.46679,
+       "color": "164145",
+       "label": [
+        "152"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Employees (000)"
+     ],
+     "total": [
+      "444"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": 444.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#FF0000",
+       "value": 17.8088,
+       "share": 0.04011,
+       "color": "FF0000",
+       "label": [
+        "18"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "#27717A",
+       "value": 225.1036,
+       "share": 0.50699,
+       "color": "27717A",
+       "label": [
+        "225"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "#164145",
+       "value": 201.092,
+       "share": 0.45291,
+       "color": "164145",
+       "label": [
+        "201"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Vehicle",
+       "Deliveries (000)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Revenue ($B)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Employees",
+       "(000)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_2",
+      "lines": [
+       "6,651"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "152"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "166",
+       "7"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "201"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "225"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "18"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "1,000",
+       "76"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Size and Output",
+       "7,727"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "325"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "444"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.1,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 36
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.1,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 7
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.17,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False"
+  ]
+ }
+}

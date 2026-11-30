@@ -1,6 +1,6 @@
 """Overdrawn strings (grill-3 Q3).
 
-The reference tool draws some strings two or three times at the same origin (same text, font, size, style, colour, angle).
+gallery draws some strings two or three times at the same origin (same text, font, size, style, colour, angle).
 `dedupe_texts(prims)` keeps the FIRST draw of each (text, x, y, font, size, b/i/u, colour, angle) key at 0.1 pt,
 gives it `strike_count` (1, 2 or 3) and `dup_i` (the EMF record indices of the dropped copies), and returns the
 primitive list without the copies. Every consumer (derive_features, emf_to_spec, label_roles, recover_values) calls it,

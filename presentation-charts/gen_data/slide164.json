@@ -1,0 +1,1287 @@
+{
+ "slide": 164,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Same Sex Marriage by Country"
+     }
+    ]
+   }
+  ],
+  "text": "Same Sex Marriage by Country",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "While 14 European countries recognize same sex marriage, they cover only 1/3 of the population.  Recognition by the US, Brazil and 3 others mean about 60% of the people in the Americas are covered.  "
+     }
+    ]
+   }
+  ],
+  "text": "While 14 European countries recognize same sex marriage, they cover only 1/3 of the population.  Recognition by the US, Brazil and 3 others mean about 60% of the people in the Americas are covered.  ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Pew Research Center"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Pew Research Center",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   473481,
+   6540525,
+   8737600,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1580819,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "data_rows",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total",
+    "data_rows:1"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 17,
+     "share": 0.35
+    },
+    "labels_above": {
+     "stacks": 4,
+     "labelled": 4
+    },
+    "white_text": {
+     "n": 3
+    },
+    "leader_lines": {
+     "count": 8,
+     "styles": {
+      "elbow": 8
+     }
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.27,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "886M"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 4,
+     "labelled": 4
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "axis_title": {
+     "n": 2,
+     "texts": [
+      "Population of Covered Countries",
+      "Percent of"
+     ]
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 4,
+     "derived": true
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 3,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 43.56,
+     "T": 76.41,
+     "R": 596.98,
+     "B": 326.55,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "United States",
+     "color": "4D6B4D"
+    },
+    {
+     "name": "Canada",
+     "color": "827258"
+    },
+    {
+     "name": "France",
+     "color": "578589"
+    },
+    {
+     "name": "England and Wales",
+     "color": "A08D70"
+    },
+    {
+     "name": "Spain",
+     "color": "923520"
+    },
+    {
+     "name": "Netherlands",
+     "color": "A1C6A3"
+    },
+    {
+     "name": "Belgium",
+     "color": "E0B343"
+    },
+    {
+     "name": "Portugal",
+     "color": "BB902D"
+    },
+    {
+     "name": "Sweden",
+     "color": "B7A285"
+    },
+    {
+     "name": "#D38884",
+     "color": "D38884"
+    },
+    {
+     "name": "#CE675D",
+     "color": "CE675D"
+    },
+    {
+     "name": "#708E71",
+     "color": "708E71"
+    },
+    {
+     "name": "#79A4A5",
+     "color": "79A4A5"
+    },
+    {
+     "name": "#3D6267",
+     "color": "3D6267"
+    },
+    {
+     "name": "#FFE4A4",
+     "color": "FFE4A4"
+    },
+    {
+     "name": "#8AAA8C",
+     "color": "8AAA8C"
+    },
+    {
+     "name": "Brazil",
+     "color": "D3C0A9"
+    },
+    {
+     "name": "Argentina",
+     "color": "1E2729"
+    },
+    {
+     "name": "#AF3E2B",
+     "color": "AF3E2B"
+    },
+    {
+     "name": "South Africa",
+     "color": "F3C74C"
+    },
+    {
+     "name": "New Zealand",
+     "color": "B7DDB5"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "North America"
+     ],
+     "total": [
+      "354M"
+     ],
+     "width": 354.0,
+     "width_kind": "value",
+     "total_label_value": 354.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "United States",
+       "value": 319.5487,
+       "share": 0.90268,
+       "color": "4D6B4D",
+       "label": [
+        "United States 320M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Canada",
+       "value": 34.4513,
+       "share": 0.09732,
+       "color": "827258",
+       "label": [
+        "Canada 34M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Europe"
+     ],
+     "total": [
+      "Denmark 6M 243M"
+     ],
+     "width": 242.9974,
+     "width_kind": "value",
+     "total_label_value": 243.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "France",
+       "value": 65.9308,
+       "share": 0.27132,
+       "color": "578589",
+       "label": [
+        "France 66M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "England and Wales",
+       "value": 56.167,
+       "share": 0.23114,
+       "color": "A08D70",
+       "label": [
+        "England and Wales 56M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Spain",
+       "value": 46.238,
+       "share": 0.19028,
+       "color": "923520",
+       "label": [
+        "Spain 46M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Netherlands",
+       "value": 16.7427,
+       "share": 0.0689,
+       "color": "A1C6A3",
+       "label": [
+        "Netherlands 17M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Belgium",
+       "value": 10.8572,
+       "share": 0.04468,
+       "color": "E0B343",
+       "label": [
+        "Belgium 11M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Portugal",
+       "value": 10.5729,
+       "share": 0.04351,
+       "color": "BB902D",
+       "label": [
+        "Portugal 11M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Sweden",
+       "value": 9.4867,
+       "share": 0.03904,
+       "color": "B7A285",
+       "label": [
+        "Sweden 9M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "#D38884",
+       "value": 5.589,
+       "share": 0.023,
+       "color": "D38884",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_8",
+       "series": "#CE675D",
+       "value": 5.4043,
+       "share": 0.02224,
+       "color": "CE675D",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_9",
+       "series": "#708E71",
+       "value": 5.3023,
+       "share": 0.02182,
+       "color": "708E71",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_10",
+       "series": "#79A4A5",
+       "value": 5.2877,
+       "share": 0.02176,
+       "color": "79A4A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_11",
+       "series": "#3D6267",
+       "value": 4.5878,
+       "share": 0.01888,
+       "color": "3D6267",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_12",
+       "series": "#FFE4A4",
+       "value": 0.5127,
+       "share": 0.00211,
+       "color": "FFE4A4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_13",
+       "series": "#8AAA8C",
+       "value": 0.3183,
+       "share": 0.00131,
+       "color": "8AAA8C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "South America"
+     ],
+     "total": [
+      "Uruguay 3M 234M"
+     ],
+     "width": 234.00230000000002,
+     "width_kind": "value",
+     "total_label_value": 234.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Brazil",
+       "value": 190.5602,
+       "share": 0.81436,
+       "color": "D3C0A9",
+       "label": [
+        "Brazil 191M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Argentina",
+       "value": 40.0772,
+       "share": 0.17127,
+       "color": "1E2729",
+       "label": [
+        "Argentina 40M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "#AF3E2B",
+       "value": 3.3649,
+       "share": 0.01438,
+       "color": "AF3E2B",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Rest of World"
+     ],
+     "total": [
+      "55M"
+     ],
+     "width": 55.000600000000006,
+     "width_kind": "value",
+     "total_label_value": 55.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "South Africa",
+       "value": 50.4515,
+       "share": 0.9173,
+       "color": "F3C74C",
+       "label": [
+        "South",
+        "Africa",
+        "51M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "New Zealand",
+       "value": 4.5491,
+       "share": 0.08271,
+       "color": "B7DDB5",
+       "label": [
+        "New",
+        "Zealand",
+        "5M"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "North America"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Europe"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "South America"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Rest of World"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Continent Covered"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "United States 320M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Canada 34M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "England and Wales 56M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "France 66M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Portugal 11M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Sweden 9M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Spain 46M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Belgium 11M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Netherlands 17M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Brazil 191M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Argentina 40M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "South",
+       "Africa",
+       "51M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "New",
+       "Zealand",
+       "5M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "354M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Denmark 6M",
+       "243M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Uruguay 3M",
+       "234M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "55M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "886M"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Population of Covered Countries"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Percent of"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Iceland 0M",
+       "Luxembourg 1M",
+       "Ireland 5M",
+       "Norway 5M",
+       "Scotland 5M",
+       "Finland 5M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "63%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "33%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "58%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 84
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "6 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "6 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

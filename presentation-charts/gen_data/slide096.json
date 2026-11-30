@@ -1,0 +1,811 @@
+{
+ "slide": 96,
+ "chart_type": "bubble",
+ "variant": "quadrant",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Customer Profitability"
+     }
+    ]
+   }
+  ],
+  "text": "Customer Profitability",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "To improve customer profitability, we must reduce the cost to serve (shown in lime) or raise prices (shown in orange)."
+     }
+    ]
+   }
+  ],
+  "text": "To improve customer profitability, we must reduce the cost to serve (shown in lime) or raise prices (shown in orange).",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   304800,
+   6477000,
+   1513556,
+   230832
+  ]
+ },
+ "extras": [
+  {
+   "name": "TextBox 12",
+   "text": "Raise Price"
+  },
+  {
+   "name": "TextBox 13",
+   "text": "Reduce Cost"
+  }
+ ],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1826260,
+    8232140,
+    4879340
+   ],
+   "chart_type": "bubble",
+   "variant": "quadrant",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "bubble_size_key",
+    "curves",
+    "plot_lines",
+    "value_axis_x",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "reversed_axis",
+    "bubble_size_key",
+    "native_text_annotations"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 4,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 5,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0.0",
+       "0.5",
+       "1.0",
+       "1.5",
+       "2.0"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 5,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "2.0",
+       "1.5",
+       "1.0",
+       "0.5",
+       "0.0"
+      ],
+      "position": "bottom",
+      "reversed": true,
+      "aliases": [
+       "reversed_axis"
+      ],
+      "params": {
+       "reversed": true
+      }
+     }
+    ],
+    "curves": {
+     "n": 38
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Revenue Index"
+     ]
+    },
+    "plot_lines": {
+     "aliases": [
+      "crosshair_lines"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "quadrant_divider",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.27,
+       "color": "000000",
+       "mid": true
+      },
+      {
+       "orient": "v",
+       "kind": "quadrant_divider",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.27,
+       "color": "000000",
+       "mid": true
+      }
+     ]
+    },
+    "bubble_size_key": {
+     "captions": [
+      "100%",
+      "PBT"
+     ],
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 61.47,
+     "R": 525.04,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#BED73C",
+     "color": "BED73C"
+    },
+    {
+     "name": "#379CB7",
+     "color": "379CB7"
+    },
+    {
+     "name": "#1E4F5B",
+     "color": "1E4F5B"
+    },
+    {
+     "name": "#014358",
+     "color": "014358"
+    },
+    {
+     "name": "#156475",
+     "color": "156475"
+    },
+    {
+     "name": "#52C3DD",
+     "color": "52C3DD"
+    },
+    {
+     "name": "#2E736C",
+     "color": "2E736C"
+    },
+    {
+     "name": "#F47421",
+     "color": "F47421"
+    },
+    {
+     "name": "#318C7F",
+     "color": "318C7F"
+    },
+    {
+     "name": "#22977C",
+     "color": "22977C"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.05407,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#BED73C",
+       "value": 0.1541,
+       "share": null,
+       "color": "BED73C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.13244,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#379CB7",
+       "value": 0.3776,
+       "share": null,
+       "color": "379CB7",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.05407,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#1E4F5B",
+       "value": 0.1541,
+       "share": null,
+       "color": "1E4F5B",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.09365,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#014358",
+       "value": 0.267,
+       "share": null,
+       "color": "014358",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.06622,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#156475",
+       "value": 0.1888,
+       "share": null,
+       "color": "156475",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.10814,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#52C3DD",
+       "value": 0.3083,
+       "share": null,
+       "color": "52C3DD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.06622,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#BED73C",
+       "value": 0.1888,
+       "share": null,
+       "color": "BED73C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.13244,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#2E736C",
+       "value": 0.3776,
+       "share": null,
+       "color": "2E736C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.05407,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#F47421",
+       "value": 0.1541,
+       "share": null,
+       "color": "F47421",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.10814,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#318C7F",
+       "value": 0.3083,
+       "share": null,
+       "color": "318C7F",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": null,
+     "width": 0.07647,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#22977C",
+       "value": 0.218,
+       "share": null,
+       "color": "22977C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": null,
+     "width": 0.05407,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#F47421",
+       "value": 0.1541,
+       "share": null,
+       "color": "F47421",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0.0",
+      "value": 0.0
+     },
+     {
+      "text": "0.5",
+      "value": 0.5
+     },
+     {
+      "text": "1.0",
+      "value": 1.0
+     },
+     {
+      "text": "1.5",
+      "value": 1.5
+     },
+     {
+      "text": "2.0",
+      "value": 2.0
+     }
+    ]
+   },
+   "labels": {
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "2.0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.5"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.5"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.0",
+       "2.0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.5"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.5"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "size_key_caption": [
+     {
+      "target": null,
+      "lines": [
+       "100%",
+       "PBT"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": null,
+      "lines": [
+       "Cost Index"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Revenue Index"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 18
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 10
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "size_key",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "2E736C"
+    },
+    {
+     "fill": "379CB7"
+    },
+    {
+     "fill": "318C7F"
+    },
+    {
+     "fill": "52C3DD"
+    },
+    {
+     "fill": "014358"
+    },
+    {
+     "fill": "22977C"
+    },
+    {
+     "fill": "BED73C"
+    },
+    {
+     "fill": "156475"
+    },
+    {
+     "fill": "F47421"
+    },
+    {
+     "fill": "F47421"
+    },
+    {
+     "fill": "1E4F5B"
+    },
+    {
+     "fill": "BED73C"
+    },
+    {
+     "fill": "F47421"
+    },
+    {
+     "fill": "F47421"
+    },
+    {
+     "fill": "BED73C"
+    },
+    {
+     "fill": "BED73C"
+    },
+    {
+     "fill": "BED73C"
+    },
+    {
+     "fill": "BED73C"
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

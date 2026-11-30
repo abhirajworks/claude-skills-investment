@@ -1,0 +1,762 @@
+{
+ "slide": 187,
+ "chart_type": "gantt",
+ "variant": "workplan",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Consulting Team Workplan"
+     }
+    ]
+   }
+  ],
+  "text": "Consulting Team Workplan",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "This is the workplan we will follow on this engagement."
+     }
+    ]
+   }
+  ],
+  "text": "This is the workplan we will follow on this engagement.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": null,
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    381000,
+    1902460,
+    8232140,
+    4879340
+   ],
+   "chart_type": "gantt",
+   "variant": "workplan",
+   "features": [
+    "axis_line",
+    "colored_lines",
+    "date_header",
+    "grey_lines",
+    "group_rows",
+    "labels_inside",
+    "milestones",
+    "table_columns_left",
+    "white_text"
+   ],
+   "semantic": [
+    "table_columns_left",
+    "group_rows",
+    "milestones",
+    "date_header"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 10,
+     "width_pt": [
+      1.0
+     ]
+    },
+    "labels_inside": {
+     "n": 64,
+     "share": 0.91
+    },
+    "white_text": {
+     "n": 39
+    },
+    "colored_lines": [
+     {
+      "color": "DDDDDD",
+      "width_pt": 1.0,
+      "role": "grey_line",
+      "count": 2
+     }
+    ],
+    "grey_lines": {
+     "count": 2
+    },
+    "milestones": {
+     "n": 2,
+     "derived": true
+    },
+    "white_text_on_dark": {
+     "strings": 39,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 6.48,
+     "T": 7.68,
+     "R": 641.72,
+     "B": 380.36,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 12.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": "#DDDDDD",
+     "color": "DDDDDD"
+    },
+    {
+     "name": "#CC0000",
+     "color": "CC0000"
+    },
+    {
+     "name": "#B2B2B2",
+     "color": "B2B2B2"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.06114,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#DDDDDD",
+       "value": null,
+       "share": null,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#DDDDDD",
+       "value": null,
+       "share": null,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "#DDDDDD",
+       "value": null,
+       "share": null,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.5319,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.04433,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#B2B2B2",
+       "value": null,
+       "share": null,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.08865,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#B2B2B2",
+       "value": null,
+       "share": null,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": null,
+     "total": null,
+     "width": 0.13298,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "#B2B2B2",
+       "value": null,
+       "share": null,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "category": null,
+     "total": null,
+     "width": 0.01282,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s15_0",
+       "series": "#CC0000",
+       "value": null,
+       "share": null,
+       "color": "CC0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "gantt_cell": [
+     {
+      "target": "s0_2",
+      "lines": [
+       "Aug",
+       "Sep",
+       "Oct",
+       "01",
+       "06",
+       "13",
+       "20",
+       "27",
+       "03",
+       "10",
+       "17",
+       "24",
+       "01",
+       "08",
+       "15",
+       "22",
+       "29"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Resource"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Identify key",
+       "•",
+       " Management",
+       "questions",
+       "interviews",
+       "Data requests",
+       "•",
+       "Market",
+       "Identiy key drivers",
+       "•",
+       "analysis",
+       "Competitive",
+       "Benchmarking",
+       "•",
+       "analysis",
+       "Interivews",
+       "•",
+       "Customer",
+       "analysis",
+       "Profitability analysis",
+       "•",
+       "Data model",
+       "•",
+       "Full potential",
+       "Key levers",
+       "•",
+       "assessment",
+       "Value",
+       "•",
+       "Draft presentation",
+       "•",
+       "Client",
+       "Pre-wire client",
+       "•",
+       "presentation",
+       "contacts",
+       "Present",
+       "•",
+       "recommendations"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "VP/Manager",
+       "Team Leader",
+       "Consultant1",
+       "Analyst1",
+       "Consultant1",
+       "Consultant1"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Analyst1"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "Consultant2",
+       "Analyst2"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13_0",
+      "lines": [
+       "Team Leader",
+       "Manager",
+       "10/22/2017",
+       "VP/Manager"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {},
+   "pens": [
+    {
+     "role": "grid",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 18
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 10
+    },
+    {
+     "role": "shape_outline",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "grid",
+     "color": "DDDDDD",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "items": [
+    {
+     "fill": "DDDDDD",
+     "start": 2.337,
+     "end": 5.292
+    },
+    {
+     "fill": "DDDDDD",
+     "start": 6.516,
+     "end": 10.4
+    },
+    {
+     "fill": "DDDDDD",
+     "start": 5.292,
+     "end": 6.516
+    },
+    {
+     "fill": "CC0000",
+     "start": 2.337,
+     "end": 5.292
+    },
+    {
+     "fill": "B2B2B2",
+     "start": 2.337,
+     "end": 10.4
+    },
+    {
+     "fill": "B2B2B2",
+     "start": 2.337,
+     "end": 10.4
+    },
+    {
+     "fill": "B2B2B2",
+     "start": 2.337,
+     "end": 10.4
+    },
+    {
+     "fill": "CC0000",
+     "start": 6.522,
+     "end": 6.974
+    },
+    {
+     "fill": "CC0000",
+     "start": 6.691,
+     "end": 7.016
+    },
+    {
+     "fill": "CC0000",
+     "start": 7.029,
+     "end": 7.776
+    },
+    {
+     "fill": "CC0000",
+     "start": 7.071,
+     "end": 8.325
+    },
+    {
+     "fill": "CC0000",
+     "start": 7.071,
+     "end": 8.198
+    },
+    {
+     "fill": "CC0000",
+     "start": 7.535,
+     "end": 8.662
+    },
+    {
+     "fill": "CC0000",
+     "start": 7.789,
+     "end": 8.831
+    },
+    {
+     "fill": "CC0000",
+     "start": 8.295,
+     "end": 8.831
+    },
+    {
+     "fill": "CC0000",
+     "start": 8.422,
+     "end": 9.211
+    },
+    {
+     "fill": "CC0000",
+     "start": 8.802,
+     "end": 9.591
+    },
+    {
+     "fill": "CC0000",
+     "start": 9.435,
+     "end": 9.971
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

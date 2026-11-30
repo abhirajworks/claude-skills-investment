@@ -1,0 +1,963 @@
+{
+ "slide": 142,
+ "chart_type": "column",
+ "variant": "avg_line",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Customer Retention Rates"
+     }
+    ]
+   }
+  ],
+  "text": "Customer Retention Rates",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Consumers have lower retention rates than business customers."
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "Consumers have lower retention rates than business customers.\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   304800,
+   6477000,
+   1513556,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1673860,
+    8232140,
+    4879340
+   ],
+   "chart_type": "column",
+   "variant": "avg_line",
+   "features": [
+    "axis_line",
+    "axis_min_nonzero",
+    "axis_title",
+    "color_by_category",
+    "labels_above",
+    "legend",
+    "ref_line",
+    "value_axis_y",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "color_by_category",
+    "value_labels_top",
+    "axis_min_nonzero"
+   ],
+   "options": {
+    "ref_line": {
+     "count": 1,
+     "orient": [
+      "h"
+     ],
+     "width_pt": [
+      2.54
+     ],
+     "dash": [
+      "custom[7.0, 4.0, 7.0, 4.0]"
+     ]
+    },
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 8,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "30",
+       "40",
+       "50",
+       "60",
+       "70",
+       "80",
+       "90",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 2,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_above": {
+     "stacks": 10,
+     "labelled": 9
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Retention Rate"
+     ]
+    },
+    "value_labels_top": {
+     "bars": 9,
+     "labelled": 9,
+     "derived": true
+    },
+    "axis_min_nonzero": {
+     "min": 30.0,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 61.24,
+     "R": 548.86,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Business Consumer",
+     "color": "708E71"
+    },
+    {
+     "name": "#660033",
+     "color": "660033"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "VMWare"
+     ],
+     "total": [
+      "100%"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Business Consumer",
+       "value": 70.0,
+       "share": null,
+       "color": "708E71",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "SAP"
+     ],
+     "total": [
+      "98%"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Business Consumer",
+       "value": 68.0,
+       "share": null,
+       "color": "708E71",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Oracle"
+     ],
+     "total": [
+      "95%"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Business Consumer",
+       "value": 65.0,
+       "share": null,
+       "color": "708E71",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Intuit Payroll"
+     ],
+     "total": [
+      "85%"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Business Consumer",
+       "value": 54.9999,
+       "share": null,
+       "color": "708E71",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "CRM"
+     ],
+     "total": [
+      "85%"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Business Consumer",
+       "value": 54.9999,
+       "share": null,
+       "color": "708E71",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Turbotax"
+     ],
+     "total": [
+      "74%"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#660033",
+       "value": 44.0,
+       "share": null,
+       "color": "660033",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Cable"
+     ],
+     "total": [
+      "80%"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#660033",
+       "value": 50.0001,
+       "share": null,
+       "color": "660033",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Wireless Postpaid"
+     ],
+     "total": [
+      "80%"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#660033",
+       "value": 50.0001,
+       "share": null,
+       "color": "660033",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Wireless Prepaid"
+     ],
+     "total": [
+      "40%"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#660033",
+       "value": 10.0001,
+       "share": null,
+       "color": "660033",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "30",
+      "value": 30.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "50",
+      "value": 50.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "70",
+      "value": 70.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "90",
+      "value": 90.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "VMWare"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "SAP"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Oracle"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Intuit",
+       "Payroll"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "CRM"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Turbotax"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Cable"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Wireless",
+       "Postpaid"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Wireless",
+       "Prepaid"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "98%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "95%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "85%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "85%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "74%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "80%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "80%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "40%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "90"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "70"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "50"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Retention Rate"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Average 82%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s8"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Business",
+       "Consumer"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "708E71"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 36
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "ref_line",
+     "color": "F6D479",
+     "width_pt": 2.54,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

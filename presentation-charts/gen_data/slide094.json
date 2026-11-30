@@ -1,0 +1,1006 @@
+{
+ "slide": 94,
+ "chart_type": "area_stacked",
+ "variant": "cagr",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Carbon Emission Trends"
+     }
+    ]
+   }
+  ],
+  "text": "Carbon Emission Trends",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Coal now contributes more to carbon emissions than oil. "
+     }
+    ]
+   }
+  ],
+  "text": "Coal now contributes more to carbon emissions than oil. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Carbon Dioxide Information Analysis Center"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Carbon Dioxide Information Analysis Center",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   341925,
+   6553200,
+   2858475,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1673860,
+    8232140,
+    4879340
+   ],
+   "chart_type": "area_stacked",
+   "variant": "cagr",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "cagr_column",
+    "data_rows",
+    "labels_inside",
+    "series_labels_inside",
+    "side_column",
+    "underlined_text",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "side_column",
+    "cagr_column",
+    "data_rows:1",
+    "series_labels_inside"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0",
+       "2,000",
+       "4,000",
+       "6,000",
+       "8,000",
+       "10,000"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 4,
+     "share": 0.08
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "CAGR"
+     ]
+    },
+    "white_text": {
+     "n": 1
+    },
+    "data_rows": {
+     "n": 2
+    },
+    "cagr_column": {
+     "columns": [
+      {
+       "kind": "cagr",
+       "side": "right",
+       "header": "CAGR 2000-2014",
+       "cells": [
+        {
+         "text": "6.2%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "2.6%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "0.9%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "4.0%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Millions of Carbon Tons per Year"
+     ]
+    },
+    "series_labels_inside": {
+     "content": [
+      "name"
+     ],
+     "derived": true
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 61.22,
+     "R": 550.97,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Coal",
+     "color": "3B4254"
+    },
+    {
+     "name": "Gas Oil",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Other",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#6E7A9C",
+     "color": "6E7A9C"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 1.0,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Coal",
+       "value": 4107.5557,
+       "share": null,
+       "color": "3B4254",
+       "label": [
+        "Coal"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Gas Oil",
+       "value": 4978.0958,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Gas",
+        "Oil"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Other",
+       "value": 3963.9206,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "#6E7A9C",
+       "value": 3304.2082,
+       "share": null,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "2,000",
+      "value": 2000.0
+     },
+     {
+      "text": "4,000",
+      "value": 4000.0
+     },
+     {
+      "text": "6,000",
+      "value": 6000.0
+     },
+     {
+      "text": "8,000",
+      "value": 8000.0
+     },
+     {
+      "text": "10,000",
+      "value": 10000.0
+     }
+    ]
+   },
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "Gas",
+       "Oil"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Coal"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": "s0",
+      "lines": [
+       "2000"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Per Capita"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.10"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": "s0",
+      "lines": [
+       "2001",
+       "2002",
+       "2003",
+       "2004",
+       "2005",
+       "2006",
+       "2007",
+       "2008",
+       "2009",
+       "2010",
+       "2011",
+       "2012",
+       "2013",
+       "2014"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.12"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.11"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.16"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.21"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.24"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.27"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.28"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.29"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.27"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.32"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.35"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.35"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.36"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.35"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "10,000"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "8,000"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6,000"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4,000"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,000"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Millions of Carbon Tons per Year"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "cagr_cell": [
+     {
+      "target": null,
+      "lines": [
+       "CAGR"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2000-2014"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6.2%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2.6%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.9%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4.0%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "cagr_cell": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 21
+    },
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

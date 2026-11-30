@@ -5,7 +5,7 @@ learn the constants of layout.py and by layout_check.py to score it. layout.py i
 time the plot frame is computed from the gen_data record alone (ADR-0021).
 
 Truth definition per sub-chart (chart pt, relative to the chart box top-left; see ADR-0021 "plot frame"):
-  * kind 'stack'  (every type drawn from stacks: mosaic, bar_mosaic, columns, bars, waterfall, area, gantt, pie):
+  * kind 'stack'  (every type drawn from stacks: marimekko, bar_mekko, columns, bars, waterfall, area, gantt, pie):
       plot = union of the stack rects (non-degenerate), widened in the value direction to the first and last value-axis
       tick when the chart shows a value axis on that direction (the scale frame).
   * kind 'frame'  (bubble, scatter): the plot_frame / axis line bounding box when drawn, else the tick extent on both
@@ -28,7 +28,7 @@ SPECS = os.path.join(PROTO, 'full', 'specs')
 GEN_DATA = os.path.join(W, 'gen_data')
 EMU_PT = 12700.0
 FRAME_TYPES = {'bubble', 'scatter'}
-WIDTH_TYPES = {'mosaic', 'bar_mosaic', 'stacked_bar_mosaic'}
+WIDTH_TYPES = {'marimekko', 'bar_mekko', 'stacked_bar_mekko'}
 
 
 def _union(rects):
@@ -116,7 +116,7 @@ def chart_truth(c):
             if not r:
                 slots.append(None); continue
             slots.append([r[0], r[2]] if orient == 'v' else [r[1], r[3]])
-        # category frame: The reference tool centres each bar in its category slot, so the frame runs half a gap beyond the first
+        # category frame: gallery centres each bar in its category slot, so the frame runs half a gap beyond the first
         # and last bar (checked against the category axis line on 60+ column and waterfall charts: margin = gap / 2)
         sl = sorted(s for s in slots if s and s[1] > 0.05)
         if len(sl) >= 2 and t not in WIDTH_TYPES and t != 'gantt':

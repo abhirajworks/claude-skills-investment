@@ -1,0 +1,1218 @@
+{
+ "slide": 3,
+ "chart_type": "bubble",
+ "variant": "size_key",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Smartphone Growth Worldwide"
+     }
+    ]
+   }
+  ],
+  "text": "Smartphone Growth Worldwide",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Emerging economies had lower priced smartphones and grew between 4 and 10% in units sold.  Developed economies and China had flat or declining unit sales."
+     }
+    ]
+   }
+  ],
+  "text": "Emerging economies had lower priced smartphones and grew between 4 and 10% in units sold.  Developed economies and China had flat or declining unit sales.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1143000,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.gfk.com/insights/press-release/global-smartphone-average-sales-price-sees-record-year-on-year-growth-in-4q17/",
+      "text": "GfK"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: GfK",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   444796,
+   6477447,
+   813043,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    444796,
+    1653241,
+    8210550,
+    4664968
+   ],
+   "chart_type": "bubble",
+   "variant": "size_key",
+   "features": [
+    "axis_break",
+    "axis_line",
+    "bubble_size_key",
+    "color_by_category",
+    "curves",
+    "labels_inside",
+    "leader_lines",
+    "legend",
+    "plot_lines",
+    "point_labels",
+    "value_axis_x",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "point_labels",
+    "color_by_category",
+    "bubble_size_key"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 4,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 9,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "-6",
+       "-4",
+       "-2",
+       "0",
+       "2",
+       "4",
+       "6",
+       "8",
+       "10%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 8,
+      "scale": "broken",
+      "pct": false,
+      "ticks": false,
+      "values": [
+       "150",
+       "200",
+       "250",
+       "300",
+       "350",
+       "400",
+       "650",
+       "$700"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "axis_break": {
+     "count": 1,
+     "style": "parallelogram"
+    },
+    "legend": {
+     "n": 2,
+     "position": "right",
+     "swatch": [
+      "circle"
+     ]
+    },
+    "labels_inside": {
+     "n": 20,
+     "share": 0.43
+    },
+    "curves": {
+     "n": 20
+    },
+    "leader_lines": {
+     "count": 1,
+     "styles": {
+      "straight": 1
+     }
+    },
+    "plot_lines": {
+     "aliases": [
+      "crosshair_lines"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "zero_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.5,
+       "color": "000000",
+       "value": 0
+      },
+      {
+       "orient": "v",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.5,
+       "color": "000000",
+       "value": 349.996
+      }
+     ]
+    },
+    "bubble_size_key": {
+     "captions": [
+      "100M",
+      "Units Sold",
+      "in 2017"
+     ],
+     "derived": true
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 31.68,
+     "T": 33.79,
+     "R": 572.15,
+     "B": 323.24,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Emerging Asia",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Middle East & Africa",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Central & Eastern Europe",
+     "color": "43C2D1"
+    },
+    {
+     "name": "China",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Latin America",
+     "color": "43C2D1"
+    },
+    {
+     "name": "North America",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Western Europe",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "developed",
+     "color": "C4EB5E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "Growth in Units Sold (2016-2017)"
+     ],
+     "width": 0.14736,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Emerging Asia",
+       "value": 4.9067,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Emerging Asia"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.12834,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Middle East & Africa",
+       "value": 4.2732,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Middle East",
+        "& Africa "
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.08917,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Central & Eastern Europe",
+       "value": 2.969,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Central &",
+        "Eastern",
+        "Europe "
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.20592,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "China",
+       "value": 6.8565,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "China  454M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.10395,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Latin America",
+       "value": 3.4613,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Latin",
+        "America "
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.13706,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "North America",
+       "value": 4.5636,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "North",
+        "America "
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.10826,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Western Europe",
+       "value": 3.6048,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "Western",
+        "Europe "
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.07995,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "developed",
+       "value": 2.6621,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "650"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "-6",
+      "value": -6.0
+     },
+     {
+      "text": "-4",
+      "value": -4.0
+     },
+     {
+      "text": "-2",
+      "value": -2.0
+     },
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "2",
+      "value": 2.0
+     },
+     {
+      "text": "4",
+      "value": 4.0
+     },
+     {
+      "text": "6",
+      "value": 6.0
+     },
+     {
+      "text": "8",
+      "value": 8.0
+     },
+     {
+      "text": "10%",
+      "value": 10.0
+     }
+    ]
+   },
+   "labels": {
+    "segment": [
+     {
+      "target": "s3_0",
+      "lines": [
+       "China  454M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Emerging Asia"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "North",
+       "America "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Middle East",
+       "& Africa "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "Western",
+       "Europe "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Latin",
+       "America "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Central &",
+       "Eastern",
+       "Europe "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "650"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "point_label": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "233M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "201M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "177M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "126M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "116M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "85M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "markets"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "markets"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Growth in Units Sold (2016-2017)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "10%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "8"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-2"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-4"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-6",
+       "150"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "200"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "250"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "300"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "350"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "400"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$700"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "size_key_caption": [
+     {
+      "target": null,
+      "lines": [
+       "100M",
+       "Units Sold",
+       "in 2017"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Developed Asia  69M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Cost per Unit (2017)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "emerging"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "developed"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "C4EB5E"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "China  ",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "point_label": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "size_key",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "43C2D1",
+     "size": 454.40694578602694
+    },
+    {
+     "fill": "43C2D1",
+     "size": 232.7035630688581
+    },
+    {
+     "fill": "C4EB5E",
+     "size": 201.30314939956799
+    },
+    {
+     "fill": "43C2D1",
+     "size": 176.5027182298253
+    },
+    {
+     "fill": "C4EB5E",
+     "size": 125.6019211196966
+    },
+    {
+     "fill": "43C2D1",
+     "size": 115.80186599081978
+    },
+    {
+     "fill": "43C2D1",
+     "size": 85.20133022529416
+    },
+    {
+     "fill": "C4EB5E",
+     "size": 68.5009832603943
+    },
+    {
+     "fill": "C4EB5E",
+     "size": 2.4800431481719323
+    },
+    {
+     "fill": "43C2D1",
+     "size": 2.4800431481719323
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,1225 @@
+{
+ "slide": 64,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Global IT Market Map"
+     }
+    ]
+   }
+  ],
+  "text": "Global IT Market Map",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Applications continue to be a dominant segment in the 2+ trillion $ IT industry."
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "Applications continue to be a dominant segment in the 2+ trillion $ IT industry.\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Industry data"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Industry data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   533400,
+   6477000,
+   1370888,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1673860,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total",
+    "seg_labels_name"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 24,
+     "share": 0.55
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "white_text": {
+     "n": 21
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.17,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total = $2,069B"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 5,
+     "derived": true
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 21,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 48.62,
+     "T": 61.24,
+     "R": 569.77,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Applications",
+     "color": "72A5A5"
+    },
+    {
+     "name": "Custom Software",
+     "color": "9EC6BE"
+    },
+    {
+     "name": "Middleware",
+     "color": "CDE3E0"
+    },
+    {
+     "name": "Operating Systems",
+     "color": "B8D87A"
+    },
+    {
+     "name": "Hardware Support",
+     "color": "97B546"
+    },
+    {
+     "name": "Networks/Other",
+     "color": "7A913A"
+    },
+    {
+     "name": "Infastructure",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Hosting",
+     "color": "99873A"
+    },
+    {
+     "name": "Application Outsourcing",
+     "color": "C9B86F"
+    },
+    {
+     "name": "Application Mgmt",
+     "color": "6ABABA"
+    },
+    {
+     "name": "PCs",
+     "color": "328484"
+    },
+    {
+     "name": "Tablets",
+     "color": "1F6665"
+    },
+    {
+     "name": "Servers",
+     "color": "8C506E"
+    },
+    {
+     "name": "Storage",
+     "color": "7C3D58"
+    },
+    {
+     "name": "Peripherals",
+     "color": "622442"
+    },
+    {
+     "name": "Other",
+     "color": "72A5A5"
+    },
+    {
+     "name": "Strategy and Other",
+     "color": "9EC6BE"
+    },
+    {
+     "name": "Systems Integration",
+     "color": "CDE3E0"
+    },
+    {
+     "name": "Telcos",
+     "color": "B8D87A"
+    },
+    {
+     "name": "Enterprise & SMB",
+     "color": "97B546"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Software"
+     ],
+     "total": [
+      "$542B"
+     ],
+     "width": 542.0,
+     "width_kind": "value",
+     "total_label_value": 542.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Applications",
+       "value": 234.4692,
+       "share": 0.4326,
+       "color": "72A5A5",
+       "label": [
+        "Applications"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Custom Software",
+       "value": 132.1288,
+       "share": 0.24378,
+       "color": "9EC6BE",
+       "label": [
+        "Custom Software"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Middleware",
+       "value": 140.92,
+       "share": 0.26,
+       "color": "CDE3E0",
+       "label": [
+        "Middleware"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Operating Systems",
+       "value": 34.482,
+       "share": 0.06362,
+       "color": "B8D87A",
+       "label": [
+        "Operating Systems"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Outsourcing & Maintenance"
+     ],
+     "total": [
+      "$411B"
+     ],
+     "width": 411.004,
+     "width_kind": "value",
+     "total_label_value": 411.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Hardware Support",
+       "value": 67.9506,
+       "share": 0.16533,
+       "color": "97B546",
+       "label": [
+        "Hardware Support"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Networks/Other",
+       "value": 98.1262,
+       "share": 0.23875,
+       "color": "7A913A",
+       "label": [
+        "Networks/Other"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Infastructure",
+       "value": 75.2459,
+       "share": 0.18308,
+       "color": "7A6A2E",
+       "label": [
+        "Infastructure"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Hosting",
+       "value": 72.2497,
+       "share": 0.17579,
+       "color": "99873A",
+       "label": [
+        "Hosting"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Application Outsourcing",
+       "value": 75.5459,
+       "share": 0.18381,
+       "color": "C9B86F",
+       "label": [
+        "Application",
+        "Outsourcing"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Application Mgmt",
+       "value": 21.8857,
+       "share": 0.05325,
+       "color": "6ABABA",
+       "label": [
+        "Application Mgmt"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Computer Equipment"
+     ],
+     "total": [
+      "$404B"
+     ],
+     "width": 403.9959,
+     "width_kind": "value",
+     "total_label_value": 404.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "PCs",
+       "value": 134.0997,
+       "share": 0.33193,
+       "color": "328484",
+       "label": [
+        "PCs"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Tablets",
+       "value": 21.0848,
+       "share": 0.05219,
+       "color": "1F6665",
+       "label": [
+        "Tablets"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Servers",
+       "value": 69.1486,
+       "share": 0.17116,
+       "color": "8C506E",
+       "label": [
+        "Servers"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Storage",
+       "value": 51.6595,
+       "share": 0.12787,
+       "color": "7C3D58",
+       "label": [
+        "Storage"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Peripherals",
+       "value": 70.9464,
+       "share": 0.17561,
+       "color": "622442",
+       "label": [
+        "Peripherals"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Other",
+       "value": 57.0569,
+       "share": 0.14123,
+       "color": "72A5A5",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Consulting & SI"
+     ],
+     "total": [
+      "$389B"
+     ],
+     "width": 388.9999,
+     "width_kind": "value",
+     "total_label_value": 389.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Strategy and Other",
+       "value": 156.3196,
+       "share": 0.40185,
+       "color": "9EC6BE",
+       "label": [
+        "Strategy and",
+        "Other"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Systems Integration",
+       "value": 232.6803,
+       "share": 0.59815,
+       "color": "CDE3E0",
+       "label": [
+        "Systems",
+        "Integration"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Communications Equipment"
+     ],
+     "total": [
+      "$322B"
+     ],
+     "width": 322.0,
+     "width_kind": "value",
+     "total_label_value": 322.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Telcos",
+       "value": 193.2193,
+       "share": 0.60006,
+       "color": "B8D87A",
+       "label": [
+        "Telcos"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Enterprise & SMB",
+       "value": 128.7807,
+       "share": 0.39994,
+       "color": "97B546",
+       "label": [
+        "Enterprise &",
+        "SMB"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Software"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Outsourcing &",
+       "Maintenance"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Computer",
+       "Equipment"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Consulting & SI"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Communications",
+       "Equipment"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Applications"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Custom Software"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Middleware"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Operating Systems"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Hardware Support"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Networks/Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Infastructure"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Hosting"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Application",
+       "Outsourcing"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Application Mgmt"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "PCs"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Tablets"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Servers"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Storage"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Peripherals"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Strategy and",
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Systems",
+       "Integration"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Telcos"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Enterprise &",
+       "SMB"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$542B"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$411B"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$404B"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$389B"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$322B"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total = $2,069B"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 80
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.17,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

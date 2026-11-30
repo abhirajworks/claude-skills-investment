@@ -1,0 +1,1038 @@
+{
+ "slide": 287,
+ "chart_type": "bubble",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Customer Segmentation Example"
+     }
+    ]
+   }
+  ],
+  "text": "Customer Segmentation Example",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1800"
+      },
+      "text": "Add a 100% stacked bar to show the mix and include a legend to your bubble chart with detailed segment descriptions."
+     }
+    ]
+   }
+  ],
+  "text": "Add a 100% stacked bar to show the mix and include a legend to your bubble chart with detailed segment descriptions.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": null,
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    -175072,
+    1654716,
+    2713517,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "labels_inside",
+    "white_text"
+   ],
+   "semantic": [],
+   "options": {
+    "labels_inside": {
+     "n": 14,
+     "share": 0.88
+    },
+    "white_text": {
+     "n": 3
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 3,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 49.36,
+     "T": 61.47,
+     "R": 148.07,
+     "B": 317.35,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Senior Bargain Hunters",
+     "color": "2B303D"
+    },
+    {
+     "name": "Premium Brand Suburbans",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Contented Treaters",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Social Newbies",
+     "color": "3DE097"
+    },
+    {
+     "name": "Kitchen Casuals",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Engaged Explorers",
+     "color": "EA4D34"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "By Segment"
+     ],
+     "total": [
+      "84M"
+     ],
+     "width": 1.0,
+     "width_kind": "relative",
+     "total_label_value": 84.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Senior Bargain Hunters",
+       "value": 21.84,
+       "share": 0.26,
+       "color": "2B303D",
+       "label": [
+        "Senior Bargain",
+        "Hunters",
+        "26%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Premium Brand Suburbans",
+       "value": 15.96,
+       "share": 0.19,
+       "color": "A9CF41",
+       "label": [
+        "Premium Brand",
+        "Suburbans",
+        "19%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Contented Treaters",
+       "value": 14.28,
+       "share": 0.17,
+       "color": "FF9C52",
+       "label": [
+        "Contented Treaters",
+        "17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Social Newbies",
+       "value": 11.76,
+       "share": 0.14,
+       "color": "3DE097",
+       "label": [
+        "Social Newbies",
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Kitchen Casuals",
+       "value": 11.76,
+       "share": 0.14,
+       "color": "6E7A9C",
+       "label": [
+        "Kitchen Casuals",
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Engaged Explorers",
+       "value": 8.4,
+       "share": 0.1,
+       "color": "EA4D34",
+       "label": [
+        "Engaged Explorers",
+        "10%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "By Segment"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_2",
+      "lines": [
+       "Contented Treaters",
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Senior Bargain",
+       "Hunters",
+       "26%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Kitchen Casuals",
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Engaged Explorers",
+       "10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Social Newbies",
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Premium Brand",
+       "Suburbans",
+       "19%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "84M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 24
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    2146853,
+    1857442,
+    6729642,
+    4726629
+   ],
+   "chart_type": "bubble",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "curves",
+    "labels_inside",
+    "legend",
+    "plot_lines",
+    "point_labels",
+    "white_text"
+   ],
+   "semantic": [
+    "point_labels",
+    "axis_labels_low_high"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 4,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "legend": {
+     "n": 6,
+     "position": "right",
+     "swatch": [
+      "circle"
+     ]
+    },
+    "labels_inside": {
+     "n": 14,
+     "share": 0.38
+    },
+    "white_text": {
+     "n": 3
+    },
+    "curves": {
+     "n": 18
+    },
+    "axis_title": {
+     "n": 4,
+     "texts": [
+      "Low",
+      "Low",
+      "High",
+      "High"
+     ],
+     "aliases": [
+      "axis_labels_low_high"
+     ],
+     "params": {
+      "text": "Low / High at the axis ends"
+     }
+    },
+    "chart_titles": {
+     "texts": [
+      "Average Spend per Bottle",
+      "High"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "plot_lines": {
+     "aliases": [
+      "quadrant_dividers"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "quadrant_divider",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.5,
+       "color": "000000",
+       "mid": true
+      },
+      {
+       "orient": "v",
+       "kind": "quadrant_divider",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.5,
+       "color": "000000",
+       "mid": true
+      }
+     ]
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 25.96,
+     "T": 62.15,
+     "R": 410.67,
+     "B": 302.58,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": "Senior Bargain Hunters",
+     "color": "2B303D"
+    },
+    {
+     "name": "Contented Treaters",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Kitchen Casuals",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Social Newbies",
+     "color": "3DE097"
+    },
+    {
+     "name": "Premium Brand Suburbans",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Engaged Explorers",
+     "color": "EA4D34"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.21047,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Senior Bargain Hunters",
+       "value": null,
+       "share": null,
+       "color": "2B303D",
+       "label": [
+        "Senior",
+        "Bargain",
+        "Hunters"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.17019,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Contented Treaters",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Contented",
+        " Treaters"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.15444,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Kitchen Casuals",
+       "value": null,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "Kitchen",
+        "Casuals"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Consumption Frequency"
+     ],
+     "total": null,
+     "width": 0.15444,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Social Newbies",
+       "value": null,
+       "share": null,
+       "color": "3DE097",
+       "label": [
+        "Social",
+        "Newbies"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.17992,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Premium Brand Suburbans",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Premium",
+        "Brand",
+        "Suburbans"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.13053,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Engaged Explorers",
+       "value": null,
+       "share": null,
+       "color": "EA4D34",
+       "label": [
+        "Engaged",
+        " Explorers"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s3",
+      "lines": [
+       "Consumption Frequency"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Senior",
+       "Bargain",
+       "Hunters"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Premium",
+       "Brand",
+       "Suburbans"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Social",
+       "Newbies"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Kitchen",
+       "Casuals"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Contented",
+       " Treaters"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Engaged",
+       " Explorers"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Average Spend per Bottle"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "High"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Low",
+       "Low"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "High"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Younger, diverse"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "EA4D34"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Young, rely on",
+       "recommendations",
+       "Older, consume",
+       "mostly at home,",
+       "stick to known"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3DE097"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Middle to older",
+       "aged, affluent,",
+       "diverse selection",
+       "Middle to older",
+       "aged, stick to",
+       "known wines",
+       "Older,",
+       "knowledgable,",
+       "limited selection"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF9C52"
+      }
+     }
+    ],
+    "point_label": [
+     {
+      "target": null,
+      "lines": [
+       "wines"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "wine styles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     }
+    ]
+   },
+   "formats": {},
+   "pens": [
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "2B303D"
+    },
+    {
+     "fill": "A9CF41"
+    },
+    {
+     "fill": "FF9C52"
+    },
+    {
+     "fill": "3DE097"
+    },
+    {
+     "fill": "6E7A9C"
+    },
+    {
+     "fill": "EA4D34"
+    },
+    {
+     "fill": "FF9C52"
+    },
+    {
+     "fill": "A9CF41"
+    },
+    {
+     "fill": "6E7A9C"
+    },
+    {
+     "fill": "2B303D"
+    },
+    {
+     "fill": "3DE097"
+    },
+    {
+     "fill": "EA4D34"
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "values recovered for 0 of 12 items",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "values recovered for 0 of 12 items",
+   "spec generate_ok is False"
+  ]
+ }
+}

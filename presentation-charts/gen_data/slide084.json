@@ -1,0 +1,1833 @@
+{
+ "slide": 84,
+ "chart_type": "marimekko",
+ "variant": "legend",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Auto Industry Market Map"
+     }
+    ]
+   }
+  ],
+  "text": "US Auto Industry Market Map",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Cars and SUVs are largest segments and both are very fragmented with the top 5 models having under 30% share. The pick-up segment is much more consolidated."
+     }
+    ]
+   }
+  ],
+  "text": "Cars and SUVs are largest segments and both are very fragmented with the top 5 models having under 30% share. The pick-up segment is much more consolidated.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source:  "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://www.goodcarbadcar.net/",
+      "text": "Good Car Bad Car"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source:  Good Car Bad Car",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   423333,
+   6477000,
+   3158067,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    565848,
+    1708836,
+    8229600,
+    4876800
+   ],
+   "chart_type": "marimekko",
+   "variant": "legend",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "fill_repeats_in_stack",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "rotated_text",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 11,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 38,
+     "share": 0.57
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 4
+    },
+    "rotated_text": {
+     "n": 1,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 34
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "1F6665",
+      "7A6A2E",
+      "7A913A",
+      "97B546",
+      "99873A",
+      "B8D87A",
+      "C9B86F"
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.27,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "16,483,620"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 4,
+     "labelled": 4
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "2014 Sales by Model"
+     ]
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 4,
+     "derived": true
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 34,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 36.92,
+     "T": 61.44,
+     "R": 580.67,
+     "B": 349.29,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Toyota Camry",
+     "color": "7A913A"
+    },
+    {
+     "name": "Honda Accord",
+     "color": "97B546"
+    },
+    {
+     "name": "Toyota Corolla/Matrix",
+     "color": "7A913A"
+    },
+    {
+     "name": "Nissan Altima",
+     "color": "B8D87A"
+    },
+    {
+     "name": "Honda Civic",
+     "color": "97B546"
+    },
+    {
+     "name": "Ford Fusion",
+     "color": "99873A"
+    },
+    {
+     "name": "Chevrolet Cruze",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Hyundai Elantra",
+     "color": "1F6665"
+    },
+    {
+     "name": "Ford Focus",
+     "color": "99873A"
+    },
+    {
+     "name": "Hyundai Sonata",
+     "color": "1F6665"
+    },
+    {
+     "name": "Chevrolet Malibu",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Nissan Sentra",
+     "color": "B8D87A"
+    },
+    {
+     "name": "VW Jetta",
+     "color": "511D3E"
+    },
+    {
+     "name": "Kia Optima",
+     "color": "328484"
+    },
+    {
+     "name": "Other",
+     "color": "DDDDDD"
+    },
+    {
+     "name": "Honda CR-V",
+     "color": "97B546"
+    },
+    {
+     "name": "Ford Escape",
+     "color": "99873A"
+    },
+    {
+     "name": "Toyota RAV",
+     "color": "7A913A"
+    },
+    {
+     "name": "Chevrolet Equinox",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Ford Explorer",
+     "color": "99873A"
+    },
+    {
+     "name": "Nissan Rogue",
+     "color": "B8D87A"
+    },
+    {
+     "name": "Jeep Grand Cherokee",
+     "color": "C9B86F"
+    },
+    {
+     "name": "Jeep Cherokee",
+     "color": "C9B86F"
+    },
+    {
+     "name": "Jeep Wrangler",
+     "color": "C9B86F"
+    },
+    {
+     "name": "Subaru Forester",
+     "color": "C4E599"
+    },
+    {
+     "name": "Ford F-Series",
+     "color": "99873A"
+    },
+    {
+     "name": "Chevrolet Silverado",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Ram P/U",
+     "color": "C9B86F"
+    },
+    {
+     "name": "GMC Sierra",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Toyota Tacoma",
+     "color": "7A913A"
+    },
+    {
+     "name": "Minivans and Commercial Vans",
+     "color": "DDDDDD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Cars"
+     ],
+     "total": [
+      "7,935,161"
+     ],
+     "width": 7935002.2968,
+     "width_kind": "value",
+     "total_label_value": 7935161.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Toyota Camry",
+       "value": 428578.0456,
+       "share": 0.05401,
+       "color": "7A913A",
+       "label": [
+        "Toyota Camry 428,606"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Honda Accord",
+       "value": 388346.7793,
+       "share": 0.04894,
+       "color": "97B546",
+       "label": [
+        "Honda Accord 388,374"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Toyota Corolla/Matrix",
+       "value": 339466.1876,
+       "share": 0.04278,
+       "color": "7A913A",
+       "label": [
+        "Toyota Corolla/Matrix 339,498"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Nissan Altima",
+       "value": 335657.3103,
+       "share": 0.0423,
+       "color": "B8D87A",
+       "label": [
+        "Nissan Altima 335,644"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Honda Civic",
+       "value": 325976.4139,
+       "share": 0.04108,
+       "color": "97B546",
+       "label": [
+        "Honda Civic 325,981"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Ford Fusion",
+       "value": 306852.6759,
+       "share": 0.03867,
+       "color": "99873A",
+       "label": [
+        "Ford Fusion 306,860"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Chevrolet Cruze",
+       "value": 273048.89,
+       "share": 0.03441,
+       "color": "7A6A2E",
+       "label": [
+        "Chevrolet Cruze 273,060"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Hyundai Elantra",
+       "value": 222025.8048,
+       "share": 0.02798,
+       "color": "1F6665",
+       "label": [
+        "Hyundai Elantra 222,023"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "Ford Focus",
+       "value": 219645.2565,
+       "share": 0.02768,
+       "color": "99873A",
+       "label": [
+        "Ford Focus 219,634"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Hyundai Sonata",
+       "value": 216947.3017,
+       "share": 0.02734,
+       "color": "1F6665",
+       "label": [
+        "Hyundai Sonata 216,936"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_10",
+       "series": "Chevrolet Malibu",
+       "value": 188539.4254,
+       "share": 0.02376,
+       "color": "7A6A2E",
+       "label": [
+        "Chevrolet Malibu 188,519"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_11",
+       "series": "Nissan Sentra",
+       "value": 183222.8675,
+       "share": 0.02309,
+       "color": "B8D87A",
+       "label": [
+        "Nissan Sentra 183,268"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_12",
+       "series": "VW Jetta",
+       "value": 160845.7135,
+       "share": 0.02027,
+       "color": "511D3E",
+       "label": [
+        "VW Jetta 160,873"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_13",
+       "series": "Kia Optima",
+       "value": 159020.6264,
+       "share": 0.02004,
+       "color": "328484",
+       "label": [
+        "Kia Optima 159,020"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_14",
+       "series": "Other",
+       "value": 4186828.9984,
+       "share": 0.52763,
+       "color": "DDDDDD",
+       "label": [
+        "Other 4,186,865"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Crossovers/SUVs"
+     ],
+     "total": [
+      "5,314,878"
+     ],
+     "width": 5314931.1487,
+     "width_kind": "value",
+     "total_label_value": 5314878.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Honda CR-V",
+       "value": 334996.7603,
+       "share": 0.06303,
+       "color": "97B546",
+       "label": [
+        "Honda CR-V 335,019"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Ford Escape",
+       "value": 306190.1216,
+       "share": 0.05761,
+       "color": "99873A",
+       "label": [
+        "Ford Escape 306,212"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Toyota RAV",
+       "value": 267710.4049,
+       "share": 0.05037,
+       "color": "7A913A",
+       "label": [
+        "Toyota RAV4 267,698"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Chevrolet Equinox",
+       "value": 242252.1392,
+       "share": 0.04558,
+       "color": "7A6A2E",
+       "label": [
+        "Chevrolet Equinox 242,242"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Ford Explorer",
+       "value": 209990.8298,
+       "share": 0.03951,
+       "color": "99873A",
+       "label": [
+        "Ford Explorer 209,994"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Nissan Rogue",
+       "value": 199201.6274,
+       "share": 0.03748,
+       "color": "B8D87A",
+       "label": [
+        "Nissan Rogue 199,199"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Jeep Grand Cherokee",
+       "value": 183788.4812,
+       "share": 0.03458,
+       "color": "C9B86F",
+       "label": [
+        "Jeep Grand Cherokee 183,786"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "Jeep Cherokee",
+       "value": 178526.752,
+       "share": 0.03359,
+       "color": "C9B86F",
+       "label": [
+        "Jeep Cherokee 178,508"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_8",
+       "series": "Jeep Wrangler",
+       "value": 175337.8252,
+       "share": 0.03299,
+       "color": "C9B86F",
+       "label": [
+        "Jeep Wrangler 175,328"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_9",
+       "series": "Subaru Forester",
+       "value": 159977.8278,
+       "share": 0.0301,
+       "color": "C4E599",
+       "label": [
+        "Subaru Forester 159,953"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_10",
+       "series": "Other",
+       "value": 3056958.3793,
+       "share": 0.57517,
+       "color": "DDDDDD",
+       "label": [
+        "Other 3,056,939"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Pick-up Trucks"
+     ],
+     "total": [
+      "2,320,219"
+     ],
+     "width": 2320242.2022,
+     "width_kind": "value",
+     "total_label_value": 2320219.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Ford F-Series",
+       "value": 753862.3553,
+       "share": 0.32491,
+       "color": "99873A",
+       "label": [
+        "Ford F-Series",
+        "753,851"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Chevrolet Silverado",
+       "value": 529752.4021,
+       "share": 0.22832,
+       "color": "7A6A2E",
+       "label": [
+        "Chevrolet",
+        "Silverado",
+        "529,755"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Ram P/U",
+       "value": 439797.5114,
+       "share": 0.18955,
+       "color": "C9B86F",
+       "label": [
+        "Ram P/U",
+        "439,789"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "GMC Sierra",
+       "value": 211835.9947,
+       "share": 0.0913,
+       "color": "7A6A2E",
+       "label": [
+        "GMC Sierra",
+        "211,833"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Toyota Tacoma",
+       "value": 155037.0336,
+       "share": 0.06682,
+       "color": "7A913A",
+       "label": [
+        "Toyota Tacoma",
+        "155,041"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Other",
+       "value": 229956.9051,
+       "share": 0.09911,
+       "color": "DDDDDD",
+       "label": [
+        "Other 229,950"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Other"
+     ],
+     "total": [
+      "913,362"
+     ],
+     "width": 913362.0,
+     "width_kind": "value",
+     "total_label_value": 913362.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Minivans and Commercial Vans",
+       "value": 913362.0,
+       "share": 1.0,
+       "color": "DDDDDD",
+       "label": [
+        "Minivans and Commercial Vans  913,362"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Cars"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Crossovers/SUVs"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Pick-up Trucks"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_14",
+      "lines": [
+       "Other 4,186,865"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Toyota Camry 428,606"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Honda Accord 388,374"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Toyota Corolla/Matrix 339,498"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Nissan Altima 335,644"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Honda Civic 325,981"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Ford Fusion 306,860"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Chevrolet Cruze 273,060"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Hyundai Elantra 222,023"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "Ford Focus 219,634"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_9",
+      "lines": [
+       "Hyundai Sonata 216,936"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_10",
+      "lines": [
+       "Chevrolet Malibu 188,519"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_11",
+      "lines": [
+       "Nissan Sentra 183,268"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_12",
+      "lines": [
+       "VW Jetta 160,873"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_13",
+      "lines": [
+       "Kia Optima 159,020"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_10",
+      "lines": [
+       "Other 3,056,939"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Honda CR-V 335,019"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Ford Escape 306,212"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Toyota RAV4 267,698"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Chevrolet Equinox 242,242"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Ford Explorer 209,994"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Nissan Rogue 199,199"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Jeep Grand Cherokee 183,786"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "Jeep Cherokee 178,508"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_8",
+      "lines": [
+       "Jeep Wrangler 175,328"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_9",
+      "lines": [
+       "Subaru Forester 159,953"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Other 229,950"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Ford F-Series",
+       "753,851"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Chevrolet",
+       "Silverado",
+       "529,755"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Ram P/U",
+       "439,789"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "GMC Sierra",
+       "211,833"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Toyota Tacoma",
+       "155,041"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Minivans and Commercial Vans  913,362"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "7,935,161"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "5,314,878"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "2,320,219"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "913,362"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "16,483,620"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "2014 Sales by Model"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "DDDDDD"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "VW"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "511D3E"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Kia"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "328484"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Hyundai"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "1F6665"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Chrysler"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "C9B86F"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Ford"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "99873A"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "GM"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "7A6A2E"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Subaru"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "C4E599"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Nissan"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "B8D87A"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Honda"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "97B546"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Toyota"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "7A913A"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 132
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

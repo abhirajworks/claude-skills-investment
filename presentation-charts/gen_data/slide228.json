@@ -1,0 +1,1383 @@
+{
+ "slide": 228,
+ "chart_type": "stacked_column",
+ "variant": "diverging",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The Decline of Branch Banking"
+     }
+    ]
+   }
+  ],
+  "text": "The Decline of Branch Banking",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "In every year between 2010 and 2020, there were more bank branch closings than openings. Last year,1,251 branches opened and 2,788 closed."
+     }
+    ]
+   }
+  ],
+  "text": "In every year between 2010 and 2020, there were more bank branch closings than openings. Last year,1,251 branches opened and 2,788 closed.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1215795,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1200"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1200"
+      },
+      "hlink": "https://banks.data.fdic.gov/bankfind-suite/oscr",
+      "text": "Federal Deposit Insurance Corporation"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1200"
+    }
+   }
+  ],
+  "text": "Source: Federal Deposit Insurance Corporation",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   482480,
+   6489709,
+   6094489,
+   276999
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    566864,
+    1755982,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column",
+   "variant": "diverging",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "connectors",
+    "data_rows",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "marker_series",
+    "negatives",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "negatives",
+    "value_labels_top"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "legend": {
+     "n": 3,
+     "position": "right",
+     "swatch": [
+      "line_dot",
+      "square"
+     ],
+     "line_samples": 1
+    },
+    "labels_inside": {
+     "n": 10,
+     "share": 0.22
+    },
+    "labels_above": {
+     "stacks": 11,
+     "labelled": 10
+    },
+    "col_totals": {
+     "stacks": 10,
+     "labelled": 10
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Net Change in US Bank Branches"
+     ]
+    },
+    "marker_series": {
+     "count": 10,
+     "width_pt": [
+      2.25
+     ],
+     "dash": [
+      "custom"
+     ],
+     "color": [
+      "55565A"
+     ],
+     "geometry": {
+      "h": 10
+     },
+     "pen_class": "marker",
+     "legend_sample": true
+    },
+    "marker_labels": {
+     "n": 10,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 3.24,
+     "T": 55.58,
+     "R": 550.97,
+     "B": 303.19,
+     "unit": "pt"
+    },
+    "bar_gap": 0.3,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Closings",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Openings",
+     "color": "43C2D1"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "1,901"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "1,623"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "1,470"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "1,351"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": [
+      "1,209"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": [
+      "1,084"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": [
+      "1,065"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": [
+      "1,563"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": [
+      "1,460"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": [
+      "1,251"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Closings",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "Openings",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "1,901"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "1,623"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "1,470"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "1,351"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "1,209"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "1,084"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "1,065"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "1,563"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "1,460"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "1,251"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_bottom": [
+     {
+      "target": "s7",
+      "lines": [
+       "3,134"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "3,090"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "2011"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2012"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2013"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2014"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2015"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2016"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2018"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2019"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2020"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s9"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Net",
+       "Change"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s9"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,364"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,500"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,570"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,689"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,788"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s9"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,826"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,986"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,996"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Net Change in US Bank Branches"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "marker": [
+     {
+      "target": null,
+      "lines": [
+       "463"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "947"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,030"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,480"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,537"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s9"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,571"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,630"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,645"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,742"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,921"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Openings"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Closings"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 80
+    },
+    {
+     "role": "dashed_mark",
+     "color": "55565A",
+     "width_pt": 2.25,
+     "dash": "custom",
+     "dash_pattern": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+     ],
+     "count": 10
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "dashed_mark",
+     "color": "55565A",
+     "width_pt": 2.25,
+     "dash": "dot",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s0_1 has no value",
+     "segment s1_0 has no value",
+     "segment s1_1 has no value",
+     "segment s2_0 has no value",
+     "segment s2_1 has no value",
+     "segment s3_0 has no value",
+     "segment s3_1 has no value",
+     "segment s4_0 has no value",
+     "segment s4_1 has no value",
+     "segment s5_0 has no value",
+     "segment s5_1 has no value"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s0_1 has no value",
+   "segment s1_0 has no value",
+   "segment s1_1 has no value",
+   "segment s2_0 has no value",
+   "segment s2_1 has no value",
+   "segment s3_0 has no value",
+   "segment s3_1 has no value",
+   "segment s4_0 has no value",
+   "segment s4_1 has no value",
+   "segment s5_0 has no value",
+   "segment s5_1 has no value"
+  ]
+ }
+}

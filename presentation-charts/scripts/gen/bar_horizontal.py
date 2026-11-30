@@ -57,7 +57,7 @@ LAST = {}                # debug: last computed plot area
 
 
 _RAMP_KEYS = ('lime', 'cyan', 'slate', 'orange', 'coral', 'mint', 'grey')
-# series colours: the seven the reference tool base colours, then the same seven ramps at their darker / lighter steps (35 distinct colours)
+# series colours: the seven gallery base colours, then the same seven ramps at their darker / lighter steps (35 distinct colours)
 SERIES_COLORS = [C.RAMPS[k][i] for i in (1, 3, 0, 4, 2) for k in _RAMP_KEYS]
 
 
@@ -109,7 +109,7 @@ class Row:
 
 # ---------------------------------------------------------------------------------------------- data model
 def _fmt_hu(v, fmt):
-    """common.fmt_value with half-away-from-zero rounding (the reference tool / PowerPoint print 55.25 as 55.3 at one decimal)."""
+    """common.fmt_value with half-away-from-zero rounding (gallery / PowerPoint print 55.25 as 55.3 at one decimal)."""
     d = (fmt or {}).get('decimals') if isinstance(fmt, dict) else None
     if d is not None and v is not None:
         from decimal import Decimal, ROUND_HALF_UP
@@ -216,7 +216,7 @@ def _rows(job):
                 r.cat_lines = cl
             else:
                 r.cat = cl
-    # table rows: the name is the text cell; put numeric cells after it (the reference tool draws name, then the columns)
+    # table rows: the name is the text cell; put numeric cells after it (gallery draws name, then the columns)
     _repair_table_cells(rows)
     # --- end labels
     for rec in labels.get('stack_end', []):
@@ -257,7 +257,7 @@ def _rows(job):
             r.left = rec['lines']; r.left_style = C.label_style(rec, st0)
             rec['_used'] = True
     # a negative end label on a one-segment bar whose value lost its sign (14: '-10%' on a bar of 10): the bar goes left
-    # of zero; its label stays an end label, printed right of the zero line (the reference tool, 14 middle panel)
+    # of zero; its label stays an end label, printed right of the zero line (gallery, 14 middle panel)
     if ctype in ('bar_horizontal', 'bar_horizontal_clustered'):
         for r in rows:
             if r.sign > 0 and r.end and len(r.segs) == 1 and not r.left:
@@ -446,7 +446,7 @@ def _legend_items(job):
 
 
 def _ramp_index(c):
-    """position of a colour's hue in the reference-tool series palette (lime, cyan, slate, orange, coral, mint, grey); an
+    """position of a colour's hue in the gallery series palette (lime, cyan, slate, orange, coral, mint, grey); an
     unlisted colour goes to the nearest ramp entry."""
     c = (c or '').upper()
     best, bi = None, len(_RAMP_KEYS)
@@ -466,7 +466,7 @@ def _ramp_index(c):
 def _legend_free_colors(ch, seg_cols, used, n_need):
     """colours for legend names the data gave no swatch colour for (7: one record 'Europe / Asia / Middle East Africa /
     Americas' with only Europe's swatch). The swatches show the colours the bars use most (a colour on one bar only is
-    a variant, not a legend entry: 7 Zurich 2B303D), listed in the reference tool's series palette order, the order the reference tool assigns
+    a variant, not a legend entry: 7 Zurich 2B303D), listed in gallery's series palette order, the order gallery assigns
     series colours (7: Asia lime, Middle East Africa teal, Americas orange). Taking them in first-bar order put teal on
     Asia while the Asian bars are lime (critic round 3). A warning says when the guess cannot be checked."""
     cnt = {}
@@ -530,7 +530,7 @@ def _leg_pitch(st):
 
 
 def _legend_col(job, x, y, items, st):
-    """a column legend (common.legend with the swatch and pitch scaled like the reference tool's)."""
+    """a column legend (common.legend with the swatch and pitch scaled like gallery's)."""
     sw = _leg_sw()
     for it in items:
         C.rect(job, (x, y, sw, sw), it['color'], 'legend', kind='fill')
@@ -551,7 +551,7 @@ def _legend_row_width(items, st):
 
 
 def _legend_row(job, x, y, items, st):
-    """horizontal legend (the reference tool spacing; common.legend's row step is not the measured one)."""
+    """horizontal legend (gallery spacing; common.legend's row step is not the measured one)."""
     pad = _pad(st)
     for it in items:
         _legend_col(job, x, y, [it], st)
@@ -712,7 +712,7 @@ def _cell_col(r, j, ncol):
 def _repair_table_cells(rows):
     """table rows (name + symbol / number cells) that the extraction stored in another cell order or with one colour
     for the whole row (7: most rows ['Manila', '▼', '74%'] in black, the highlighted rows ['▲', '111%', 'Dubai'] all
-    red). The reference tool keeps one column order for every row and colours cells, not rows:
+    red). gallery keeps one column order for every row and colours cells, not rows:
       - a row whose cells are the same kinds (text / number-or-symbol) in another order takes the order most rows use;
       - a row coloured unlike most rows gives its colour to its number / symbol cells only, the name keeps the
         common colour (7: the red / green goes on the arrow and the %, never on the city);
@@ -1040,7 +1040,7 @@ def build(prs, job, plan_only=False):
         cat_total = wrapw
     left_labels_w = max([_w(r.left[0], r.left_style or st0) for r in rows if r.left] + [0])
     x0 = LEFT_MARGIN + cat_total + CAT_GAP if cat_total > 0 else 2.0
-    # the reference tool caps the category area at a third of the chart width [154, 193, 198: x0 = 0.3312 W]
+    # gallery caps the category area at a third of the chart width [154, 193, 198: x0 = 0.3312 W]
     if ncol <= 1:
         x0 = min(x0, (0.5 if _dense(job, len(rows)) else X0_CAP) * W)
     gw = max([_w(l_, g_[1]) for r in rows if r.gname for g_ in [r.gname] for l_ in g_[0]] + [0.0])
@@ -1248,7 +1248,7 @@ def build(prs, job, plan_only=False):
     for l, s in bottom_titles:
         bot += block_h(l, s)
     slot_bottom = lay['rows_bottom_pt']
-    # explicit plot area (a user setting in the reference tool; never needed for a generated chart)
+    # explicit plot area (a user setting in the original charting tool; never needed for a generated chart)
     ratio = float(lay.get('bar_ratio', opts.get('bar_ratio', BAR_RATIO)) or BAR_RATIO)
     if plan_only:
         return dict(top=job.oy / 12700.0 + slot_top, bottom=job.oy / 12700.0 + slot_bottom)
@@ -1326,7 +1326,7 @@ def build(prs, job, plan_only=False):
             xa, xb = X(a), X(b)
             rr = (xa, r.y, xb - xa, r.h)
             if hair_pen and (s.get('hairline') or xb - xa < 0.75):
-                # a bar thinner than its pen is the pen: a vertical hairline across the row (the reference tool 'hairline bar')
+                # a bar thinner than its pen is the pen: a vertical hairline across the row (gallery 'hairline bar')
                 C.line(job, [(xa, r.y), (xa, r.y + r.h)], hair_pen, 'hair')
                 continue
             if rr[2] <= 0.005:
@@ -1335,7 +1335,7 @@ def build(prs, job, plan_only=False):
                     C.line(job, [(xa, r.y), (xa, r.y + r.h)], dict(color=s.get('color') or 'CAC8C8', width_pt=1.0), 'hair')
                 continue
             C.rect(job, rr, s.get('color') or 'CAC8C8', key=s.get('id') or r.id)
-    # separators: a white outline around every segment (the reference tool draws the four edges with the separator pen)
+    # separators: a white outline around every segment (gallery draws the four edges with the separator pen)
     if sep_pen:
         for r in rows:
             for (a, b, s) in r.parts:
@@ -1554,7 +1554,7 @@ def build(prs, job, plan_only=False):
             if bw_ <= (xb - xa) + 2 or not rec:
                 C.text_lines(job, lines, (xa + xb) / 2 + _pad(sty), r.y + r.h / 2, sty, align='c', valign='middle', key='seg')
             else:
-                # does not fit: right of the bar (the reference tool moves it outside)
+                # does not fit: right of the bar (gallery moves it outside)
                 C.text_lines(job, lines, X(max(p[1] for p in r.parts)) + END_GAP + _pad(sty), r.y + r.h / 2,
                              sty.but(color='000000') if sty.color.upper() == 'FFFFFF' else sty, align='l', valign='middle', key='seg')
 
@@ -1580,7 +1580,7 @@ def build(prs, job, plan_only=False):
             xr_ = max(xa_, xb_) + BR_OUT
             ya, yb_ = a_.y + a_.h / 2, b_.y + b_.h / 2
             tip = xb_ + BR_GAP - bp['width_pt']
-            # the reference tool arrowhead (as on the column family's difference arrows): 4 w long, 2 w half-width, the shaft ending
+            # gallery arrowhead (as on the column family's difference arrows): 4 w long, 2 w half-width, the shaft ending
             # 1 w behind the tip (206: tip 590.63, base 596.63, half 3.0, shaft end 592.13 for w = 1.5)
             w_ = bp['width_pt']
             C.line(job, [(xa_ + BR_GAP, ya), (xr_, ya), (xr_, yb_), (tip + w_, yb_)], bp, 'bracket')
@@ -1600,7 +1600,7 @@ def build(prs, job, plan_only=False):
         # numeric cells are centred on the column centre (= header centre) [213, 140, 208]; a column of words
         # (notes, names) is left-aligned with its header [241]
         words = not any(_numeric_like(t_) for t_, _s in c['cells'].values())
-        # the reference tool centres the advance on the column centre: the pen lands one pad (1/6 em) right of the advance centre
+        # gallery centres the advance on the column centre: the pen lands one pad (1/6 em) right of the advance centre
         ax_, al_ = (xa, 'l') if words else (cxm, 'c')
         for ri, (t_, s) in c['cells'].items():
             if ri < len(rows):

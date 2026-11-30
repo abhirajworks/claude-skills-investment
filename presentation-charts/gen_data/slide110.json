@@ -1,0 +1,1232 @@
+{
+ "slide": 110,
+ "chart_type": "waterfall",
+ "variant": "stacked_steps",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Customer Profitability"
+     }
+    ]
+   }
+  ],
+  "text": "Customer Profitability",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The top 6 clients account for more than 90% of profits. "
+     }
+    ]
+   }
+  ],
+  "text": "The top 6 clients account for more than 90% of profits. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Company information"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company information",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   304800,
+   6477000,
+   1874231,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1750060,
+    8232140,
+    4879340
+   ],
+   "chart_type": "waterfall",
+   "variant": "stacked_steps",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "negatives",
+    "stacked_steps",
+    "total_bar",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "stacked_steps",
+    "negatives",
+    "col_totals"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0",
+       "50",
+       "100",
+       "150",
+       "200",
+       "$250M"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 24,
+     "share": 0.65
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 2
+    },
+    "white_text": {
+     "n": 13
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 2
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Profit Before Taxes"
+     ]
+    },
+    "steps": {
+     "n": 3,
+     "kinds": {
+      "start": 1,
+      "delta": 1,
+      "end": 1
+     },
+     "seq": "S-E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "stacked_steps": {
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "-$71M"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 13,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 61.26,
+     "R": 525.04,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Exxon",
+     "color": "164145"
+    },
+    {
+     "name": "CocaCola",
+     "color": "27717A"
+    },
+    {
+     "name": "Dell",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Microsoft",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Cisco",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Walgreens",
+     "color": "405019"
+    },
+    {
+     "name": "Gilette",
+     "color": "586B22"
+    },
+    {
+     "name": "Apple",
+     "color": "7C9930"
+    },
+    {
+     "name": "Verizon",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Avon",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Other",
+     "color": "2B303D"
+    },
+    {
+     "name": "Michelin",
+     "color": "B7703B"
+    },
+    {
+     "name": "Georgia Pacific",
+     "color": "844210"
+    },
+    {
+     "name": "Thompson",
+     "color": "8695BD"
+    },
+    {
+     "name": "General Motors",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Pfizer",
+     "color": "4E5870"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Profitable Clients"
+     ],
+     "total": [
+      "$218M"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Exxon",
+       "value": 30.0004,
+       "share": null,
+       "color": "164145",
+       "label": [
+        "Exxon"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "CocaCola",
+       "value": 25.0,
+       "share": null,
+       "color": "27717A",
+       "label": [
+        "CocaCola"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Dell",
+       "value": 23.9999,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "Dell"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Microsoft",
+       "value": 22.9998,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Microsoft"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Cisco",
+       "value": 19.9996,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "Cisco"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Walgreens",
+       "value": 16.0003,
+       "share": null,
+       "color": "405019",
+       "label": [
+        "Walgreens"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Gilette",
+       "value": 14.0001,
+       "share": null,
+       "color": "586B22",
+       "label": [
+        "Gilette"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Apple",
+       "value": 13.0,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Apple"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "Verizon",
+       "value": 13.0,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Verizon"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Avon",
+       "value": 9.9998,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "Avon"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_10",
+       "series": "Other",
+       "value": 30.0004,
+       "share": null,
+       "color": "2B303D",
+       "label": [
+        "Other (17)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Unprofitable Clients"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Other",
+       "value": 12.0,
+       "share": null,
+       "color": "D98545",
+       "label": [
+        "Other (11)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Michelin",
+       "value": 9.9998,
+       "share": null,
+       "color": "B7703B",
+       "label": [
+        "Michelin"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Georgia Pacific",
+       "value": 9.9998,
+       "share": null,
+       "color": "844210",
+       "label": [
+        "Georgia Pacific"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Thompson",
+       "value": 10.9999,
+       "share": null,
+       "color": "8695BD",
+       "label": [
+        "Thompson"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "General Motors",
+       "value": 14.0001,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "General Motors"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Pfizer",
+       "value": 14.0001,
+       "share": null,
+       "color": "4E5870",
+       "label": [
+        "Pfizer"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Total PBT"
+     ],
+     "total": [
+      "$147M"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Exxon",
+       "value": 30.0004,
+       "share": null,
+       "color": "164145",
+       "label": [
+        "Exxon"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "CocaCola",
+       "value": 25.0,
+       "share": null,
+       "color": "27717A",
+       "label": [
+        "CocaCola"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Dell",
+       "value": 23.9999,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "Dell"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Microsoft",
+       "value": 22.9998,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Microsoft"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Cisco",
+       "value": 19.9996,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "Cisco"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Walgreens",
+       "value": 16.0003,
+       "share": null,
+       "color": "405019",
+       "label": [
+        "Walgreens"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "Other",
+       "value": 8.9997,
+       "share": null,
+       "color": "3B4254",
+       "label": [
+        "Other (21)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "50",
+      "value": 50.0
+     },
+     {
+      "text": "100",
+      "value": 100.0
+     },
+     {
+      "text": "150",
+      "value": 150.0
+     },
+     {
+      "text": "200",
+      "value": 200.0
+     },
+     {
+      "text": "$250M",
+      "value": 250.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Profitable Clients"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Unprofitable Clients"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Total PBT"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Exxon"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "CocaCola"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Dell"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Microsoft"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Cisco"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Walgreens"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Gilette"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Apple"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "Verizon"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_9",
+      "lines": [
+       "Avon"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_10",
+      "lines": [
+       "Other (17)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Pfizer"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "General Motors"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Thompson"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Georgia Pacific"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Michelin"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Other (11)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Exxon"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "CocaCola"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Dell"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Microsoft"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Cisco"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Walgreens"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_6",
+      "lines": [
+       "Other (21)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-$71M"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$218M"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$147M"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "$250M"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "200"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "150"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "100"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "50"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Profit Before Taxes"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Other (",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 96
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,1448 @@
+{
+ "slide": 244,
+ "chart_type": "bubble",
+ "variant": "quadrant",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Top 10 US Quick Serve Restaurants"
+     }
+    ]
+   }
+  ],
+  "text": "Top 10 US Quick Serve Restaurants",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   305304,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Chick-Fil-A is the leader in sales per unit and is second to Panera in unit growth. McDonald’s is by far the revenue leader."
+     }
+    ]
+   }
+  ],
+  "text": "Chick-Fil-A is the leader in sales per unit and is second to Panera in unit growth. McDonald’s is by far the revenue leader.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   1123992,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.qsrmagazine.com/content/qsr50-2020-top-50-chart",
+      "text": "QSR Magazine"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: QSR Magazine",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   402839,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    349250,
+    1730374,
+    8229600,
+    4882896
+   ],
+   "chart_type": "bubble",
+   "variant": "quadrant",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "bubble_size_key",
+    "curves",
+    "labels_inside",
+    "legend",
+    "plot_lines",
+    "point_labels",
+    "value_axis_x",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "bubble_size_key",
+    "point_labels"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 4,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 13,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "-5%",
+       "-4%",
+       "-3%",
+       "-2%",
+       "-1%",
+       "0%",
+       "1%",
+       "2%",
+       "3%",
+       "4%",
+       "5%",
+       "6%",
+       "7%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 10,
+      "scale": "linear_sparse",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "$0K",
+       "$500K",
+       "$1,000K",
+       "$1,500K",
+       "$2,500K",
+       "$3,000K",
+       "$3,500K",
+       "$4,000K",
+       "$4,500K",
+       "$5,000K"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 6,
+     "position": "right",
+     "swatch": [
+      "circle"
+     ]
+    },
+    "labels_inside": {
+     "n": 2,
+     "share": 0.04
+    },
+    "curves": {
+     "n": 28
+    },
+    "axis_title": {
+     "n": 3,
+     "texts": [
+      "$2,000K",
+      "2019 Average Sales Per Unit ($000)",
+      "Growth in Number of Units 2018-2019"
+     ]
+    },
+    "plot_lines": {
+     "aliases": [
+      "crosshair_lines"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "zero_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.5,
+       "color": "000000",
+       "value": 0
+      },
+      {
+       "orient": "v",
+       "kind": "quadrant_divider",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.5,
+       "color": "000000",
+       "mid": true
+      },
+      {
+       "orient": "h",
+       "kind": "zero_line",
+       "dash": "custom",
+       "dash_pattern": [
+        4.0,
+        6.0,
+        4.0,
+        6.0
+       ],
+       "width_pt": 1.5,
+       "color": "000000",
+       "value": 0
+      }
+     ]
+    },
+    "bubble_size_key": {
+     "captions": [
+      "2019 US",
+      "Sales ($M)"
+     ],
+     "derived": true
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 34.99,
+     "T": 29.99,
+     "R": 563.11,
+     "B": 330.65,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "#6E7A9C",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#FF664D",
+     "color": "FF664D"
+    },
+    {
+     "name": "BURGER SNACK CHICKEN GLOBAL SANDWICH PIZZA",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#3DE097",
+     "color": "3DE097"
+    },
+    {
+     "name": "McDonald's",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "$500K"
+     ],
+     "total": [
+      "Subway"
+     ],
+     "width": 0.08963,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#6E7A9C",
+       "value": 1.4035,
+       "share": null,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "$1,000K"
+     ],
+     "total": [
+      "Starbucks"
+     ],
+     "width": 0.08607,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#A9CF41",
+       "value": 1.3476,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "Domino's"
+     ],
+     "width": 0.07553,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#FF664D",
+       "value": 1.1826,
+       "share": null,
+       "color": "FF664D",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "$1,500K"
+     ],
+     "total": null,
+     "width": 0.13158,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#A9CF41",
+       "value": 2.0603,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.09097,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "BURGER SNACK CHICKEN GLOBAL SANDWICH PIZZA",
+       "value": 1.4244,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.09401,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#3DE097",
+       "value": 1.472,
+       "share": null,
+       "color": "3DE097",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.08903,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "BURGER SNACK CHICKEN GLOBAL SANDWICH PIZZA",
+       "value": 1.394,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "$3,000K"
+     ],
+     "total": null,
+     "width": 0.18019,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "McDonald's",
+       "value": 2.8214,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "McDonald's"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.069,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#6E7A9C",
+       "value": 1.0803,
+       "share": null,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "$4,500K"
+     ],
+     "total": null,
+     "width": 0.09401,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#FF9C52",
+       "value": 1.472,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "-5%",
+      "value": -5.0
+     },
+     {
+      "text": "-4%",
+      "value": -4.0
+     },
+     {
+      "text": "-3%",
+      "value": -3.0
+     },
+     {
+      "text": "-2%",
+      "value": -2.0
+     },
+     {
+      "text": "-1%",
+      "value": -1.0
+     },
+     {
+      "text": "0%",
+      "value": 0.0
+     },
+     {
+      "text": "1%",
+      "value": 1.0
+     },
+     {
+      "text": "2%",
+      "value": 2.0
+     },
+     {
+      "text": "3%",
+      "value": 3.0
+     },
+     {
+      "text": "4%",
+      "value": 4.0
+     },
+     {
+      "text": "5%",
+      "value": 5.0
+     },
+     {
+      "text": "6%",
+      "value": 6.0
+     },
+     {
+      "text": "7%",
+      "value": 7.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "$500K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$1,000K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$1,500K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "$3,000K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "$4,500K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s7_0",
+      "lines": [
+       "McDonald's"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "point_label": [
+     {
+      "target": "s7_0",
+      "lines": [
+       "$40,413M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$21,550M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "$10,000M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$7,100M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Panera Bread",
+       "$5,925M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Chick-Fil-A",
+       "$11,000M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s9"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Taco Bell",
+       "$11,000M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$9,865M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$9,220M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$10,300M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s1",
+      "lines": [
+       "Starbucks"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Subway"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Domino's"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-5%",
+       "$0K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$2,500K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$3,500K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$4,000K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$5,000K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Growth in Number of Units 2018-2019"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$2,000K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2019 Average Sales Per Unit ($000)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s8"
+      }
+     }
+    ],
+    "size_key_caption": [
+     {
+      "target": null,
+      "lines": [
+       "2019 US",
+       "Sales ($M)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Wendy's"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Dunkin'"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Burger King"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "BURGER",
+       "SNACK",
+       "CHICKEN",
+       "GLOBAL",
+       "SANDWICH",
+       "PIZZA"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "point_label": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 25
+    },
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 10
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "crosshair",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "custom",
+     "dash_pattern": [
+      4.0,
+      6.0,
+      4.0,
+      6.0
+     ],
+     "count": 1
+    },
+    {
+     "role": "size_key",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "43C2D1",
+     "size": 40413.0
+    },
+    {
+     "fill": "A9CF41",
+     "size": 21550.00725981006
+    },
+    {
+     "fill": "3DE097",
+     "size": 11000.0050736948
+    },
+    {
+     "fill": "FF9C52",
+     "size": 11000.014175793887
+    },
+    {
+     "fill": "43C2D1",
+     "size": 10300.001750420957
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 9999.998061316324
+    },
+    {
+     "fill": "43C2D1",
+     "size": 9864.99935605268
+    },
+    {
+     "fill": "A9CF41",
+     "size": 9220.004703958477
+    },
+    {
+     "fill": "FF664D",
+     "size": 7100.00343272708
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 5925.0024907525585
+    },
+    {
+     "fill": "43C2D1",
+     "size": 744.0016568217359
+    },
+    {
+     "fill": "FF9C52",
+     "size": 744.0016568217359
+    },
+    {
+     "fill": "3DE097",
+     "size": 744.0016568217359
+    },
+    {
+     "fill": "FF664D",
+     "size": 744.0016568217359
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 744.0016568217359
+    },
+    {
+     "fill": "A9CF41",
+     "size": 744.0016568217359
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False"
+  ]
+ }
+}

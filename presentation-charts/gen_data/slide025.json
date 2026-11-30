@@ -1,0 +1,2388 @@
+{
+ "slide": 25,
+ "chart_type": "bar_horizontal_stacked_100",
+ "variant": "many_rows",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "College Funding Comparison"
+     }
+    ]
+   }
+  ],
+  "text": "College Funding Comparison",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Public funding covers more than 90% of higher education costs in Norway, Austria, Finland and Luxembourg, but less than 40% in countries including the UK, Japan, Chile and the US."
+     }
+    ]
+   }
+  ],
+  "text": "Public funding covers more than 90% of higher education costs in Norway, Austria, Finland and Luxembourg, but less than 40% in countries including the UK, Japan, Chile and the US.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit fontScale=\"92500\"/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: OECD Education at a Glance 2018"
+     }
+    ]
+   }
+  ],
+  "text": "Source: OECD Education at a Glance 2018",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   455930,
+   6489709,
+   3933718,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    483640,
+    1641128,
+    8232140,
+    4879340
+   ],
+   "chart_type": "bar_horizontal_stacked_100",
+   "variant": "many_rows",
+   "features": [
+    "axis_title",
+    "legend",
+    "ref_line",
+    "sorted_desc",
+    "value_axis_x"
+   ],
+   "semantic": [
+    "sorted_desc"
+   ],
+   "options": {
+    "ref_line": {
+     "count": 1,
+     "orient": [
+      "v"
+     ],
+     "width_pt": [
+      2.0
+     ],
+     "dash": [
+      "custom[7.0, 4.0, 7.0, 4.0]"
+     ]
+    },
+    "value_axis_x": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 4,
+     "position": "inside",
+     "swatch": [
+      "square"
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "% of Total Funding"
+     ]
+    },
+    "table_columns_left": {
+     "cells": 33,
+     "columns": 4,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 66.77,
+     "T": 21.9,
+     "R": 552.27,
+     "B": 353.46,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Public ",
+     "color": "4E5870"
+    },
+    {
+     "name": "Private-Household",
+     "color": "7C9930"
+    },
+    {
+     "name": "Private-Other",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "International",
+     "color": "FF9C52"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Norway"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Public ",
+       "value": 95.9756,
+       "share": 0.95976,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Private-Household",
+       "value": 3.8395,
+       "share": 0.0384,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Private-Other",
+       "value": 0.1843,
+       "share": 0.00184,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Austria"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Public ",
+       "value": 93.7685,
+       "share": 0.93769,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Private-Household",
+       "value": 3.0857,
+       "share": 0.03086,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Private-Other",
+       "value": 3.1456,
+       "share": 0.03146,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Finland"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Public ",
+       "value": 93.0572,
+       "share": 0.93057,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Private-Other",
+       "value": 3.4197,
+       "share": 0.0342,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "International",
+       "value": 3.5227,
+       "share": 0.03523,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Luxembourg"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Public ",
+       "value": 92.393,
+       "share": 0.92393,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Private-Household",
+       "value": 2.409,
+       "share": 0.02409,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Private-Other",
+       "value": 1.8772,
+       "share": 0.01877,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "International",
+       "value": 3.3205,
+       "share": 0.0332,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Iceland"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Public ",
+       "value": 89.3052,
+       "share": 0.89306,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Private-Household",
+       "value": 7.6508,
+       "share": 0.07651,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Private-Other",
+       "value": 0.6132,
+       "share": 0.00613,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "International",
+       "value": 2.4305,
+       "share": 0.0243,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Sweden"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Public ",
+       "value": 84.7397,
+       "share": 0.8474,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Private-Household",
+       "value": 0.8064,
+       "share": 0.00806,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Private-Other",
+       "value": 10.4722,
+       "share": 0.10472,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "International",
+       "value": 3.9814,
+       "share": 0.03981,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Slovenia"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Public ",
+       "value": 83.3265,
+       "share": 0.83327,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Private-Household",
+       "value": 10.6765,
+       "share": 0.10677,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Private-Other",
+       "value": 2.3497,
+       "share": 0.0235,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "International",
+       "value": 3.6469,
+       "share": 0.03647,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Belgium"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Public ",
+       "value": 83.018,
+       "share": 0.83018,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Private-Household",
+       "value": 8.5746,
+       "share": 0.08575,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "Private-Other",
+       "value": 5.6313,
+       "share": 0.05631,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_3",
+       "series": "International",
+       "value": 2.7759,
+       "share": 0.02776,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Germany"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Public ",
+       "value": 82.9597,
+       "share": 0.8296,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Private-Other",
+       "value": 15.0429,
+       "share": 0.15043,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_2",
+       "series": "International",
+       "value": 1.9971,
+       "share": 0.01997,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Poland"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Public ",
+       "value": 79.1016,
+       "share": 0.79102,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "Private-Household",
+       "value": 14.052,
+       "share": 0.14052,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_2",
+       "series": "Private-Other",
+       "value": 2.1234,
+       "share": 0.02123,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_3",
+       "series": "International",
+       "value": 4.7225,
+       "share": 0.04723,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "Slovak Republic"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "Public ",
+       "value": 78.7354,
+       "share": 0.78736,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_1",
+       "series": "Private-Household",
+       "value": 10.4623,
+       "share": 0.10462,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_2",
+       "series": "Private-Other",
+       "value": 9.3138,
+       "share": 0.09314,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_3",
+       "series": "International",
+       "value": 1.4881,
+       "share": 0.01488,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": [
+      "France"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "Public ",
+       "value": 77.8378,
+       "share": 0.77838,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s11_1",
+       "series": "Private-Household",
+       "value": 10.706,
+       "share": 0.10706,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s11_2",
+       "series": "Private-Other",
+       "value": 9.5942,
+       "share": 0.09594,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s11_3",
+       "series": "International",
+       "value": 1.862,
+       "share": 0.01862,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": [
+      "Turkey"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "Public ",
+       "value": 74.7597,
+       "share": 0.7476,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s12_1",
+       "series": "Private-Household",
+       "value": 12.4448,
+       "share": 0.12445,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s12_2",
+       "series": "Private-Other",
+       "value": 12.4835,
+       "share": 0.12484,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s12_3",
+       "series": "International",
+       "value": 0.3116,
+       "share": 0.00312,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": [
+      "Ireland"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "Public ",
+       "value": 73.604,
+       "share": 0.73604,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_1",
+       "series": "Private-Household",
+       "value": 21.5389,
+       "share": 0.21539,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_2",
+       "series": "Private-Other",
+       "value": 4.8568,
+       "share": 0.04857,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": [
+      "Greece"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": "Public ",
+       "value": 73.0121,
+       "share": 0.73012,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s14_1",
+       "series": "Private-Other",
+       "value": 11.948,
+       "share": 0.11948,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s14_2",
+       "series": "International",
+       "value": 15.0396,
+       "share": 0.1504,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "category": [
+      "Latvia"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s15_0",
+       "series": "Public ",
+       "value": 72.6156,
+       "share": 0.72616,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s15_1",
+       "series": "Private-Household",
+       "value": 21.496,
+       "share": 0.21496,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s15_2",
+       "series": "Private-Other",
+       "value": 1.1209,
+       "share": 0.01121,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s15_3",
+       "series": "International",
+       "value": 4.7672,
+       "share": 0.04767,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s16",
+     "category": [
+      "Estonia"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s16_0",
+       "series": "Public ",
+       "value": 70.9425,
+       "share": 0.70943,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s16_1",
+       "series": "Private-Household",
+       "value": 6.498,
+       "share": 0.06498,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s16_2",
+       "series": "Private-Other",
+       "value": 17.348,
+       "share": 0.17348,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s16_3",
+       "series": "International",
+       "value": 5.2113,
+       "share": 0.05211,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s17",
+     "category": [
+      "Mexico"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s17_0",
+       "series": "Public ",
+       "value": 70.8636,
+       "share": 0.70864,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s17_1",
+       "series": "Private-Household",
+       "value": 28.841,
+       "share": 0.28841,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s17_2",
+       "series": "Private-Other",
+       "value": 0.2952,
+       "share": 0.00295,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s18",
+     "category": [
+      "Netherlands"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s18_0",
+       "series": "Public ",
+       "value": 67.5384,
+       "share": 0.67539,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s18_1",
+       "series": "Private-Household",
+       "value": 16.1301,
+       "share": 0.1613,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s18_2",
+       "series": "Private-Other",
+       "value": 13.1394,
+       "share": 0.13139,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s18_3",
+       "series": "International",
+       "value": 3.1917,
+       "share": 0.03192,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s19",
+     "category": [
+      "Spain"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s19_0",
+       "series": "Public ",
+       "value": 66.3971,
+       "share": 0.66397,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s19_1",
+       "series": "Private-Household",
+       "value": 28.7916,
+       "share": 0.28792,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s19_2",
+       "series": "Private-Other",
+       "value": 3.0062,
+       "share": 0.03006,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s19_3",
+       "series": "International",
+       "value": 1.8051,
+       "share": 0.01805,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s20",
+     "category": [
+      "Czech Republic"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s20_0",
+       "series": "Public ",
+       "value": 65.3808,
+       "share": 0.65381,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s20_1",
+       "series": "Private-Household",
+       "value": 8.1468,
+       "share": 0.08147,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s20_2",
+       "series": "Private-Other",
+       "value": 11.7624,
+       "share": 0.11762,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s20_3",
+       "series": "International",
+       "value": 14.7095,
+       "share": 0.1471,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s21",
+     "category": [
+      "Hungary"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s21_0",
+       "series": "Public ",
+       "value": 62.9786,
+       "share": 0.62979,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s21_1",
+       "series": "International",
+       "value": 37.0212,
+       "share": 0.37021,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s22",
+     "category": [
+      "Italy"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s22_0",
+       "series": "Public ",
+       "value": 61.7151,
+       "share": 0.61715,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s22_1",
+       "series": "Private-Household",
+       "value": 28.2424,
+       "share": 0.28243,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s22_2",
+       "series": "Private-Other",
+       "value": 7.1157,
+       "share": 0.07116,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s22_3",
+       "series": "International",
+       "value": 2.9264,
+       "share": 0.02926,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s23",
+     "category": [
+      "Israel"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s23_0",
+       "series": "Public ",
+       "value": 58.3893,
+       "share": 0.5839,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s23_1",
+       "series": "Private-Household",
+       "value": 26.0204,
+       "share": 0.26021,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s23_2",
+       "series": "Private-Other",
+       "value": 15.59,
+       "share": 0.1559,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s24",
+     "category": [
+      "Portugal"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s24_0",
+       "series": "Public ",
+       "value": 58.1267,
+       "share": 0.58127,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s24_1",
+       "series": "Private-Household",
+       "value": 26.067,
+       "share": 0.26067,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s24_2",
+       "series": "Private-Other",
+       "value": 5.5192,
+       "share": 0.05519,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s24_3",
+       "series": "International",
+       "value": 10.2866,
+       "share": 0.10287,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s25",
+     "category": [
+      "New Zealand"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s25_0",
+       "series": "Public ",
+       "value": 51.5908,
+       "share": 0.51591,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s25_1",
+       "series": "Private-Household",
+       "value": 33.7722,
+       "share": 0.33772,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s25_2",
+       "series": "Private-Other",
+       "value": 14.6368,
+       "share": 0.14637,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s26",
+     "category": [
+      "Canada"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s26_0",
+       "series": "Public ",
+       "value": 49.0518,
+       "share": 0.49052,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s26_1",
+       "series": "Private-Household",
+       "value": 28.4824,
+       "share": 0.28482,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s26_2",
+       "series": "Private-Other",
+       "value": 22.1331,
+       "share": 0.22133,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s26_3",
+       "series": "International",
+       "value": 0.3324,
+       "share": 0.00332,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s27",
+     "category": [
+      "Australia"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s27_0",
+       "series": "Public ",
+       "value": 37.8201,
+       "share": 0.3782,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s27_1",
+       "series": "Private-Household",
+       "value": 49.8608,
+       "share": 0.49861,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s27_2",
+       "series": "Private-Other",
+       "value": 12.3188,
+       "share": 0.12319,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s28",
+     "category": [
+      "Korea"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s28_0",
+       "series": "Public ",
+       "value": 36.1336,
+       "share": 0.36134,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s28_1",
+       "series": "Private-Household",
+       "value": 45.4386,
+       "share": 0.45439,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s28_2",
+       "series": "Private-Other",
+       "value": 18.4275,
+       "share": 0.18428,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s29",
+     "category": [
+      "United States"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s29_0",
+       "series": "Public ",
+       "value": 35.2045,
+       "share": 0.35205,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s29_1",
+       "series": "Private-Household",
+       "value": 46.2955,
+       "share": 0.46296,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s29_2",
+       "series": "Private-Other",
+       "value": 18.4996,
+       "share": 0.185,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s30",
+     "category": [
+      "Chile"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s30_0",
+       "series": "Public ",
+       "value": 32.4393,
+       "share": 0.32439,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s30_1",
+       "series": "Private-Household",
+       "value": 57.4332,
+       "share": 0.57433,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s30_2",
+       "series": "Private-Other",
+       "value": 10.1272,
+       "share": 0.10127,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s31",
+     "category": [
+      "Japan"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s31_0",
+       "series": "Public ",
+       "value": 32.4158,
+       "share": 0.32416,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s31_1",
+       "series": "Private-Household",
+       "value": 51.8769,
+       "share": 0.51877,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s31_2",
+       "series": "Private-Other",
+       "value": 15.707,
+       "share": 0.15707,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s32",
+     "category": [
+      "United Kingdom"
+     ],
+     "total": null,
+     "width": 0.0303,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s32_0",
+       "series": "Public ",
+       "value": 24.9912,
+       "share": 0.24991,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s32_1",
+       "series": "Private-Household",
+       "value": 48.0081,
+       "share": 0.48008,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s32_2",
+       "series": "Private-Other",
+       "value": 23.398,
+       "share": 0.23398,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s32_3",
+       "series": "International",
+       "value": 3.6024,
+       "share": 0.03602,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "x",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s32",
+      "lines": [
+       "United Kingdom"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s31",
+      "lines": [
+       "Japan"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s30",
+      "lines": [
+       "Chile"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s29",
+      "lines": [
+       "United States"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s28",
+      "lines": [
+       "Korea"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s27",
+      "lines": [
+       "Australia"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s26",
+      "lines": [
+       "Canada"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s25",
+      "lines": [
+       "New Zealand"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s24",
+      "lines": [
+       "Portugal"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s23",
+      "lines": [
+       "Israel"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s22",
+      "lines": [
+       "Italy"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s21",
+      "lines": [
+       "Hungary"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s20",
+      "lines": [
+       "Czech Republic"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s19",
+      "lines": [
+       "Spain"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s18",
+      "lines": [
+       "Netherlands"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s17",
+      "lines": [
+       "Mexico"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s16",
+      "lines": [
+       "Estonia"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s15",
+      "lines": [
+       "Latvia"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s14",
+      "lines": [
+       "Greece"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13",
+      "lines": [
+       "Ireland"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12",
+      "lines": [
+       "Turkey"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11",
+      "lines": [
+       "France"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Slovak Republic"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "Poland"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Germany"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Belgium"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Slovenia"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Sweden"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Iceland"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Luxembourg"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Finland"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Austria"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Norway"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "% of Total Funding"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s32"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "OECD Average Public  66%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Public "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "4E5870"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Private-Household"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "7C9930"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Private-Other"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "C4EB5E"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "International"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF9C52"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 464
+    },
+    {
+     "role": "ref_line",
+     "color": "3B4254",
+     "width_pt": 2.0,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

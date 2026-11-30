@@ -1,6 +1,6 @@
-"""src/gen/column_diff.py - the reference tool difference arrows on column charts, drawn from the data alone.
+"""src/gen/column_diff.py - gallery difference arrows on column charts, drawn from the data alone.
 
-The reference tool has two difference annotations between two bars A (left) and B (right). The data says which kind the chart has
+gallery has two difference annotations between two bars A (left) and B (right). The data says which kind the chart has
 (options.arrows.kinds: 'bracket' or 'vertical'), the pen (bracket_arrow / series / arrow_shaft, colour arrows.colors)
 and the printed difference as an annotation string ('-56%', '153%', '+2.2M' / '(+15%)'). The pair of bars is found from
 the number: it is B - A, A - B, or the change in % of A (or of B), computed from the bars' values (or their printed

@@ -1,8 +1,10 @@
 # line_area (Generate builder)
 
+Copied by the orchestrator from `gen_status/line_area.md` ("How to use", written by the builder, checked by its critic and the audit, round 3, 2026-10-10). Run every command from this skill's folder.
+
 ## How to use
 
-Everything runs from `<this skill's folder>`. Outputs: ONE deck `PROTO\gen\line_area_new.pptx` (overwritten each run; PROTO = scratchpad `...\scratchpad\proto`, never under the repo) and, with `--render`, `PROTO\gen\line_area_new\slide001.png`. The input JSON must live outside `your project folders`. Exit code 2 = the data was refused (the message says why), nothing is written.
+Everything runs from `<this skill's folder>`. Outputs: ONE deck `PROTO\gen\line_area_new.pptx` (overwritten each run; PROTO = scratchpad `...\scratchpad\proto`, never under the repo) and, with `--render`, `PROTO\gen\line_area_new\slide001.png`. The input JSON must live outside `C:\Users\example-user\tester`. Exit code 2 = the data was refused (the message says why), nothing is written.
 
 ```
 cd <this skill's folder>
@@ -10,19 +12,19 @@ python scripts/gen/line_area_make.py --example line --out <folder outside the re
 python scripts/gen/line_area_make.py <folder outside the repo>\la_line.json --render                   # deck + PNG, about 5 s
 ```
 `--example` names: `line`, `area_stacked`, `area_100`, `line_negatives`, `line_arrow`, `line_fractions`, `lines_many`. Without `--out` the JSON prints to the screen.
-One render at a time (render lock). If PowerPoint shows the reference-tool "Welcome" dialog the render blocks: close it by hand, never by script.
+One render at a time (render lock). If PowerPoint shows the gallery "Welcome" dialog the render blocks: close it by hand, never by script.
 
 ### Spec shape (the same for the three types)
 ```
 { "title": "...", "subtitle": "...", "source": "Source: ...",
-  "box_emu": [x, y, w, h]       optional, default [457200, 1902460, 8232140, 4879340] (the default style chart box),
-  "plot_area": {"L": 87.5, "T": 61.2, "R": 551, "B": 311.2}   optional: the plot frame in pt from the box top-left; read through layout.py,
+  "box_emu": [x, y, w, h]       optional, default [457200, 1902460, 8232140, 4879340] (the gallery chart box),
+  "plot_area": {"L": 87.5, "T": 61.2, "R": 551, "B": 311.2}   optional (ADR-0022): the plot frame in pt from the box top-left; read through layout.py,
   "chart": { "chart_type": "line" | "area_stacked" | "area_100",
              "categories": ["2018", ...],                  one text per point (2 or more points)
              "series": [ {"name": "Coal", "values": [..], "color": "3B4254"?, ...}, ... ],   one value per category
              ...options below... } }
 ```
-Colour is optional: default order lime A9CF41, cyan 43C2D1, slate 6E7A9C, orange FF9C52, coral FF664D, mint 3DE097, grey CAC8C8; after 7 series the dark, light and darkest shade of each ramp follow (up to 28).
+Colour is optional: gallery order lime A9CF41, cyan 43C2D1, slate 6E7A9C, orange FF9C52, coral FF664D, mint 3DE097, grey CAC8C8; after 7 series the dark, light and darkest shade of each ramp follow (up to 28).
 
 ### Type `line` (`--example line`: 4 series x 8 years)
 ```json
@@ -84,10 +86,11 @@ Not options of this family: `highlight_bar`, `total_bar`, `stacked_steps`, `conn
 - A change arrow right of the last point with `labels` left to default: the series names move to a legend under the plot (a `NOTE:` is printed). With `labels: "right"` set explicitly, the arrow crosses the end labels.
 
 ### Known limits for new data
-- Without `plot_area` the plot frame comes from the builder's own fraction rules (fitted on 8 default charts): it sits like the default style on similar charts, within about 10 pt on others. With `plot_area` (top level of the spec, pt, box top-left origin) the frame is exactly that; with a value axis or an area chart all four edges are used, without a value axis only left and right (the top and bottom of a no-axis line chart are set by its data).
+- Without `plot_area` the plot frame comes from the builder's own fraction rules (fitted on 8 gallery charts): it sits like the gallery on similar charts, within about 10 pt on others. With `plot_area` (top level of the spec, pt, box top-left origin) the frame is exactly that; with a value axis or an area chart all four edges are used, without a value axis only left and right (the top and bottom of a no-axis line chart are set by its data).
 - Up to 12 series were tried with a right legend, and 9 lines plus CAGR; rows are pushed apart with leader lines and read clearly but get dense. More than about 12 rows will not fit the plot height.
 - Category labels thin out (every k-th from the first) when they would touch; the last category is always printed (it replaces the last k-th label).
+- Dashboards (several panels on one slide) are not made by this command: use the family builders through `picture_test` with the gallery slide.
 - Series names that do not fit beside the plot (taller than 0.66 of the box, with a 0.3-line gap each): cut to one line, then, if still too tall, moved to a right legend; a `NOTE:` says which. Thin area bands whose name does not fit inside: all names move to a right legend (NOTE).
 - A long title or subtitle is set smaller (down to 24 / 12 pt) and then cut, with a NOTE. Tick decimals follow the tick step (0, 2, 4), not the data values.
 - All values equal: the value axis is padded by 10 percent so the line does not lie on the axis. A data row caption wider than the left margin pushes the plot right.
-- Hand-dragged label offsets, `curves`, and the axis-title / column-header positions of individual default charts are not reproducible from data (blockers 2 to 4). A new chart gets the mean placement.
+- Hand-dragged label offsets, `curves`, and the axis-title / column-header positions of individual gallery charts are not reproducible from data (blockers 2 to 4). A new chart gets the mean placement.

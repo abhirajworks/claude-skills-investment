@@ -1,0 +1,3622 @@
+{
+ "slide": 147,
+ "chart_type": "marimekko",
+ "variant": "data_rows",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Boston Area Commercial Real Estate "
+     }
+    ]
+   }
+  ],
+  "text": "Boston Area Commercial Real Estate ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Biotechs"
+     },
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": " relocating should consider Cambridge, which has the highest concentration but is more expensive and has a lower vacancy rate, or 128 West to be near similar firms."
+     }
+    ]
+   }
+  ],
+  "text": "Biotechs relocating should consider Cambridge, which has the highest concentration but is more expensive and has a lower vacancy rate, or 128 West to be near similar firms.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Transwestern RBJ"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Transwestern RBJ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   341752,
+   6550968,
+   1563248,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1826260,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "data_rows",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "data_rows",
+    "fill_repeats_in_stack",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name",
+    "segment_order_varies",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "data_rows:2",
+    "col_totals",
+    "seg_labels_name"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 105,
+     "share": 0.7
+    },
+    "labels_above": {
+     "stacks": 9,
+     "labelled": 9
+    },
+    "white_text": {
+     "n": 30
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "A1C6A3"
+     ]
+    },
+    "segment_order_varies": {
+     "stacks": 9,
+     "key_sources": {
+      "name": 88
+     },
+     "n_conflicts": 37,
+     "conflicts": [
+      [
+       "Accountants",
+       "Business Services"
+      ],
+      [
+       "Accountants",
+       "Real Estate"
+      ],
+      [
+       "Biotech",
+       "Business Services"
+      ],
+      [
+       "Biotech",
+       "Engineering"
+      ],
+      [
+       "Biotech",
+       "Medical Devices"
+      ],
+      [
+       "Biotech",
+       "Software"
+      ]
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.27,
+     "edges": "top_right"
+    },
+    "col_totals": {
+     "stacks": 9,
+     "labelled": 9
+    },
+    "data_rows": {
+     "n": 2
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 30,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 38.02,
+     "T": 40.39,
+     "R": 643.64,
+     "B": 312.36,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Financial Services",
+     "color": "4D6B4D"
+    },
+    {
+     "name": "Law Firms",
+     "color": "827258"
+    },
+    {
+     "name": "Government",
+     "color": "3D6267"
+    },
+    {
+     "name": "Consulting",
+     "color": "CE675D"
+    },
+    {
+     "name": "Insurance",
+     "color": "FFE4A4"
+    },
+    {
+     "name": "Accountants",
+     "color": "708E71"
+    },
+    {
+     "name": "Business Services",
+     "color": "A08D70"
+    },
+    {
+     "name": "Real Estate",
+     "color": "578589"
+    },
+    {
+     "name": "Software",
+     "color": "D38884"
+    },
+    {
+     "name": "Other",
+     "color": "A1C6A3"
+    },
+    {
+     "name": "Publishing",
+     "color": "BB902D"
+    },
+    {
+     "name": "Health Svcs",
+     "color": "8AAA8C"
+    },
+    {
+     "name": "Consumer",
+     "color": "B7A285"
+    },
+    {
+     "name": "Biotech",
+     "color": "79A4A5"
+    },
+    {
+     "name": "Accts",
+     "color": "708E71"
+    },
+    {
+     "name": "Publish",
+     "color": "BB902D"
+    },
+    {
+     "name": "Eng",
+     "color": "923520"
+    },
+    {
+     "name": "Edu",
+     "color": "E0B343"
+    },
+    {
+     "name": "Comms",
+     "color": "A1C6A3"
+    },
+    {
+     "name": "Engineering",
+     "color": "923520"
+    },
+    {
+     "name": "Education",
+     "color": "E0B343"
+    },
+    {
+     "name": "Bus Svcs",
+     "color": "A08D70"
+    },
+    {
+     "name": "Chemicals",
+     "color": "D3C0A9"
+    },
+    {
+     "name": "Utilities",
+     "color": "F3C74C"
+    },
+    {
+     "name": "Medical Devices",
+     "color": "AF3E2B"
+    },
+    {
+     "name": "Technology Hardware",
+     "color": "1E2729"
+    },
+    {
+     "name": "Defence",
+     "color": "F6D479"
+    },
+    {
+     "name": "Health Services",
+     "color": "8AAA8C"
+    },
+    {
+     "name": "Construction",
+     "color": "685D48"
+    },
+    {
+     "name": "Office Supplies",
+     "color": "294347"
+    },
+    {
+     "name": "Equipment",
+     "color": "C55141"
+    },
+    {
+     "name": "Communications",
+     "color": "A1C6A3"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Financial District"
+     ],
+     "total": [
+      "Rentable Area (sf thousand) 35,906"
+     ],
+     "width": 35906.0,
+     "width_kind": "value",
+     "total_label_value": 35906.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Financial Services",
+       "value": 15603.6704,
+       "share": 0.43457,
+       "color": "4D6B4D",
+       "label": [
+        "Financial Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Law Firms",
+       "value": 6779.4119,
+       "share": 0.18881,
+       "color": "827258",
+       "label": [
+        "Law Firms"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Government",
+       "value": 2044.4876,
+       "share": 0.05694,
+       "color": "3D6267",
+       "label": [
+        "Government"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Consulting",
+       "value": 1829.4107,
+       "share": 0.05095,
+       "color": "CE675D",
+       "label": [
+        "Consulting"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Insurance",
+       "value": 1362.9918,
+       "share": 0.03796,
+       "color": "FFE4A4",
+       "label": [
+        "Insurance"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Accountants",
+       "value": 1183.8208,
+       "share": 0.03297,
+       "color": "708E71",
+       "label": [
+        "Accountants"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Business Services",
+       "value": 1076.1028,
+       "share": 0.02997,
+       "color": "A08D70",
+       "label": [
+        "Business Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Real Estate",
+       "value": 968.3848,
+       "share": 0.02697,
+       "color": "578589",
+       "label": [
+        "Real Estate"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "Software",
+       "value": 825.1199,
+       "share": 0.02298,
+       "color": "D38884",
+       "label": [
+        "Software"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Other",
+       "value": 4232.5993,
+       "share": 0.11788,
+       "color": "A1C6A3",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Back Bay"
+     ],
+     "total": [
+      "13,858"
+     ],
+     "width": 13858.0002,
+     "width_kind": "value",
+     "total_label_value": 13858.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Financial Services",
+       "value": 4693.1503,
+       "share": 0.33866,
+       "color": "4D6B4D",
+       "label": [
+        "Financial",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Insurance",
+       "value": 1924.3219,
+       "share": 0.13886,
+       "color": "FFE4A4",
+       "label": [
+        "Insurance"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Law Firms",
+       "value": 1772.0225,
+       "share": 0.12787,
+       "color": "827258",
+       "label": [
+        "Law",
+        "Firms"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Business Services",
+       "value": 969.0899,
+       "share": 0.06993,
+       "color": "A08D70",
+       "label": [
+        "Business",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Publishing",
+       "value": 830.6485,
+       "share": 0.05994,
+       "color": "BB902D",
+       "label": [
+        "Publishing"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Health Svcs",
+       "value": 581.4817,
+       "share": 0.04196,
+       "color": "8AAA8C",
+       "label": [
+        "Health Svcs"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Real Estate",
+       "value": 456.8983,
+       "share": 0.03297,
+       "color": "578589",
+       "label": [
+        "Real Estate"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "Accountants",
+       "value": 456.8983,
+       "share": 0.03297,
+       "color": "708E71",
+       "label": [
+        "Accountants"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_8",
+       "series": "Consumer",
+       "value": 429.1823,
+       "share": 0.03097,
+       "color": "B7A285",
+       "label": [
+        "Consumer"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_9",
+       "series": "Other",
+       "value": 1744.3065,
+       "share": 0.12587,
+       "color": "A1C6A3",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Seaport District"
+     ],
+     "total": [
+      "8,307"
+     ],
+     "width": 8307.0001,
+     "width_kind": "value",
+     "total_label_value": 8307.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Financial Services",
+       "value": 1933.6204,
+       "share": 0.23277,
+       "color": "4D6B4D",
+       "label": [
+        "Financial",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Law Firms",
+       "value": 1502.0717,
+       "share": 0.18082,
+       "color": "827258",
+       "label": [
+        "Law",
+        "Firms"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Biotech",
+       "value": 1394.1638,
+       "share": 0.16783,
+       "color": "79A4A5",
+       "label": [
+        "Biotech"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Business Services",
+       "value": 506.2286,
+       "share": 0.06094,
+       "color": "A08D70",
+       "label": [
+        "Business",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Accts",
+       "value": 414.9347,
+       "share": 0.04995,
+       "color": "708E71",
+       "label": [
+        "Accts"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Software",
+       "value": 406.6277,
+       "share": 0.04895,
+       "color": "D38884",
+       "label": [
+        "Software"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "Publish",
+       "value": 307.0267,
+       "share": 0.03696,
+       "color": "BB902D",
+       "label": [
+        "Publish"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_7",
+       "series": "Eng",
+       "value": 257.2678,
+       "share": 0.03097,
+       "color": "923520",
+       "label": [
+        "Eng"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_8",
+       "series": "Edu",
+       "value": 232.3468,
+       "share": 0.02797,
+       "color": "E0B343",
+       "label": [
+        "Edu"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_9",
+       "series": "Other",
+       "value": 1352.7119,
+       "share": 0.16284,
+       "color": "A1C6A3",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Cambridge"
+     ],
+     "total": [
+      "11,204"
+     ],
+     "width": 11204.1119,
+     "width_kind": "value",
+     "total_label_value": 11204.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Biotech",
+       "value": 4889.8738,
+       "share": 0.43644,
+       "color": "79A4A5",
+       "label": [
+        "Biotech"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Software",
+       "value": 1760.8206,
+       "share": 0.15716,
+       "color": "D38884",
+       "label": [
+        "Software"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Comms",
+       "value": 728.9322,
+       "share": 0.06506,
+       "color": "A1C6A3",
+       "label": [
+        "Comms"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Engineering",
+       "value": 639.3002,
+       "share": 0.05706,
+       "color": "923520",
+       "label": [
+        "Engineering"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_4",
+       "series": "Education",
+       "value": 628.0962,
+       "share": 0.05606,
+       "color": "E0B343",
+       "label": [
+        "Education"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_5",
+       "series": "Bus Svcs",
+       "value": 560.7602,
+       "share": 0.05005,
+       "color": "A08D70",
+       "label": [
+        "Bus Svcs"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_6",
+       "series": "Chemicals",
+       "value": 504.6282,
+       "share": 0.04504,
+       "color": "D3C0A9",
+       "label": [
+        "Chemicals"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_7",
+       "series": "Consulting",
+       "value": 325.2521,
+       "share": 0.02903,
+       "color": "CE675D",
+       "label": [
+        "Consulting"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_8",
+       "series": "Other",
+       "value": 1166.4484,
+       "share": 0.10411,
+       "color": "A1C6A3",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "128 West"
+     ],
+     "total": [
+      "22,318"
+     ],
+     "width": 22318.0,
+     "width_kind": "value",
+     "total_label_value": 22318.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Software",
+       "value": 4084.194,
+       "share": 0.183,
+       "color": "D38884",
+       "label": [
+        "Software"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Biotech",
+       "value": 3325.382,
+       "share": 0.149,
+       "color": "79A4A5",
+       "label": [
+        "Biotech"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Business Services",
+       "value": 2343.39,
+       "share": 0.105,
+       "color": "A08D70",
+       "label": [
+        "Business",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Consulting",
+       "value": 2008.62,
+       "share": 0.09,
+       "color": "CE675D",
+       "label": [
+        "Consulting"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_4",
+       "series": "Financial Services",
+       "value": 1450.67,
+       "share": 0.065,
+       "color": "4D6B4D",
+       "label": [
+        "Financial Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_5",
+       "series": "Publishing",
+       "value": 1450.67,
+       "share": 0.065,
+       "color": "BB902D",
+       "label": [
+        "Publishing"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_6",
+       "series": "Insurance",
+       "value": 1227.49,
+       "share": 0.055,
+       "color": "FFE4A4",
+       "label": [
+        "Insurance"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_7",
+       "series": "Utilities",
+       "value": 959.674,
+       "share": 0.043,
+       "color": "F3C74C",
+       "label": [
+        "Utilities"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_8",
+       "series": "Medical Devices",
+       "value": 959.674,
+       "share": 0.043,
+       "color": "AF3E2B",
+       "label": [
+        "Medical Devices"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_9",
+       "series": "Other",
+       "value": 4508.236,
+       "share": 0.202,
+       "color": "A1C6A3",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "128 North"
+     ],
+     "total": [
+      "26,251"
+     ],
+     "width": 26251.0,
+     "width_kind": "value",
+     "total_label_value": 26251.0,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Technology Hardware",
+       "value": 5460.208,
+       "share": 0.208,
+       "color": "1E2729",
+       "label": [
+        "Technology",
+        "Hardware"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Software",
+       "value": 3596.387,
+       "share": 0.137,
+       "color": "D38884",
+       "label": [
+        "Software"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Defence",
+       "value": 3045.116,
+       "share": 0.116,
+       "color": "F6D479",
+       "label": [
+        "Defence"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Business Services",
+       "value": 2388.841,
+       "share": 0.091,
+       "color": "A08D70",
+       "label": [
+        "Business Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "Publishing",
+       "value": 1627.562,
+       "share": 0.062,
+       "color": "BB902D",
+       "label": [
+        "Publishing"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_5",
+       "series": "Medical Devices",
+       "value": 1496.307,
+       "share": 0.057,
+       "color": "AF3E2B",
+       "label": [
+        "Medical Devices"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_6",
+       "series": "Consumer",
+       "value": 1181.295,
+       "share": 0.045,
+       "color": "B7A285",
+       "label": [
+        "Consumer"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_7",
+       "series": "Engineering",
+       "value": 1050.04,
+       "share": 0.04,
+       "color": "923520",
+       "label": [
+        "Engineering"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_8",
+       "series": "Financial Services",
+       "value": 892.534,
+       "share": 0.034,
+       "color": "4D6B4D",
+       "label": [
+        "Financial Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_9",
+       "series": "Other",
+       "value": 5512.71,
+       "share": 0.21,
+       "color": "A1C6A3",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "128 South"
+     ],
+     "total": [
+      "14,541"
+     ],
+     "width": 14541.1453,
+     "width_kind": "value",
+     "total_label_value": 14541.0,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Financial Services",
+       "value": 2816.4463,
+       "share": 0.19369,
+       "color": "4D6B4D",
+       "label": [
+        "Financial",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Insurance",
+       "value": 2161.5197,
+       "share": 0.14865,
+       "color": "FFE4A4",
+       "label": [
+        "Insurance"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Health Services",
+       "value": 1506.4476,
+       "share": 0.1036,
+       "color": "8AAA8C",
+       "label": [
+        "Health",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "Consumer",
+       "value": 1362.4917,
+       "share": 0.0937,
+       "color": "B7A285",
+       "label": [
+        "Consumer"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_4",
+       "series": "Software",
+       "value": 720.5065,
+       "share": 0.04955,
+       "color": "D38884",
+       "label": [
+        "Software"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_5",
+       "series": "Bus Svcs",
+       "value": 589.4921,
+       "share": 0.04054,
+       "color": "A08D70",
+       "label": [
+        "Bus Svcs"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_6",
+       "series": "Utilities",
+       "value": 550.2314,
+       "share": 0.03784,
+       "color": "F3C74C",
+       "label": [
+        "Utilities"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_7",
+       "series": "Consulting",
+       "value": 524.0576,
+       "share": 0.03604,
+       "color": "CE675D",
+       "label": [
+        "Consulting"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_8",
+       "series": "Construction",
+       "value": 366.8694,
+       "share": 0.02523,
+       "color": "685D48",
+       "label": [
+        "Construction"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_9",
+       "series": "Other",
+       "value": 3943.083,
+       "share": 0.27117,
+       "color": "A1C6A3",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "495 West"
+     ],
+     "total": [
+      "19,087"
+     ],
+     "width": 19086.9999,
+     "width_kind": "value",
+     "total_label_value": 19087.0,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Technology Hardware",
+       "value": 5494.0021,
+       "share": 0.28784,
+       "color": "1E2729",
+       "label": [
+        "Technology",
+        "Hardware"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Medical Devices",
+       "value": 1870.3351,
+       "share": 0.09799,
+       "color": "AF3E2B",
+       "label": [
+        "Medical",
+        "Devices"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "Software",
+       "value": 1486.1138,
+       "share": 0.07786,
+       "color": "D38884",
+       "label": [
+        "Software"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_3",
+       "series": "Consumer",
+       "value": 1235.6924,
+       "share": 0.06474,
+       "color": "B7A285",
+       "label": [
+        "Consumer"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_4",
+       "series": "Biotech",
+       "value": 1135.4856,
+       "share": 0.05949,
+       "color": "79A4A5",
+       "label": [
+        "Biotech"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_5",
+       "series": "Financial Services",
+       "value": 1118.8799,
+       "share": 0.05862,
+       "color": "4D6B4D",
+       "label": [
+        "Financial",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_6",
+       "series": "Business Services",
+       "value": 885.0642,
+       "share": 0.04637,
+       "color": "A08D70",
+       "label": [
+        "Business",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_7",
+       "series": "Office Supplies",
+       "value": 801.654,
+       "share": 0.042,
+       "color": "294347",
+       "label": [
+        "Office Supplies"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_8",
+       "series": "Defence",
+       "value": 684.6507,
+       "share": 0.03587,
+       "color": "F6D479",
+       "label": [
+        "Defence"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_9",
+       "series": "Other",
+       "value": 4375.1221,
+       "share": 0.22922,
+       "color": "A1C6A3",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "495 North"
+     ],
+     "total": [
+      "15,610"
+     ],
+     "width": 15610.0,
+     "width_kind": "value",
+     "total_label_value": 15610.0,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Technology Hardware",
+       "value": 3945.4275,
+       "share": 0.25275,
+       "color": "1E2729",
+       "label": [
+        "Technology",
+        "Hardware"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Medical Devices",
+       "value": 1964.8307,
+       "share": 0.12587,
+       "color": "AF3E2B",
+       "label": [
+        "Medical",
+        "Devices"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_2",
+       "series": "Business Services",
+       "value": 1684.1629,
+       "share": 0.10789,
+       "color": "A08D70",
+       "label": [
+        "Business",
+        "Services"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_3",
+       "series": "Software",
+       "value": 1247.5512,
+       "share": 0.07992,
+       "color": "D38884",
+       "label": [
+        "Software"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_4",
+       "series": "Equipment",
+       "value": 1154.0473,
+       "share": 0.07393,
+       "color": "C55141",
+       "label": [
+        "Equipment"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_5",
+       "series": "Communications",
+       "value": 1091.6073,
+       "share": 0.06993,
+       "color": "A1C6A3",
+       "label": [
+        "Communications"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_6",
+       "series": "Engineering",
+       "value": 764.1095,
+       "share": 0.04895,
+       "color": "923520",
+       "label": [
+        "Engineering"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_7",
+       "series": "Biotech",
+       "value": 654.9956,
+       "share": 0.04196,
+       "color": "79A4A5",
+       "label": [
+        "Biotech"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_8",
+       "series": "Other",
+       "value": 3103.268,
+       "share": 0.1988,
+       "color": "A1C6A3",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Rentable Area (sf thousand)",
+       "35,906"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "13,858"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "8,307"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "11,204"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "22,318"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "26,251"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "14,541"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "19,087"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "15,610"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Financial District"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "128 West"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "128 North"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "128 South"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "495 West"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "495 North"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Back Bay"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Seaport",
+       "District"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Cambridge"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Financial Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Law Firms"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Government"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Consulting"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Insurance"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Accountants"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Business Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Real Estate"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "Software"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_9",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Financial",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Law",
+       "Firms"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Insurance"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "Accountants"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Business",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Real Estate"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Publishing"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Health Svcs"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_8",
+      "lines": [
+       "Consumer"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_9",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Financial",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Law",
+       "Firms"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Accts"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Business",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Software"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_6",
+      "lines": [
+       "Publish"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Biotech"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_7",
+      "lines": [
+       "Eng"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_8",
+      "lines": [
+       "Edu"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_9",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_7",
+      "lines": [
+       "Consulting"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_5",
+      "lines": [
+       "Bus Svcs"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Software"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Biotech"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "Engineering"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_4",
+      "lines": [
+       "Education"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Comms"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_6",
+      "lines": [
+       "Chemicals"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_8",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_4",
+      "lines": [
+       "Financial Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "Consulting"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_6",
+      "lines": [
+       "Insurance"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "Business",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Software"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_5",
+      "lines": [
+       "Publishing"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Biotech"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_8",
+      "lines": [
+       "Medical Devices"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_7",
+      "lines": [
+       "Utilities"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_9",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_8",
+      "lines": [
+       "Financial Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "Business Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "Software"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_4",
+      "lines": [
+       "Publishing"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_6",
+      "lines": [
+       "Consumer"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_7",
+      "lines": [
+       "Engineering"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Technology",
+       "Hardware"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_5",
+      "lines": [
+       "Medical Devices"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Defence"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_9",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "Financial",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_7",
+      "lines": [
+       "Consulting"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "Insurance"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_5",
+      "lines": [
+       "Bus Svcs"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_4",
+      "lines": [
+       "Software"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_2",
+      "lines": [
+       "Health",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_3",
+      "lines": [
+       "Consumer"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_6",
+      "lines": [
+       "Utilities"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_8",
+      "lines": [
+       "Construction"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_9",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_5",
+      "lines": [
+       "Financial",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_6",
+      "lines": [
+       "Business",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_2",
+      "lines": [
+       "Software"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_3",
+      "lines": [
+       "Consumer"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_4",
+      "lines": [
+       "Biotech"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "Technology",
+       "Hardware"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "Medical",
+       "Devices"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_8",
+      "lines": [
+       "Defence"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_7",
+      "lines": [
+       "Office Supplies"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_9",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_2",
+      "lines": [
+       "Business",
+       "Services"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_3",
+      "lines": [
+       "Software"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_7",
+      "lines": [
+       "Biotech"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_6",
+      "lines": [
+       "Engineering"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_5",
+      "lines": [
+       "Communications"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "Technology",
+       "Hardware"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_1",
+      "lines": [
+       "Medical",
+       "Devices"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_4",
+      "lines": [
+       "Equipment"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_8",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": "s0",
+      "lines": [
+       "11.5%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "8.1%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "11.2%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "6.6%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "11.1%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "15.9%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "17.3%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "20.2%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "22.7%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$48.48"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$59.21"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$56.59"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$57.48"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$33.43"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$26.93"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$21.43"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$20.90"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$19.38"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s8"
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": null,
+      "lines": [
+       "Vac %"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$ Ask"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 352
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

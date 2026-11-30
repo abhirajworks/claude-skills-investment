@@ -9,7 +9,7 @@
         "format": "$1,234.5M",                            # an example string, or {prefix, suffix, decimals, thousands}
     })
 
-A person gives numbers, names and (optionally) a number format. Everything else is derived the way the reference tool does it:
+A person gives numbers, names and (optionally) a number format. Everything else is derived the way gallery does it:
 nice axis ticks from the values (unit on the top tick only), labels above bars (below negative ones), legend swatches
 from the series colours, category labels wrapped to the slot width, rotated -45 deg when a word does not fit, and thinned
 out when even that is too dense, plot area and gap width from the gallery defaults (shrunk when the legend, the tick
@@ -34,7 +34,7 @@ AXIS_CLEAR = 2.0           # a value label keeps 2 pt clear of the value-axis li
 
 
 def _fmt_hu(v, fmt):
-    """common.fmt_value with half-away-from-zero rounding (the reference tool / PowerPoint print 55.25 as 55.3 at one decimal)."""
+    """common.fmt_value with half-away-from-zero rounding (gallery / PowerPoint print 55.25 as 55.3 at one decimal)."""
     d = (fmt or {}).get('decimals') if isinstance(fmt, dict) else None
     if d is not None and v is not None:
         from decimal import Decimal, ROUND_HALF_UP
@@ -97,7 +97,7 @@ def _ticks(lo, hi, axis, fm):
 
 
 def _align_zero(lt, ltx, laxis, lfm, rt, rtx, raxis, rfm, warn):
-    """dual-axis combo: both value axes put 0 at the same height (the reference tool aligns the zero lines). Each axis keeps its own
+    """dual-axis combo: both value axes put 0 at the same height (gallery aligns the zero lines). Each axis keeps its own
     step; the axis with fewer steps below (or above) zero gets more, so both have the same number of steps on each side.
     Axes whose given min / max leave 0 out are kept as given."""
     def split(t):
@@ -297,7 +297,7 @@ def make_page(spec):
     leg_lines = [[n] for n in names]
     if legend_pos == 'right' and names:
         # a long series name is wrapped to the legend column (at most 0.2 x the chart width, never narrower than its
-        # longest word), as the reference tool wraps legend text, instead of pushing the legend past the chart box
+        # longest word), as gallery wraps legend text, instead of pushing the legend past the chart box
         cap = max(0.2 * W, max(C.text_width(w_, st) for n in names for w_ in n.split()))
         leg_lines = [C.wrap(n, st, cap) if C.text_width(n, st) > cap else [n] for n in names]
         if any(len(l) > 1 for l in leg_lines):
@@ -561,7 +561,7 @@ def make_page(spec):
     options = {}
     options['plot_area'] = plot_area
     options['cluster_gap' if S > 1 else 'bar_gap'] = gap_set
-    # the user's own the reference tool settings win (ADR-0022): plot_area {L, T, R, B, unit 'pt'} edge positions in the chart box,
+    # the user's own gallery settings win (ADR-0022): plot_area {L, T, R, B, unit 'pt'} edge positions in the chart box,
     # bar_gap / cluster_gap (gap / bar width)
     for k_, v_ in (spec.get('options') or {}).items():
         options[k_] = v_

@@ -1,0 +1,1112 @@
+{
+ "slide": 275,
+ "chart_type": "clustered_column",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Driving Among Younger and"
+     },
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "br": true
+     },
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Older Americans"
+     }
+    ]
+   }
+  ],
+  "text": "Driving Among Younger andOlder Americans",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "A smaller percentage of Americans 20-24 have their licenses, while a much larger percentage of those 70-74 year have theirs. "
+     }
+    ]
+   }
+  ],
+  "text": "A smaller percentage of Americans 20-24 have their licenses, while a much larger percentage of those 70-74 year have theirs. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   448452,
+   1391999,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "hlink": "https://www.fhwa.dot.gov/policyinformation/statistics/2017/dl20.cfm",
+      "text": "US Department of Transportation, Federal Highway Administration"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1000"
+    }
+   }
+  ],
+  "text": "Source: US Department of Transportation, Federal Highway Administration",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   448452,
+   6487572,
+   6664588,
+   246221
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457200,
+    1672575,
+    4116070,
+    4879340
+   ],
+   "chart_type": "clustered_column",
+   "variant": "sub_chart",
+   "features": [
+    "arrows",
+    "chart_titles",
+    "diff_annotation",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "value_labels_top",
+    "seg_labels_name",
+    "chart_titles"
+   ],
+   "options": {
+    "arrows": {
+     "count": 2,
+     "kinds": {
+      "vertical": 2
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "labels_inside": {
+     "n": 4,
+     "share": 0.31
+    },
+    "labels_above": {
+     "stacks": 4,
+     "labelled": 4
+    },
+    "chart_titles": {
+     "texts": [
+      "% of Population with Driver's License"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "diff_annotation": {
+     "guides": {
+      "count": 4,
+      "width_pt": [
+       0.75
+      ],
+      "dash": [
+       "custom"
+      ],
+      "color": [
+       "000000"
+      ],
+      "geometry": {
+       "h": 4
+      }
+     },
+     "pen_class": "diff_guide"
+    },
+    "value_labels_top": {
+     "bars": 4,
+     "labelled": 4,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "-4.3%"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "gap_columns": {
+     "at": [
+      1
+     ],
+     "median_pt": 0.0,
+     "derived": true
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 18.68,
+     "T": 73.05,
+     "R": 261.66,
+     "B": 343.48,
+     "unit": "pt"
+    },
+    "cluster_gap": 0.4998,
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "20-24 years old"
+     ],
+     "total": [
+      "83.9%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "1994"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "79.6%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#A9CF41",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "2017"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "70-74 years old"
+     ],
+     "total": [
+      "69.6%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "1994"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "91.1%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#A9CF41",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "2017"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "20-24 years old"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "70-74 years old"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "1994"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "1994"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "83.9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "79.6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "69.6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "91.1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "% of Population with Driver's License"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "-4.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "+21.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 4
+    },
+    {
+     "role": "arrow_shaft",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s1_0 has no value",
+     "segment s2_0 has no value",
+     "segment s3_0 has no value",
+     "values recovered for 0 of 4 items",
+     "spec generate_ok is False"
+    ]
+   }
+  },
+  {
+   "placement_emu": [
+    4573270,
+    1672575,
+    4116070,
+    4879340
+   ],
+   "chart_type": "clustered_column",
+   "variant": "sub_chart",
+   "features": [
+    "arrows",
+    "axis_title",
+    "chart_titles",
+    "diff_annotation",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "value_labels_top",
+    "seg_labels_name",
+    "chart_titles"
+   ],
+   "options": {
+    "arrows": {
+     "count": 2,
+     "kinds": {
+      "vertical": 2
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "labels_inside": {
+     "n": 4,
+     "share": 0.27
+    },
+    "labels_above": {
+     "stacks": 4,
+     "labelled": 4
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Number of Licensed Drivers (in Millions)"
+     ]
+    },
+    "diff_annotation": {
+     "guides": {
+      "count": 4,
+      "width_pt": [
+       0.75
+      ],
+      "dash": [
+       "custom"
+      ],
+      "color": [
+       "000000"
+      ],
+      "geometry": {
+       "h": 4
+      }
+     },
+     "pen_class": "diff_guide"
+    },
+    "value_labels_top": {
+     "bars": 4,
+     "labelled": 4,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Number of Licensed Drivers (in Millions)"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "gap_columns": {
+     "at": [
+      1
+     ],
+     "median_pt": 0.0,
+     "derived": true
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 18.68,
+     "T": 82.09,
+     "R": 261.66,
+     "B": 343.48,
+     "unit": "pt"
+    },
+    "cluster_gap": 0.4998,
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "20-24 years old"
+     ],
+     "total": [
+      "15.4M"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "1994"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "17.6M"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#A9CF41",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "2017"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "70-74 years old"
+     ],
+     "total": [
+      "6.1M"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "1994"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "11.7M"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#A9CF41",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "2017"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "20-24 years old"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "70-74 years old"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "1994"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "1994"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "15.4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "17.6M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "6.1M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "11.7M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Number of Licensed Drivers (in Millions)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "+2.2M",
+       "(+15%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "+5.6M",
+       "(+93%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 4
+    },
+    {
+     "role": "arrow_shaft",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s1_0 has no value",
+     "segment s2_0 has no value",
+     "segment s3_0 has no value",
+     "values recovered for 0 of 4 items",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s1_0 has no value",
+   "segment s2_0 has no value",
+   "segment s3_0 has no value",
+   "values recovered for 0 of 4 items",
+   "spec generate_ok is False",
+   "segment s0_0 has no value",
+   "segment s1_0 has no value",
+   "segment s2_0 has no value",
+   "segment s3_0 has no value",
+   "values recovered for 0 of 4 items",
+   "spec generate_ok is False"
+  ]
+ }
+}

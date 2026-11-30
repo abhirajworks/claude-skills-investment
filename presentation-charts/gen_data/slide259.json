@@ -1,0 +1,1652 @@
+{
+ "slide": 259,
+ "chart_type": "bar_horizontal",
+ "variant": "track_bars",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Online Dating Profile"
+     }
+    ]
+   }
+  ],
+  "text": "Online Dating Profile",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   410008,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Thirty percent of U.S. adults say they have used online dating. Younger, urban and lower income adults are more likely to have used online dating sites or apps."
+     }
+    ]
+   }
+  ],
+  "text": "Thirty percent of U.S. adults say they have used online dating. Younger, urban and lower income adults are more likely to have used online dating sites or apps.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit fontScale=\"92500\"/></a:bodyPr>",
+  "xfrm_emu": [
+   410008,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.pewresearch.org/internet/2020/02/06/the-virtues-and-downsides-of-online-dating/?utm_source=Pew+Research+Center&utm_campaign=a9f6062028-EMAIL_CAMPAIGN_2020_03_09_04_05&utm_medium=email&utm_term=0_3e953b9b70-a9f6062028-400026757",
+      "text": "Pew Research"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: Pew Research",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    509021,
+    1663819,
+    8232140,
+    4879340
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "track_bars",
+   "features": [
+    "axis_title",
+    "bold_text",
+    "group_labels",
+    "italic_text",
+    "labels_inside",
+    "seg_labels_pct"
+   ],
+   "semantic": [
+    "track_bars",
+    "group_labels",
+    "seg_labels_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 21,
+     "share": 0.42
+    },
+    "bold_text": {
+     "n": 7,
+     "examples": [
+      "Orientation",
+      "Income",
+      "Education",
+      "Gender"
+     ]
+    },
+    "italic_text": {
+     "n": 1,
+     "examples": [
+      "% of U.S. Adults who say they have ever used an online dating site or app"
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "% of U.S. Adults who say they have ever used an online dating site or app"
+     ]
+    },
+    "gap_columns": {
+     "at": [
+      0,
+      2,
+      6,
+      9,
+      11,
+      14,
+      17
+     ],
+     "median_pt": 0.0,
+     "derived": true
+    },
+    "table_columns_left": {
+     "cells": 28,
+     "columns": 4,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 119.27,
+     "T": 28.05,
+     "R": 639.77,
+     "B": 373.06,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.25
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#CAC8C8",
+     "color": "CAC8C8"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "U.S. Adults"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": 29.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "30%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#CAC8C8",
+       "value": 70.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Men"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#43C2D1",
+       "value": 31.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "32%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "#CAC8C8",
+       "value": 68.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Women"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#43C2D1",
+       "value": 28.0,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "28%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "#CAC8C8",
+       "value": 72.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "18-29"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#43C2D1",
+       "value": 48.0,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "48%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "#CAC8C8",
+       "value": 51.9999,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "30-49"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#43C2D1",
+       "value": 38.0001,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "38%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "#CAC8C8",
+       "value": 62.0001,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "50-64"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#43C2D1",
+       "value": 19.0,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "19%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "#CAC8C8",
+       "value": 81.0001,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "65+"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#43C2D1",
+       "value": 13.0001,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "#CAC8C8",
+       "value": 87.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "White"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#43C2D1",
+       "value": 28.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "29%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "#CAC8C8",
+       "value": 71.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Black"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#43C2D1",
+       "value": 30.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "31%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "#CAC8C8",
+       "value": 69.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Hispanic"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#43C2D1",
+       "value": 28.0,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "28%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "#CAC8C8",
+       "value": 72.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "Straight"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#43C2D1",
+       "value": 28.0,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "28%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s10_1",
+       "series": "#CAC8C8",
+       "value": 72.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": [
+      "LGB"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#43C2D1",
+       "value": 55.0001,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "55%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s11_1",
+       "series": "#CAC8C8",
+       "value": 45.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": [
+      "Less than $30K"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "#43C2D1",
+       "value": 34.0001,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "34%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s12_1",
+       "series": "#CAC8C8",
+       "value": 66.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": [
+      "$30K-$74,999"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "#43C2D1",
+       "value": 30.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "31%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s13_1",
+       "series": "#CAC8C8",
+       "value": 69.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": [
+      "$75K or more"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": "#43C2D1",
+       "value": 28.0,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "28%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s14_1",
+       "series": "#CAC8C8",
+       "value": 72.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "category": [
+      "HS or less"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s15_0",
+       "series": "#43C2D1",
+       "value": 34.0001,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "34%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s15_1",
+       "series": "#CAC8C8",
+       "value": 66.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s16",
+     "category": [
+      "Some college"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s16_0",
+       "series": "#43C2D1",
+       "value": 30.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "31%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s16_1",
+       "series": "#CAC8C8",
+       "value": 69.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s17",
+     "category": [
+      "College+"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s17_0",
+       "series": "#43C2D1",
+       "value": 35.0001,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "35%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s17_1",
+       "series": "#CAC8C8",
+       "value": 65.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s18",
+     "category": [
+      "Urban"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s18_0",
+       "series": "#43C2D1",
+       "value": 35.0001,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "35%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s18_1",
+       "series": "#CAC8C8",
+       "value": 65.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s19",
+     "category": [
+      "Suburban"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s19_0",
+       "series": "#43C2D1",
+       "value": 30.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "31%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s19_1",
+       "series": "#CAC8C8",
+       "value": 69.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s20",
+     "category": [
+      "Rural"
+     ],
+     "total": null,
+     "width": 0.04762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s20_0",
+       "series": "#43C2D1",
+       "value": 24.0,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s20_1",
+       "series": "#CAC8C8",
+       "value": 76.0001,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s20",
+      "lines": [
+       "Rural"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s19",
+      "lines": [
+       "Suburban"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s18",
+      "lines": [
+       "Urban"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s17",
+      "lines": [
+       "College+"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s16",
+      "lines": [
+       "Some college"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s15",
+      "lines": [
+       "HS or less"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s14",
+      "lines": [
+       "$75K or more"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13",
+      "lines": [
+       "$30K-$74,999"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12",
+      "lines": [
+       "Less than $30K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11",
+      "lines": [
+       "LGB"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Straight"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "Hispanic"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Black"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "White"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "65+"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "50-64"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "30-49"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "18-29"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Women"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Men"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "U.S. Adults"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Gender"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Age"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Race"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Orientation"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Income"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Education"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Location"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s20_0",
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s19_0",
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s18_0",
+      "lines": [
+       "35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s17_0",
+      "lines": [
+       "35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s16_0",
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s15_0",
+      "lines": [
+       "34%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s14_0",
+      "lines": [
+       "28%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13_0",
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12_0",
+      "lines": [
+       "34%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11_0",
+      "lines": [
+       "55%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_0",
+      "lines": [
+       "28%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_0",
+      "lines": [
+       "28%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "29%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "19%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "38%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "48%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "28%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "32%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "30%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "% of U.S. Adults who say they have ever used an online dating site or app"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": true,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.25,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 168
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

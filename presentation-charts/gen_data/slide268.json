@@ -1,0 +1,862 @@
+{
+ "slide": 268,
+ "chart_type": "waterfall",
+ "variant": "text_rows",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Cost of Fully Loaded Mac Pro"
+     }
+    ]
+   }
+  ],
+  "text": "Cost of Fully Loaded Mac Pro",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   392311,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The Mac Pro with a base price of $5,999 can cost almost $53,000 when fully loaded. The upgrade from 32G to 1.5T of memory is the costliest addition."
+     }
+    ]
+   }
+  ],
+  "text": "The Mac Pro with a base price of $5,999 can cost almost $53,000 when fully loaded. The upgrade from 32G to 1.5T of memory is the costliest addition.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   415907,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Apple"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Apple",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    379243,
+    1811297,
+    8232140,
+    4879340
+   ],
+   "chart_type": "waterfall",
+   "variant": "text_rows",
+   "features": [
+    "color_by_category",
+    "connectors",
+    "data_rows",
+    "labels_above",
+    "total_bar",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "data_rows:2",
+    "value_labels_top"
+   ],
+   "options": {
+    "labels_above": {
+     "stacks": 7,
+     "labelled": 7
+    },
+    "connectors": {
+     "count": 6,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 6
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 7,
+     "kinds": {
+      "start": 1,
+      "delta": 5,
+      "end": 1
+     },
+     "seq": "S+++++E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "color_by_category": {
+     "colors": 5,
+     "deltas": 5,
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 7,
+     "labelled": 7,
+     "derived": true
+    },
+    "group_labels": {
+     "texts": [
+      "4.0GHz TB,",
+      "24.5MB cache",
+      "memory",
+      "28-core, 56",
+      "threads,",
+      "2.5GHz,"
+     ],
+     "derived": true
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 27.63,
+     "R": 640.42,
+     "B": 147.15,
+     "unit": "pt"
+    },
+    "bar_gap": 0.26,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "#3B4254",
+     "color": "3B4254"
+    },
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#3DE097",
+     "color": "3DE097"
+    },
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#FF664D",
+     "color": "FF664D"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Base Configuration"
+     ],
+     "total": [
+      "$5,999"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#3B4254",
+       "value": 5998.8566,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Processor Upgrade"
+     ],
+     "total": [
+      "$7,000"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#43C2D1",
+       "value": 6999.8425,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Memory Upgrade"
+     ],
+     "total": [
+      "$25,000"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#A9CF41",
+       "value": 24999.9417,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Graphics Upgrade"
+     ],
+     "total": [
+      "$10,800"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#3DE097",
+       "value": 10799.9713,
+       "share": null,
+       "color": "3DE097",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Storage Upgrade"
+     ],
+     "total": [
+      "$1,400"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#FF9C52",
+       "value": 1399.792,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Extras"
+     ],
+     "total": [
+      "$2,529"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#FF664D",
+       "value": 2529.1547,
+       "share": null,
+       "color": "FF664D",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Fully Loaded Configuration"
+     ],
+     "total": [
+      "$52,728"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#3B4254",
+       "value": 52728.4412,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$5,999"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$7,000"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$25,000"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$10,800"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$1,400"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$2,529"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$52,728"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s4",
+      "lines": [
+       "Storage",
+       "Upgrade"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Base",
+       "Configuration"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Processor",
+       "Upgrade"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Memory",
+       "Upgrade"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Graphics",
+       "Upgrade"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Extras"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Fully Loaded",
+       "Configuration"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Base Includes "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "8-core, 16",
+       "threads,",
+       "3.5GHz,"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "32GB (4x8GB)",
+       "of DDR4 ECC"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Radeon Pro",
+       "580X with 8GB",
+       "of GDDR5"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "256GB SSD "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "group_label": [
+     {
+      "target": null,
+      "lines": [
+       "4.0GHz TB,",
+       "24.5MB cache"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "memory"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Fully Loaded",
+       "Includes"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "28-core, 56",
+       "threads,",
+       "2.5GHz,",
+       "4.4GHz TB,",
+       "66.5MB cache"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.5TB",
+       "(12x128GB) of",
+       "DDR4 ECC"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Two Radeon",
+       "Pro Vega II Duo",
+       "with 2x32GB of",
+       "HBM2 memory",
+       "each"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4TB SSD"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Afterburner card",
+       "+ wheels for",
+       "frame +",
+       "trackpad"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 28
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 6
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

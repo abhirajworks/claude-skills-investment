@@ -4,7 +4,7 @@ Types: stacked_column, stacked_column_breakout (catalog.json; blueprint 4 rows '
 
 Input: one gen_data chart record (job.chart). Only user-level data is read: stacks/segments (value, colour, label),
 labels by role, value_axis ticks, pens by role, options (catalog features). Nothing is positioned from the original
-EMF; the plot frame is the reference-tool default frame measured over the family's specs (see FRAME below and
+EMF; the plot frame is the gallery default frame measured over the family's specs (see FRAME below and
 skill-src/types/stacked_column.md).
 
 Option handling (every feature catalog.json shows for these two types):
@@ -36,7 +36,7 @@ FAMILY = 'stacked_column'
 TYPES = {'stacked_column', 'stacked_column_breakout'}
 
 # ---------------------------------------------------------------------------------------------- measured frame
-# the reference tool default frame on the standard 648.2 x 384.2 pt Chart Picture (slides 122 170 184 195 200 202, all exact):
+# gallery default frame on the standard 648.2 x 384.2 pt Chart Picture (slides 122 170 184 195 200 202, all exact):
 # plot top 61.5, plot bottom 311.2 (= h - 73.0), plot left 87.5 with a value axis. Expressed as fractions of the box.
 FRAME_TOP = 61.5 / 384.2
 FRAME_BOTTOM = 73.0 / 384.2
@@ -55,15 +55,15 @@ MARKER_LABEL_K = 2.123               # marker label layout top = dash y - 2.123 
 REF_LABEL_DX = 5.9                   # goal-line label layout x = plot right + 5.9, block centred on the line (200)
 REF_LABEL_TOP_K = 0.97               # goal-line label: first line layout top = line y - 0.97 x size (200: 9.7 at 10 pt)
 INLINE_SWATCH_DY = 1.6                # inline legend with swatches: item centre this far above the segment centre (81: 1.6-1.8 pt)
-END_LABEL_DX = 24.04                 # series_end_label layout x = plot right + 24.04: The reference tool default (217 229 231 279; 200 is hand-dragged)
+END_LABEL_DX = 24.04                 # series_end_label layout x = plot right + 24.04: gallery default (217 229 231 279; 200 is hand-dragged)
 SIDE_RIGHT = 4.8                     # side/CAGR column: centre = box right - 4.8 - widest cell / 2 (248 265 231)
 ARROW_CLEAR = 31.0                   # two-arrow CAGR (peak): vertex above the total label's top (267: 31 pt; one arrow 265: 10 pt)
 ONE_COL_MAX = 150.0                  # widest single column (pt)
 MARKER_EXT = 0.125                   # marker dash extends this x bar width past each bar side (40: 5.7 / 45.4)
 
 
-# ---------------------------------------------------------------------------------------------- text (the reference tool origin)
-# the reference tool positions every string by its GDI+ LAYOUT origin: left = layout x, centred = layout x + advance/2,
+# ---------------------------------------------------------------------------------------------- text (gallery origin)
+# gallery positions every string by its GDI+ LAYOUT origin: left = layout x, centred = layout x + advance/2,
 # right = layout x + advance. common.text() treats x as the PEN (layout + pad), which put every generated string
 # pad (= size/6) left of the original on all 18 labels of slide 202 (dx -1.8 pt at 11 pt). T()/TL() add the pad back.
 # common.VK leaves centred strings 0.2 pt off: CG +0.20 (170 202 122, 49 labels), Arial -0.20 (81 102 139 226 231 248
@@ -696,7 +696,7 @@ def _ellipsize(t, s, w):
 
 
 def _rotated_category(job, lines, cx, pb, s, ang):
-    """-45 degree category name under its column (gallery 133, 271 rule shared with mosaic): the first line's pen end
+    """-45 degree category name under its column (gallery 133, 271 rule shared with marimekko): the first line's pen end
     at (column centre + 0.83 x size, plot bottom + 0.85 x size); later lines one pitch further along the text's down
     axis. Returns the lowest y it reaches."""
     a = math.radians(ang)
@@ -1069,7 +1069,7 @@ def build(prs, job):
             wtot = sum(C.LEG_SWATCH + C.LEG_TEXT_GAP + C.text_width(i['name'], s0) + ROW_LEG_SPACE for i in items) - ROW_LEG_SPACE
             yl = ((below_y if row_keys else cat_bottom) + ROW_LEG_TOP - (4.0 if row_keys else 0.0)) if Lo.legpos == 'bottom' else max(2.0, py - 30.0)
             if Lo.legpos == 'bottom' and not _pens(ch).get('bracket_arrow'):
-                # the reference tool's bottom legend stands at the foot of the chart box (swatch top 21.9 pt above the box bottom on 9 of 12
+                # gallery's bottom legend stands at the foot of the chart box (swatch top 21.9 pt above the box bottom on 9 of 12
                 # gallery charts, 384.2 pt high); it rises only when the rows above need the room (round-3 pass 2)
                 yl = max(yl, job.h_pt - 21.9 * job.h_pt / 384.2 - (C.metrics(s0)[1] - 0.35 * s0.size - C.LEG_SWATCH / 2))
             row_legend(job, px + pw / 2 - wtot / 2, yl, items, s0)
@@ -1168,7 +1168,7 @@ def build(prs, job):
     for p in pens.get('bracket_arrow') or []:
         ap = _pen(p)
         k0, k1 = 0, nstk - 1
-        # the reference tool bracket (122, measured on the render): the open leg ends 3.3 pt above the total's layout top, the arrow
+        # gallery bracket (122, measured on the render): the open leg ends 3.3 pt above the total's layout top, the arrow
         # tip 2.4 pt above it (ink gaps 7.2 / 6.3 pt), the bar 17.1 pt above the higher end; head 5.85 pt long, 3.15 half
         y0_, y1_ = lab_top(k0) - 3.3, lab_top(k1) - 2.4
         # the bar clears every label of the span (new data: a taller middle column; the gallery's 122 is unchanged)
@@ -1400,7 +1400,7 @@ def _breakout_lines(job, ch, Lo, SR, pens):
         xb = Lo.xs[k + 1]
         cand.append(('link', [(x + w, y), (xb, _top_of(tb))], top_pen))
         cand.append(('link', [(x + w, y + h), (xb, _bot_of(tb))], bot_pen))
-    # which connectors are drawn (critic F2, 184 drew one the reference tool does not):
+    # which connectors are drawn (critic F2, 184 drew one gallery does not):
     #  * never a connector that runs along the plot bottom (it would lie on the baseline);
     #  * options.breakout_lines.geometry = {"h": n, "sloped": m} (how many level and sloped connectors the chart shows,
     #    a user setting of the gallery record) caps the level ones: breakout links' level lines go first (right to

@@ -1,0 +1,1218 @@
+{
+ "slide": 9,
+ "chart_type": "bar_mekko",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Global Game Market Growth"
+     }
+    ]
+   }
+  ],
+  "text": "Global Game Market Growth",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Growth in 2017 will be highest in the Latin America and Asian regions and in the smartphone and tablet segments."
+     }
+    ]
+   }
+  ],
+  "text": "Growth in 2017 will be highest in the Latin America and Asian regions and in the smartphone and tablet segments.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1143000,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "hlink": "https://newzoo.com/insights/trend-reports/newzoo-global-games-market-report-2017-light-version/",
+      "text": "Newzoo Global Games Market Report 2017"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1000"
+    }
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: Newzoo Global Games Market Report 2017\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   610769,
+   6477000,
+   5442209,
+   415498
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    533400,
+    1687422,
+    8229600,
+    2285296
+   ],
+   "chart_type": "bar_mekko",
+   "variant": "sub_chart",
+   "features": [
+    "chart_titles",
+    "data_rows",
+    "labels_above",
+    "side_column",
+    "side_total_value",
+    "underlined_text",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "value_labels_top",
+    "data_rows:1",
+    "side_total_value",
+    "chart_titles"
+   ],
+   "options": {
+    "labels_above": {
+     "stacks": 4,
+     "labelled": 4
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "Total"
+     ]
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "7.8%",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$108.8B",
+         "anchor": {},
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "chart_titles": {
+     "n": 1,
+     "texts": [
+      "2017 YoY Growth by Region"
+     ],
+     "source": "axis_title role on a dashboard"
+    },
+    "side_total_value": {
+     "count": 1,
+     "totals": [
+      {
+       "text": "$108.8B",
+       "rule": false,
+       "caption": null,
+       "row_y": 157
+      }
+     ],
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 4,
+     "labelled": 4,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 4,
+     "derived": true
+    },
+    "color_by_category": {
+     "fills": 4,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 40.36,
+     "T": 40.39,
+     "R": 613.27,
+     "B": 124.37,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 0.1
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#CAC8C8",
+     "color": "CAC8C8"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Latin America"
+     ],
+     "total": [
+      "13.9%"
+     ],
+     "width": 0.04044,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": 13.9001,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Asia"
+     ],
+     "total": [
+      "9.2%"
+     ],
+     "width": 0.47059,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#A9CF41",
+       "value": 9.2,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Europe, Middle East & Africa"
+     ],
+     "total": [
+      "8.0%"
+     ],
+     "width": 0.24081,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#FF9C52",
+       "value": 8.0,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "North America"
+     ],
+     "total": [
+      "4.0%"
+     ],
+     "width": 0.24816,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#CAC8C8",
+       "value": 4.0,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Latin",
+       "America"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Asia"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Europe, Middle East & Africa"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "North America"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "13.9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "9.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "8.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "4.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "2017 YoY Growth by Region"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Market",
+       "Size"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Total"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "$4.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$51.2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$26.2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$27.0B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "7.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$108.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s3"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.1,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    533400,
+    4039304,
+    8229600,
+    2285296
+   ],
+   "chart_type": "bar_mekko",
+   "variant": "sub_chart",
+   "features": [
+    "chart_titles",
+    "data_rows",
+    "labels_above",
+    "negatives",
+    "side_column",
+    "side_total_value",
+    "underlined_text",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "value_labels_top",
+    "data_rows:1",
+    "side_total_value",
+    "negatives",
+    "chart_titles"
+   ],
+   "options": {
+    "labels_above": {
+     "stacks": 4,
+     "labelled": 3
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "Total"
+     ]
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "7.8%",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$108.9B",
+         "anchor": {},
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "chart_titles": {
+     "n": 1,
+     "texts": [
+      "2017 YoY Growth by Market Segment"
+     ],
+     "source": "axis_title role on a dashboard"
+    },
+    "side_total_value": {
+     "count": 1,
+     "totals": [
+      {
+       "text": "$108.9B",
+       "rule": false,
+       "caption": null,
+       "row_y": 157
+      }
+     ],
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 4,
+     "labelled": 3,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 4,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "-2.5%"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "color_by_category": {
+     "fills": 4,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 40.36,
+     "T": 40.75,
+     "R": 611.05,
+     "B": 104.78,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 0.1
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#CAC8C8",
+     "color": "CAC8C8"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "(Smart)Phone Games"
+     ],
+     "total": [
+      "22.0%"
+     ],
+     "width": 0.32415,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": 22.0,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Tablet Games"
+     ],
+     "total": [
+      "11.4%"
+     ],
+     "width": 0.09917,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#A9CF41",
+       "value": 11.4001,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Console Games"
+     ],
+     "total": [
+      "3.6%"
+     ],
+     "width": 0.30762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#FF9C52",
+       "value": 3.5999,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "PC Games"
+     ],
+     "total": null,
+     "width": 0.26905,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#CAC8C8",
+       "value": 2.5001,
+       "share": null,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "(Smart)Phone Games"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Tablet Games"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Console Games"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "PC Games"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "22.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "11.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "3.6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_bottom": [
+     {
+      "target": "s3",
+      "lines": [
+       "-2.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "2017 YoY Growth by Market Segment"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Market",
+       "Size"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Total"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "$35.3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$10.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$33.5B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$29.3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "7.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$108.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s3"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.1,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

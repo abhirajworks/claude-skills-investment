@@ -1,0 +1,1337 @@
+{
+ "slide": 278,
+ "chart_type": "marimekko",
+ "variant": "numeric_x_axis",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Citrus Fruit Production"
+     }
+    ]
+   }
+  ],
+  "text": "US Citrus Fruit Production",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+  "xfrm_emu": [
+   410008,
+   145029,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Oranges make up over 60% of the citrus produced in the US. Farmers in California and Florida are the principal suppliers."
+     }
+    ]
+   }
+  ],
+  "text": "Oranges make up over 60% of the citrus produced in the US. Farmers in California and Florida are the principal suppliers.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+  "xfrm_emu": [
+   410008,
+   899657,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.ers.usda.gov/webdocs/publications/92731/fts-368.pdf?v=7239.3",
+      "text": "USDA Economic Research Service, Fruit and Tree Nuts Outlook"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: USDA Economic Research Service, Fruit and Tree Nuts Outlook",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   395486,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    503124,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "numeric_x_axis",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "data_rows",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "segment_order_varies",
+    "silhouette_outline",
+    "value_axis_x",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "x_numeric_axis",
+    "data_rows:1",
+    "col_totals",
+    "grand_total"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "bottom",
+      "reversed": false,
+      "meaning": "column_width",
+      "aliases": [
+       "x_numeric_axis"
+      ],
+      "params": {
+       "meaning": "column_width"
+      }
+     }
+    ],
+    "labels_inside": {
+     "n": 16,
+     "share": 0.31
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "white_text": {
+     "n": 2
+    },
+    "leader_lines": {
+     "count": 2,
+     "styles": {
+      "elbow": 2
+     }
+    },
+    "segment_order_varies": {
+     "stacks": 5,
+     "key_sources": {
+      "name": 11,
+      "fill": 2
+     },
+     "n_conflicts": 2,
+     "conflicts": [
+      [
+       "California",
+       "Florida"
+      ],
+      [
+       "Florida",
+       "California"
+      ]
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.5,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "6,128"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "2017/18 season production in tons (000)"
+     ]
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 5,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "(95%)",
+      "(96%)",
+      "(37%)",
+      "-4%"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "seg_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 2,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 32.41,
+     "T": 38.42,
+     "R": 602.83,
+     "B": 320.16,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "California",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Florida",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Arizona",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "Texas",
+     "color": "77777A"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Early/mideseaon and navel oranges"
+     ],
+     "total": [
+      "2,354"
+     ],
+     "width": 2353.9999000000003,
+     "width_kind": "value",
+     "total_label_value": 2354.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "California",
+       "value": 1436.0106,
+       "share": 0.61003,
+       "color": "43C2D1",
+       "label": [
+        "California 1,436 (61%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Florida",
+       "value": 852.9954,
+       "share": 0.36236,
+       "color": "A9CF41",
+       "label": [
+        "Florida 853 (36%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Texas",
+       "value": 64.9939,
+       "share": 0.02761,
+       "color": "77777A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Valencia oranges"
+     ],
+     "total": [
+      "1,565"
+     ],
+     "width": 1564.9843999999998,
+     "width_kind": "value",
+     "total_label_value": 1565.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Florida",
+       "value": 1169.994,
+       "share": 0.7476,
+       "color": "A9CF41",
+       "label": [
+        "Florida 1,170 (75%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "California",
+       "value": 379.9977,
+       "share": 0.24281,
+       "color": "43C2D1",
+       "label": [
+        "California 380 (24%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Texas",
+       "value": 14.9927,
+       "share": 0.00958,
+       "color": "77777A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Lemons"
+     ],
+     "total": [
+      "888"
+     ],
+     "width": 888.0,
+     "width_kind": "value",
+     "total_label_value": 888.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "California",
+       "value": 847.9956,
+       "share": 0.95495,
+       "color": "43C2D1",
+       "label": [
+        "California 848",
+        "(95%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Arizona",
+       "value": 40.0044,
+       "share": 0.04505,
+       "color": "DBD9D6",
+       "label": [
+        "Arizona 40 (5%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Tangerines, mandarins, and"
+     ],
+     "total": [
+      "804"
+     ],
+     "width": 804.0,
+     "width_kind": "value",
+     "total_label_value": 804.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "California",
+       "value": 767.9969,
+       "share": 0.95522,
+       "color": "43C2D1",
+       "label": [
+        "California 768",
+        "(96%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Florida",
+       "value": 36.0031,
+       "share": 0.04478,
+       "color": "A9CF41",
+       "label": [
+        "Florida 36 (4%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Grapefruit"
+     ],
+     "total": [
+      "517"
+     ],
+     "width": 517.0001,
+     "width_kind": "value",
+     "total_label_value": 517.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Texas",
+       "value": 191.9983,
+       "share": 0.37137,
+       "color": "77777A",
+       "label": [
+        "Texas 192",
+        "(37%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Florida",
+       "value": 165.0006,
+       "share": 0.31915,
+       "color": "A9CF41",
+       "label": [
+        "Florida",
+        "165 (32%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "California",
+       "value": 160.0012,
+       "share": 0.30948,
+       "color": "43C2D1",
+       "label": [
+        "California",
+        "160 (31%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "California 1,436 (61%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Florida 853 (36%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "California 380 (24%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Florida 1,170 (75%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "California 848",
+       "(95%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Arizona 40 (5%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "California 768",
+       "(96%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Florida 36 (4%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "California",
+       "160 (31%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Florida",
+       "165 (32%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Texas 192",
+       "(37%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "2,354"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "1,565"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "888"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "804"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "517"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Early/mideseaon and navel oranges"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Valencia oranges"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Grapefruit"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Tangerines,",
+       "mandarins, and"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Lemons"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "tangelos"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0",
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "2017/18 season production in tons (000)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "58%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": null,
+      "lines": [
+       "Forecast 2018/19 increase"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Texas 65 (3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Texas 15 (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "6,128"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": "(...)"
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 52
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 12
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "2 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "2 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

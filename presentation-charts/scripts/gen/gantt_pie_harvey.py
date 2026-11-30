@@ -51,7 +51,7 @@ def _bsize(lines, st):
 
 
 def _block(job, lines, x, cy, st, align='c', key='lab'):
-    """lines vertically centred on cy. align c: x = centre of the cell (each line centred, the reference tool + size/6);
+    """lines vertically centred on cy. align c: x = centre of the cell (each line centred, gallery + size/6);
     l: x = cell-side pen start (+ size/6 added by the caller); r: x = right end of the advances."""
     lines = [l for l in (lines or []) if l is not None and l != '']
     if not lines:
@@ -138,7 +138,7 @@ def _fits_wedge(bx, by, w, h, geo, r, rin):
 
 
 def _mostly_in(bx, by, w, h, geo, r, rin):
-    """the reference tool's default spot is kept when the block centre is in the slice, at least 6 of 8 block points are in the
+    """gallery's default spot is kept when the block centre is in the slice, at least 6 of 8 block points are in the
     slice and no corner leaves the pie disc (gallery 127, 201, 210: labels touch or cross a slice edge)."""
     ox, oy, a0, a1 = geo
     x0, y0, x1, y1 = bx - w / 2, by - h / 2, bx + w / 2, by + h / 2
@@ -163,7 +163,7 @@ def _clamp_in_wedge(bx, y0, y1, w, ox, oy, a0, a1, mid):
         sn = math.sin(math.radians(a))
         if abs(sn) < 1e-6 or (y0 - oy) / sn < 0:
             return bx
-    # the reference tool measures the left edge at the top row and the right edge at the bottom row (gallery 194 Oppo), then
+    # gallery measures the left edge at the top row and the right edge at the bottom row (gallery 194 Oppo), then
     # centres the block between them. Rows are flipped for a slice that points up.
     ya, yb = (y0, y1) if math.sin(math.radians(mid)) > 0 else (y1, y0)
     xs_a = sorted(x_at(a, ya) for a in (a0, a1))
@@ -195,7 +195,7 @@ def draw_pie(job, rec):
         a += sw
     full = [g for g in geo if g[2] - g[1] >= 359.99]
     for k, (s, a0, a1, mid, ox, oy) in enumerate(geo):
-        if a1 - a0 <= 1e-9:                       # a zero-value slice: an empty wedge, as the reference tool draws it
+        if a1 - a0 <= 1e-9:                       # a zero-value slice: an empty wedge, as gallery draws it
             C.path(job, [dict(pts=[[ox, oy], list(_pt(ox, oy, r, a0))], types=[0, 1], closed=True)], s['color'],
                    key='slice%d' % k, kind='seg')
             continue
@@ -223,14 +223,14 @@ def draw_pie(job, rec):
             lines = _wrap_lines(lines, st, hole)
             w, h = _bsize(lines, st)
             if w <= hole + 0.5 and h <= hole:
-                tx, ty = cx + D.DONUT_TOTAL_DX, cy + D.DONUT_TOTAL_DY       # the reference tool's hole text sits 2.1 pt right and 1.5 pt up (gallery 210)
+                tx, ty = cx + D.DONUT_TOTAL_DX, cy + D.DONUT_TOTAL_DY       # gallery's hole text sits 2.1 pt right and 1.5 pt up (gallery 210)
                 _block(job, lines, tx, ty, st, 'c', key='total')
                 placed.append((tx - w / 2, ty - h / 2, tx + w / 2, ty + h / 2))
             else:
                 D.warn(rec, 'pie: the total does not fit in the donut hole and was not drawn')
         else:
             D.warn(rec, 'pie: a total is drawn only in a donut hole; it was not drawn')
-    # Pass 1: every label at the reference tool's own spot (pie: 2/3 r on the bisector, donut: ring middle), pushed outward along
+    # Pass 1: every label at gallery's own spot (pie: 2/3 r on the bisector, donut: ring middle), pushed outward along
     # the bisector when it hits a label already placed (gallery 194 Oppo, 201 Windows XP). A pie places left to right
     # (the later label yields, as 194 and 201 both show); a donut places the big slices first.
     # Pass 2: a label that has no clear spot inside goes outside next to the rim, then with a leader line; when
@@ -273,13 +273,13 @@ def draw_pie(job, rec):
         g4 = (ox, oy, a0, a1)
         if not rin:
             # a label far wider than its slice (the chord of the wedge at the label's radius) would print over the
-            # neighbours: it goes outside (the reference tool overprints up to 1.5 x: gallery 194 Oppo, 201 Mac)
+            # neighbours: it goes outside (gallery overprints up to 1.5 x: gallery 194 Oppo, 201 Mac)
             sw_ = min(a1 - a0, 179.0)
             fit_max = D.PIE_FIT_CROWDED if (len(plans) >= D.PIE_CROWDED_N and sw_ < D.PIE_NARROW_DEG) else D.PIE_FIT_MAX
             if sw_ < 179.0 and w > fit_max * 2.0 * radii[0] * math.tan(math.radians(sw_ / 2.0)):
                 todo.append(k)
                 continue
-            # the reference tool keeps a pie label at its 2/3 r spot even when the text crosses a slice edge (gallery 127, 194,
+            # gallery keeps a pie label at its 2/3 r spot even when the text crosses a slice edge (gallery 127, 194,
             # 201) and moves it only when it would hit another label: outward along the bisector until it is clear,
             # then centred between the two slice edges.
             chord0 = 2.0 * radii[0] * math.tan(math.radians(min(sw_, 179.0) / 2.0))
@@ -348,7 +348,7 @@ def draw_pie(job, rec):
                 todo.append(k)
             continue
         if _mostly_in(bx, by, w, h, g4, r, rin) and not any(_overlap(box, b) for b in placed):
-            _block(job, lines, bx, by, st_in, 'c', key='slice')     # the reference tool's own spot (labels may touch an edge)
+            _block(job, lines, bx, by, st_in, 'c', key='slice')     # gallery's own spot (labels may touch an edge)
             placed.append(box)
             continue
         ok = False
@@ -372,7 +372,7 @@ def draw_pie(job, rec):
         s, a0, a1, mid, ox, oy = geo[k]
         items.append(dict(k=k, name=s.get('name'), share=s['share'], lines=plans[k]['lines'],
                           st=D.ts(s.get('label_style'), base), ox=ox, oy=oy, mid=mid))
-    if items and len(items) <= D.PIE_RIM_MAX:       # one or two outside labels: next to the rim on the bisector, as the reference tool does (gallery 210 Ethiopia)
+    if items and len(items) <= D.PIE_RIM_MAX:       # one or two outside labels: next to the rim on the bisector, as gallery does (gallery 210 Ethiopia)
         trial, rims = list(placed), []
         for it in items:
             rm = _place_rim(it, (cx, cy, r), (W, H), trial)
@@ -951,7 +951,7 @@ def draw_gantt(job, rec):
             st_in = D.ts(lab.get('style'), base.but(color=C.text_color(col)))
             w, h = _bsize(lines, st_in)
             if bs['shape'] != 'line_arrow':
-                # a label inside a bar: one line when it fits, else wrapped to the bar width (the reference tool wraps a bar label at the bar)
+                # a label inside a bar: one line when it fits, else wrapped to the bar width (gallery wraps a bar label at the bar)
                 for ls_ in ([lines] + ([_wrap_lines(lines, st_in, X1 - X0 - 2.0)] if w > X1 - X0 - 2.0 else [])):
                     w_, h_ = _bsize(ls_, st_in)
                     if w_ <= X1 - X0 - 2.0 and h_ <= (y1 - y0) + 2.0:
@@ -977,7 +977,7 @@ def draw_gantt(job, rec):
             st = st.but(color='000000')
         w0, h0 = _bsize(lines, st)
         variants = [lines]                                    # beside a mark: one block; when that finds no room, wrapped narrower
-        if kind == 'ms' and w0 > D.MS_WRAP_EM * st.size:       # the reference tool wraps a milestone label at a narrow default width (gallery 253: 'Original / end date / 16-May')
+        if kind == 'ms' and w0 > D.MS_WRAP_EM * st.size:       # gallery wraps a milestone label at a narrow default width (gallery 253: 'Original / end date / 16-May')
             wl_ = _wrap_lines(lines, st, D.MS_WRAP_EM * st.size)
             if wl_ != lines and len(wl_) <= 4:
                 variants = [wl_, lines]
@@ -993,7 +993,7 @@ def draw_gantt(job, rec):
                 cyy = cy
                 if sd == 'r':
                     bx = X1 + 2.0 + w / 2
-                elif sd == 'l':                       # the reference tool ends a left label with a space: the ink sits one space off the mark
+                elif sd == 'l':                       # gallery ends a left label with a space: the ink sits one space off the mark
                     bx = X0 - 2.0 - (C.text_width(' ', st) if kind == 'ms' else 0.0) - w / 2
                 elif sd == 'b':                       # below the mark, centred (gallery 135 "4/15"); may reach the next row
                     bx = (X0 + X1) / 2
@@ -1133,7 +1133,7 @@ def _plan_tier(rec, k, cells, X0, X1, sts):
                 if ok(a, j):
                     out.append((X0[j], X1[j], a, sts[j]))
                 elif j in (0, len(cells) - 1) and widths[j] >= D.EDGE_CELL_MIN * C.text_width(t, sts[j]):
-                    out.append((X0[j], X1[j], t, sts[j]))        # a cut-off edge cell: The reference tool still prints its text, centred, past the edge
+                    out.append((X0[j], X1[j], t, sts[j]))        # a cut-off edge cell: gallery still prints its text, centred, past the edge
         return out
     if all(ok(texts[j], j) for j in full if texts[j]):
         return per_cell(texts), set()

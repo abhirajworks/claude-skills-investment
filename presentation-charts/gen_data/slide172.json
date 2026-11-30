@@ -1,0 +1,771 @@
+{
+ "slide": 172,
+ "chart_type": "scatter",
+ "variant": "trend_line",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Restaurant Stocks"
+     }
+    ]
+   }
+  ],
+  "text": "Restaurant Stocks",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Investors are paying a premium for earnings growth at Dunkin, "
+     },
+     {
+      "rPr": {},
+      "br": true
+     },
+     {
+      "rPr": {},
+      "text": "Dominos and Starbucks."
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "Investors are paying a premium for earnings growth at Dunkin, Dominos and Starbucks.\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Bloomberg, Company information"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Bloomberg, Company information",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   441862,
+   6553200,
+   2552302,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1826260,
+    8232140,
+    4879340
+   ],
+   "chart_type": "scatter",
+   "variant": "trend_line",
+   "features": [
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "colored_lines",
+    "point_labels",
+    "trend_line",
+    "value_axis_x",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "point_labels"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "trend_line": {
+     "count": 2,
+     "color": [
+      "A5BC52"
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 11,
+      "scale": "broken",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0",
+       "11",
+       "12",
+       "13",
+       "14",
+       "15",
+       "16",
+       "17",
+       "18",
+       "19",
+       "20"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 5,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "10",
+       "20",
+       "30",
+       "40%"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "axis_break": {
+     "count": 1,
+     "style": "parallelogram"
+    },
+    "colored_lines": [
+     {
+      "color": "A5BC52",
+      "width_pt": 3.0,
+      "role": "trend_line",
+      "count": 2
+     }
+    ],
+    "axis_title": {
+     "n": 3,
+     "texts": [
+      "Earnings Growth",
+      "Valuation",
+      "EV/EBITDA"
+     ]
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 61.47,
+     "R": 525.04,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 12.0,
+    "separator_width_pt": null
+   },
+   "series": [],
+   "stacks": [],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "broken",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "11",
+      "value": 11.0
+     },
+     {
+      "text": "12",
+      "value": 12.0
+     },
+     {
+      "text": "13",
+      "value": 13.0
+     },
+     {
+      "text": "14",
+      "value": 14.0
+     },
+     {
+      "text": "15",
+      "value": 15.0
+     },
+     {
+      "text": "16",
+      "value": 16.0
+     },
+     {
+      "text": "17",
+      "value": 17.0
+     },
+     {
+      "text": "18",
+      "value": 18.0
+     },
+     {
+      "text": "19",
+      "value": 19.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     }
+    ]
+   },
+   "labels": {
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "19"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "18"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "17"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "16"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "15"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "14"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "13"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "12"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "11"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0",
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Valuation",
+       "EV/EBITDA"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Earnings Growth"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "point_label": [
+     {
+      "target": null,
+      "lines": [
+       "Dunkin"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Dominos"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Starbucks"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Wendy's"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Yum!"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Tim Horton's "
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "McDonald's"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "series",
+     "color": "A5BC52",
+     "width_pt": 3.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    },
+    {
+     "fill": "558BA7"
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

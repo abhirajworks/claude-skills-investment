@@ -1,0 +1,759 @@
+{
+ "slide": 180,
+ "chart_type": "stacked_column_100",
+ "variant": "side_column",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Vodafone Customer Mix"
+     }
+    ]
+   }
+  ],
+  "text": "Vodafone Customer Mix",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Customers with content bundles tend to buy higher priced plans. More than half of Netflix bundle customers trade up. "
+     }
+    ]
+   }
+  ],
+  "text": "Customers with content bundles tend to buy higher priced plans. More than half of Netflix bundle customers trade up. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   381000,
+   6477000,
+   1481496,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1905000,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "side_column",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "labels_inside",
+    "seg_labels_name_pct",
+    "side_column",
+    "underlined_text",
+    "white_text"
+   ],
+   "semantic": [
+    "side_column",
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "labels_inside": {
+     "n": 12,
+     "share": 0.57
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "Average Price"
+     ]
+    },
+    "white_text": {
+     "n": 4
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "£56",
+         "anchor": {
+          "stack": "s3",
+          "segment": "s3_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "£48",
+         "anchor": {
+          "stack": "s3",
+          "segment": "s3_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "£43",
+         "anchor": {
+          "stack": "s3",
+          "segment": "s3_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Mix of UK Customers by Mobile  Plan"
+     ]
+    },
+    "table_columns_right": {
+     "cells": 4,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 4,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 62.87,
+     "T": 85.02,
+     "R": 555.91,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Red",
+     "color": "FF0000"
+    },
+    {
+     "name": "Red-L",
+     "color": "3399FF"
+    },
+    {
+     "name": "Red-XL+",
+     "color": "9933FF"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "No Content"
+     ],
+     "total": null,
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Red",
+       "value": null,
+       "share": 0.77,
+       "color": "FF0000",
+       "label": [
+        "Red 77%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Red-L",
+       "value": null,
+       "share": 0.17,
+       "color": "3399FF",
+       "label": [
+        "Red-L 17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Red-XL+",
+       "value": null,
+       "share": 0.06,
+       "color": "9933FF",
+       "label": [
+        "Red-XL+ 6%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Sky"
+     ],
+     "total": null,
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Red",
+       "value": null,
+       "share": 0.59,
+       "color": "FF0000",
+       "label": [
+        "Red 59%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Red-L",
+       "value": null,
+       "share": 0.3,
+       "color": "3399FF",
+       "label": [
+        "Red-L 30%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Red-XL+",
+       "value": null,
+       "share": 0.11,
+       "color": "9933FF",
+       "label": [
+        "Red-XL+ 11%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Spotify"
+     ],
+     "total": null,
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Red",
+       "value": null,
+       "share": 0.53,
+       "color": "FF0000",
+       "label": [
+        "Red 53%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Red-L",
+       "value": null,
+       "share": 0.35,
+       "color": "3399FF",
+       "label": [
+        "Red-L 35%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Red-XL+",
+       "value": null,
+       "share": 0.12,
+       "color": "9933FF",
+       "label": [
+        "Red-XL+ 12%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Netflix"
+     ],
+     "total": null,
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Red",
+       "value": null,
+       "share": 0.48,
+       "color": "FF0000",
+       "label": [
+        "Red 48%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Red-L",
+       "value": null,
+       "share": 0.34,
+       "color": "3399FF",
+       "label": [
+        "Red-L 34%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Red-XL+",
+       "value": null,
+       "share": 0.18,
+       "color": "9933FF",
+       "label": [
+        "Red-XL+ 18%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "No Content"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Sky"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Spotify"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Netflix"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Red 77%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Red-L 17%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Red-XL+ 6%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Red 59%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Red-L 30%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Red-XL+ 11%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Red 53%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Red-L 35%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Red-XL+ 12%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Red 48%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Red-L 34%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Red-XL+ 18%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "£56"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "£48"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "£43"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s3"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Average Price"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Mix of UK Customers by Mobile  Plan"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "Red ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,881 @@
+{
+ "slide": 229,
+ "chart_type": "stacked_column_100",
+ "variant": "connectors",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Generational Wealth Gap"
+     }
+    ]
+   }
+  ],
+  "text": "Generational Wealth Gap",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Older Americans hold a disproportionate share of US household wealth. The 41% of Americans over 55 account for 70% of the household wealth."
+     }
+    ]
+   }
+  ],
+  "text": "Older Americans hold a disproportionate share of US household wealth. The 41% of Americans over 55 account for 70% of the household wealth.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1215795,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1100"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1100"
+      },
+      "hlink": "https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/table/#quarter:119;series:Net%20worth;demographic:generation;population:all;units:shares",
+      "text": "US Federal Reserve"
+     },
+     {
+      "rPr": {
+       "sz": "1100"
+      },
+      "text": ", data as of 2019"
+     }
+    ]
+   }
+  ],
+  "text": "Source: US Federal Reserve, data as of 2019",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   482480,
+   6489709,
+   6664588,
+   261610
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    315822,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "connectors",
+   "features": [
+    "axis_title",
+    "col_totals",
+    "connectors",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "legend_inline",
+    "seg_labels_pct",
+    "side_column",
+    "table_columns_right",
+    "underlined_text"
+   ],
+   "semantic": [
+    "table_columns_right",
+    "col_totals",
+    "seg_labels_pct"
+   ],
+   "options": {
+    "legend": {
+     "n": 4,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 8,
+     "share": 0.31
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 2
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "Wealth/Person"
+     ]
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "$440,000",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "$834,270",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "$817,391",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "$68,871"
+     ]
+    },
+    "connectors": {
+     "count": 4,
+     "width_pt": [
+      1.5
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 3
+     },
+     "pen_class": "connector"
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": "Millennials (1991-1996, age 24-39)",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_2"
+       },
+       "multiline": true
+      },
+      {
+       "text": "Generation X (1965-1980, age 40-55)",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_2"
+       },
+       "multiline": true
+      },
+      {
+       "text": "Baby Boomers (1946-1964, age 56-74)",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_1"
+       },
+       "multiline": true
+      },
+      {
+       "text": "Silent Generation & Older (born 1945 & earlier, age 75+)",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_0"
+       },
+       "multiline": true
+      }
+     ],
+     "swatches": true,
+     "derived": true
+    },
+    "table_columns_right": {
+     "cells": 4,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 0.0,
+     "T": 58.01,
+     "R": 397.99,
+     "B": 343.09,
+     "unit": "pt"
+    },
+    "bar_gap": 0.24,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Silent Generation & Older",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Baby Boomers",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Generation X (1965-1980,",
+     "color": "3DE097"
+    },
+    {
+     "name": "Millennials (1991-1996,",
+     "color": "6E7A9C"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Adult Population"
+     ],
+     "total": [
+      "232 Million"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Silent Generation & Older",
+       "value": 9.9223,
+       "share": 0.09922,
+       "color": "43C2D1",
+       "label": [
+        "10%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Baby Boomers",
+       "value": 30.716,
+       "share": 0.30716,
+       "color": "A9CF41",
+       "label": [
+        "31%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Generation X (1965-1980,",
+       "value": 28.0413,
+       "share": 0.28041,
+       "color": "3DE097",
+       "label": [
+        "28%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Millennials (1991-1996,",
+       "value": 31.3201,
+       "share": 0.3132,
+       "color": "6E7A9C",
+       "label": [
+        "31%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Household Wealth"
+     ],
+     "total": [
+      "$112 Trillion"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Silent Generation & Older",
+       "value": 16.8159,
+       "share": 0.16816,
+       "color": "43C2D1",
+       "label": [
+        "17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Baby Boomers",
+       "value": 53.1307,
+       "share": 0.53131,
+       "color": "A9CF41",
+       "label": [
+        "53%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Generation X (1965-1980,",
+       "value": 25.5816,
+       "share": 0.25582,
+       "color": "3DE097",
+       "label": [
+        "26%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Millennials (1991-1996,",
+       "value": 4.4721,
+       "share": 0.04472,
+       "color": "6E7A9C",
+       "label": [
+        "4%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Adult Population"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Household Wealth"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "28%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "53%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "26%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "232 Million"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$112 Trillion"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "$440,000"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$834,270"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$817,391"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "$68,871"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Wealth/Person"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Millennials (1991-1996,"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "6E7A9C"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Generation X (1965-1980,"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3DE097"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Baby Boomers"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Silent Generation & Older"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "age 24-39)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "age 40-55)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "(1946-1964, age 56-74)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "(born 1945 & earlier, age",
+       "75+)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": " Million",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 32
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 4
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

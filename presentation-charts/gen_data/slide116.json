@@ -1,0 +1,1047 @@
+{
+ "slide": 116,
+ "chart_type": "stacked_column_100",
+ "variant": "connectors",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "IT Budget Trends"
+     }
+    ]
+   }
+  ],
+  "text": "IT Budget Trends",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "CIOs project that innovation, security and analytics will increase as a percentage of IT budget, while infrastructure and transaction applications will shrink."
+     }
+    ]
+   }
+  ],
+  "text": "CIOs project that innovation, security and analytics will increase as a percentage of IT budget, while infrastructure and transaction applications will shrink.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://www.mckinsey.com/insights/business_technology/it_under_pressure_mckinsey_global_survey_results",
+      "text": "IT under pressure: McKinsey Global Survey results"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: IT under pressure: McKinsey Global Survey results",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   270933,
+   6409006,
+   8737600,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    149860,
+    2001072,
+    8232140,
+    4879341
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "connectors",
+   "features": [
+    "col_totals",
+    "colored_text",
+    "connectors",
+    "gap_columns",
+    "labels_above",
+    "labels_inside",
+    "legend_inline",
+    "side_column",
+    "table_columns_right",
+    "underlined_text",
+    "white_text"
+   ],
+   "semantic": [
+    "column_headers",
+    "table_columns_right",
+    "gap_columns"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 12,
+     "share": 0.4
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "Change"
+     ]
+    },
+    "colored_text": {
+     "colors": {
+      "FF0000": 4,
+      "008000": 6
+     }
+    },
+    "white_text": {
+     "n": 8
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": "Projected Change",
+       "cells": [
+        {
+         "text": "+6%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_5"
+         },
+         "bold": false
+        },
+        {
+         "text": "+4%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "+2%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "+1%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "-4%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "-8%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "connectors": {
+     "count": 6,
+     "width_pt": [
+      1.27
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 5
+     },
+     "pen_class": "connector"
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": "Innovation",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_5"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Security",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_4"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Analytics",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_3"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Comms & collab",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_2"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Transaction Apps",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_1"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Infrastructure",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_0"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": false,
+     "derived": true
+    },
+    "table_columns_right": {
+     "cells": 8,
+     "columns": 3,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 8,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 29.29,
+     "T": 33.8,
+     "R": 450.65,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#292929",
+     "color": "292929"
+    },
+    {
+     "name": "#3D3D3D",
+     "color": "3D3D3D"
+    },
+    {
+     "name": "#555555",
+     "color": "555555"
+    },
+    {
+     "name": "#808080",
+     "color": "808080"
+    },
+    {
+     "name": "#B2B2B2",
+     "color": "B2B2B2"
+    },
+    {
+     "name": "#DDDDDD",
+     "color": "DDDDDD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "Budget Allocation"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#292929",
+       "value": 27.1365,
+       "share": 0.27273,
+       "color": "292929",
+       "label": [
+        "27%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#3D3D3D",
+       "value": 26.1315,
+       "share": 0.26263,
+       "color": "3D3D3D",
+       "label": [
+        "26%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "#555555",
+       "value": 12.0605,
+       "share": 0.12121,
+       "color": "555555",
+       "label": [
+        "12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "#808080",
+       "value": 12.0605,
+       "share": 0.12121,
+       "color": "808080",
+       "label": [
+        "12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "#B2B2B2",
+       "value": 11.0555,
+       "share": 0.11111,
+       "color": "B2B2B2",
+       "label": [
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "#DDDDDD",
+       "value": 11.0555,
+       "share": 0.11111,
+       "color": "DDDDDD",
+       "label": [
+        "11%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "Budget in 3 Years"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#292929",
+       "value": 18.905,
+       "share": 0.19,
+       "color": "292929",
+       "label": [
+        "19%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "#3D3D3D",
+       "value": 21.89,
+       "share": 0.22,
+       "color": "3D3D3D",
+       "label": [
+        "22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "#555555",
+       "value": 12.935,
+       "share": 0.13,
+       "color": "555555",
+       "label": [
+        "13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "#808080",
+       "value": 13.93,
+       "share": 0.14,
+       "color": "808080",
+       "label": [
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "#B2B2B2",
+       "value": 14.925,
+       "share": 0.15,
+       "color": "B2B2B2",
+       "label": [
+        "15%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "#DDDDDD",
+       "value": 16.915,
+       "share": 0.17,
+       "color": "DDDDDD",
+       "label": [
+        "17%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "27%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "26%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "12%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "12%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "19%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "22%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "13%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "15%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Budget Allocation"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Budget in 3 Years"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Current IT"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Projected IT"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "Innovation"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "008000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Security"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "008000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Analytics"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "008000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Comms & collab"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Transaction Apps"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Infrastructure"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "Projected"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Change"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "+6%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "008000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "+4%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "008000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "+2%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "008000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "+1%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-4%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-8%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FF0000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 7,
+       "stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Budget in ",
+     "sign": "",
+     "suffix": " Years",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 6
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "1 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "1 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

@@ -1,0 +1,1241 @@
+{
+ "slide": 266,
+ "chart_type": "stacked_column_100",
+ "variant": "profile",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Electric Scooter Injuries"
+     }
+    ]
+   }
+  ],
+  "text": "Electric Scooter Injuries",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   458470,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Head injuries were common among both scooter riders and nonriders who presented at the ER. Few riders wore helmets."
+     }
+    ]
+   }
+  ],
+  "text": "Head injuries were common among both scooter riders and nonriders who presented at the ER. Few riders wore helmets.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1162787,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: JAMA Network, “Injuries Associated with Standing Electric Scooter Use” (study of 249 patients presented at ER)"
+     }
+    ]
+   }
+  ],
+  "text": "Source: JAMA Network, “Injuries Associated with Standing Electric Scooter Use” (study of 249 patients presented at ER)",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "profile",
+   "features": [
+    "labels_inside",
+    "one_hue_per_column",
+    "profile_columns",
+    "seg_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "profile_columns",
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 44,
+     "share": 0.75
+    },
+    "white_text": {
+     "n": 18
+    },
+    "one_hue_per_column": {
+     "stacks": 6,
+     "hues": 4
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 18,
+     "derived": true
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 35.35,
+     "R": 645.61,
+     "B": 348.09,
+     "unit": "pt"
+    },
+    "bar_gap": 0.1102,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.5
+   },
+   "series": [
+    {
+     "name": "Rider",
+     "color": "27717A"
+    },
+    {
+     "name": "Nonrider",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Head injury",
+     "color": "405019"
+    },
+    {
+     "name": "Fracture",
+     "color": "7C9930"
+    },
+    {
+     "name": "Contusions, sprains, lacerations",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Unknown",
+     "color": "2B303D"
+    },
+    {
+     "name": "No helmet",
+     "color": "4E5870"
+    },
+    {
+     "name": "Helmet",
+     "color": "8695BD"
+    },
+    {
+     "name": "Fall",
+     "color": "13442E"
+    },
+    {
+     "name": "Collision with object",
+     "color": "35C483"
+    },
+    {
+     "name": "Hit by vehicle or moving object",
+     "color": "45FFAA"
+    },
+    {
+     "name": "Hit by scooter",
+     "color": "13442E"
+    },
+    {
+     "name": "Tripped over scooter",
+     "color": "35C483"
+    },
+    {
+     "name": "Other",
+     "color": "45FFAA"
+    },
+    {
+     "name": "Under",
+     "color": "231F20"
+    },
+    {
+     "name": "#99999A",
+     "color": "99999A"
+    },
+    {
+     "name": "#BDBBBB",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "d Over",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "Male",
+     "color": "77777A"
+    },
+    {
+     "name": "Female",
+     "color": "D2D0CD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Who Was Injured?"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Rider",
+       "value": 91.3331,
+       "share": 0.91566,
+       "color": "27717A",
+       "label": [
+        "Rider 92%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Nonrider",
+       "value": 8.4124,
+       "share": 0.08434,
+       "color": "69EAFA",
+       "label": [
+        "Nonrider 8%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Primary Injury (riders)"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Head injury",
+       "value": 40.6045,
+       "share": 0.40708,
+       "color": "405019",
+       "label": [
+        "Head injury",
+        "41%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Fracture",
+       "value": 31.336,
+       "share": 0.31416,
+       "color": "7C9930",
+       "label": [
+        "Fracture 31%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Contusions, sprains, lacerations",
+       "value": 27.805,
+       "share": 0.27876,
+       "color": "C4EB5E",
+       "label": [
+        "Contusions,",
+        "sprains,",
+        "lacerations",
+        "28%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Primary Injury (nonriders)"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Head injury",
+       "value": 36.271,
+       "share": 0.36364,
+       "color": "405019",
+       "label": [
+        "Head injury",
+        "36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Fracture",
+       "value": 36.271,
+       "share": 0.36364,
+       "color": "7C9930",
+       "label": [
+        "Fracture 36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Contusions, sprains, lacerations",
+       "value": 27.2032,
+       "share": 0.27273,
+       "color": "C4EB5E",
+       "label": [
+        "Contusions,",
+        "sprains,",
+        "lacerations",
+        "27%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Wearing Helmet (riders only)?"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Unknown",
+       "value": 62.997,
+       "share": 0.63158,
+       "color": "2B303D",
+       "label": [
+        "Unknown 63%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "No helmet",
+       "value": 32.3735,
+       "share": 0.32456,
+       "color": "4E5870",
+       "label": [
+        "No helmet",
+        "32%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Helmet",
+       "value": 4.3749,
+       "share": 0.04386,
+       "color": "8695BD",
+       "label": [
+        "Helmet 4%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Injury Cause (riders)"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Fall",
+       "value": 80.0588,
+       "share": 0.80263,
+       "color": "13442E",
+       "label": [
+        "Fall 80%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Collision with object",
+       "value": 10.9371,
+       "share": 0.10965,
+       "color": "35C483",
+       "label": [
+        "Collision with",
+        "object 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Hit by vehicle or moving object",
+       "value": 8.7495,
+       "share": 0.08772,
+       "color": "45FFAA",
+       "label": [
+        "Hit by vehicle or",
+        "moving object",
+        "9%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Injury Cause (nonriders)"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Hit by scooter",
+       "value": 52.2478,
+       "share": 0.52381,
+       "color": "13442E",
+       "label": [
+        "Hit by scooter",
+        "52%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Tripped over scooter",
+       "value": 23.749,
+       "share": 0.2381,
+       "color": "35C483",
+       "label": [
+        "Tripped over",
+        "scooter 24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Other",
+       "value": 23.749,
+       "share": 0.2381,
+       "color": "45FFAA",
+       "label": [
+        "Other 24%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Age"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Under",
+       "value": 10.8156,
+       "share": 0.10843,
+       "color": "231F20",
+       "label": [
+        "Under 18 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Male",
+       "value": 24.8363,
+       "share": 0.249,
+       "color": "77777A",
+       "label": [
+        "18 to 25 25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "#99999A",
+       "value": 36.0525,
+       "share": 0.36145,
+       "color": "99999A",
+       "label": [
+        "26 to 40 36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "#BDBBBB",
+       "value": 24.4357,
+       "share": 0.24498,
+       "color": "BDBBBB",
+       "label": [
+        "41 to 64 24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_4",
+       "series": "d Over",
+       "value": 3.6053,
+       "share": 0.03615,
+       "color": "DBD9D6",
+       "label": [
+        "65 and Over 4%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Time of day"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Under",
+       "value": 26.0381,
+       "share": 0.26104,
+       "color": "231F20",
+       "label": [
+        "7 AM-3PM",
+        "26%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "#99999A",
+       "value": 56.4823,
+       "share": 0.56626,
+       "color": "99999A",
+       "label": [
+        "3PM-11PM",
+        "57%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "d Over",
+       "value": 17.2251,
+       "share": 0.17269,
+       "color": "DBD9D6",
+       "label": [
+        "11PM-7AM",
+        "17%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Gender"
+     ],
+     "total": null,
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Male",
+       "value": 58.0847,
+       "share": 0.58233,
+       "color": "77777A",
+       "label": [
+        "Male 58%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Female",
+       "value": 41.6608,
+       "share": 0.41767,
+       "color": "D2D0CD",
+       "label": [
+        "Female 42%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Who Was",
+       "Injured?"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Primary Injury",
+       "(riders)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Primary Injury",
+       "(nonriders)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Wearing Helmet",
+       "(riders only)?"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Injury Cause",
+       "(riders)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Injury Cause",
+       "(nonriders)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Age"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Time of day"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Gender"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Rider 92%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Nonrider 8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Fracture 31%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Head injury",
+       "41%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Contusions,",
+       "sprains,",
+       "lacerations",
+       "28%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Fracture 36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Head injury",
+       "36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Contusions,",
+       "sprains,",
+       "lacerations",
+       "27%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Unknown 63%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "No helmet",
+       "32%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Helmet 4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Fall 80%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Collision with",
+       "object 11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "Hit by vehicle or",
+       "moving object",
+       "9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Hit by scooter",
+       "52%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "Tripped over",
+       "scooter 24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Other 24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "Under 18 11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "18 to 25 25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_2",
+      "lines": [
+       "26 to 40 36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_3",
+      "lines": [
+       "41 to 64 24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_4",
+      "lines": [
+       "65 and Over 4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "7 AM-3PM",
+       "26%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "3PM-11PM",
+       "57%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_2",
+      "lines": [
+       "11PM-7AM",
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "Male 58%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_1",
+      "lines": [
+       "Female 42%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 108
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,1537 @@
+{
+ "slide": 263,
+ "chart_type": "line",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Costs at Public and Private Colleges"
+     }
+    ]
+   }
+  ],
+  "text": "Costs at Public and Private Colleges",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   338863,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Average costs for private colleges is more than double public costs. Tuition accounts for almost all of the difference. "
+     }
+    ]
+   }
+  ],
+  "text": "Average costs for private colleges is more than double public costs. Tuition accounts for almost all of the difference. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: College Board—"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://research.collegeboard.org/pdf/trends-college-pricing-2019-full-report.pdf",
+      "text": "Trends in College Pricing 2019"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: College Board—Trends in College Pricing 2019",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6531654,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    4666389,
+    1734610,
+    4116070,
+    4879340
+   ],
+   "chart_type": "line",
+   "variant": "sub_chart",
+   "features": [
+    "arrows",
+    "axis_line",
+    "chart_titles",
+    "colored_lines",
+    "diff_annotation",
+    "grey_lines",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "diff_annotation",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 5,
+      "scale": "linear",
+      "pct": false,
+      "ticks": false,
+      "values": [
+       "0",
+       "10,000",
+       "20,000",
+       "30,000",
+       "$40,000"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "arrows": {
+     "count": 2,
+     "kinds": {
+      "vertical": 2
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "colored_lines": [
+     {
+      "color": "DDDDDD",
+      "width_pt": 1.5,
+      "role": "grey_line",
+      "count": 5
+     },
+     {
+      "color": "A9CF41",
+      "width_pt": 3.0,
+      "role": "series_line",
+      "count": 1
+     },
+     {
+      "color": "43C2D1",
+      "width_pt": 3.0,
+      "role": "series_line",
+      "count": 1
+     }
+    ],
+    "grey_lines": {
+     "count": 5
+    },
+    "chart_titles": {
+     "n": 2,
+     "texts": [
+      "Academic Year Starting in",
+      "Average Published Tuition and Fees in 2019 Dollars"
+     ],
+     "source": "axis_title role on a dashboard"
+    },
+    "diff_annotation": {
+     "guides": {
+      "count": 2,
+      "width_pt": [
+       0.75
+      ],
+      "dash": [
+       "custom"
+      ],
+      "color": [
+       "000000"
+      ],
+      "geometry": {
+       "h": 2
+      }
+     },
+     "pen_class": "diff_guide"
+    },
+    "group_labels": {
+     "texts": [
+      "2011",
+      "2013",
+      "2015",
+      "2017"
+     ],
+     "derived": true
+    },
+    "plot_area": {
+     "L": 43.75,
+     "T": 42.81,
+     "R": 284.24,
+     "B": 301.76,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": null
+   },
+   "series": [],
+   "stacks": [],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "10,000",
+      "value": 10000.0
+     },
+     {
+      "text": "20,000",
+      "value": 20000.0
+     },
+     {
+      "text": "30,000",
+      "value": 30000.0
+     },
+     {
+      "text": "$40,000",
+      "value": 40000.0
+     }
+    ]
+   },
+   "labels": {
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "$40,000"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30,000"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20,000"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10,000"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2009"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Average Published Tuition and Fees in 2019 Dollars"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Academic Year Starting in"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "series_point_label": [
+     {
+      "target": null,
+      "lines": [
+       "$36,880"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "(+20%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$30,670"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$10,440"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$8,420"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "(+24%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "group_label": [
+     {
+      "target": null,
+      "lines": [
+       "2011"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2013"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2015"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2017"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": null,
+      "lines": [
+       "2019"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Nonprofit",
+       "Four-Year"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Public",
+       "Four-Year"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Private"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 11
+    },
+    {
+     "role": "grid",
+     "color": "DDDDDD",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 5
+    },
+    {
+     "role": "ref_line",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 2
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 2
+    },
+    {
+     "role": "arrow_shaft",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "series",
+     "color": "A9CF41",
+     "width_pt": 3.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "series",
+     "color": "43C2D1",
+     "width_pt": 3.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "lines_data": [
+    {
+     "color": "A9CF41",
+     "y_values": [
+      8299.588043477379,
+      8862.071791214737,
+      9283.973394000364,
+      9575.378767310918,
+      9645.669839786788,
+      9736.132743215996,
+      10027.38294859614,
+      10198.22283997789,
+      10348.890900406295,
+      10278.444660000016,
+      10328.719069452956
+     ]
+    },
+    {
+     "color": "43C2D1",
+     "y_values": [
+      30650.28707563874,
+      31484.004365733315,
+      31644.758341638393,
+      32458.303800779628,
+      33081.1478734466,
+      33683.82011516023,
+      34768.75428458909,
+      35723.03705661248,
+      36386.06962325572,
+      36335.795213802776,
+      36888.34821399388
+     ]
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "1 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  },
+  {
+   "placement_emu": [
+    514925,
+    1734610,
+    4116070,
+    4879340
+   ],
+   "chart_type": "waterfall",
+   "variant": "sub_chart",
+   "features": [
+    "arrows",
+    "axis_line",
+    "chart_titles",
+    "color_by_category",
+    "connectors",
+    "diff_annotation",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "stacked_steps",
+    "total_bar"
+   ],
+   "semantic": [
+    "stacked_steps",
+    "diff_annotation",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "arrows": {
+     "count": 1,
+     "kinds": {
+      "bracket": 1
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "legend": {
+     "n": 3,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 6,
+     "share": 0.2
+    },
+    "labels_above": {
+     "stacks": 8,
+     "labelled": 5
+    },
+    "chart_titles": {
+     "texts": [
+      "Average Estimated Full-Time Undegraduate Budgets"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "connectors": {
+     "count": 4,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 4
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 5,
+     "kinds": {
+      "start": 1,
+      "delta": 3,
+      "end": 1
+     },
+     "seq": "S++-E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "stacked_steps": {
+     "steps": [
+      0,
+      4
+     ],
+     "derived": true
+    },
+    "color_by_category": {
+     "colors": 3,
+     "deltas": 3,
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 3,
+     "labelled": 2,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "-$530"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 12.64,
+     "T": 63.85,
+     "R": 314.38,
+     "B": 301.6,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "Tuition and Fees",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Room and Board",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Other Expenses",
+     "color": "8695BD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Public Four-Year In-State"
+     ],
+     "total": [
+      "$25,350"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Tuition and Fees",
+       "value": 10439.9984,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "$10,440"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Room and Board",
+       "value": 11510.101,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "$11,510"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Other Expenses",
+       "value": 3400.0853,
+       "share": null,
+       "color": "8695BD",
+       "label": [
+        "$3,400"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Tuition and Fees"
+     ],
+     "total": [
+      "$26,440"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Tuition and Fees",
+       "value": 26440.0045,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Room and Board"
+     ],
+     "total": [
+      "$1,480"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Room and Board",
+       "value": 1479.9053,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Other Expenses"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Other Expenses",
+       "value": 529.898,
+       "share": null,
+       "color": "8695BD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Private Non-profit Four Year"
+     ],
+     "total": [
+      "$52,740"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Tuition and Fees",
+       "value": 36880.0028,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "$36,880"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Room and Board",
+       "value": 12990.0063,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "$12,990"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Other Expenses",
+       "value": 2869.9633,
+       "share": null,
+       "color": "8695BD",
+       "label": [
+        "$2,870"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Public",
+       "Four-Year",
+       "In-State"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Tuition and",
+       "Fees"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Room and",
+       "Board"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Other",
+       "Expenses"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Private",
+       "Non-profit",
+       "Four Year"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "On-Campus"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "On-Campus"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "$10,440"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "$11,510"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "$3,400"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "$36,880"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "$12,990"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "$2,870"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$25,350"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$26,440"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$1,480"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$52,740"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Average Estimated Full-Time Undegraduate Budgets"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "(+108%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-$530"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Tuition and Fees"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Room and Board"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Other Expenses"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "8695BD"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 36
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "bracket_arrow",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "1 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

@@ -23,11 +23,11 @@ Input JSON (every key but categories, series and values is optional):
                connectors  true | false (default false): dashed lines joining the same series in neighbouring columns
                font, size  chart font ("ARIAL", "CENTURY GOTHIC", "CALIBRI", "VERDANA") and label size in pt (default ARIAL 10)
                box_pt      [x, y, w, h] of the chart on the slide in pt (default: the gallery's chart box)
-               plot_area   the reference-tool plot-area setting, used exactly: {"L": 87.5, "T": 61.3, "R": 525.0, "B": 311.2, "unit": "pt"}
+               plot_area   the gallery plot-area setting, used exactly: {"L": 87.5, "T": 61.3, "R": 525.0, "B": 311.2, "unit": "pt"}
                            (edge POSITIONS in pt from the chart box top-left, ADR-0022). Also accepted: a template name
-                           "ref_default" | "compact" | "fill", or {"L": .135, "T": .16, "R": .19, "B": .19} insets as
+                           "mekko_default" | "compact" | "fill", or {"L": .135, "T": .16, "R": .19, "B": .19} insets as
                            fractions of the box. Absent: the family default frame for the furniture class.
-               bar_gap     gap between columns / column width (the reference tool "gap between bars"; default 0.5; 0.11 profile)
+               bar_gap     gap between columns / column width (gallery "gap between bars"; default 0.5; 0.11 profile)
                min_label_pct   hide a segment label under this share (default none; the builder already suppresses what
                            cannot be placed without overlap)
 """
@@ -35,7 +35,7 @@ import os, sys, json, copy
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.dirname(HERE))
 import stacked_column_gdi as C                      # noqa: E402
-import mosaic_palette as MP          # noqa: E402  (Stacks group: new-data series colours, no repeats up to 35)
+import marimekko_palette as MP          # noqa: E402  (Stacks group: new-data series colours, no repeats up to 35)
 
 EXAMPLE = {
     'title': 'Where Skiers Come From',
@@ -183,8 +183,8 @@ def from_values(spec):
 
 
 def _title_pt(t):
-    """one-line title like the gallery: a long title is set smaller (mosaic_furniture.title_size); None = 40 pt."""
-    import mosaic_furniture as MF
+    """one-line title like the gallery: a long title is set smaller (marimekko_furniture.title_size); None = 40 pt."""
+    import marimekko_furniture as MF
     sz = MF.title_size(t)
     return sz if sz < MF.TITLE_PT else None
 

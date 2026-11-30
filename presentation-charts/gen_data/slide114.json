@@ -1,0 +1,1331 @@
+{
+ "slide": 114,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "European Broadband"
+     }
+    ]
+   }
+  ],
+  "text": "European Broadband",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The market for European broadband is highly fragmented. Vodafone is the only company to compete in more than 2 of the 5 largest markets."
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "The market for European broadband is highly fragmented. Vodafone is the only company to compete in more than 2 of the 5 largest markets.\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   533400,
+   6477000,
+   1539204,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    684530,
+    1981200,
+    7926070,
+    4697927
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "labels_inside",
+    "seg_labels_name",
+    "segment_order_varies",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "seg_labels_name"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.22
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 29,
+     "share": 0.71
+    },
+    "white_text": {
+     "n": 9
+    },
+    "segment_order_varies": {
+     "stacks": 5,
+     "key_sources": {
+      "name": 28
+     },
+     "n_conflicts": 1,
+     "conflicts": [
+      [
+       "Vodafone",
+       "Telefonica"
+      ]
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.27,
+     "edges": "top_right"
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Total Broadband Consumers"
+     ]
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 5,
+     "derived": true
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 9,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 56.79,
+     "T": 58.96,
+     "R": 546.71,
+     "B": 299.63,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.22
+   },
+   "series": [
+    {
+     "name": "DT",
+     "color": "2B4D63"
+    },
+    {
+     "name": "Cable",
+     "color": "639DBB"
+    },
+    {
+     "name": "United International",
+     "color": "558BA7"
+    },
+    {
+     "name": "Vodafone",
+     "color": "990033"
+    },
+    {
+     "name": "Telefonica",
+     "color": "39637E"
+    },
+    {
+     "name": "Other",
+     "color": "71B1CF"
+    },
+    {
+     "name": "Orange",
+     "color": "80C6E4"
+    },
+    {
+     "name": "Iliad",
+     "color": "A0CDB1"
+    },
+    {
+     "name": "SFR",
+     "color": "94CAC2"
+    },
+    {
+     "name": "Bouygues",
+     "color": "AACF9F"
+    },
+    {
+     "name": "Numericable",
+     "color": "AEC45F"
+    },
+    {
+     "name": "BT",
+     "color": "BBC15B"
+    },
+    {
+     "name": "BSkyB",
+     "color": "B4D28E"
+    },
+    {
+     "name": "Virgin",
+     "color": "C0D67E"
+    },
+    {
+     "name": "TalkTalk",
+     "color": "C7C560"
+    },
+    {
+     "name": "Telecom Italia",
+     "color": "EACD6C"
+    },
+    {
+     "name": "Infostrada",
+     "color": "DECA68"
+    },
+    {
+     "name": "Fastweb",
+     "color": "DDBD79"
+    },
+    {
+     "name": "Jazztel",
+     "color": "915649"
+    },
+    {
+     "name": "Ono",
+     "color": "80403A"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Germany"
+     ],
+     "total": null,
+     "width": 27.211,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "DT",
+       "value": 44.0001,
+       "share": 0.44,
+       "color": "2B4D63",
+       "label": [
+        "DT"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Cable",
+       "value": 17.0001,
+       "share": 0.17,
+       "color": "639DBB",
+       "label": [
+        "Cable"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "United International",
+       "value": 11.9998,
+       "share": 0.12,
+       "color": "558BA7",
+       "label": [
+        "United International"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Vodafone",
+       "value": 11.0,
+       "share": 0.11,
+       "color": "990033",
+       "label": [
+        "Vodafone"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Telefonica",
+       "value": 8.0002,
+       "share": 0.08,
+       "color": "39637E",
+       "label": [
+        "Telefonica"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Other",
+       "value": 8.0002,
+       "share": 0.08,
+       "color": "71B1CF",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "France"
+     ],
+     "total": null,
+     "width": 24.295,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Orange",
+       "value": 40.9998,
+       "share": 0.41,
+       "color": "80C6E4",
+       "label": [
+        "Orange"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Iliad",
+       "value": 22.9998,
+       "share": 0.23,
+       "color": "A0CDB1",
+       "label": [
+        "Iliad"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "SFR",
+       "value": 20.9998,
+       "share": 0.21,
+       "color": "94CAC2",
+       "label": [
+        "SFR"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Bouygues",
+       "value": 8.0002,
+       "share": 0.08,
+       "color": "AACF9F",
+       "label": [
+        "Bouygues"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Numericable",
+       "value": 4.0001,
+       "share": 0.04,
+       "color": "AEC45F",
+       "label": [
+        "Numericable"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Other",
+       "value": 2.9999,
+       "share": 0.03,
+       "color": "71B1CF",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "UK"
+     ],
+     "total": null,
+     "width": 22.352,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "BT",
+       "value": 31.0,
+       "share": 0.31,
+       "color": "BBC15B",
+       "label": [
+        "BT"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "BSkyB",
+       "value": 22.9998,
+       "share": 0.23,
+       "color": "B4D28E",
+       "label": [
+        "BSkyB"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Virgin",
+       "value": 20.0,
+       "share": 0.2,
+       "color": "C0D67E",
+       "label": [
+        "Virgin"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "TalkTalk",
+       "value": 18.0,
+       "share": 0.18,
+       "color": "C7C560",
+       "label": [
+        "TalkTalk"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Other",
+       "value": 8.0002,
+       "share": 0.08,
+       "color": "71B1CF",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Italy"
+     ],
+     "total": null,
+     "width": 14.869,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Telecom Italia",
+       "value": 44.9999,
+       "share": 0.45,
+       "color": "EACD6C",
+       "label": [
+        "Telecom",
+        "Italia"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Infostrada",
+       "value": 13.9999,
+       "share": 0.14,
+       "color": "DECA68",
+       "label": [
+        "Infostrada"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Fastweb",
+       "value": 13.0001,
+       "share": 0.13,
+       "color": "DDBD79",
+       "label": [
+        "Fastweb"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Vodafone",
+       "value": 9.0,
+       "share": 0.09,
+       "color": "990033",
+       "label": [
+        "Vodafone"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_4",
+       "series": "Other",
+       "value": 19.0002,
+       "share": 0.19,
+       "color": "71B1CF",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Spain"
+     ],
+     "total": null,
+     "width": 11.273,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Telefonica",
+       "value": 50.0002,
+       "share": 0.5,
+       "color": "39637E",
+       "label": [
+        "Telefonica"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Orange",
+       "value": 15.0001,
+       "share": 0.15,
+       "color": "80C6E4",
+       "label": [
+        "Orange"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Jazztel",
+       "value": 11.9998,
+       "share": 0.12,
+       "color": "915649",
+       "label": [
+        "Jazztel"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Ono",
+       "value": 11.0,
+       "share": 0.11,
+       "color": "80403A",
+       "label": [
+        "Ono"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_4",
+       "series": "Vodafone",
+       "value": 8.0002,
+       "share": 0.08,
+       "color": "990033",
+       "label": [
+        "Vodafone"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_5",
+       "series": "Other",
+       "value": 4.0001,
+       "share": 0.04,
+       "color": "71B1CF",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Germany"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "France"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "UK"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Italy"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Spain"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "DT"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Telefonica"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "United International"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Vodafone"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Cable"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Orange"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "SFR"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Iliad"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Bouygues"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Numericable"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "BT"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "BSkyB"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Virgin"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "TalkTalk"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "Vodafone"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_4",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Telecom",
+       "Italia"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Infostrada"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Fastweb"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Telefonica"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_4",
+      "lines": [
+       "Vodafone"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_5",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Orange"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "Jazztel"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "Ono"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Total Broadband Consumers"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 112
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

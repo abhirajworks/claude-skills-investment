@@ -1,0 +1,1099 @@
+{
+ "slide": 42,
+ "chart_type": "waterfall",
+ "variant": "stacked_steps",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Winter Olympic Event Growth "
+     }
+    ]
+   }
+  ],
+  "text": "Winter Olympic Event Growth ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "There are over 2.5 times as many events in the 2018 Pyeongchang Winter Games as in the 1980 Lake Placid Games.  "
+     }
+    ]
+   }
+  ],
+  "text": "There are over 2.5 times as many events in the 2018 Pyeongchang Winter Games as in the 1980 Lake Placid Games.  ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://en.wikipedia.org/wiki/Winter_Olympic_Games",
+      "text": "Wikipedia"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: Wikipedia",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   474754,
+   6489709,
+   3933718,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    611724,
+    1188151,
+    7620000,
+    5514975
+   ],
+   "chart_type": "waterfall",
+   "variant": "stacked_steps",
+   "features": [
+    "arrows",
+    "col_totals",
+    "connectors",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "legend",
+    "stacked_steps",
+    "total_bar",
+    "white_text"
+   ],
+   "semantic": [
+    "stacked_steps",
+    "subtotals"
+   ],
+   "options": {
+    "arrows": {
+     "count": 1,
+     "kinds": {
+      "bracket": 1
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "legend": {
+     "n": 2,
+     "position": "inside",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 14,
+     "share": 0.4
+    },
+    "labels_above": {
+     "stacks": 6,
+     "labelled": 5
+    },
+    "white_text": {
+     "n": 8
+    },
+    "leader_lines": {
+     "count": 7,
+     "styles": {
+      "elbow": 7
+     }
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "connectors": {
+     "count": 4,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 4
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 5,
+     "kinds": {
+      "start": 1,
+      "delta": 3,
+      "end": 1
+     },
+     "seq": "S+++E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "stacked_steps": {
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "derived": true
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 8,
+     "derived": true
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 128.57,
+     "R": 593.4,
+     "B": 363.03,
+     "unit": "pt"
+    },
+    "bar_gap": 0.2601,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "Snow Sports",
+     "color": "55565A"
+    },
+    {
+     "name": "Ice Sports",
+     "color": "77777A"
+    },
+    {
+     "name": "Sliding Sports",
+     "color": "D2D0CD"
+    },
+    {
+     "name": "Freestyle skiing",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Snowboard",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Biathlon",
+     "color": "7C9930"
+    },
+    {
+     "name": "Alpine",
+     "color": "7C9930"
+    },
+    {
+     "name": "Cross-country",
+     "color": "7C9930"
+    },
+    {
+     "name": "Expanded Sports",
+     "color": "7C9930"
+    },
+    {
+     "name": "Short track",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Speed skating",
+     "color": "7C9930"
+    },
+    {
+     "name": "Curling",
+     "color": "43C2D1"
+    },
+    {
+     "name": "New Sports",
+     "color": "43C2D1"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "1980 Lake Placid"
+     ],
+     "total": [
+      "38"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Snow Sports",
+       "value": 19.0,
+       "share": null,
+       "color": "55565A",
+       "label": [
+        "Snow Sports 19"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Ice Sports",
+       "value": 14.0001,
+       "share": null,
+       "color": "77777A",
+       "label": [
+        "Ice Sports 14"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Sliding Sports",
+       "value": 4.9999,
+       "share": null,
+       "color": "D2D0CD",
+       "label": [
+        "Sliding Sports 5"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Snow"
+     ],
+     "total": [
+      "Nordic combined 2 42"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Freestyle skiing",
+       "value": 9.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Freestyle skiing 10"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Snowboard",
+       "value": 9.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Snowboard 10"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Biathlon",
+       "value": 8.0,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Biathlon 8"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Alpine",
+       "value": 4.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Alpine 5"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Cross-country",
+       "value": 4.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Cross-country 5"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Expanded Sports",
+       "value": 1.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Expanded Sports",
+       "value": 1.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Ice Events Added Between 1980 and 2018 Games"
+     ],
+     "total": [
+      "Figure skating 1 18"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Short track",
+       "value": 8.0,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Short track 8"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Speed skating",
+       "value": 4.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Speed skating 5"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Curling",
+       "value": 3.0001,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Curling 3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Expanded Sports",
+       "value": 1.0002,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Expanded Sports",
+       "value": 1.0002,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Sliding"
+     ],
+     "total": [
+      "Skeleton 2 4"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "New Sports",
+       "value": 1.9999,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Expanded Sports",
+       "value": 1.0002,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Expanded Sports",
+       "value": 1.0002,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "2018 Pyeongchang"
+     ],
+     "total": [
+      "102"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Snow Sports",
+       "value": 60.9999,
+       "share": null,
+       "color": "55565A",
+       "label": [
+        "Snow Sports 61"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Ice Sports",
+       "value": 32.0,
+       "share": null,
+       "color": "77777A",
+       "label": [
+        "Ice Sports 32"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Sliding Sports",
+       "value": 9.0002,
+       "share": null,
+       "color": "D2D0CD",
+       "label": [
+        "Sliding Sports 9"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "1980 Lake Placid"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Snow"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Ice",
+       "Events Added Between 1980 and 2018 Games"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Sliding"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "2018 Pyeongchang"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Snow Sports 19"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Ice Sports 14"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Sliding Sports 5"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Cross-country 5"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Biathlon 8"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Alpine 5"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Snowboard 10"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Freestyle skiing 10"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Speed skating 5"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Short track 8"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Curling 3"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Snow Sports 61"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Ice Sports 32"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "Sliding Sports 9"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "38"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Nordic combined 2",
+       "42"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Figure skating 1",
+       "18"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Skeleton 2",
+       "4"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "102"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "2.68x"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Bobsleigh 1",
+       "Luge 1"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Ice hockey 1"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Ski jumping 2"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Expanded Sports"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "7C9930"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "New Sports"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Snow Sports ",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 84
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 7
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "bracket_arrow",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,1219 @@
+{
+ "slide": 274,
+ "chart_type": "stacked_column_breakout",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Private Equity Deals by Sector and Size"
+     }
+    ]
+   }
+  ],
+  "text": "Private Equity Deals by Sector and Size",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   448452,
+   421171,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "B2B and IT accounted for over 50% of PE deals in Q2 2019.  Nine $1B+ deals made up 31% of the $124B deal flow dollars. "
+     }
+    ]
+   }
+  ],
+  "text": "B2B and IT accounted for over 50% of PE deals in Q2 2019.  Nine $1B+ deals made up 31% of the $124B deal flow dollars. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   448452,
+   1411771,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "hlink": "https://files.pitchbook.com/website/files/pdf/PitchBook_2Q_2019_US_PE_Breakdown.pdf",
+      "text": "Pitchbook US PE Breakdown 2Q 2019 "
+     }
+    ],
+    "end_rPr": {
+     "sz": "1000"
+    }
+   }
+  ],
+  "text": "Source: Pitchbook US PE Breakdown 2Q 2019 ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   448452,
+   6487572,
+   6664588,
+   246221
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    4307721,
+    1673353,
+    4116070,
+    4879340
+   ],
+   "chart_type": "stacked_column_breakout",
+   "variant": "sub_chart",
+   "features": [
+    "breakout_lines",
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "seg_labels_name_pct"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 9,
+     "share": 0.64
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "leader_lines": {
+     "count": 1,
+     "styles": {
+      "elbow": 1
+     }
+    },
+    "col_totals": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "breakout_lines": {
+     "count": 5,
+     "width_pt": [
+      0.75
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 4
+     },
+     "pen_class": "breakout_line"
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 8.75,
+     "T": 61.47,
+     "R": 316.97,
+     "B": 340.02,
+     "unit": "pt"
+    },
+    "bar_gap": 0.28,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.5
+   },
+   "series": [
+    {
+     "name": "Under",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#FF664D",
+     "color": "FF664D"
+    },
+    {
+     "name": "+",
+     "color": "BDBBBB"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Deal Flow (#)"
+     ],
+     "total": [
+      "$1B+ 1% 912"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Under",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Under $25M 37%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#A9CF41",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "$25M-$100M 27%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "$100M-$500M 25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "#FF664D",
+       "value": null,
+       "share": null,
+       "color": "FF664D",
+       "label": [
+        "$500M-$1B 10%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "+",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Deal Flow ($B)"
+     ],
+     "total": [
+      "$124B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Under",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Under $25M 1%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "#A9CF41",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "$25M-$100M 8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "$100M-$500M 27%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "#FF664D",
+       "value": null,
+       "share": null,
+       "color": "FF664D",
+       "label": [
+        "$500M-$1B 33%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "+",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$1B+ 31%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Deal Flow (#)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Deal Flow ($B)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Under $25M 37%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "$25M-$100M 27%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "$100M-$500M 25%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "$500M-$1B 10%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Under $25M 1%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 6.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "$25M-$100M 8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "$100M-$500M 27%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "$500M-$1B 33%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "$1B+ 31%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$1B+ 1%",
+       "912"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$124B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s0_1 has no value",
+     "segment s0_2 has no value",
+     "segment s0_3 has no value",
+     "segment s0_4 has no value",
+     "segment s1_0 has no value",
+     "segment s1_1 has no value",
+     "segment s1_2 has no value",
+     "segment s1_3 has no value",
+     "segment s1_4 has no value",
+     "values recovered for 0 of 10 items",
+     "spec generate_ok is False"
+    ]
+   }
+  },
+  {
+   "placement_emu": [
+    191651,
+    1673353,
+    4116070,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "col_totals",
+    "connectors",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name_pct"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 14,
+     "share": 0.78
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "col_totals": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "connectors": {
+     "count": 7,
+     "width_pt": [
+      0.75
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 2,
+      "sloped": 5
+     },
+     "pen_class": "connector"
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 8.75,
+     "T": 61.47,
+     "R": 316.97,
+     "B": 340.02,
+     "unit": "pt"
+    },
+    "bar_gap": 0.28,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.5
+   },
+   "series": [
+    {
+     "name": "B",
+     "color": "43C2D1"
+    },
+    {
+     "name": "IT",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Healthcare",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Financial services",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "Energy",
+     "color": "3DE097"
+    },
+    {
+     "name": "Materials & resources",
+     "color": "DDDDDD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Deal Flow (#)"
+     ],
+     "total": [
+      "912"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": 912.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "B",
+       "value": 337.0022,
+       "share": 0.36952,
+       "color": "43C2D1",
+       "label": [
+        "B2B 37%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "IT",
+       "value": 198.9984,
+       "share": 0.2182,
+       "color": "A9CF41",
+       "label": [
+        "IT 22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Healthcare",
+       "value": 138.9979,
+       "share": 0.15241,
+       "color": "FF9C52",
+       "label": [
+        "Healthcare 15%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "B",
+       "value": 109.9963,
+       "share": 0.12061,
+       "color": "FF664D",
+       "label": [
+        "B2C 12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Financial services",
+       "value": 72.0024,
+       "share": 0.07895,
+       "color": "BDBBBB",
+       "label": [
+        "Financial services 8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Energy",
+       "value": 32.9962,
+       "share": 0.03618,
+       "color": "3DE097",
+       "label": [
+        "Energy 4%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Materials & resources",
+       "value": 21.9974,
+       "share": 0.02412,
+       "color": "DDDDDD",
+       "label": [
+        "Materials & resources 2%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Deal Flow ($B)"
+     ],
+     "total": [
+      "$124B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": 124.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "B",
+       "value": 30.6317,
+       "share": 0.24703,
+       "color": "43C2D1",
+       "label": [
+        "B2B 25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "IT",
+       "value": 35.1838,
+       "share": 0.28374,
+       "color": "A9CF41",
+       "label": [
+        "IT 28%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Healthcare",
+       "value": 12.2785,
+       "share": 0.09902,
+       "color": "FF9C52",
+       "label": [
+        "Healthcare 10%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "B",
+       "value": 13.0919,
+       "share": 0.10558,
+       "color": "FF664D",
+       "label": [
+        "B2C 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Financial services",
+       "value": 10.7074,
+       "share": 0.08635,
+       "color": "BDBBBB",
+       "label": [
+        "Financial services 9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Energy",
+       "value": 19.1555,
+       "share": 0.15448,
+       "color": "3DE097",
+       "label": [
+        "Energy 15%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Materials & resources",
+       "value": 2.9524,
+       "share": 0.02381,
+       "color": "DDDDDD",
+       "label": [
+        "Materials & resources 2%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Deal Flow (#)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Deal Flow ($B)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_6",
+      "lines": [
+       "Materials & resources 2%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "IT 22%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Healthcare 15%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Financial services 8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Energy 4%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "B2C 12%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "B2B 37%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Materials & resources 2%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "IT 28%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Healthcare 10%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Financial services 9%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Energy 15%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "B2C 11%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "B2B 25%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "912"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$124B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "Materials & resources ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 56
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 7
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s0_1 has no value",
+   "segment s0_2 has no value",
+   "segment s0_3 has no value",
+   "segment s0_4 has no value",
+   "segment s1_0 has no value",
+   "segment s1_1 has no value",
+   "segment s1_2 has no value",
+   "segment s1_3 has no value",
+   "segment s1_4 has no value",
+   "values recovered for 0 of 10 items",
+   "spec generate_ok is False"
+  ]
+ }
+}

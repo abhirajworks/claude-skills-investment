@@ -1,0 +1,868 @@
+{
+ "slide": 208,
+ "chart_type": "bar_horizontal",
+ "variant": "table",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Trillion-Dollar Stocks"
+     }
+    ]
+   }
+  ],
+  "text": "Trillion-Dollar Stocks",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   228600,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Tesla reached $1 trillion in market capitalization faster than any other company except Facebook and Saudi Aramco. It joined 5 other trillion-dollar stocks."
+     }
+    ]
+   }
+  ],
+  "text": "Tesla reached $1 trillion in market capitalization faster than any other company except Facebook and Saudi Aramco. It joined 5 other trillion-dollar stocks.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1001621,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.statista.com/chart/26061/highest-valuated-companies-by-current-market-cap/",
+      "text": "Statista"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": " and Google Finance"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Statista and Google Finance",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6518702,
+   4114800,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "table",
+   "features": [
+    "bold_text",
+    "colored_lines",
+    "hairline_bar",
+    "highlight_bar",
+    "labels_at_end",
+    "side_column",
+    "table_columns_right",
+    "underlined_text",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "table_columns_right",
+    "value_labels_end"
+   ],
+   "options": {
+    "labels_at_end": {
+     "rows": 6,
+     "labelled": 6
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "Days from IPO to $1 Trillion Market Capitalization"
+     ]
+    },
+    "underlined_text": {
+     "n": 3,
+     "examples": [
+      "Market Cap",
+      "as of October",
+      "25, 2021"
+     ]
+    },
+    "colored_lines": [
+     {
+      "color": "BDBBBB",
+      "width_pt": 1.0,
+      "role": "other",
+      "count": 1
+     },
+     {
+      "color": "BDBBBB",
+      "width_pt": 0.75,
+      "role": "other",
+      "count": 2
+     },
+     {
+      "color": "BDBBBB",
+      "width_pt": 0.75,
+      "role": "marker_series",
+      "count": 4
+     }
+    ],
+    "hairline_bar": {
+     "count": 1,
+     "colors": [
+      "BDBBBB"
+     ]
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": "as of October",
+       "cells": [
+        {
+         "text": "$2.0T",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$0.9T",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$1.0T",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$1.8T",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$1.7T",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$2.3T",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "$2.5T",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "value_labels_end": {
+     "bars": 6,
+     "labelled": 6,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "BDBBBB",
+     "highlight": [
+      "69EAFA"
+     ],
+     "bars": 1,
+     "derived": true
+    },
+    "table_columns_right": {
+     "cells": 10,
+     "columns": 2,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 61.47,
+     "R": 517.13,
+     "B": 338.1,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5004,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.75
+   },
+   "series": [
+    {
+     "name": "#BDBBBB",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "#69EAFA",
+     "color": "69EAFA"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Saudi Aramco"
+     ],
+     "total": [
+      "1 day"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#BDBBBB",
+       "value": 0.0,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": true
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Facebook"
+     ],
+     "total": [
+      "3,328 days"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#BDBBBB",
+       "value": 3327.9921,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Tesla"
+     ],
+     "total": [
+      "4,136 days"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#69EAFA",
+       "value": 4135.992,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Alphabet"
+     ],
+     "total": [
+      "5,268 days"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#BDBBBB",
+       "value": 5267.9982,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Amazon"
+     ],
+     "total": [
+      "7,782 days"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#BDBBBB",
+       "value": 7782.0068,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Microsoft"
+     ],
+     "total": [
+      "12,139 days"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#BDBBBB",
+       "value": 12139.0053,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Apple"
+     ],
+     "total": [
+      "13,747 days"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#BDBBBB",
+       "value": 13747.0057,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s6",
+      "lines": [
+       "Apple"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Microsoft"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Amazon"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Alphabet"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Tesla"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Facebook"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Saudi Aramco"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_end": [
+     {
+      "target": "s6",
+      "lines": [
+       "13,747 days"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "12,139 days"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "7,782 days"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "5,268 days"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "4,136 days"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "3,328 days"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "1 day"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "as of October",
+       "25, 2021"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$2.0T"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$0.9T"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$1.0T"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$1.8T"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$1.7T"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$2.3T"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$2.5T"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 7,
+       "stack": "s6"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Market Cap"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "chart_title": [
+     {
+      "target": null,
+      "lines": [
+       "Days from IPO to $1 Trillion Market Capitalization"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": " days",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 24
+    },
+    {
+     "role": "series",
+     "color": "BDBBBB",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "hairline_bar",
+     "color": "BDBBBB",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

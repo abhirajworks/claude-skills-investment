@@ -1,0 +1,1279 @@
+{
+ "slide": 48,
+ "chart_type": "stacked_column_100",
+ "variant": "profile",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Profile of Investment Target"
+     }
+    ]
+   }
+  ],
+  "text": "Profile of Investment Target",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Most of the company’s revenue is from subscriptions and 70% is driven by renewals. Customer mix by type, location and tenure is varied."
+     }
+    ]
+   }
+  ],
+  "text": "Most of the company’s revenue is from subscriptions and 70% is driven by renewals. Customer mix by type, location and tenure is varied.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Company Information"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company Information",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6502961,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    569846,
+    1825520,
+    7760418,
+    4599742
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "profile",
+   "features": [
+    "fill_repeats_in_stack",
+    "gap_columns",
+    "labels_inside",
+    "one_hue_per_column",
+    "profile_columns",
+    "seg_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "profile_columns",
+    "seg_labels_name_pct",
+    "gap_columns"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 33,
+     "share": 0.82
+    },
+    "white_text": {
+     "n": 15
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "164145",
+      "2B303D",
+      "4E5870"
+     ]
+    },
+    "one_hue_per_column": {
+     "stacks": 6,
+     "hues": 5
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 15,
+     "derived": true
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 33.32,
+     "R": 608.61,
+     "B": 328.14,
+     "unit": "pt"
+    },
+    "bar_gap": 0.11,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.5
+   },
+   "series": [
+    {
+     "name": "Subscription",
+     "color": "27717A"
+    },
+    {
+     "name": "One-Time",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Renewal",
+     "color": "586B22"
+    },
+    {
+     "name": "New Business",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Expansion",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Sales",
+     "color": "248458"
+    },
+    {
+     "name": "Regulatory",
+     "color": "35C483"
+    },
+    {
+     "name": "Other",
+     "color": "3DE097"
+    },
+    {
+     "name": "Bank",
+     "color": "2B303D"
+    },
+    {
+     "name": "Investment Advisor",
+     "color": "3B4254"
+    },
+    {
+     "name": "Consultant",
+     "color": "4E5870"
+    },
+    {
+     "name": "Real Estate",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Investor",
+     "color": "8695BD"
+    },
+    {
+     "name": "Insurance",
+     "color": "2B303D"
+    },
+    {
+     "name": "Government",
+     "color": "4E5870"
+    },
+    {
+     "name": "CA",
+     "color": "844210"
+    },
+    {
+     "name": "NY",
+     "color": "B7703B"
+    },
+    {
+     "name": "TX",
+     "color": "D98545"
+    },
+    {
+     "name": "PA",
+     "color": "FF9C52"
+    },
+    {
+     "name": "IL",
+     "color": "FFB885"
+    },
+    {
+     "name": "NJ",
+     "color": "9E3423"
+    },
+    {
+     "name": "MA",
+     "color": "EA4D34"
+    },
+    {
+     "name": "FL",
+     "color": "FF664D"
+    },
+    {
+     "name": "Other U.S.",
+     "color": "FF8673"
+    },
+    {
+     "name": "International",
+     "color": "DDDDDD"
+    },
+    {
+     "name": "s.",
+     "color": "164145"
+    },
+    {
+     "name": "+ Yrs.",
+     "color": "164145"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Purchase Type"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Subscription",
+       "value": null,
+       "share": 0.8943,
+       "color": "27717A",
+       "label": [
+        "Subscription 89%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "One-Time",
+       "value": null,
+       "share": 0.1057,
+       "color": "43C2D1",
+       "label": [
+        "One-Time 11%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Business Type"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Renewal",
+       "value": null,
+       "share": 0.7,
+       "color": "586B22",
+       "label": [
+        "Renewal 70%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "New Business",
+       "value": null,
+       "share": 0.2,
+       "color": "A9CF41",
+       "label": [
+        "New Business  20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Expansion",
+       "value": null,
+       "share": 0.1,
+       "color": "C4EB5E",
+       "label": [
+        "Expansion 10%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Opportunity Type"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Sales",
+       "value": null,
+       "share": 0.65,
+       "color": "248458",
+       "label": [
+        "Sales 65%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Regulatory",
+       "value": null,
+       "share": 0.19,
+       "color": "35C483",
+       "label": [
+        "Regulatory 19%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Other",
+       "value": null,
+       "share": 0.16,
+       "color": "3DE097",
+       "label": [
+        "Other 16%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Customer Type"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Bank",
+       "value": null,
+       "share": 0.35,
+       "color": "2B303D",
+       "label": [
+        "Bank 35%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Investment Advisor",
+       "value": null,
+       "share": 0.15,
+       "color": "3B4254",
+       "label": [
+        "Investment Advisor",
+        "15%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Consultant",
+       "value": null,
+       "share": 0.13,
+       "color": "4E5870",
+       "label": [
+        "Consultant 13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Real Estate",
+       "value": null,
+       "share": 0.11,
+       "color": "6E7A9C",
+       "label": [
+        "Real Estate 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_4",
+       "series": "Investor",
+       "value": null,
+       "share": 0.08,
+       "color": "8695BD",
+       "label": [
+        "Investor 8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_5",
+       "series": "Insurance",
+       "value": null,
+       "share": 0.07,
+       "color": "2B303D",
+       "label": [
+        "Insurance 7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_6",
+       "series": "Government",
+       "value": null,
+       "share": 0.06,
+       "color": "4E5870",
+       "label": [
+        "Government 6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_7",
+       "series": "Other",
+       "value": null,
+       "share": 0.05,
+       "color": "99999A",
+       "label": [
+        "Other 5%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Customer Location"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "CA",
+       "value": null,
+       "share": 0.16,
+       "color": "844210",
+       "label": [
+        "CA 16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "NY",
+       "value": null,
+       "share": 0.14,
+       "color": "B7703B",
+       "label": [
+        "NY 14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "TX",
+       "value": null,
+       "share": 0.11,
+       "color": "D98545",
+       "label": [
+        "TX 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "PA",
+       "value": null,
+       "share": 0.07,
+       "color": "FF9C52",
+       "label": [
+        "PA 7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_4",
+       "series": "IL",
+       "value": null,
+       "share": 0.06,
+       "color": "FFB885",
+       "label": [
+        "IL 6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_5",
+       "series": "NJ",
+       "value": null,
+       "share": 0.06,
+       "color": "9E3423",
+       "label": [
+        "NJ 6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_6",
+       "series": "MA",
+       "value": null,
+       "share": 0.05,
+       "color": "EA4D34",
+       "label": [
+        "MA 5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_7",
+       "series": "FL",
+       "value": null,
+       "share": 0.04,
+       "color": "FF664D",
+       "label": [
+        "FL 4%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_8",
+       "series": "Other U.S.",
+       "value": null,
+       "share": 0.19,
+       "color": "FF8673",
+       "label": [
+        "Other U.S. 19%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_9",
+       "series": "International",
+       "value": null,
+       "share": 0.12,
+       "color": "DDDDDD",
+       "label": [
+        "International 12%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Customer Tenure (Years)"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "s.",
+       "value": null,
+       "share": 0.14,
+       "color": "164145",
+       "label": [
+        "0-1 Yrs. 14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "s.",
+       "value": null,
+       "share": 0.18,
+       "color": "27717A",
+       "label": [
+        "2-3 Yrs. 18%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "s.",
+       "value": null,
+       "share": 0.1,
+       "color": "3AA6B3",
+       "label": [
+        "4-5 Yrs. 10%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "s.",
+       "value": null,
+       "share": 0.19,
+       "color": "43C2D1",
+       "label": [
+        "6-10 Yrs. 19%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "s.",
+       "value": null,
+       "share": 0.16,
+       "color": "69EAFA",
+       "label": [
+        "11-15 Yrs. 16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_5",
+       "series": "+ Yrs.",
+       "value": null,
+       "share": 0.23,
+       "color": "164145",
+       "label": [
+        "15+ Yrs. 23%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Purchase Type"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Business Type"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Opportunity Type"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Customer Type"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Customer Location"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Customer Tenure",
+       "(Years)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Subscription 89%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "One-Time 11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Renewal 70%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "New Business  20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Expansion 10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Sales 65%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Regulatory 19%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Other 16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Bank 35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Investment Advisor",
+       "15%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Consultant 13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "Real Estate 11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_4",
+      "lines": [
+       "Investor 8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_5",
+      "lines": [
+       "Insurance 7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_6",
+      "lines": [
+       "Government 6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_7",
+      "lines": [
+       "Other 5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "CA 16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "NY 14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "TX 11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "PA 7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_4",
+      "lines": [
+       "IL 6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_5",
+      "lines": [
+       "NJ 6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_6",
+      "lines": [
+       "MA 5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_7",
+      "lines": [
+       "FL 4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_8",
+      "lines": [
+       "Other U.S. 19%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_9",
+      "lines": [
+       "International 12%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "0-1 Yrs. 14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "2-3 Yrs. 18%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "4-5 Yrs. 10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "6-10 Yrs. 19%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_4",
+      "lines": [
+       "11-15 Yrs. 16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_5",
+      "lines": [
+       "15+ Yrs. 23%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "Other ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 128
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

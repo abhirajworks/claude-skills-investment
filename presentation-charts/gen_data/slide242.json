@@ -1,0 +1,1423 @@
+{
+ "slide": 242,
+ "chart_type": "marimekko",
+ "variant": "data_rows",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "UNESCO World Heritage Sites"
+     }
+    ]
+   }
+  ],
+  "text": "UNESCO World Heritage Sites",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Almost half of the 1,121 sites are in Europe and North America. UNESCO classifies 78% of the sites as cultural sites and 19% as natural."
+     }
+    ]
+   }
+  ],
+  "text": "Almost half of the 1,121 sites are in Europe and North America. UNESCO classifies 78% of the sites as cultural sites and 19% as natural.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "color": "002B54",
+      "latin": "Arial",
+      "hlink": "http://whc.unesco.org/en/list/stat",
+      "text": "UNESCO"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1000"
+    }
+   }
+  ],
+  "text": "Source: UNESCO",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   5740602,
+   246221
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "data_rows",
+   "features": [
+    "bold_text",
+    "col_totals",
+    "data_rows",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "side_column",
+    "side_total_value",
+    "table_columns_right",
+    "underlined_text",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "data_rows:2",
+    "table_columns_right",
+    "col_totals"
+   ],
+   "options": {
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 19,
+     "share": 0.32
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "1,121"
+     ]
+    },
+    "underlined_text": {
+     "n": 2,
+     "examples": [
+      "Total",
+      "%"
+     ]
+    },
+    "leader_lines": {
+     "count": 2,
+     "styles": {
+      "elbow": 2
+     }
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "side_column": {
+     "n": 2,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "39",
+         "anchor": {
+          "stack": "s4",
+          "segment": "s4_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "213",
+         "anchor": {
+          "stack": "s4",
+          "segment": "s4_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "869",
+         "anchor": {
+          "stack": "s4",
+          "segment": "s4_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": {
+        "text": "1,121",
+        "rule": true,
+        "caption": null
+       }
+      },
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "3%",
+         "anchor": {
+          "stack": "s4",
+          "segment": "s4_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "19%",
+         "anchor": {
+          "stack": "s4",
+          "segment": "s4_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "78%",
+         "anchor": {
+          "stack": "s4",
+          "segment": "s4_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "side_total_value": {
+     "count": 1,
+     "totals": [
+      {
+       "text": "1,121",
+       "rule": true,
+       "caption": null
+      }
+     ],
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 5,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "(68%)",
+      "(27%)",
+      "(40%)",
+      "(6%)"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "table_columns_right": {
+     "cells": 9,
+     "columns": 3,
+     "derived": true
+    },
+    "seg_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 28.52,
+     "T": 43.8,
+     "R": 580.14,
+     "B": 287.55,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Cultural",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Natural",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Mixed",
+     "color": "FF9C52"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "Mixed 11 (2%) 529 (47%)"
+     ],
+     "width": 528.9947,
+     "width_kind": "value",
+     "total_label_value": 529.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Cultural",
+       "value": 452.9986,
+       "share": 0.85633,
+       "color": "43C2D1",
+       "label": [
+        "Cultural 453 (86%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Natural",
+       "value": 64.9982,
+       "share": 0.12287,
+       "color": "A9CF41",
+       "label": [
+        "Natural 65 (12%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Mixed",
+       "value": 10.9979,
+       "share": 0.02079,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "268 (24%)"
+     ],
+     "width": 268.0,
+     "width_kind": "value",
+     "total_label_value": 268.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Cultural",
+       "value": 188.999,
+       "share": 0.70522,
+       "color": "43C2D1",
+       "label": [
+        "Cultural 189 (71%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Natural",
+       "value": 67.0,
+       "share": 0.25,
+       "color": "A9CF41",
+       "label": [
+        "Natural 67 (25%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Mixed",
+       "value": 12.001,
+       "share": 0.04478,
+       "color": "FF9C52",
+       "label": [
+        "Mixed 12 (4%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "and the Caribbean"
+     ],
+     "total": [
+      "142 (13%)"
+     ],
+     "width": 142.0,
+     "width_kind": "value",
+     "total_label_value": 142.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Cultural",
+       "value": 96.0005,
+       "share": 0.67606,
+       "color": "43C2D1",
+       "label": [
+        "Cultural 96",
+        "(68%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Natural",
+       "value": 37.9992,
+       "share": 0.2676,
+       "color": "A9CF41",
+       "label": [
+        "Natural 38",
+        "(27%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Mixed",
+       "value": 8.0003,
+       "share": 0.05634,
+       "color": "FF9C52",
+       "label": [
+        "Mixed 8 (6%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "96 (9%)"
+     ],
+     "width": 95.9991,
+     "width_kind": "value",
+     "total_label_value": 96.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Cultural",
+       "value": 52.9997,
+       "share": 0.55208,
+       "color": "43C2D1",
+       "label": [
+        "Cultural",
+        "53 (55%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Natural",
+       "value": 37.9997,
+       "share": 0.39583,
+       "color": "A9CF41",
+       "label": [
+        "Natural 38",
+        "(40%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Mixed",
+       "value": 4.9997,
+       "share": 0.05208,
+       "color": "FF9C52",
+       "label": [
+        "Mixed 5 (5%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "States"
+     ],
+     "total": [
+      "Mixed 3 (3%) 86 (8%)"
+     ],
+     "width": 86.0,
+     "width_kind": "value",
+     "total_label_value": 86.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Cultural",
+       "value": 78.0003,
+       "share": 0.90698,
+       "color": "43C2D1",
+       "label": [
+        "Cultural",
+        "78 (91%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Natural",
+       "value": 5.0,
+       "share": 0.05814,
+       "color": "A9CF41",
+       "label": [
+        "Natural 5",
+        "(6%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Mixed",
+       "value": 2.9997,
+       "share": 0.03488,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Cultural 453 (86%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Natural 65 (12%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Cultural 189 (71%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Natural 67 (25%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Mixed 12 (4%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Cultural 96",
+       "(68%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Natural 38",
+       "(27%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Mixed 8 (6%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Cultural",
+       "53 (55%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Natural 38",
+       "(40%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Mixed 5 (5%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Cultural",
+       "78 (91%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Natural 5",
+       "(6%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Mixed 11 (2%)",
+       "529 (47%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "268 (24%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "142 (13%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "96 (9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Mixed 3 (3%)",
+       "86 (8%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s2",
+      "lines": [
+       "and the",
+       "Caribbean"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "States"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Europe and North America"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Asia and the Pacific"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Latin America"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Africa"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Arab"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "National",
+       "Park"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "of Giza"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Yellowstone National Park"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Angkor Wat"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "39",
+       "213"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3%",
+       "19%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "869"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "78%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,121"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s4"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Total"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "Roman Colosseum"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Forbidden City"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Machu Picchu"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Serengeti"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Pyramids"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": null,
+      "lines": [
+       "Example Sites"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": "(...)"
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 61
+    },
+    {
+     "role": "rule",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,850 @@
+{
+ "slide": 173,
+ "chart_type": "stacked_column_100",
+ "variant": "profile",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Diageo’s Beer Business"
+     }
+    ]
+   }
+  ],
+  "text": "Diageo’s Beer Business",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The beer business is 20% of Diageo’s revenue and Guinness is more than half of beer revenues. 75% of beer sales are from Africa and Europe."
+     }
+    ]
+   }
+  ],
+  "text": "The beer business is 20% of Diageo’s revenue and Guinness is more than half of beer revenues. 75% of beer sales are from Africa and Europe.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6477000,
+   1481496,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    530860,
+    1750060,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "profile",
+   "features": [
+    "axis_line",
+    "labels_inside",
+    "profile_columns",
+    "seg_labels_name_pct",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "profile_columns",
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 22,
+     "share": 0.71
+    },
+    "white_text": {
+     "n": 8
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 8,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 52.04,
+     "R": 548.38,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Beer",
+     "color": "4D6B4D"
+    },
+    {
+     "name": "All Other",
+     "color": "8AAA8C"
+    },
+    {
+     "name": "Guinness",
+     "color": "4292A8"
+    },
+    {
+     "name": "Malta",
+     "color": "124D5B"
+    },
+    {
+     "name": "Harp",
+     "color": "5B3C4C"
+    },
+    {
+     "name": "Husker",
+     "color": "AF6B87"
+    },
+    {
+     "name": "Red Stripe",
+     "color": "E0A565"
+    },
+    {
+     "name": "Senator",
+     "color": "A36026"
+    },
+    {
+     "name": "Other brands",
+     "color": "BB902D"
+    },
+    {
+     "name": "Africa, EE, Turkey",
+     "color": "F5CF66"
+    },
+    {
+     "name": "EU",
+     "color": "4D6B4D"
+    },
+    {
+     "name": "North America",
+     "color": "8AAA8C"
+    },
+    {
+     "name": "Asia",
+     "color": "4292A8"
+    },
+    {
+     "name": "Latin America",
+     "color": "124D5B"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Total Sales"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Beer",
+       "value": 19.9563,
+       "share": 0.19956,
+       "color": "4D6B4D",
+       "label": [
+        "Beer",
+        "20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "All Other",
+       "value": 80.0438,
+       "share": 0.80044,
+       "color": "8AAA8C",
+       "label": [
+        "All Other",
+        "80%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Beer Sales by Brand"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Guinness",
+       "value": 51.9998,
+       "share": 0.52,
+       "color": "4292A8",
+       "label": [
+        "Guinness",
+        "52%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Malta",
+       "value": 8.0,
+       "share": 0.08,
+       "color": "124D5B",
+       "label": [
+        "Malta 8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Harp",
+       "value": 6.0,
+       "share": 0.06,
+       "color": "5B3C4C",
+       "label": [
+        "Harp 6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Husker",
+       "value": 5.0002,
+       "share": 0.05,
+       "color": "AF6B87",
+       "label": [
+        "Husker 5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Red Stripe",
+       "value": 3.0002,
+       "share": 0.03,
+       "color": "E0A565",
+       "label": [
+        "Red Stripe 3%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Senator",
+       "value": 4.0,
+       "share": 0.04,
+       "color": "A36026",
+       "label": [
+        "Senator 4%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Other brands",
+       "value": 21.9999,
+       "share": 0.22,
+       "color": "BB902D",
+       "label": [
+        "Other brands",
+        "22%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Beer Sales by Region"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Africa, EE, Turkey",
+       "value": 47.0,
+       "share": 0.47,
+       "color": "F5CF66",
+       "label": [
+        "Africa, EE, Turkey",
+        "47%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "EU",
+       "value": 27.9999,
+       "share": 0.28,
+       "color": "4D6B4D",
+       "label": [
+        "EU",
+        "28%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "North America",
+       "value": 11.0002,
+       "share": 0.11,
+       "color": "8AAA8C",
+       "label": [
+        "North America",
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Asia",
+       "value": 10.0,
+       "share": 0.1,
+       "color": "4292A8",
+       "label": [
+        "Asia",
+        "10%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Latin America",
+       "value": 4.0,
+       "share": 0.04,
+       "color": "124D5B",
+       "label": [
+        "Latin America 4%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Total Sales"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Beer Sales by Brand"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Beer Sales by Region"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Beer",
+       "20%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "All Other",
+       "80%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Guinness",
+       "52%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Malta 8%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Harp 6%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Red Stripe 3%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Other brands",
+       "22%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Africa, EE, Turkey",
+       "47%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "EU",
+       "28%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "North America",
+       "11%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Asia",
+       "10%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Husker 5%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Senator 4%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Latin America 4%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 56
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

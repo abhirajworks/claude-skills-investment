@@ -1,0 +1,1477 @@
+{
+ "slide": 123,
+ "chart_type": "scatter",
+ "variant": "quadrant",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Best and Worst US Cities for Renters"
+     }
+    ]
+   }
+  ],
+  "text": "Best and Worst US Cities for Renters",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Indianapolis, Louisville and St. Louis are the most affordable, but Louisville rents are growing faster than average. Manhattan and San Francisco are the most expensive, but rents are relatively flat."
+     }
+    ]
+   }
+  ],
+  "text": "Indianapolis, Louisville and St. Louis are the most affordable, but Louisville rents are growing faster than average. Manhattan and San Francisco are the most expensive, but rents are relatively flat.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Forbes Best and Worst American Cities for Renters, 2016"
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "1000"
+    }
+   }
+  ],
+  "text": "Source: Forbes Best and Worst American Cities for Renters, 2016\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   576464,
+   6518702,
+   4224135,
+   384721
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    228600,
+    1828800,
+    8232140,
+    4879340
+   ],
+   "chart_type": "scatter",
+   "variant": "quadrant",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "leader_lines",
+    "legend",
+    "plot_lines",
+    "point_labels",
+    "value_axis_x",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "point_labels"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 4,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "-2",
+       "0",
+       "2",
+       "4",
+       "6",
+       "8%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 6,
+      "scale": "linear_sparse",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "500",
+       "1,000",
+       "1,500",
+       "2,500",
+       "3,000",
+       "$3,500"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 17,
+     "position": "inside",
+     "swatch": [
+      "square"
+     ]
+    },
+    "leader_lines": {
+     "count": 2,
+     "styles": {
+      "straight": 2
+     }
+    },
+    "axis_title": {
+     "n": 3,
+     "texts": [
+      "2,000",
+      "Average Monthly Rent",
+      "YOY Growth in Rent"
+     ]
+    },
+    "plot_lines": {
+     "aliases": [
+      "crosshair_lines"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.27,
+       "color": "000000",
+       "value": 3.3
+      },
+      {
+       "orient": "v",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.27,
+       "color": "000000",
+       "value": 1284.03
+      }
+     ]
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 61.47,
+     "R": 550.97,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 10.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": "Top 10 Most Affordable Top 10 Most  Expensive",
+     "color": "27717A"
+    },
+    {
+     "name": "Orange County",
+     "color": "FF9C52"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.06074,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "Louisville"
+     ],
+     "width": 0.06074,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "St. Louis"
+     ],
+     "width": 0.06074,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.06074,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.06074,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": [
+      "Las Vegas"
+     ],
+     "width": 0.06074,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.06074,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Top 10 Most Affordable Top 10 Most  Expensive",
+       "value": 0.1083,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.07185,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.07185,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_2",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.07185,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_2",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": null,
+     "width": 0.07185,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_1",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_2",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": [
+      "Boston"
+     ],
+     "width": 0.07185,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s11_1",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s11_2",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": null,
+     "total": [
+      "San Jose"
+     ],
+     "width": 0.07185,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s12_1",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s12_2",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": [
+      "3,000"
+     ],
+     "total": null,
+     "width": 0.07185,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_1",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_2",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": [
+      "$3,500"
+     ],
+     "total": null,
+     "width": 0.07185,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s14_1",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s14_2",
+       "series": "Orange County",
+       "value": 0.1281,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "-2",
+      "value": -2.0
+     },
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "2",
+      "value": 2.0
+     },
+     {
+      "text": "4",
+      "value": 4.0
+     },
+     {
+      "text": "6",
+      "value": 6.0
+     },
+     {
+      "text": "8%",
+      "value": 8.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s13",
+      "lines": [
+       "3,000"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s14",
+      "lines": [
+       "$3,500"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s12",
+      "lines": [
+       "San Jose"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Las Vegas"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "St. Louis"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Louisville"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11",
+      "lines": [
+       "Boston"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "8%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-2",
+       "500"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,000"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,500"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,500"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "YOY Growth in Rent"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2,000"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s11"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Average Monthly Rent"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s11"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "San Diego"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s10"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Detroit"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Oakland"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s11"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Columbus"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Northern NJ"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s9"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Indianapolis"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Kansas City"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Washington, D.C."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Manhattan"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s14"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "San Francisco"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s13"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Top 10 Most",
+       "Affordable",
+       "Top 10 Most ",
+       "Expensive"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "27717A"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Cincinnati"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "27717A"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Orange County"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF9C52"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Jacksonville"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "27717A"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Cleveland"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "27717A"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Los Angeles"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF9C52"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 13
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False"
+  ]
+ }
+}

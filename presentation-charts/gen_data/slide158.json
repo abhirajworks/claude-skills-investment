@@ -1,0 +1,671 @@
+{
+ "slide": 158,
+ "chart_type": "combo_column_line",
+ "variant": "dual_axis",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Music Industry Profitability"
+     }
+    ]
+   }
+  ],
+  "text": "Music Industry Profitability",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "There is upside in both revenue and margin for record labels as the industry migrates to subscription services."
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "There is upside in both revenue and margin for record labels as the industry migrates to subscription services.\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Industry data"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Industry data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   304800,
+   6477000,
+   1370888,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    530860,
+    2204486,
+    7851140,
+    4653514
+   ],
+   "chart_type": "combo_column_line",
+   "variant": "dual_axis",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "colored_lines",
+    "dual_axis",
+    "labels_above",
+    "value_axis_y",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "dual_axis",
+    "value_labels_top"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 3,
+     "width_pt": [
+      1.21
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "25",
+       "50",
+       "75",
+       "100",
+       "125",
+       "$150"
+      ],
+      "position": "left",
+      "reversed": false
+     },
+     {
+      "n": 3,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "10",
+       "20",
+       "30"
+      ],
+      "position": "right",
+      "reversed": false
+     }
+    ],
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "colored_lines": [
+     {
+      "color": "660033",
+      "width_pt": 2.42,
+      "role": "series_line",
+      "count": 1
+     }
+    ],
+    "axis_title": {
+     "n": 5,
+     "texts": [
+      "40%",
+      "Average Revenue",
+      " per User",
+      "EBITDA Margin for"
+     ]
+    },
+    "value_labels_top": {
+     "bars": 3,
+     "labelled": 3,
+     "derived": true
+    },
+    "dual_axis": {
+     "encoding": "value_axis_y[position=right]",
+     "derived": true
+    },
+    "axis_min_nonzero": {
+     "min": 25.0,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 83.46,
+     "T": 58.34,
+     "R": 500.74,
+     "B": 296.8,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 14.0,
+    "separator_width_pt": 1.21
+   },
+   "series": [
+    {
+     "name": "#578589",
+     "color": "578589"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Physical Purchase"
+     ],
+     "total": [
+      "$35"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#578589",
+       "value": 10.0001,
+       "share": null,
+       "color": "578589",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Digital Purchase"
+     ],
+     "total": [
+      "$50"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#578589",
+       "value": 24.9998,
+       "share": null,
+       "color": "578589",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Subscription"
+     ],
+     "total": [
+      "$120"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#578589",
+       "value": 95.0002,
+       "share": null,
+       "color": "578589",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "25",
+      "value": 25.0
+     },
+     {
+      "text": "50",
+      "value": 50.0
+     },
+     {
+      "text": "75",
+      "value": 75.0
+     },
+     {
+      "text": "100",
+      "value": 100.0
+     },
+     {
+      "text": "125",
+      "value": 125.0
+     },
+     {
+      "text": "$150",
+      "value": 150.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Physical Purchase"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Digital Purchase"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Subscription"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$35"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$50"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$120"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "$150"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "125"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "100"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "75"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "50"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "25"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Average Revenue",
+       " per User"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "EBITDA Margin for",
+       " Record Label"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 14.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.21,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 12
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.21,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 11
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.21,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "series",
+     "color": "660033",
+     "width_pt": 2.42,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "lines_data": [
+    {
+     "color": "660033",
+     "y_values": [
+      56.24994681221719,
+      131.24985975759057,
+      149.99996920166387
+     ]
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,1161 @@
+{
+ "slide": 16,
+ "chart_type": "marimekko",
+ "variant": "avg_line",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Worldwide Air Conditioning Capacity"
+     }
+    ]
+   }
+  ],
+  "text": "Worldwide Air Conditioning Capacity",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "China and the European Union have very different usage profiles. While almost ¾ of China’s usage is residential, over ¾ of the EU’s is commercial."
+     }
+    ]
+   }
+  ],
+  "text": "China and the European Union have very different usage profiles. While almost ¾ of China’s usage is residential, over ¾ of the EU’s is commercial.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://www.iea.org/publications/freepublications/publication/The_Future_of_Cooling.pdf",
+      "text": "International Energy Agency"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: International Energy Agency",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   455930,
+   6489709,
+   3933718,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    516915,
+    1774492,
+    8093685,
+    4680072
+   ],
+   "chart_type": "marimekko",
+   "variant": "avg_line",
+   "features": [
+    "data_rows",
+    "grand_total",
+    "labels_inside",
+    "legend",
+    "pct_of_total_row",
+    "ref_line",
+    "seg_labels_pct",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "data_rows:1",
+    "seg_labels_pct",
+    "grand_total"
+   ],
+   "options": {
+    "ref_line": {
+     "count": 1,
+     "orient": [
+      "h"
+     ],
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "custom[7.0, 4.0, 7.0, 4.0]"
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear_nudged",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 2,
+     "position": "top",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 14,
+     "share": 0.33
+    },
+    "grand_total": {
+     "texts": [
+      "Total = 11,672"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "pct_of_total_row": {},
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 31.23,
+     "T": 35.74,
+     "R": 581.22,
+     "B": 326.5,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Residential",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Commercial",
+     "color": "C4EB5E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "United States"
+     ],
+     "total": [
+      "Gigawatts of air conditioning capacity at end of 2016"
+     ],
+     "width": 258.4629,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Residential",
+       "value": 47.6651,
+       "share": 0.48571,
+       "color": "43C2D1",
+       "label": [
+        "49%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Commercial",
+       "value": 50.4692,
+       "share": 0.51429,
+       "color": "C4EB5E",
+       "label": [
+        "51%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "China"
+     ],
+     "total": null,
+     "width": 158.5792,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Residential",
+       "value": 70.8164,
+       "share": 0.72163,
+       "color": "43C2D1",
+       "label": [
+        "72%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Commercial",
+       "value": 27.3179,
+       "share": 0.27837,
+       "color": "C4EB5E",
+       "label": [
+        "28%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "European Union"
+     ],
+     "total": null,
+     "width": 46.277,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Residential",
+       "value": 22.2717,
+       "share": 0.22695,
+       "color": "43C2D1",
+       "label": [
+        "23%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Commercial",
+       "value": 75.8626,
+       "share": 0.77305,
+       "color": "C4EB5E",
+       "label": [
+        "77%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Japan"
+     ],
+     "total": null,
+     "width": 41.5203,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Residential",
+       "value": 52.6229,
+       "share": 0.53623,
+       "color": "43C2D1",
+       "label": [
+        "54%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Commercial",
+       "value": 45.5114,
+       "share": 0.46377,
+       "color": "C4EB5E",
+       "label": [
+        "46%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Korea"
+     ],
+     "total": null,
+     "width": 19.0905,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Residential",
+       "value": 36.2732,
+       "share": 0.36963,
+       "color": "43C2D1",
+       "label": [
+        "37%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Commercial",
+       "value": 61.861,
+       "share": 0.63037,
+       "color": "C4EB5E",
+       "label": [
+        "63%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Middle East"
+     ],
+     "total": null,
+     "width": 16.4089,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Residential",
+       "value": 48.0856,
+       "share": 0.49,
+       "color": "43C2D1",
+       "label": [
+        "49%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Commercial",
+       "value": 50.0486,
+       "share": 0.51,
+       "color": "C4EB5E",
+       "label": [
+        "51%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Rest of World"
+     ],
+     "total": null,
+     "width": 98.1343,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Residential",
+       "value": 50.2707,
+       "share": 0.51226,
+       "color": "43C2D1",
+       "label": [
+        "51%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Commercial",
+       "value": 47.8636,
+       "share": 0.48773,
+       "color": "C4EB5E",
+       "label": [
+        "49%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear_nudged",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "United States"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "China"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "European",
+       "Union"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Japan"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Rest of World"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Korea"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Middle",
+       "East"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "49%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "51%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "72%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "28%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "23%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "77%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "54%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "46%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "37%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "63%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "49%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "51%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "51%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "49%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": "s0",
+      "lines": [
+       "40%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "15%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "7%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "7%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "3%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "25%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "3%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Gigawatts of air conditioning capacity at end of 2016"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": "s0",
+      "lines": [
+       "Region Market Share"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "WW Average",
+       "53%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total = 11,672"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Residential"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Commercial"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "C4EB5E"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Gigawatts of air conditioning capacity at end of ",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 57
+    },
+    {
+     "role": "ref_line",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,1910 @@
+{
+ "slide": 269,
+ "chart_type": "stacked_column_100",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Vehicle Buyers by Age"
+     }
+    ]
+   }
+  ],
+  "text": "Vehicle Buyers by Age",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "People who purchase vehicles are older than the typical American and buyers in 2017 are older than buyers in 2007."
+     }
+    ]
+   }
+  ],
+  "text": "People who purchase vehicles are older than the typical American and buyers in 2017 are older than buyers in 2007.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.greencarcongress.com/2019/11/20191112-sivak.html",
+      "text": "Green Car Congress"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: Green Car Congress",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    4750702,
+    1690848,
+    4116070,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "bold_text",
+    "connectors",
+    "labels_inside",
+    "leader_lines",
+    "legend",
+    "legend_inline",
+    "seg_labels_pct",
+    "side_column",
+    "underlined_text"
+   ],
+   "semantic": [
+    "side_column",
+    "legend_inline",
+    "seg_labels_pct"
+   ],
+   "options": {
+    "legend": {
+     "n": 6,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 12,
+     "share": 0.43
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "Vehicle purchasers 2007 vs. 2017"
+     ]
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "Change"
+     ]
+    },
+    "leader_lines": {
+     "count": 1,
+     "styles": {
+      "elbow": 1
+     }
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "14%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_5"
+         },
+         "bold": false
+        },
+        {
+         "text": "7%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "-4%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "-15%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "-4%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "2%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "connectors": {
+     "count": 6,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "sloped": 5,
+      "h": 1
+     },
+     "pen_class": "connector"
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": ">=65",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_5"
+       },
+       "multiline": false
+      },
+      {
+       "text": "55-64",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_4"
+       },
+       "multiline": false
+      },
+      {
+       "text": "45-54",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_3"
+       },
+       "multiline": false
+      },
+      {
+       "text": "35-44",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_2"
+       },
+       "multiline": false
+      },
+      {
+       "text": "25-34",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_1"
+       },
+       "multiline": false
+      },
+      {
+       "text": "<=24",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_0"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": true,
+     "derived": true
+    },
+    "table_columns_right": {
+     "cells": 7,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 30.74,
+     "R": 219.74,
+     "B": 341.55,
+     "unit": "pt"
+    },
+    "bar_gap": 0.29,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "<=24",
+     "color": "43C2D1"
+    },
+    {
+     "name": "25-34",
+     "color": "A9CF41"
+    },
+    {
+     "name": "35-44",
+     "color": "3DE097"
+    },
+    {
+     "name": "45-54",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "55-64",
+     "color": "FF9C52"
+    },
+    {
+     "name": ">=65",
+     "color": "FF664D"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2007"
+     ],
+     "total": [
+      "Vehicle purchasers 2007 vs. 2017"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "<=24",
+       "value": 0.9999,
+       "share": 0.01,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "25-34",
+       "value": 15.0001,
+       "share": 0.15,
+       "color": "A9CF41",
+       "label": [
+        "15%",
+        "1%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "35-44",
+       "value": 29.0,
+       "share": 0.29,
+       "color": "3DE097",
+       "label": [
+        "29%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "45-54",
+       "value": 23.9999,
+       "share": 0.24,
+       "color": "6E7A9C",
+       "label": [
+        "24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "55-64",
+       "value": 17.9999,
+       "share": 0.18,
+       "color": "FF9C52",
+       "label": [
+        "18%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": ">=65",
+       "value": 12.9999,
+       "share": 0.13,
+       "color": "FF664D",
+       "label": [
+        "13%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "2017"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "<=24",
+       "value": 3.0002,
+       "share": 0.03,
+       "color": "43C2D1",
+       "label": [
+        "3%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "25-34",
+       "value": 11.0,
+       "share": 0.11,
+       "color": "A9CF41",
+       "label": [
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "35-44",
+       "value": 13.9999,
+       "share": 0.14,
+       "color": "3DE097",
+       "label": [
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "45-54",
+       "value": 20.0002,
+       "share": 0.2,
+       "color": "6E7A9C",
+       "label": [
+        "20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "55-64",
+       "value": 24.9999,
+       "share": 0.25,
+       "color": "FF9C52",
+       "label": [
+        "25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": ">=65",
+       "value": 27.0001,
+       "share": 0.27,
+       "color": "FF664D",
+       "label": [
+        "27%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2007"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "15%",
+       "1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "29%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "18%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "27%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Vehicle purchasers 2007 vs. 2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-15%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s1"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Change"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       ">=65"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF664D"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "55-64"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF9C52"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "45-54"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "6E7A9C"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "35-44"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3DE097"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "25-34"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "<=24"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 7
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  },
+  {
+   "placement_emu": [
+    359425,
+    1690848,
+    4116070,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "bold_text",
+    "connectors",
+    "labels_inside",
+    "legend",
+    "legend_inline",
+    "seg_labels_pct",
+    "side_column",
+    "underlined_text"
+   ],
+   "semantic": [
+    "side_column",
+    "legend_inline",
+    "seg_labels_pct"
+   ],
+   "options": {
+    "legend": {
+     "n": 6,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 12,
+     "share": 0.43
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "Vehicle purchasers compared to population"
+     ]
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "Difference"
+     ]
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "6%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_5"
+         },
+         "bold": false
+        },
+        {
+         "text": "8%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "4%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "-2%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "-7%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "-9%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "connectors": {
+     "count": 6,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 5
+     },
+     "pen_class": "connector"
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": ">=65",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_5"
+       },
+       "multiline": false
+      },
+      {
+       "text": "55-64",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_4"
+       },
+       "multiline": false
+      },
+      {
+       "text": "45-54",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_3"
+       },
+       "multiline": false
+      },
+      {
+       "text": "35-44",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_2"
+       },
+       "multiline": false
+      },
+      {
+       "text": "25-34",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_1"
+       },
+       "multiline": false
+      },
+      {
+       "text": "<=24",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_0"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": true,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Vehicle purchasers compared to population"
+     ],
+     "bold": true,
+     "derived": true
+    },
+    "table_columns_right": {
+     "cells": 7,
+     "columns": 3,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 30.74,
+     "R": 219.74,
+     "B": 345.4,
+     "unit": "pt"
+    },
+    "bar_gap": 0.29,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "<=24",
+     "color": "43C2D1"
+    },
+    {
+     "name": "25-34",
+     "color": "A9CF41"
+    },
+    {
+     "name": "35-44",
+     "color": "3DE097"
+    },
+    {
+     "name": "45-54",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "55-64",
+     "color": "FF9C52"
+    },
+    {
+     "name": ">=65",
+     "color": "FF664D"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "% of adults"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "<=24",
+       "value": 11.9504,
+       "share": 0.1195,
+       "color": "43C2D1",
+       "label": [
+        "12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "25-34",
+       "value": 18.0169,
+       "share": 0.18017,
+       "color": "A9CF41",
+       "label": [
+        "18%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "35-44",
+       "value": 16.2779,
+       "share": 0.16278,
+       "color": "3DE097",
+       "label": [
+        "16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "45-54",
+       "value": 16.4158,
+       "share": 0.16416,
+       "color": "6E7A9C",
+       "label": [
+        "16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "55-64",
+       "value": 16.6682,
+       "share": 0.16668,
+       "color": "FF9C52",
+       "label": [
+        "17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": ">=65",
+       "value": 20.6706,
+       "share": 0.20671,
+       "color": "FF664D",
+       "label": [
+        "21%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "% of purchasers"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "<=24",
+       "value": 3.0001,
+       "share": 0.03,
+       "color": "43C2D1",
+       "label": [
+        "3%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "25-34",
+       "value": 11.0001,
+       "share": 0.11,
+       "color": "A9CF41",
+       "label": [
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "35-44",
+       "value": 13.9999,
+       "share": 0.14,
+       "color": "3DE097",
+       "label": [
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "45-54",
+       "value": 20.0,
+       "share": 0.2,
+       "color": "6E7A9C",
+       "label": [
+        "20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "55-64",
+       "value": 25.0,
+       "share": 0.25,
+       "color": "FF9C52",
+       "label": [
+        "25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": ">=65",
+       "value": 27.0,
+       "share": 0.27,
+       "color": "FF664D",
+       "label": [
+        "27%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "% of adults"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "% of purchasers"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "12%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "18%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "21%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "27%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s1"
+      }
+     }
+    ],
+    "chart_title": [
+     {
+      "target": null,
+      "lines": [
+       "Vehicle purchasers compared to population"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Difference"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       ">=65"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF664D"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "55-64"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF9C52"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "45-54"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "6E7A9C"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "35-44"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3DE097"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "25-34"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "<=24"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 6
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False"
+  ]
+ }
+}

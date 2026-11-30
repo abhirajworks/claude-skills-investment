@@ -1,0 +1,2260 @@
+{
+ "slide": 188,
+ "chart_type": "column",
+ "variant": "sorted_category_colors",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Freshman Retention Rates"
+     }
+    ]
+   }
+  ],
+  "text": "Freshman Retention Rates",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The percentage of freshmen who stay for sophomore year is an indicator of college quality.  Here is a comparison of the 37 small private colleges in Massachusetts."
+     }
+    ]
+   }
+  ],
+  "text": "The percentage of freshmen who stay for sophomore year is an indicator of college quality.  Here is a comparison of the 37 small private colleges in Massachusetts.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Shorelight"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": " Education"
+     }
+    ]
+   }
+  ],
+  "text": "Source Shorelight Education",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6524218,
+   1755609,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    2021281,
+    8232140,
+    4879340
+   ],
+   "chart_type": "column",
+   "variant": "sorted_category_colors",
+   "features": [
+    "axis_break",
+    "axis_line",
+    "bold_text",
+    "color_by_category",
+    "labels_above",
+    "ref_line",
+    "rotated_text",
+    "sorted_desc",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "sorted_desc",
+    "color_by_category",
+    "value_labels_top"
+   ],
+   "options": {
+    "ref_line": {
+     "count": 1,
+     "orient": [
+      "h"
+     ],
+     "width_pt": [
+      2.54
+     ],
+     "dash": [
+      "custom[7.0, 4.0, 7.0, 4.0]"
+     ]
+    },
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "axis_break": {
+     "count": 1,
+     "style": "zigzag"
+    },
+    "labels_above": {
+     "stacks": 39,
+     "labelled": 39
+    },
+    "rotated_text": {
+     "n": 39,
+     "angles": [
+      -45
+     ],
+     "glyph_runs": 0
+    },
+    "bold_text": {
+     "n": 17,
+     "examples": [
+      "Williams",
+      "Amherst",
+      "Wellesley",
+      "Babson"
+     ]
+    },
+    "value_labels_top": {
+     "bars": 39,
+     "labelled": 39,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 39,
+     "derived": true
+    },
+    "color_by_category": {
+     "fills": 3,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 15.01,
+     "T": 40.82,
+     "R": 640.8,
+     "B": 287.4,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 8.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#008000",
+     "color": "008000"
+    },
+    {
+     "name": "#C0C0C0",
+     "color": "C0C0C0"
+    },
+    {
+     "name": "#FF0000",
+     "color": "FF0000"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Amherst Wellesley"
+     ],
+     "total": [
+      "98"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#008000",
+       "value": null,
+       "share": null,
+       "color": "008000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "98"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#008000",
+       "value": null,
+       "share": null,
+       "color": "008000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Babson"
+     ],
+     "total": [
+      "97"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#008000",
+       "value": null,
+       "share": null,
+       "color": "008000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "95"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#008000",
+       "value": null,
+       "share": null,
+       "color": "008000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Smith"
+     ],
+     "total": [
+      "95"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#008000",
+       "value": null,
+       "share": null,
+       "color": "008000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Bentley"
+     ],
+     "total": [
+      "94"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#008000",
+       "value": null,
+       "share": null,
+       "color": "008000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": [
+      "94"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#008000",
+       "value": null,
+       "share": null,
+       "color": "008000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": [
+      "93"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#008000",
+       "value": null,
+       "share": null,
+       "color": "008000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Clark"
+     ],
+     "total": [
+      "89"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "MCPHS"
+     ],
+     "total": [
+      "89"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "Emerson"
+     ],
+     "total": [
+      "89"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": [
+      "Stonehill"
+     ],
+     "total": [
+      "88"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": null,
+     "total": [
+      "87"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": [
+      "Wheaton Springfield"
+     ],
+     "total": [
+      "86"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": null,
+     "total": [
+      "86"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "category": [
+      "Gordon"
+     ],
+     "total": [
+      "84"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s15_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s16",
+     "category": [
+      "Hampshire"
+     ],
+     "total": [
+      "83"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s16_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s17",
+     "category": [
+      "Emmanuel"
+     ],
+     "total": [
+      "83"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s17_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s18",
+     "category": null,
+     "total": [
+      "81"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s18_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s19",
+     "category": [
+      "Endicott Merrimack"
+     ],
+     "total": [
+      "81"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s19_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s20",
+     "category": null,
+     "total": [
+      "81"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s20_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s21",
+     "category": [
+      "Elms"
+     ],
+     "total": [
+      "81"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s21_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s22",
+     "category": [
+      "Berklee"
+     ],
+     "total": [
+      "80"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s22_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s23",
+     "category": [
+      "Lesley Wentworth"
+     ],
+     "total": [
+      "80"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s23_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s24",
+     "category": null,
+     "total": [
+      "79"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s24_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s25",
+     "category": [
+      "Regis"
+     ],
+     "total": [
+      "79"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s25_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s26",
+     "category": [
+      "Lasell"
+     ],
+     "total": [
+      "77"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s26_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s27",
+     "category": [
+      "Bay Path"
+     ],
+     "total": [
+      "74"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s27_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s28",
+     "category": null,
+     "total": [
+      "72"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s28_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s29",
+     "category": [
+      "Curry"
+     ],
+     "total": [
+      "72"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s29_0",
+       "series": "#C0C0C0",
+       "value": null,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s30",
+     "category": null,
+     "total": [
+      "70"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s30_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s31",
+     "category": [
+      "Nichols Wheelock"
+     ],
+     "total": [
+      "69"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s31_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s32",
+     "category": null,
+     "total": [
+      "69"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s32_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s33",
+     "category": [
+      "AIC"
+     ],
+     "total": [
+      "66"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s33_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s34",
+     "category": [
+      "Becker"
+     ],
+     "total": [
+      "65"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s34_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s35",
+     "category": [
+      "Dean"
+     ],
+     "total": [
+      "64"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s35_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s36",
+     "category": [
+      "Fisher Mount Ida"
+     ],
+     "total": [
+      "59"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s36_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s37",
+     "category": null,
+     "total": [
+      "56"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s37_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s38",
+     "category": null,
+     "total": [
+      "52"
+     ],
+     "width": 0.02564,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s38_0",
+       "series": "#FF0000",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "98"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "98"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "97"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "95"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "95"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "94"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "94"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "93"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "89"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "89"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "89"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11",
+      "lines": [
+       "88"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12",
+      "lines": [
+       "87"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13",
+      "lines": [
+       "86"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s14",
+      "lines": [
+       "86"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s15",
+      "lines": [
+       "84"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s16",
+      "lines": [
+       "83"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s17",
+      "lines": [
+       "83"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s18",
+      "lines": [
+       "81"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s19",
+      "lines": [
+       "81"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s20",
+      "lines": [
+       "81"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s21",
+      "lines": [
+       "81"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s22",
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s23",
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s24",
+      "lines": [
+       "79"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s25",
+      "lines": [
+       "79"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s26",
+      "lines": [
+       "77"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s27",
+      "lines": [
+       "74"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s28",
+      "lines": [
+       "72"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s29",
+      "lines": [
+       "72"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s30",
+      "lines": [
+       "70"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s31",
+      "lines": [
+       "69"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s32",
+      "lines": [
+       "69"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s33",
+      "lines": [
+       "66"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s34",
+      "lines": [
+       "65"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s35",
+      "lines": [
+       "64"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s36",
+      "lines": [
+       "59"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s37",
+      "lines": [
+       "56"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s38",
+      "lines": [
+       "52"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Amherst",
+       "Wellesley"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Babson"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Smith"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Bentley"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Clark"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "MCPHS"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Emerson"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s11",
+      "lines": [
+       "Stonehill"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s13",
+      "lines": [
+       "Wheaton",
+       "Springfield"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s15",
+      "lines": [
+       "Gordon"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s16",
+      "lines": [
+       "Hampshire"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s17",
+      "lines": [
+       "Emmanuel"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s19",
+      "lines": [
+       "Endicott",
+       "Merrimack"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s21",
+      "lines": [
+       "Elms"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s22",
+      "lines": [
+       "Berklee"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s23",
+      "lines": [
+       "Lesley",
+       "Wentworth"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s25",
+      "lines": [
+       "Regis"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s26",
+      "lines": [
+       "Lasell"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s27",
+      "lines": [
+       "Bay Path"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s29",
+      "lines": [
+       "Curry"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s31",
+      "lines": [
+       "Nichols",
+       "Wheelock"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s33",
+      "lines": [
+       "AIC"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s34",
+      "lines": [
+       "Becker"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s35",
+      "lines": [
+       "Dean"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s36",
+      "lines": [
+       "Fisher",
+       "Mount Ida"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Williams"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Simmons"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Brandeis"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Assumption"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Holy Cross"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Anna Maria"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Mount Holyoke"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Eastern Nazarene"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Average",
+       "80%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s37"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 156
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "ref_line",
+     "color": "000000",
+     "width_pt": 2.54,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s1_0 has no value",
+     "segment s2_0 has no value",
+     "segment s3_0 has no value",
+     "segment s4_0 has no value",
+     "segment s5_0 has no value",
+     "segment s6_0 has no value",
+     "segment s7_0 has no value",
+     "segment s8_0 has no value",
+     "segment s9_0 has no value",
+     "segment s10_0 has no value",
+     "segment s11_0 has no value"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s1_0 has no value",
+   "segment s2_0 has no value",
+   "segment s3_0 has no value",
+   "segment s4_0 has no value",
+   "segment s5_0 has no value",
+   "segment s6_0 has no value",
+   "segment s7_0 has no value",
+   "segment s8_0 has no value",
+   "segment s9_0 has no value",
+   "segment s10_0 has no value",
+   "segment s11_0 has no value"
+  ]
+ }
+}

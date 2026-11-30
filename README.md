@@ -7,7 +7,7 @@ it, plus the scripts and reference files it runs.
 | Skill | What it does | Built with |
 |---|---|---|
 | [`presentation-slides`](presentation-slides) | Turns deal data into one investor-ready, fully editable PowerPoint slide at a time, picked from a library of 96 slide design forms, with four alternative designs beside it for comparison. | Python (`python-pptx`, `lxml`, `Pillow`, `PyMuPDF`), Markdown instructions |
-| [`presentation-charts`](presentation-charts) | Makes consulting-style charts (mosaic, waterfall, bubble, gantt, harvey balls, dashboards and more), 72 chart forms modelled on consulting and bank decks, and 6 valuation charts (football field, premiums paid, peer multiples, sensitivity table) as native, editable PowerPoint shapes from raw numbers. Every chart type, 290 gallery examples and all forms are shown in the [chart library PDF](presentation-charts/reference/chart-library.pdf). | Python (`python-pptx`, `lxml`), PowerShell for PNG previews |
+| [`presentation-charts`](presentation-charts) | Looks at your data, shows you 5 chart options from its library as one picture, and builds the one you pick as native, editable PowerPoint shapes. The library holds 25 chart types with 290 gallery examples (marimekko, waterfall, bubble, gantt, harvey balls, dashboards and more), 72 chart forms modelled on consulting and bank decks, and 6 valuation charts (football field, premiums paid, peer multiples, sensitivity table), all shown in the [chart library PDF](presentation-charts/reference/chart-library.pdf). When nothing in the library fits, it designs a new chart kind in the same style from the same drawing code. | Python (`python-pptx`, `lxml`, `Pillow`, `PyMuPDF`), PowerShell for PNG previews |
 | [`research-report-builder`](research-report-builder) | Builds a long, photo-led A4 research report and a one-pager on any industry: cover, welcome letter, contents, chapter openers, numbered exhibits, live page links and an appendix, written in plain full sentences with a number check after every rewrite. | Python (`pypdf`, `beautifulsoup4`), HTML and CSS, Node with Playwright for the PDF, charts from `presentation-charts` |
 | [`research-storm`](research-storm) | Stress-tests a topic through six expert perspectives, maps where they disagree, writes a briefing, then reviews its own conclusions with confidence scores and blind spots. | Markdown instructions |
 
@@ -47,7 +47,8 @@ poppler, and the `presentation-charts` skill installed next to it.
 ## Example
 
 ```
-python presentation-charts/scripts/gen/mosaic.py page.json
+python presentation-charts/scripts/options_sheet.py g4 g186 f17 v:football_field --out options.png
+python presentation-charts/scripts/gen/gallery.py copy 186
 python presentation-slides/tool/fill.py --show hub_fan
 ```
 

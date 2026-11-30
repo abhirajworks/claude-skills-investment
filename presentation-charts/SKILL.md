@@ -1,40 +1,90 @@
 ---
 name: presentation-charts
-description: Make consulting-style PowerPoint charts from new data (mosaic / variable-width 100 % charts, bar mosaic, stacked column, stacked column 100 %, column, clustered column, floating column, combo column-line, horizontal bars, waterfall, bubble, scatter, line, area, gantt, pie, harvey-ball table, dashboards), plus 72 consulting and bank chart forms (heat grids, org charts, maps, cost curves, funnels, journeys) and 6 valuation charts (football field, premiums paid, peer multiples, sensitivity table), as native, editable shapes. Use when the user asks for a mosaic or variable-width chart, a "consulting-style chart in PowerPoint", a waterfall / bridge chart, or gives data for one of these chart types.
+description: Make consulting-style PowerPoint charts from new data (marimekko, variable-width bar, stacked column, stacked column 100 %, column, clustered column, floating column, combo column-line, horizontal bars, waterfall, bubble, scatter, line, area, gantt, pie, harvey-ball table, dashboards) as native editable shapes, in the style of a 290-slide chart gallery with a PDF chart library; plus 72 chart forms copied from consulting and bank decks (heat grids, org charts, maps, cost curves, funnels, journeys, small multiples and more) and 6 valuation charts (football field, premiums paid, peer multiples, sensitivity table). Use when the user asks for a "marimekko", "variable-width chart", "consulting-style chart in PowerPoint", a waterfall / bridge chart, names a gallery slide or a chart from the chart library, or gives data for one of these chart types.
 ---
 
 # presentation-charts
 
 Makes one PowerPoint slide per chart from the user's numbers. The look (fonts, colours, pens, label rules, plot frame)
-comes from `reference/style.json` and the clean slide template `reference/template.pptx`. **Run the scripts. Do not
-draw charts by hand and do not estimate a value that a script or `reference/style.json` holds.**
+comes from the 290-slide chart gallery. **Run the scripts. Do not draw charts by hand and do not estimate a
+value that a script or `reference/style.json` holds.**
 
 Every chart is native PowerPoint shapes: a person can recolour, move, edit or delete every bar and label. The shapes do
 not hold the numbers: when a number changes, change the JSON and run the script again.
 
 ## Setup (once per PC)
-- Python 3.10 or newer: `pip install python-pptx lxml Pillow`.
-- Optional, for a PNG preview (`--render`): Windows with Microsoft PowerPoint installed. The render runs PowerPoint
-  without a window. If a PowerPoint add-in shows a "Welcome" dialog, the render waits until a person closes it (exit code 4).
-- Decks and renders go to the temp folder `presentation-charts` (overwritten per run). To keep them elsewhere, set the
+- Windows with Python 3.10 or newer: `pip install python-pptx lxml Pillow PyMuPDF`.
+- Optional, for a PNG preview (`--render`): Microsoft PowerPoint installed. The render runs PowerPoint without a window.
+  If the charting add-in shows a "Welcome" dialog, the render waits until a person closes it (exit code 4).
+- Decks and renders go to `%TEMP%\presentation-charts` (overwritten per run). To keep them elsewhere, set the
   environment variable `PRESENTATION_CHARTS_OUT` to a folder. Give the user the deck path and copy the deck where they
   want it.
 
+## How to work with the user (always, unless the user names one exact chart)
+1. **Read the data.** Say its shape in one line: parts of a whole, parts across groups of different size, change over
+   time, a ranking, a bridge from one total to another, two or three measures per item, places, a flow or a process,
+   a valuation range.
+2. **Pick 5 options from the library** that can each show this data: the 25 chart types (library page 2,
+   `reference/catalog.md`), the 290 gallery slides (`python scripts/gen/gallery.py list [chart_type]`), the 72 chart
+   forms and 6 valuation charts (library pages 47 and 48, `python scripts/gen/extra_make.py --list`). Look at each
+   candidate's picture first (Read its library page). Mix gallery slides and forms when both fit. Never offer a chart
+   the data cannot fill.
+3. **Send the options as one picture:**
+   `python scripts/options_sheet.py g4 g186 f17 f64 v:football_field --note "..." --note "..." --out <temp>/options.png`
+   (gN = gallery slide, fN = chart form, v:kind = valuation chart; one `--note` per option, in order, saying how the
+   user's data fills it). Show the picture to the user (attach or display it). Under it, write one line per option
+   (A to E) and say which one you recommend. **Wait for the pick.**
+4. **Build the pick with the user's data.** Gallery pick: start from that slide's record
+   (`python scripts/gen/gallery.py data N --out <temp>/x.json`), replace every text and value, and run it with the
+   family command (`types/<family>.md`, "Full record"), so the layout matches the picture. Form or valuation pick:
+   `python scripts/gen/extra_make.py --form N` (or `--example <kind>`) gives the spec to fill.
+5. **Custom changes.** When the user wants something none of the 5 shows (another colour, an extra line or column, two
+   charts on one slide, a mix of two options), change the closest spec: the options in `types/<family>.md` and
+   `types/chart_forms.md` (colours, labels, reference lines, side columns, legends), `dashboard` for several charts on
+   one slide. For a chart none of the library shows, or a mix of two, **design a new kind** in the library's style
+   (`types/custom_charts.md`: a short Python draw function built from the same primitives, colours and text rules,
+   run with `extra_make.py --kinds`). Offer it as one of the 5 options when it would show the data best. Never draw a
+   chart by hand or as a picture.
+6. Render, check the picture, give the user the deck (Procedure, steps 4 to 6).
+
+## The chart library and the gallery: 290 example slides (use them)
+- **Chart library: `reference/chart-library.pdf`** (46 pages). Page 2 lists the 25 chart types with the page of each;
+  each type has one section: what it shows, how to tell it from its neighbour, the data it needs, and every gallery slide
+  of that type as a picture with its slide number. Read its pages to pick a chart type, or to show the user the options.
+  `reference/chart-library-index.json` maps a slide number to its library page.
+- Full-size pictures: `reference/gallery/slide001.jpg` ... `slide290.jpg`. Data of each: `gen_data/slide001.json` ...
+- `python scripts/gen/gallery.py list [chart_type]` lists every slide with its chart type and title.
+  `reference/catalog.md` describes each of the 25 chart types and its features, with slide numbers.
+- **Before you build, look at 2 or 3 gallery pictures of the same chart type** (Read the .jpg) and match their layout:
+  where the legend, totals, axis title and data rows go. When the user names or shows a gallery slide, use that one.
+- `python scripts/gen/gallery.py copy N [N ...] --render` rebuilds gallery slides as editable shapes (close to the
+  original, not a pixel copy). Use it to show the user a style, or as a starting deck.
+- `python scripts/gen/gallery.py data N --out <temp>\x.json` gives slide N's full data record. For a chart that needs a
+  gallery feature the short form lacks (data rows, side columns, CAGR column, arrows), copy that record, replace the
+  texts and values, and run it with the family command (`types/<family>.md`, "Full record").
+
+## Chart forms: 72 forms from consulting and bank decks (16:9)
+- The chart library's last section, "Chart forms", shows each form as a picture, one per page. When the user wants a
+  chart "like a consulting slide", a heat grid, org chart, map, cost curve, journey, funnel, small multiples or a
+  valuation chart (football field, premiums paid, peer multiples, sensitivity table), pick a form there.
+- `python scripts/gen/extra_make.py --form N --out <temp>\formN.json` gives a ready spec; replace every sample word
+  and number. Steps and limits: `types/chart_forms.md`.
+
 ## Procedure
 1. Find this skill's folder (the base directory shown when the skill loads). **Run every command from that folder.**
-2. Pick the family by chart type (table below). Read `types/<family>.md`.
+2. Offer 5 options and get the pick (section "How to work with the user"). For the chosen chart type (the chart library's contents page, or `reference/catalog.md`) and its family (table below).
+   Read `types/<family>.md`. Look at 2 or 3 gallery pictures of that type (section above).
 3. Copy the first JSON example in that file and replace the data with the user's numbers (from chat, Excel or a
-   data file). Keep the short form. Write the JSON to a temp folder, never into this skill folder.
-4. Run the command with `--render` (Windows with PowerPoint) or without it. Read every warning the command prints
-   (a label left out, a title shortened) and tell the user.
-5. Look at the PNG if there is one. Check: no text on text, nothing cut at the slide edge, numbers right. If wrong,
-   fix the JSON and run again.
+   data room file). Keep the short form. Write the JSON to a temp folder, never into this skill folder.
+4. Run the command with `--render`. Read every warning the command prints (a label left out, a title shortened) and
+   tell the user.
+5. Look at the PNG. Check: no text on text, nothing cut at the slide edge, numbers right. If wrong, fix the JSON and run again.
 6. Give the user the .pptx path.
 
 | family | types | command (from this skill's folder) | reference |
 |---|---|---|---|
-| mosaic | mosaic (100 % stacks with variable column widths) | `python scripts/gen/mosaic.py page.json --render` | `types/mosaic.md` |
-| bar_mosaic | bar_mosaic, stacked_bar_mosaic (variable-width columns) | `python scripts/gen/bar_mosaic.py page.json --render` | `types/bar_mosaic.md` |
+| marimekko | marimekko | `python scripts/gen/marimekko.py page.json --render` | `types/marimekko.md` |
+| bar_mekko | bar_mekko, stacked_bar_mekko | `python scripts/gen/bar_mekko.py page.json --render` | `types/bar_mekko.md` |
 | stacked_column | stacked_column, stacked_column_breakout | `python scripts/gen/stacked_column_new.py spec.json <name> --render` | `types/stacked_column.md` |
 | stacked_column_100 | stacked_column_100 | `python scripts/gen/stacked_column_100_values.py spec.json --out <temp>\chart.pptx --render` | `types/stacked_column_100.md` |
 | column | column, clustered_column, floating_column, combo_column_line | `python scripts/gen/column_make.py spec.json --render` | `types/column.md` |
@@ -44,12 +94,8 @@ not hold the numbers: when a number changes, change the JSON and run the script 
 | line_area | line, area_stacked, area_100 | `python scripts/gen/line_area_make.py spec.json --render` | `types/line_area.md` |
 | gantt_pie_harvey | gantt, pie (pie, exploded, donut), harvey_ball_table | `python scripts/gen/gantt_pie_harvey_make.py data.json --render` | `types/gantt_pie_harvey.md` |
 | dashboard | several charts on one slide | `python scripts/gen/dashboard.py spec.json --render` | `types/dashboard.md` |
-| chart forms | 72 consulting and bank chart forms (heat grids, org charts, maps, cost curves, funnels, journeys) and 6 valuation charts (football field, premiums paid, peer multiples, sensitivity table, share price with events, multiple over time) | `python scripts/gen/extra_make.py spec.json --out <temp>\chart.pptx --render` | `types/chart_forms.md`, pictures in `reference/chart-library.pdf` pages 47 to 126 |
-
-**Chart library.** `reference/chart-library.pdf` shows every chart type with its gallery examples (pages 3 to 46),
-then every chart form and valuation chart (pages 47 to 126). In the PDF, "Marimekko" is the `mosaic` family here and
-"Variable-width bars" is `bar_mosaic`. The gallery pages are examples to pick a look from: to make a chart like one,
-use its family with the user's numbers. The `gallery.py copy N` command named on the cover is not part of this version.
+| chart forms | 72 forms from consulting and bank decks, 6 valuation charts (16:9 slides) | `python scripts/gen/extra_make.py spec.json --out <temp>\chart.pptx --render` | `types/chart_forms.md` |
+| custom | a new kind written for this chart, in the library style | `python scripts/gen/extra_make.py --kinds <temp>\my_chart.py spec.json --out <temp>\chart.pptx --render` | `types/custom_charts.md` |
 
 Ready inputs: `python scripts/gen/bubble_scatter.py --example bubble_typical --out <temp>\x.json`,
 `python scripts/gen/line_area_make.py --example line --out <temp>\x.json`,
@@ -59,18 +105,21 @@ Ready inputs: `python scripts/gen/bubble_scatter.py --example bubble_typical --o
 - `title`, `subtitle`, `source` fill the slide's placeholders. Keep a title under about 42 characters.
 - Percentages as `12`, not `0.12` (exceptions are named in the type file). Number format: `{prefix, suffix, decimals,
   thousands}` or a printed example such as `"$1,234.5M"`.
-- Colours: hex without `#`. Default ramp: lime A9CF41, cyan 43C2D1, slate 6E7A9C, orange FF9C52, ...
+- Colours: hex without `#`. Default: the gallery ramp (lime A9CF41, cyan 43C2D1, slate 6E7A9C, orange FF9C52, ...).
 - Fonts: `ARIAL` (default), `CENTURY GOTHIC`, `CALIBRI`, `VERDANA`; label size 10 to 12 pt.
 - Leave `options.plot_area` and `bar_gap` out: the plot frame is then fitted to the content.
-- Refused with `error:` and nothing written: negative values where the type has none (mosaic, 100 % stacks, pies,
+- Refused with `error:` and nothing written: negative values where the type has none (marimekko, 100 % stacks, pies,
   areas), wrong value counts, unknown types. Tell the user what to change.
 
 ## Known limits
+- A chart has the gallery style; it is not a pixel copy of a gallery slide (the gallery author placed some labels by hand).
+  `gallery.py copy` of some gallery slides refuses or warns (missing values in the original data): pick another slide.
 - Dense data (more than about 12 line series, 30 categories, 45 gantt rows, 20 pie slices) loses labels, with a warning.
-- Long bottom legends and rotated long category names can run off the slide edge (mosaic, stacked column 100 %):
-  shorten the names. A bar mosaic with 25 or more columns crowds its labels.
+- Long bottom legends and rotated long category names can run off the slide edge (marimekko, stacked column 100 %):
+  shorten the names. A variable-width bar with 25 or more columns crowds its labels.
 - `stacked_column_new.py` accepts an empty (null) value without an error: check the data has no gaps.
 - Charts are not linked to Excel: re-run the script when numbers change.
-- The PNG preview needs Windows and PowerPoint; on other systems the deck is still written.
 
-Maintainer: Abhiraj Jamwal.
+## Background
+`reference/docs/adr/` (design decisions), `reference/docs/CONTEXT.md` (glossary), `reference/style-spec.md` (where every
+style value comes from), `reference/blueprint.md` (builder design). Maintainer: Abhiraj Jamwal.

@@ -1,0 +1,1117 @@
+{
+ "slide": 262,
+ "chart_type": "bar_horizontal_stacked_100",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Game Action in Sports Broadcasts"
+     }
+    ]
+   }
+  ],
+  "text": "Game Action in Sports Broadcasts",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   338863,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The ball is in play 10% or less of the time in NFL and MLB broadcasts. In contrast, the ball is in play 50% of the time in EPL (soccer) broadcasts."
+     }
+    ]
+   }
+  ],
+  "text": "The ball is in play 10% or less of the time in NFL and MLB broadcasts. In contrast, the ball is in play 50% of the time in EPL (soccer) broadcasts.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: University of Texas Austin Sports Analytics Course as reported in "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://fivethirtyeight.com/features/how-much-football-is-even-in-a-football-broadcast/?mod=djemDailyShot&mod=djemDailyShot",
+      "text": "538"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: University of Texas Austin Sports Analytics Course as reported in 538",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6531654,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1414372,
+    6045538,
+    4879340
+   ],
+   "chart_type": "bar_horizontal_stacked_100",
+   "variant": "sub_chart",
+   "features": [
+    "connectors",
+    "labels_inside",
+    "legend",
+    "seg_labels_value_pct",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "seg_labels_value_pct",
+    "value_labels_end"
+   ],
+   "options": {
+    "legend": {
+     "n": 3,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 18,
+     "share": 0.69
+    },
+    "connectors": {
+     "count": 13,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "v": 5,
+      "sloped": 8
+     },
+     "pen_class": "connector"
+    },
+    "negatives": {
+     "labels": [
+      "(9%)",
+      "(10%)",
+      "(9%)"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "seg_labels_value_pct": {
+     "derived": true,
+     "content": [
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 32.37,
+     "T": 41.49,
+     "R": 467.46,
+     "B": 328.49,
+     "unit": "pt"
+    },
+    "bar_gap": 0.2601,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "n.",
+     "color": "43C2D1"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "NFL"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "n.",
+       "value": null,
+       "share": 0.08633,
+       "color": "43C2D1",
+       "label": [
+        "18 Min.",
+        "(9%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "n.",
+       "value": null,
+       "share": 0.67434,
+       "color": "A9CF41",
+       "label": [
+        "141 Min. (67%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "n.",
+       "value": null,
+       "share": 0.23933,
+       "color": "BDBBBB",
+       "label": [
+        "50 Min. (24%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "MLB"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "n.",
+       "value": null,
+       "share": 0.09991,
+       "color": "43C2D1",
+       "label": [
+        "23 Min.",
+        "(10%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "n.",
+       "value": null,
+       "share": 0.67007,
+       "color": "A9CF41",
+       "label": [
+        "151 Min. (67%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "n.",
+       "value": null,
+       "share": 0.23002,
+       "color": "BDBBBB",
+       "label": [
+        "52 Min. (23%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "NBA"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "n.",
+       "value": null,
+       "share": 0.34231,
+       "color": "43C2D1",
+       "label": [
+        "50 Min. (34%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "n.",
+       "value": null,
+       "share": 0.4265,
+       "color": "A9CF41",
+       "label": [
+        "62 Min. (43%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "n.",
+       "value": null,
+       "share": 0.23119,
+       "color": "BDBBBB",
+       "label": [
+        "34 Min. (23%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "NHL"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "n.",
+       "value": null,
+       "share": 0.40128,
+       "color": "43C2D1",
+       "label": [
+        "63 Min. (40%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "n.",
+       "value": null,
+       "share": 0.36051,
+       "color": "A9CF41",
+       "label": [
+        "57 Min. (36%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "n.",
+       "value": null,
+       "share": 0.23822,
+       "color": "BDBBBB",
+       "label": [
+        "37 Min. (24%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "EPL"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "n.",
+       "value": null,
+       "share": 0.50343,
+       "color": "43C2D1",
+       "label": [
+        "59 Min. (50%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "n.",
+       "value": null,
+       "share": 0.40995,
+       "color": "A9CF41",
+       "label": [
+        "48 Min. (41%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "n.",
+       "value": null,
+       "share": 0.08662,
+       "color": "BDBBBB",
+       "label": [
+        "10 Min.",
+        "(9%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s4",
+      "lines": [
+       "EPL"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "NHL"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "NBA"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "MLB"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "NFL"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s4_0",
+      "lines": [
+       "59 Min. (50%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "48 Min. (41%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "10 Min.",
+       "(9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "63 Min. (40%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "57 Min. (36%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "37 Min. (24%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "50 Min. (34%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "62 Min. (43%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "34 Min. (23%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "23 Min.",
+       "(10%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "151 Min. (67%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "52 Min. (23%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "18 Min.",
+       "(9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "141 Min. (67%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "50 Min. (24%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Game Action (ball or puck in play)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Nonaction (game stoppage, commentary, etc.)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Commercials"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "BDBBBB"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": " Min.",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 60
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 13
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    6384022,
+    1414372,
+    2155838,
+    4879340
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "labels_at_end",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "value_labels_end"
+   ],
+   "options": {
+    "labels_at_end": {
+     "rows": 6,
+     "labelled": 6
+    },
+    "plot_area": {
+     "L": 8.66,
+     "T": 41.49,
+     "R": 124.5,
+     "B": 355.8,
+     "unit": "pt"
+    },
+    "bar_gap": 0.3201,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "209 Min."
+     ],
+     "width": 0.19192,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "225 Min."
+     ],
+     "width": 0.19192,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "145 Min."
+     ],
+     "width": 0.19192,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "157 Min."
+     ],
+     "width": 0.19192,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": [
+      "117 Min."
+     ],
+     "width": 0.19192,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": [
+      "Average Broadcast Time"
+     ],
+     "width": 0.04038,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_end": [
+     {
+      "target": "s4",
+      "lines": [
+       "117 Min."
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "157 Min."
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "145 Min."
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "225 Min."
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "209 Min."
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Average Broadcast Time"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": " Min.",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 20
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s1_0 has no value",
+     "segment s2_0 has no value",
+     "segment s3_0 has no value",
+     "segment s4_0 has no value",
+     "segment s5_0 has no value",
+     "values recovered for 0 of 6 items",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s1_0 has no value",
+   "segment s2_0 has no value",
+   "segment s3_0 has no value",
+   "segment s4_0 has no value",
+   "segment s5_0 has no value",
+   "values recovered for 0 of 6 items",
+   "spec generate_ok is False"
+  ]
+ }
+}

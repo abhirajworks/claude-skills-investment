@@ -1,0 +1,918 @@
+{
+ "slide": 214,
+ "chart_type": "stacked_column_100",
+ "variant": "profile",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Nike Brand Revenue Profile"
+     }
+    ]
+   }
+  ],
+  "text": "Nike Brand Revenue Profile",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   398210,
+   408670,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Footwear accounts for more than twice the sales as apparel and men’s products more than women’s and kids combined."
+     }
+    ]
+   }
+  ],
+  "text": "Footwear accounts for more than twice the sales as apparel and men’s products more than women’s and kids combined.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   398210,
+   1251189,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "hlink": "https://s1.q4cdn.com/806093406/files/doc_financials/2021/q4/FY21-Q4-Combined-NIKE-Press-Release-Schedules-FINAL-(002)-(1).pdf",
+      "text": "Company Annual Report"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: Company Annual Report",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   402970,
+   6489709,
+   6094489,
+   261610
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    354405,
+    1696736,
+    8237665,
+    4786752
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "profile",
+   "features": [
+    "labels_inside",
+    "one_hue_per_column",
+    "profile_columns",
+    "seg_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "profile_columns",
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 23,
+     "share": 0.79
+    },
+    "white_text": {
+     "n": 7
+    },
+    "one_hue_per_column": {
+     "stacks": 5,
+     "hues": 5
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 7,
+     "derived": true
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 36.56,
+     "R": 647.99,
+     "B": 342.61,
+     "unit": "pt"
+    },
+    "bar_gap": 0.21,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 0.75
+   },
+   "series": [
+    {
+     "name": "Footwear",
+     "color": "27717A"
+    },
+    {
+     "name": "Apparel",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Equipment",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Men’s",
+     "color": "586B22"
+    },
+    {
+     "name": "Women’s",
+     "color": "A9CF41"
+    },
+    {
+     "name": "NIKE Kids’",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Sportswear",
+     "color": "3B4254"
+    },
+    {
+     "name": "Running",
+     "color": "4E5870"
+    },
+    {
+     "name": "Jordan Brand",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Training",
+     "color": "8695BD"
+    },
+    {
+     "name": "Football (Soccer)",
+     "color": "C8CDD9"
+    },
+    {
+     "name": "NIKE Basketball",
+     "color": "D9DCE4"
+    },
+    {
+     "name": "Others",
+     "color": "EFF1F6"
+    },
+    {
+     "name": "Sales to Wholesale Customers",
+     "color": "248458"
+    },
+    {
+     "name": "Sales through NIKE Direct",
+     "color": "45FFAA"
+    },
+    {
+     "name": "North America",
+     "color": "B7703B"
+    },
+    {
+     "name": "Europe, Middle East & Africa",
+     "color": "D98545"
+    },
+    {
+     "name": "Greater China",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Asia Pacific & Latin America",
+     "color": "FFB885"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Product Category"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Footwear",
+       "value": null,
+       "share": 0.66294,
+       "color": "27717A",
+       "label": [
+        "Footwear 66%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Apparel",
+       "value": null,
+       "share": 0.30437,
+       "color": "43C2D1",
+       "label": [
+        "Apparel 30%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Equipment",
+       "value": null,
+       "share": 0.0327,
+       "color": "69EAFA",
+       "label": [
+        "Equipment 3%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Consumer"
+     ],
+     "total": [
+      "Nike Brand Revenue Details 12 months ending 5/31/2021"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Men’s",
+       "value": null,
+       "share": 0.58114,
+       "color": "586B22",
+       "label": [
+        "Men’s 58%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Women’s",
+       "value": null,
+       "share": 0.24365,
+       "color": "A9CF41",
+       "label": [
+        "Women’s 24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "NIKE Kids’",
+       "value": null,
+       "share": 0.17521,
+       "color": "C4EB5E",
+       "label": [
+        "NIKE Kids’ 18%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Product Line"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Sportswear",
+       "value": null,
+       "share": 0.39333,
+       "color": "3B4254",
+       "label": [
+        "Sportswear 39%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Running",
+       "value": null,
+       "share": 0.12263,
+       "color": "4E5870",
+       "label": [
+        "Running 12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Jordan Brand",
+       "value": null,
+       "share": 0.11555,
+       "color": "6E7A9C",
+       "label": [
+        "Jordan Brand 12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Training",
+       "value": null,
+       "share": 0.08606,
+       "color": "8695BD",
+       "label": [
+        "Training 9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Football (Soccer)",
+       "value": null,
+       "share": 0.05043,
+       "color": "C8CDD9",
+       "label": [
+        "Football (Soccer) 5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "NIKE Basketball",
+       "value": null,
+       "share": 0.04828,
+       "color": "D9DCE4",
+       "label": [
+        "NIKE Basketball 5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "Others",
+       "value": null,
+       "share": 0.18371,
+       "color": "EFF1F6",
+       "label": [
+        "Others 18%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Channel"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Sales to Wholesale Customers",
+       "value": null,
+       "share": 0.65158,
+       "color": "248458",
+       "label": [
+        "Sales to Wholesale",
+        "Customers 65%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Sales through NIKE Direct",
+       "value": null,
+       "share": 0.34842,
+       "color": "45FFAA",
+       "label": [
+        "Sales through NIKE",
+        "Direct 35%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Region"
+     ],
+     "total": null,
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "North America",
+       "value": null,
+       "share": 0.40643,
+       "color": "B7703B",
+       "label": [
+        "North America 41%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Europe, Middle East & Africa",
+       "value": null,
+       "share": 0.27103,
+       "color": "D98545",
+       "label": [
+        "Europe, Middle East",
+        "& Africa 27%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Greater China",
+       "value": null,
+       "share": 0.19613,
+       "color": "FF9C52",
+       "label": [
+        "Greater China 20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Asia Pacific & Latin America",
+       "value": null,
+       "share": 0.12641,
+       "color": "FFB885",
+       "label": [
+        "Asia Pacific & Latin",
+        "America 13%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Product Category"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Consumer"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Product Line"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Channel"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Region"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Footwear 66%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Apparel 30%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Equipment 3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Men’s 58%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Women’s 24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "NIKE Kids’ 18%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Running 12%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "NIKE Basketball 5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Jordan Brand 12%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Football (Soccer) 5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Training 9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Sportswear 39%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_6",
+      "lines": [
+       "Others 18%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Sales to Wholesale",
+       "Customers 65%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Sales through NIKE",
+       "Direct 35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "North America 41%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Europe, Middle East",
+       "& Africa 27%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "Greater China 20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "Asia Pacific & Latin",
+       "America 13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s1",
+      "lines": [
+       "Nike Brand Revenue Details 12 months ending 5/31/2021"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "Footwear ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 76
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

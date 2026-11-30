@@ -14,7 +14,7 @@ Layout rules (chart points, box top-left origin; w, h = box size):
   x         category i at L + i (R - L) / (n - 1) (first and last category on the plot edges).
   y         linear from the first to the last tick (B .. T); hidden axis: 0 .. 1.035 max with an axis line,
             else min - 5.6 % .. max + 7.9 % of the data range with the plot top at the box top.
-  text      the reference tool anchors are GDI+ layout boxes: the ink sits pad = size/6 right of the anchor for left, centred and
+  text      gallery anchors are GDI+ layout boxes: the ink sits pad = size/6 right of the anchor for left, centred and
             right alignment alike, so every anchored label is drawn at anchor + pad.
 """
 import os, sys, math, re, json
@@ -107,7 +107,7 @@ def base_dy(st):
 
 
 def T(job, s, x, y, st, align='l', valign='baseline', key=None, dx_pad=True):
-    """a label at a reference-tool anchor: the GDI+ layout box puts the ink pad right of the anchor (all alignments)."""
+    """a label at a gallery anchor: the GDI+ layout box puts the ink pad right of the anchor (all alignments)."""
     if s is None or s == '':
         return None
     return C.text(job, s, x + (pad(st) if dx_pad else 0.0) + base_dx(st), y + base_dy(st), st, align=align, valign=valign, key=key)
@@ -807,7 +807,7 @@ def build(prs, job):
                 continue                                                    # two series meet at one point with one value: one label
             pl_seen.append((d['text'], x, y))
             if vert in ('above', 'below') and new_ and d.get('avoid', True):
-                # the reference tool raises (lowers) a label in 4 pt steps until its box clears every series line (263: $30,670 sits 4 pt higher).
+                # gallery raises (lowers) a label in 4 pt steps until its box clears every series line (263: $30,670 sits 4 pt higher).
                 # The zero line, the value-axis line and the labels already placed count as obstacles. A label that has no free
                 # place within 2 steps is suppressed (B1): two series that share a point show one value, not a stack.
                 bw_ = W(d['text'], st)

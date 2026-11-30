@@ -1,4 +1,4 @@
-"""src/gen/column_make.py - make a reference-tool-style column chart deck from plain data.
+"""src/gen/column_make.py - make a gallery-style column chart deck from plain data.
 
     python src/gen/column_make.py spec.json [--out deck.pptx] [--render] [--png-dir DIR]
 

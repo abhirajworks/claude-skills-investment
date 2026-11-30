@@ -1,0 +1,1885 @@
+{
+ "slide": 226,
+ "chart_type": "stacked_column",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Tablet Shipments Rebound"
+     }
+    ]
+   }
+  ],
+  "text": "Tablet Shipments Rebound",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   408670,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "After 5 years of decline, the pandemic spurred a 14% increase in tablet shipments in 2020. Samsung and Lenovo benefited most, growing 44 and 64% respectively."
+     }
+    ]
+   }
+  ],
+  "text": "After 5 years of decline, the pandemic spurred a 14% increase in tablet shipments in 2020. Samsung and Lenovo benefited most, growing 44 and 64% respectively.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit fontScale=\"92500\"/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1215795,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1200"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1200"
+      },
+      "hlink": "https://www.idc.com/getdoc.jsp?containerId=prUS47423721",
+      "text": "IDC"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1200"
+    }
+   }
+  ],
+  "text": "Source: IDC",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   402970,
+   6489709,
+   6094489,
+   276999
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    4651993,
+    1799924,
+    4114800,
+    4791456
+   ],
+   "chart_type": "stacked_column",
+   "variant": "sub_chart",
+   "features": [
+    "axis_title",
+    "bold_text",
+    "cagr_column",
+    "chart_titles",
+    "col_totals",
+    "connectors",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "legend_inline",
+    "underlined_text"
+   ],
+   "semantic": [
+    "cagr_column",
+    "col_totals",
+    "chart_titles"
+   ],
+   "options": {
+    "legend": {
+     "n": 6,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 12,
+     "share": 0.38
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 2
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "13.5%"
+     ]
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "CAGR"
+     ]
+    },
+    "col_totals": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "cagr_column": {
+     "columns": [
+      {
+       "kind": "cagr",
+       "side": "right",
+       "header": "CAGR 2019-2020",
+       "cells": [
+        {
+         "text": "13.5%",
+         "anchor": {},
+         "bold": true
+        },
+        {
+         "text": "-3.2%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_5"
+         },
+         "bold": false
+        },
+        {
+         "text": "7.5%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "66.4%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "8.5%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "44.4%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "6.7%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Shipments by vendor (in millions units)"
+     ]
+    },
+    "connectors": {
+     "count": 6,
+     "width_pt": [
+      1.5
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "sloped": 6
+     },
+     "pen_class": "connector"
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": "Others",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_5"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Amazon",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_4"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Lenovo",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_3"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Huawei",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_2"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Samsung",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_1"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Apple",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_0"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": true,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Shipments by vendor (in millions units)"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 0.0,
+     "T": 85.03,
+     "R": 188.57,
+     "B": 339.55,
+     "unit": "pt"
+    },
+    "bar_gap": 0.2101,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Apple",
+     "color": "FF664D"
+    },
+    {
+     "name": "Samsung",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Huawei",
+     "color": "3DE097"
+    },
+    {
+     "name": "Lenovo",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Amazon",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Others",
+     "color": "DDDDDD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2019"
+     ],
+     "total": [
+      "145M"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Apple",
+       "value": 50.0293,
+       "share": null,
+       "color": "FF664D",
+       "label": [
+        "50M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Samsung",
+       "value": 21.7565,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "22M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Huawei",
+       "value": 14.8381,
+       "share": null,
+       "color": "3DE097",
+       "label": [
+        "15M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Lenovo",
+       "value": 8.5221,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "9M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Amazon",
+       "value": 13.034,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "13M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Others",
+       "value": 36.7949,
+       "share": null,
+       "color": "DDDDDD",
+       "label": [
+        "37M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "2020"
+     ],
+     "total": [
+      "164M"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Apple",
+       "value": 53.3376,
+       "share": null,
+       "color": "FF664D",
+       "label": [
+        "53M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Samsung",
+       "value": 31.3813,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "31M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Huawei",
+       "value": 16.0417,
+       "share": null,
+       "color": "3DE097",
+       "label": [
+        "16M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Lenovo",
+       "value": 14.1367,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "14M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Amazon",
+       "value": 14.0365,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "14M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Others",
+       "value": 35.592,
+       "share": null,
+       "color": "DDDDDD",
+       "label": [
+        "36M"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2019"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "2020"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "50M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "22M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "15M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "9M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "13M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "37M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "53M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "31M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "16M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "14M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "14M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "36M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "145M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "164M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Shipments by vendor (in millions units)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "cagr_cell": [
+     {
+      "target": null,
+      "lines": [
+       "CAGR"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2019-2020"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "13.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-3.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "7.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "66.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "8.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "44.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 7,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6.7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 8,
+       "stack": "s1"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Others"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "DDDDDD"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Amazon"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF9C52"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Lenovo"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "6E7A9C"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Huawei"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3DE097"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Samsung"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Apple"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF664D"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "cagr_cell": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 6
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    525842,
+    1799924,
+    4114800,
+    4791456
+   ],
+   "chart_type": "column",
+   "variant": "sub_chart",
+   "features": [
+    "arrows",
+    "axis_title",
+    "cagr_column",
+    "chart_titles",
+    "col_totals",
+    "labels_above"
+   ],
+   "semantic": [
+    "cagr_column",
+    "col_totals",
+    "chart_titles"
+   ],
+   "options": {
+    "arrows": {
+     "count": 2,
+     "kinds": {
+      "sloped": 2
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "labels_above": {
+     "stacks": 11,
+     "labelled": 11
+    },
+    "cagr_column": {},
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Estimated worldwide tablet shipments (in millions units)"
+     ]
+    },
+    "value_labels_top": {
+     "bars": 11,
+     "labelled": 11,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Estimated worldwide tablet shipments (in millions units)"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 2.92,
+     "T": 82.59,
+     "R": 317.84,
+     "B": 339.55,
+     "unit": "pt"
+    },
+    "bar_gap": 0.3498,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2010"
+     ],
+     "total": [
+      "17M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": 17.3934,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "2011"
+     ],
+     "total": [
+      "71M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#43C2D1",
+       "value": 71.3747,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "2012"
+     ],
+     "total": [
+      "143M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#43C2D1",
+       "value": 143.3492,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "2013"
+     ],
+     "total": [
+      "220M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#43C2D1",
+       "value": 219.8217,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "2014"
+     ],
+     "total": [
+      "230M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#43C2D1",
+       "value": 230.0182,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "2015"
+     ],
+     "total": [
+      "207M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#43C2D1",
+       "value": 207.126,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "2016"
+     ],
+     "total": [
+      "175M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#43C2D1",
+       "value": 174.8374,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "2017"
+     ],
+     "total": [
+      "164M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#43C2D1",
+       "value": 163.4414,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "2018"
+     ],
+     "total": [
+      "146M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#43C2D1",
+       "value": 146.1483,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "2019"
+     ],
+     "total": [
+      "145M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#43C2D1",
+       "value": 144.4484,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "2020"
+     ],
+     "total": [
+      "164M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#43C2D1",
+       "value": 164.0412,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2010"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "2011"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "2012"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "2013"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "2014"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "2015"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "2016"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "2018"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "2019"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "2020"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "17M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "71M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "143M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "220M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "230M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "207M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "175M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "164M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "146M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "145M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "164M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Estimated worldwide tablet shipments (in millions units)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ],
+    "cagr_cell": [
+     {
+      "target": null,
+      "lines": [
+       "CAGR (-9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "CAGR",
+       "+14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s10"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "cagr_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "CAGR (",
+     "sign": "-",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 44
+    },
+    {
+     "role": "arrow_shaft",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

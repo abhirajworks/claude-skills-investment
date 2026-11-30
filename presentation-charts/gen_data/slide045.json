@@ -1,0 +1,815 @@
+{
+ "slide": 45,
+ "chart_type": "gantt",
+ "variant": "table",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "iPhone X Journey "
+     }
+    ]
+   }
+  ],
+  "text": "iPhone X Journey ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "My iPhone traveled almost 10,000 miles in 7 days. It took 4 plane trips and 3 trips by truck to get from a Foxconn plant in "
+     },
+     {
+      "rPr": {},
+      "text": "ZhengZhou"
+     },
+     {
+      "rPr": {},
+      "text": " to my home in Newton, MA."
+     }
+    ]
+   }
+  ],
+  "text": "My iPhone traveled almost 10,000 miles in 7 days. It took 4 plane trips and 3 trips by truck to get from a Foxconn plant in ZhengZhou to my home in Newton, MA.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": null,
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    534570,
+    1756034,
+    7872144,
+    4665964
+   ],
+   "chart_type": "gantt",
+   "variant": "table",
+   "features": [
+    "axis_line",
+    "date_header",
+    "labels_inside",
+    "legend",
+    "rotated_text",
+    "shaded_period"
+   ],
+   "semantic": [
+    "date_header",
+    "labeled_bars",
+    "shaded_period",
+    "legend_row"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 8,
+     "width_pt": [
+      1.0
+     ]
+    },
+    "labels_inside": {
+     "n": 30,
+     "share": 0.67,
+     "aliases": [
+      "labeled_bars"
+     ]
+    },
+    "rotated_text": {
+     "n": 1,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "legend": {
+     "aliases": [
+      "legend_row"
+     ],
+     "params": {
+      "layout": "row"
+     }
+    },
+    "plot_area": {
+     "L": 5.58,
+     "T": 1.1,
+     "R": 613.65,
+     "B": 367.4,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 12.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": "#99999A",
+     "color": "99999A"
+    },
+    {
+     "name": "#DDDDDD",
+     "color": "DDDDDD"
+    },
+    {
+     "name": "#C4EB5E",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "#69EAFA",
+     "color": "69EAFA"
+    },
+    {
+     "name": "#FF8673",
+     "color": "FF8673"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.06498,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#99999A",
+       "value": null,
+       "share": null,
+       "color": "99999A",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#99999A",
+       "value": null,
+       "share": null,
+       "color": "99999A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.47488,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#DDDDDD",
+       "value": null,
+       "share": null,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.0417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.0417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#69EAFA",
+       "value": null,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.0417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#FF8673",
+       "value": null,
+       "share": null,
+       "color": "FF8673",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.0417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#FF8673",
+       "value": null,
+       "share": null,
+       "color": "FF8673",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.0417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#FF8673",
+       "value": null,
+       "share": null,
+       "color": "FF8673",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.0417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#FF8673",
+       "value": null,
+       "share": null,
+       "color": "FF8673",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.0417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#69EAFA",
+       "value": null,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.0417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": null,
+     "width": 0.0417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#69EAFA",
+       "value": null,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": null,
+     "width": 0.08487,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s11_1",
+       "series": "#69EAFA",
+       "value": null,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s11_2",
+       "series": "#FF8673",
+       "value": null,
+       "share": null,
+       "color": "FF8673",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "gantt_cell": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "Nov",
+       "Dec",
+       "27",
+       "28",
+       "29",
+       "30",
+       "01",
+       "02",
+       "03",
+       "04"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Weekend"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "862",
+       "miles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "5061",
+       "miles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "3107",
+       "miles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "734",
+       "miles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "93 miles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "10 miles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_0",
+      "lines": [
+       "4 miles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11_2",
+      "lines": [
+       "by",
+       "airplane",
+       "8995",
+       "miles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11_1",
+      "lines": [
+       "by truck",
+       "966",
+       "miles"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11_0",
+      "lines": [
+       "on",
+       "ground"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "On ground, ZhengZhou"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "ZhengZhou to Hong Kong"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Hong Kong to Anchorage"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Anchorage to Louisville, KY"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Louisville, KY to Windsor Locks,",
+       "CT",
+       "Windsor Locks, CT to East",
+       "Boston, MA"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "East Boston, MA to Watertown,",
+       "MA"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "On ground, Watertown, MA"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s9"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Watertown, MA to Newton, MA",
+       "(my home)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 7,
+       "stack": "s10"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Legend"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 8,
+       "stack": "s11"
+      }
+     }
+    ]
+   },
+   "formats": {},
+   "pens": [
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "grid",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 5
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 3
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False"
+  ]
+ }
+}

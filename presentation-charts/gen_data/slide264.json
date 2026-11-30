@@ -1,0 +1,758 @@
+{
+ "slide": 264,
+ "chart_type": "stacked_column_breakout",
+ "variant": "plain",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Smartphone Multiplier"
+     }
+    ]
+   }
+  ],
+  "text": "Smartphone Multiplier",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Sales of phones themselves make up only 51% of the $944B market for smartphones, related products and services."
+     }
+    ]
+   }
+  ],
+  "text": "Sales of phones themselves make up only 51% of the $944B market for smartphones, related products and services.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www2.deloitte.com/content/dam/insights/us/articles/722835_tmt-predictions-2020/DI_TMT-Prediction-2020.pdf",
+      "text": "Deloitte Insights"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: Deloitte Insights",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1707987,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_breakout",
+   "variant": "plain",
+   "features": [
+    "axis_title",
+    "breakout_lines",
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name_value_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_value_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 13,
+     "share": 0.72
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "white_text": {
+     "n": 5
+    },
+    "col_totals": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Estimated 2020 Revenue from Smartphones and Related Products and Services"
+     ]
+    },
+    "breakout_lines": {
+     "count": 2,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 1
+     },
+     "pen_class": "breakout_line"
+    },
+    "seg_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 5,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 20.74,
+     "T": 45.72,
+     "R": 622.92,
+     "B": 336.56,
+     "unit": "pt"
+    },
+    "bar_gap": 0.31,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "Smartphones",
+     "color": "27717A"
+    },
+    {
+     "name": "Mobile Advertising",
+     "color": "FF664D"
+    },
+    {
+     "name": "Apps",
+     "color": "3DE097"
+    },
+    {
+     "name": "Accessories",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Smaller Product and Services Components",
+     "color": "7C9930"
+    },
+    {
+     "name": "Wearables",
+     "color": "405019"
+    },
+    {
+     "name": "Insurance",
+     "color": "586B22"
+    },
+    {
+     "name": "Repairs",
+     "color": "7C9930"
+    },
+    {
+     "name": "Music",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Smart Speakers",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Video Streaming Subscriptions",
+     "color": "E0F4AC"
+    },
+    {
+     "name": "Storage",
+     "color": "E9F7C6"
+    },
+    {
+     "name": "Other",
+     "color": "F4FBE2"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Largest Product and Services Components"
+     ],
+     "total": [
+      "$944B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Smartphones",
+       "value": null,
+       "share": null,
+       "color": "27717A",
+       "label": [
+        "Smartphones $484B (51%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Mobile Advertising",
+       "value": null,
+       "share": null,
+       "color": "FF664D",
+       "label": [
+        "Mobile Advertising $176B (19%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Apps",
+       "value": null,
+       "share": null,
+       "color": "3DE097",
+       "label": [
+        "Apps $118B (13%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Accessories",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Accessories $77B (8%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Smaller Product and Services Components",
+       "value": null,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Smaller Product and Services Components $89B (9%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Smaller Product and Services Components"
+     ],
+     "total": [
+      "$89B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Wearables",
+       "value": null,
+       "share": null,
+       "color": "405019",
+       "label": [
+        "Wearables $25B (3%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Insurance",
+       "value": null,
+       "share": null,
+       "color": "586B22",
+       "label": [
+        "Insurance $18B (2%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Repairs",
+       "value": null,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Repairs $12B (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Music",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Music $10B (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Smart Speakers",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "Smart Speakers $9B (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Video Streaming Subscriptions",
+       "value": null,
+       "share": null,
+       "color": "E0F4AC",
+       "label": [
+        "Video Streaming Subscriptions $8B (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Storage",
+       "value": null,
+       "share": null,
+       "color": "E9F7C6",
+       "label": [
+        "Storage $3B (0.3%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "Other",
+       "value": null,
+       "share": null,
+       "color": "F4FBE2",
+       "label": [
+        "Other $4B (0.4%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Largest Product and Services Components"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Smaller Product and Services Components"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Smartphones $484B (51%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Mobile Advertising $176B (19%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Apps $118B (13%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Accessories $77B (8%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Smaller Product and Services Components $89B (9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Wearables $25B (3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Insurance $18B (2%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Repairs $12B (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Music $10B (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Smart Speakers $9B (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Video Streaming Subscriptions $8B (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Storage $3B (0.3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "Other $4B (0.4%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$944B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$89B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Estimated 2020 Revenue from Smartphones and Related Products and Services"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 52
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s0_1 has no value",
+     "segment s0_2 has no value",
+     "segment s0_3 has no value",
+     "segment s0_4 has no value",
+     "segment s1_0 has no value",
+     "segment s1_1 has no value",
+     "segment s1_2 has no value",
+     "segment s1_3 has no value",
+     "segment s1_4 has no value",
+     "segment s1_5 has no value",
+     "segment s1_6 has no value"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s0_1 has no value",
+   "segment s0_2 has no value",
+   "segment s0_3 has no value",
+   "segment s0_4 has no value",
+   "segment s1_0 has no value",
+   "segment s1_1 has no value",
+   "segment s1_2 has no value",
+   "segment s1_3 has no value",
+   "segment s1_4 has no value",
+   "segment s1_5 has no value",
+   "segment s1_6 has no value"
+  ]
+ }
+}

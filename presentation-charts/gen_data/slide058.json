@@ -1,0 +1,980 @@
+{
+ "slide": 58,
+ "chart_type": "bar_mekko",
+ "variant": "sorted_desc",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3200"
+      },
+      "text": "Traffic Costs in America’s Most Congested Cities"
+     }
+    ]
+   }
+  ],
+  "text": "Traffic Costs in America’s Most Congested Cities",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Congestion costs New York and Los Angeles drivers the most. Many smaller cities are also hard hit by congestion costs."
+     }
+    ]
+   }
+  ],
+  "text": "Congestion costs New York and Los Angeles drivers the most. Many smaller cities are also hard hit by congestion costs.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+  "xfrm_emu": [
+   457200,
+   1295400,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://inrix.com/scorecard/",
+      "text": "INRIX 2016 Traffic Scorecard"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "."
+     }
+    ]
+   }
+  ],
+  "text": "Source: INRIX 2016 Traffic Scorecard.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   483632,
+   6436441,
+   3933718,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    609600,
+    1905000,
+    7767176,
+    4603747
+   ],
+   "chart_type": "bar_mekko",
+   "variant": "sorted_desc",
+   "features": [
+    "data_rows",
+    "labels_above",
+    "rotated_text",
+    "sorted_desc",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "sorted_desc",
+    "data_rows:1",
+    "value_labels_top"
+   ],
+   "options": {
+    "labels_above": {
+     "stacks": 10,
+     "labelled": 10
+    },
+    "rotated_text": {
+     "n": 5,
+     "angles": [
+      -45
+     ],
+     "glyph_runs": 0
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "value_labels_top": {
+     "bars": 10,
+     "labelled": 10,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 10,
+     "derived": true
+    },
+    "color_by_category": {
+     "fills": 10,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 0.66,
+     "T": 27.68,
+     "R": 610.27,
+     "B": 268.25,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "#164145",
+     "color": "164145"
+    },
+    {
+     "name": "#27717A",
+     "color": "27717A"
+    },
+    {
+     "name": "#3AA6B3",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#69EAFA",
+     "color": "69EAFA"
+    },
+    {
+     "name": "#405019",
+     "color": "405019"
+    },
+    {
+     "name": "#586B22",
+     "color": "586B22"
+    },
+    {
+     "name": "#7C9930",
+     "color": "7C9930"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#C4EB5E",
+     "color": "C4EB5E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "New York"
+     ],
+     "total": [
+      "Cost per Driver ($K) 2.5"
+     ],
+     "width": 0.42238,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#164145",
+       "value": 2.5391,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Los Angeles"
+     ],
+     "total": [
+      "2.4"
+     ],
+     "width": 0.19546,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#27717A",
+       "value": 2.4138,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Atlanta"
+     ],
+     "total": [
+      "2.0"
+     ],
+     "width": 0.04184,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#3AA6B3",
+       "value": 2.0008,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Miami"
+     ],
+     "total": [
+      "1.9"
+     ],
+     "width": 0.02248,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#43C2D1",
+       "value": 1.8655,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Boston"
+     ],
+     "total": [
+      "1.8"
+     ],
+     "width": 0.02097,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#69EAFA",
+       "value": 1.7662,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": [
+      "1.8"
+     ],
+     "width": 0.03225,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#405019",
+       "value": 1.7632,
+       "share": null,
+       "color": "405019",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": [
+      "1.7"
+     ],
+     "width": 0.03204,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#586B22",
+       "value": 1.6981,
+       "share": null,
+       "color": "586B22",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Chicago"
+     ],
+     "total": [
+      "1.6"
+     ],
+     "width": 0.13755,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#7C9930",
+       "value": 1.6469,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Seattle"
+     ],
+     "total": [
+      "1.6"
+     ],
+     "width": 0.03215,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#A9CF41",
+       "value": 1.5938,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Dallas"
+     ],
+     "total": [
+      "1.5"
+     ],
+     "width": 0.06288,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#C4EB5E",
+       "value": 1.5126,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "New York"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Los Angeles"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Atlanta"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Miami"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Boston"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Chicago"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Seattle"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "Dallas"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Washington"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "San Francisco"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Cost per Driver ($K)",
+       "2.5"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "2.4"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "2.0"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "1.9"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "1.8"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "1.8"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "1.7"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "1.6"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "1.6"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "1.5"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "8.3"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3.9"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.8"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.4"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.4"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.6"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.6"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2.7"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.6"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.2"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s9"
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": null,
+      "lines": [
+       "Population (M)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

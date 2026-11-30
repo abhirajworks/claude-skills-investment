@@ -1,7 +1,7 @@
 """src/gen/column_layout.py - geometry and furniture helpers of the column family builder (src/gen/column.py).
 
 geometry(job) -> dict(plot, scale, ticks, rscale, rticks, base_y, bars, stacks, groups, cat_x, layout)
-All positions are chart points relative to the chart box (common.py frame). Constants are the reference tool defaults measured on
+All positions are chart points relative to the chart box (common.py frame). Constants are gallery defaults measured on
 the gallery (see column.py docstring); per-chart layout settings come from chart['layout'] when the data has them.
 """
 import os, re, math, json, dataclasses
@@ -247,7 +247,7 @@ def geometry(job):
     scale = C.Scale(vmin, vmax, pb, py)
     base_v = vmin if vmin > 0 else (0.0 if vmax > 0 else vmax)
     if not has_axis and typ == 'floating_column' and vmax > vmin:
-        # no value axis: the frame is the bar union, and the reference tool draws the category baseline at the hidden axis
+        # no value axis: the frame is the bar union, and gallery draws the category baseline at the hidden axis
         # minimum, the 'nice' value below the lowest bar (290: bars $30M..$90M, hidden axis 25..100, the baseline
         # 16.9 pt under the lowest bar): the smallest nice step (1/2/2.5/5 x 10^k) whose covering axis has at
         # most 3 intervals
@@ -331,7 +331,7 @@ def geometry(job):
                 stk.append(dict(id=s['id'], rect=(xx, base_y, w, 0), top_rect=(xx, base_y, w, 0), neg=False, cx=xx + w / 2, group=gi, gc=gc))
         x += slot
     # clustered charts (gap_columns breaks): the measured / predicted frame hugs the outer bars (layout margin 0), but
-    # the reference tool draws the axes, ticks and grid half a cluster gap outside them (150: 19.5 pt, 171: 18.4, 18: 9.4, 181: 2.9,
+    # gallery draws the axes, ticks and grid half a cluster gap outside them (150: 19.5 pt, 171: 18.4, 18: 9.4, 181: 2.9,
     # all within 0.5 pt of cluster_gap x bar / 2). The half gap is read off the slots (the gap after a cluster).
     bar_plot = plot
     half = 0.0
@@ -354,13 +354,13 @@ def geometry(job):
 
 
 def ctext(job, lines, x, y, st, valign='middle', key=None):
-    """the reference tool-centred block: GDI+ layout box left = x - advance/2, so the pen sits one pad (size/6) right of the
+    """Mekko-centred block: GDI+ layout box left = x - advance/2, so the pen sits one pad (size/6) right of the
     advance-centred position (measured on 142/158/160/175: every centred label 1/6 em right)."""
     return C.text_lines(job, lines, x + st.size / 6, y, st, align='c', valign=valign, key=key)
 
 
 def rtext(job, s, x, y, st, valign='baseline', key=None):
-    """the reference tool right-aligned string: pen = x - advance + pad (right axis titles end one pad past the box edge)."""
+    """gallery right-aligned string: pen = x - advance + pad (right axis titles end one pad past the box edge)."""
     return C.text(job, s, x + st.size / 6, y, st, align='r', valign=valign, key=key)
 
 
@@ -733,7 +733,7 @@ def data_row_top(G, ch, st):
 
 # ------------------------------------------------------------------------------------------------ axis titles
 def title_top(H, lines, st_):
-    """layout top of the first line of a title in the reference tool's title slot: the block's last line ENDS at 0.100 x box height
+    """layout top of the first line of a title in gallery's title slot: the block's last line ENDS at 0.100 x box height
     (142, 160, 167, 181, 204, 226 exact; the waterfall family shows the same slot)."""
     return max(0.0, 0.100 * H - len(lines) * C.line_pitch(st_))
 
@@ -790,7 +790,7 @@ def axis_titles(job, G, ch, st, used):
             left_done = True
         elif not G['ticks'] and G['stacks'] and (job.page or {}).get('is_dashboard'):
             # a dashboard panel without a value axis: the title block ends at 0.083 x the box height (247: 0.0846 on
-            # three panels, 260: 0.0817), higher than the single-chart slot (0.100); x at the box left (the reference tool default)
+            # three panels, 260: 0.0817), higher than the single-chart slot (0.100); x at the box left (gallery default)
             y0 = max(0.0, DASH_TITLE_K * H - len(lines) * C.line_pitch(st_))
             for k, l in enumerate(lines):
                 C.text(job, l, st_.size / 6, y0 + k * C.line_pitch(st_), st_, align='l', valign='top', key='atitle')
@@ -824,7 +824,7 @@ def _cat_block_bottom(G, ch, st):
 
 
 def _title_fits_above(G, ch, st, lines, st_):
-    """True when a title in the reference tool's top title slot ends above everything the chart prints over its bars: the value
+    """True when a title in gallery's top title slot ends above everything the chart prints over its bars: the value
     labels (one line above the bar top) and a growth arrow with its label (CAGR_LIFT over the labels)."""
     tops = [s_['rect'][1] for s_ in G['stacks'] if s_['rect'][3] > 0]
     if not tops:
@@ -892,7 +892,7 @@ def _legend_items(job, G, ch, st, used):
         if len(lrecs) == 1 and n_opt and len(lines) == n_opt:
             rest = [x.upper() for x in series_cols]
             if col and col in rest and rest.index(col) == len(rest) - 1:
-                rest = rest[::-1]                 # the reference tool prints a right-hand legend in reverse stacking order
+                rest = rest[::-1]                 # gallery prints a right-hand legend in reverse stacking order
             for k, l in enumerate(lines):
                 c = col if k == 0 and col else next((x for x in rest if x not in colors_used), '000000')
                 colors_used.add(c)
@@ -926,7 +926,7 @@ LINE_K = 13.48 / 9.228     # legend line sample length / swatch side (204)
 
 
 def leg_metrics(H, s0):
-    """legend swatch side and column pitch. The reference tool scales its legend with the chart picture: the swatch is 9.585 pt on a
+    """legend swatch side and column pitch. gallery scales its legend with the chart picture: the swatch is 9.585 pt on a
     384.2 pt high chart box and proportional to the box height (measured on 90 gallery legends: 4.545 at 182 pt,
     8.786 at 352, 9.228 at 370, 10.833 at 434, all within 0.02 pt). The pitch between entries is the larger of
     13.11 pt x the same scale and the text line pitch + 1.13 pt (Arial 8-10: 13.11; Arial 11: 13.42; Century

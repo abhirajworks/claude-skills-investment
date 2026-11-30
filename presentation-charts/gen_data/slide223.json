@@ -1,0 +1,2283 @@
+{
+ "slide": 223,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "GDP by State"
+     }
+    ]
+   }
+  ],
+  "text": "GDP by State",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   408670,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Southeast, Far West and Mideast each account for about 20% of US GDP. California, Texas, New York and Florida are the biggest contributors."
+     }
+    ]
+   }
+  ],
+  "text": "Southeast, Far West and Mideast each account for about 20% of US GDP. California, Texas, New York and Florida are the biggest contributors.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1215795,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "hlink": "https://www.bea.gov/news/2021/gross-domestic-product-state-4th-quarter-2020-and-annual-2020-preliminary",
+      "text": "Bureau of Economic Analysis"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: Bureau of Economic Analysis",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   402970,
+   6489709,
+   6094489,
+   261610
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    485035,
+    1679036,
+    8237665,
+    4786752
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "data_rows",
+    "fill_repeats_in_stack",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "one_hue_per_column",
+    "pct_of_total_row",
+    "rotated_text",
+    "seg_labels_name_value",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "data_rows:1",
+    "seg_labels_name_value"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 32,
+     "share": 0.4
+    },
+    "labels_above": {
+     "stacks": 8,
+     "labelled": 5
+    },
+    "rotated_text": {
+     "n": 7,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 20
+    },
+    "leader_lines": {
+     "count": 16,
+     "styles": {
+      "elbow": 16
+     }
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "C4EB5E"
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.5,
+     "edges": "top_right"
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "pct_of_total_row": {},
+    "one_hue_per_column": {
+     "stacks": 7,
+     "hues": 4
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 8,
+     "derived": true
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 19,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 32.43,
+     "T": 60.31,
+     "R": 569.5,
+     "B": 323.18,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "Florida",
+     "color": "164145"
+    },
+    {
+     "name": "Georgia",
+     "color": "27717A"
+    },
+    {
+     "name": "North Carolina",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Virginia",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Tennessee",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Louisiana",
+     "color": "405019"
+    },
+    {
+     "name": "South Carolina",
+     "color": "586B22"
+    },
+    {
+     "name": "Alabama",
+     "color": "7C9930"
+    },
+    {
+     "name": "Kentucky",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Arkansas",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "#E0F4AC",
+     "color": "E0F4AC"
+    },
+    {
+     "name": "#F5FBE6",
+     "color": "F5FBE6"
+    },
+    {
+     "name": "California",
+     "color": "13442E"
+    },
+    {
+     "name": "Washington",
+     "color": "248458"
+    },
+    {
+     "name": "Oregon",
+     "color": "35C483"
+    },
+    {
+     "name": "Nevada",
+     "color": "3DE097"
+    },
+    {
+     "name": "#45FFAA",
+     "color": "45FFAA"
+    },
+    {
+     "name": "#D6FFEC",
+     "color": "D6FFEC"
+    },
+    {
+     "name": "New York",
+     "color": "844210"
+    },
+    {
+     "name": "Pennsylvania",
+     "color": "B7703B"
+    },
+    {
+     "name": "New Jersey",
+     "color": "D98545"
+    },
+    {
+     "name": "Maryland",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#FFB885",
+     "color": "FFB885"
+    },
+    {
+     "name": "#FFDEC6",
+     "color": "FFDEC6"
+    },
+    {
+     "name": "Illinois",
+     "color": "5E1F15"
+    },
+    {
+     "name": "Ohio",
+     "color": "9E3423"
+    },
+    {
+     "name": "Michigan",
+     "color": "EA4D34"
+    },
+    {
+     "name": "Indiana",
+     "color": "FF664D"
+    },
+    {
+     "name": "Wisconsin",
+     "color": "FF8673"
+    },
+    {
+     "name": "Texas",
+     "color": "231F20"
+    },
+    {
+     "name": "Arizona",
+     "color": "77777A"
+    },
+    {
+     "name": "Oklahoma",
+     "color": "B3B2B1"
+    },
+    {
+     "name": "New Mexico",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "Minnesota",
+     "color": "164145"
+    },
+    {
+     "name": "Missouri",
+     "color": "27717A"
+    },
+    {
+     "name": "Iowa",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Kansas",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#B9F5FC",
+     "color": "B9F5FC"
+    },
+    {
+     "name": "#E4FBFD",
+     "color": "E4FBFD"
+    },
+    {
+     "name": "Massachusetts",
+     "color": "405019"
+    },
+    {
+     "name": "Connecticut",
+     "color": "586B22"
+    },
+    {
+     "name": "Colorado",
+     "color": "13442E"
+    },
+    {
+     "name": "Utah",
+     "color": "248458"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Southeast "
+     ],
+     "total": [
+      "West Virginia  0.4% Mississippi  0.5%"
+     ],
+     "width": 21.3908,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Florida",
+       "value": 24.6096,
+       "share": 0.2461,
+       "color": "164145",
+       "label": [
+        "Florida  5.3%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Georgia",
+       "value": 13.906,
+       "share": 0.13906,
+       "color": "27717A",
+       "label": [
+        "Georgia  3.0%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "North Carolina",
+       "value": 13.1626,
+       "share": 0.13163,
+       "color": "3AA6B3",
+       "label": [
+        "North Carolina  2.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Virginia",
+       "value": 12.3907,
+       "share": 0.12391,
+       "color": "43C2D1",
+       "label": [
+        "Virginia  2.7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Tennessee",
+       "value": 8.1852,
+       "share": 0.08185,
+       "color": "69EAFA",
+       "label": [
+        "Tennessee  1.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Louisiana",
+       "value": 5.4342,
+       "share": 0.05434,
+       "color": "405019",
+       "label": [
+        "Louisiana  1.2%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "South Carolina",
+       "value": 5.4274,
+       "share": 0.05427,
+       "color": "586B22",
+       "label": [
+        "South Carolina  1.2%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Alabama",
+       "value": 5.0498,
+       "share": 0.0505,
+       "color": "7C9930",
+       "label": [
+        "Alabama  1.1%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "Kentucky",
+       "value": 4.7163,
+       "share": 0.04716,
+       "color": "A9CF41",
+       "label": [
+        "Kentucky 1.0%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Arkansas",
+       "value": 2.8987,
+       "share": 0.02899,
+       "color": "C4EB5E",
+       "label": [
+        "Arkansas 0.6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_10",
+       "series": "#E0F4AC",
+       "value": 2.5645,
+       "share": 0.02564,
+       "color": "E0F4AC",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_11",
+       "series": "#F5FBE6",
+       "value": 1.6551,
+       "share": 0.01655,
+       "color": "F5FBE6",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Far West"
+     ],
+     "total": [
+      "Alaska  0.2% Hawaii  0.4%"
+     ],
+     "width": 20.5288,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "California",
+       "value": 72.3459,
+       "share": 0.72346,
+       "color": "13442E",
+       "label": [
+        "California  14.9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Washington",
+       "value": 14.477,
+       "share": 0.14477,
+       "color": "248458",
+       "label": [
+        "Washington 3.0%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Oregon",
+       "value": 5.8605,
+       "share": 0.05861,
+       "color": "35C483",
+       "label": [
+        "Oregon  1.2%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Nevada",
+       "value": 4.0387,
+       "share": 0.04039,
+       "color": "3DE097",
+       "label": [
+        "Nevada 0.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "#45FFAA",
+       "value": 2.1024,
+       "share": 0.02102,
+       "color": "45FFAA",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "#D6FFEC",
+       "value": 1.1758,
+       "share": 0.01176,
+       "color": "D6FFEC",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Mideast "
+     ],
+     "total": [
+      "Delaware  0.4% District of Columbia  0.7%"
+     ],
+     "width": 17.9658,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "New York",
+       "value": 45.4284,
+       "share": 0.45428,
+       "color": "844210",
+       "label": [
+        "New York 8.2%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Pennsylvania",
+       "value": 20.8602,
+       "share": 0.2086,
+       "color": "B7703B",
+       "label": [
+        "Pennsylvania  3.7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "New Jersey",
+       "value": 16.5523,
+       "share": 0.16552,
+       "color": "D98545",
+       "label": [
+        "New Jersey 3.0%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Maryland",
+       "value": 11.3027,
+       "share": 0.11303,
+       "color": "FF9C52",
+       "label": [
+        "Maryland  2.0%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "#FFB885",
+       "value": 3.8378,
+       "share": 0.03838,
+       "color": "FFB885",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "#FFDEC6",
+       "value": 2.019,
+       "share": 0.02019,
+       "color": "FFDEC6",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Great Lakes "
+     ],
+     "total": null,
+     "width": 13.2859,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Illinois",
+       "value": 31.2212,
+       "share": 0.31221,
+       "color": "5E1F15",
+       "label": [
+        "Illinois  4.1%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Ohio",
+       "value": 24.4068,
+       "share": 0.24407,
+       "color": "9E3423",
+       "label": [
+        "Ohio  3.2%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Michigan",
+       "value": 18.6539,
+       "share": 0.18654,
+       "color": "EA4D34",
+       "label": [
+        "Michigan  2.5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Indiana",
+       "value": 13.4729,
+       "share": 0.13473,
+       "color": "FF664D",
+       "label": [
+        "Indiana 1.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_4",
+       "series": "Wisconsin",
+       "value": 12.2452,
+       "share": 0.12245,
+       "color": "FF8673",
+       "label": [
+        "Wisconsin",
+        "1.6%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Southwest "
+     ],
+     "total": [
+      "South Dakota  0.3% Nebraska 0.6%"
+     ],
+     "width": 11.6199,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Texas",
+       "value": 72.7437,
+       "share": 0.72744,
+       "color": "231F20",
+       "label": [
+        "Texas 8.5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Arizona",
+       "value": 15.3967,
+       "share": 0.15397,
+       "color": "77777A",
+       "label": [
+        "Arizona  1.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Oklahoma",
+       "value": 7.7128,
+       "share": 0.07713,
+       "color": "B3B2B1",
+       "label": [
+        "Oklahoma 0.9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "New Mexico",
+       "value": 4.1465,
+       "share": 0.04146,
+       "color": "DBD9D6",
+       "label": [
+        "New Mexico 0.5%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Plains "
+     ],
+     "total": null,
+     "width": 6.2439,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Minnesota",
+       "value": 28.8014,
+       "share": 0.28802,
+       "color": "164145",
+       "label": [
+        "Minnesota  1.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Missouri",
+       "value": 24.7512,
+       "share": 0.24751,
+       "color": "27717A",
+       "label": [
+        "Missouri  1.5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Iowa",
+       "value": 14.8265,
+       "share": 0.14827,
+       "color": "3AA6B3",
+       "label": [
+        "Iowa",
+        "0.9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Kansas",
+       "value": 13.3332,
+       "share": 0.13333,
+       "color": "43C2D1",
+       "label": [
+        "Kansas",
+        "0.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "Tennessee",
+       "value": 9.9103,
+       "share": 0.0991,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_5",
+       "series": "#B9F5FC",
+       "value": 4.2203,
+       "share": 0.0422,
+       "color": "B9F5FC",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_6",
+       "series": "#E4FBFD",
+       "value": 4.1571,
+       "share": 0.04157,
+       "color": "E4FBFD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "New England"
+     ],
+     "total": null,
+     "width": 5.3289,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Massachusetts",
+       "value": 52.6509,
+       "share": 0.52651,
+       "color": "405019",
+       "label": [
+        "Massachusetts  2.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Connecticut",
+       "value": 25.323,
+       "share": 0.25323,
+       "color": "586B22",
+       "label": [
+        "1.3%",
+        "Connecticut"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Alabama",
+       "value": 7.6725,
+       "share": 0.07672,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "Kentucky",
+       "value": 5.9675,
+       "share": 0.05968,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_4",
+       "series": "Arkansas",
+       "value": 5.4293,
+       "share": 0.05429,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_5",
+       "series": "Arkansas",
+       "value": 2.9565,
+       "share": 0.02957,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Rocky"
+     ],
+     "total": [
+      "Maine  0.3%"
+     ],
+     "width": 3.636,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Colorado",
+       "value": 51.5428,
+       "share": 0.51543,
+       "color": "13442E",
+       "label": [
+        "Colorado  1.9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Utah",
+       "value": 25.763,
+       "share": 0.25763,
+       "color": "248458",
+       "label": [
+        "Utah  0.9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "Oregon",
+       "value": 11.1029,
+       "share": 0.11103,
+       "color": "35C483",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_3",
+       "series": "Nevada",
+       "value": 6.803,
+       "share": 0.06803,
+       "color": "3DE097",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_4",
+       "series": "#45FFAA",
+       "value": 4.7886,
+       "share": 0.04789,
+       "color": "45FFAA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Southeast "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Far West"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Mideast "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Great Lakes "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Southwest "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Plains "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "New",
+       "England"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Rocky"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Mountain"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_7",
+      "lines": [
+       "Alabama  1.1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_9",
+      "lines": [
+       "Arkansas 0.6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Florida  5.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Georgia  3.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "Kentucky 1.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Louisiana  1.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "North Carolina  2.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "South Carolina  1.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Tennessee  1.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Virginia  2.7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "California  14.9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Nevada 0.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Oregon  1.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Washington 3.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Maryland  2.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "New Jersey 3.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "New York 8.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Pennsylvania  3.7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Illinois  4.1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "Indiana 1.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Michigan  2.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Ohio  3.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_4",
+      "lines": [
+       "Wisconsin",
+       "1.6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Arizona  1.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "New Mexico 0.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "Oklahoma 0.9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Texas 8.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Iowa",
+       "0.9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "Kansas",
+       "0.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Minnesota  1.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "Missouri  1.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "1.3%",
+       "Connecticut"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "Massachusetts  2.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "Colorado  1.9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "Utah  0.9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "West Virginia  0.4%",
+       "Mississippi  0.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Alaska  0.2%",
+       "Hawaii  0.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Delaware  0.4%",
+       "District of Columbia  0.7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "South Dakota  0.3%",
+       "Nebraska 0.6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Maine  0.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "New Hampshire  0.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "21.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "18.0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "13.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "11.6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "5.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3.6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s7"
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": null,
+      "lines": [
+       "% of Total"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Vermont  0.2%",
+       "Rhode Island  0.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "North Dakota  0.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "Wyoming  0.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Montana  0.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Idaho  0.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "West Virginia  ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 204
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "3 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "3 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

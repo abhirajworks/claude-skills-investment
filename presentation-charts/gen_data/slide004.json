@@ -1,0 +1,557 @@
+{
+ "slide": 4,
+ "chart_type": "marimekko",
+ "variant": "two_columns",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Workers in the Gig Economy"
+     }
+    ]
+   }
+  ],
+  "text": "Workers in the Gig Economy",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Over 1/3 of US workers are participating in the gig economy, while only 51% have one traditional job."
+     }
+    ]
+   }
+  ],
+  "text": "Over 1/3 of US workers are participating in the gig economy, while only 51% have one traditional job.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1143000,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Notes: Based on "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "file:///C:\\Users\\David\\Downloads\\Gig_Economy_Paper_2018.pdf",
+      "text": "Gallup"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": " survey of 5,025 US workers who worked at least one hour in the previous week."
+     }
+    ]
+   }
+  ],
+  "text": "Notes: Based on Gallup survey of 5,025 US workers who worked at least one hour in the previous week.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   455930,
+   6489709,
+   6407932,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    389255,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "two_columns",
+   "features": [
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "one_hue_per_column",
+    "seg_labels_name_pct",
+    "white_text",
+    "white_text_on_dark"
+   ],
+   "semantic": [
+    "seg_labels_name_pct",
+    "col_totals_pct",
+    "white_text_on_dark"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 16,
+     "share": 0.8
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "white_text": {
+     "n": 8
+    },
+    "col_totals": {
+     "stacks": 2,
+     "labelled": 2,
+     "aliases": [
+      "col_totals_pct"
+     ],
+     "params": {
+      "format": "pct"
+     }
+    },
+    "one_hue_per_column": {
+     "stacks": 2,
+     "hues": 2
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 8,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 11.02,
+     "T": 38.42,
+     "R": 624.86,
+     "B": 345.78,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "One traditional full-time job",
+     "color": "27717A"
+    },
+    {
+     "name": "One traditional part-time job",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Two traditional jobs",
+     "color": "69EAFA"
+    },
+    {
+     "name": "One full-time gig job",
+     "color": "405019"
+    },
+    {
+     "name": "One part-time gig job",
+     "color": "586B22"
+    },
+    {
+     "name": "Two gig jobs",
+     "color": "7C9930"
+    },
+    {
+     "name": "Two jobs: First is gig,second is traditional",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Two jobs: First is traditional, second is gig",
+     "color": "C4EB5E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Traditional Job(s) Only"
+     ],
+     "total": [
+      "64%"
+     ],
+     "width": 46.0799,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "One traditional full-time job",
+       "value": 28.6876,
+       "share": 0.79688,
+       "color": "27717A",
+       "label": [
+        "One traditional full-time job",
+        "51%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "One traditional part-time job",
+       "value": 3.9374,
+       "share": 0.10937,
+       "color": "43C2D1",
+       "label": [
+        "One traditional part-time job",
+        "7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Two traditional jobs",
+       "value": 3.375,
+       "share": 0.09375,
+       "color": "69EAFA",
+       "label": [
+        "Two traditional jobs",
+        "6%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Any Work in Gig Economy"
+     ],
+     "total": [
+      "36%"
+     ],
+     "width": 25.92,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "One full-time gig job",
+       "value": 14.0,
+       "share": 0.38889,
+       "color": "405019",
+       "label": [
+        "One full-time gig job",
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "One part-time gig job",
+       "value": 6.0,
+       "share": 0.16667,
+       "color": "586B22",
+       "label": [
+        "One part-time gig job",
+        "6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Two gig jobs",
+       "value": 6.0,
+       "share": 0.16667,
+       "color": "7C9930",
+       "label": [
+        "Two gig jobs",
+        "6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Two jobs: First is gig,second is traditional",
+       "value": 6.9999,
+       "share": 0.19444,
+       "color": "A9CF41",
+       "label": [
+        "Two jobs: First is gig,second is traditional",
+        "7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Two jobs: First is traditional, second is gig",
+       "value": 3.0,
+       "share": 0.08333,
+       "color": "C4EB5E",
+       "label": [
+        "Two jobs: First is traditional, second is gig",
+        "3%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Traditional Job(s) Only"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Any Work in Gig Economy"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "One traditional full-time job",
+       "51%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "One traditional part-time job",
+       "7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Two traditional jobs",
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "One full-time gig job",
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "One part-time gig job",
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Two gig jobs",
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Two jobs: First is gig,second is traditional",
+       "7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Two jobs: First is traditional, second is gig",
+       "3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "64%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 32
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

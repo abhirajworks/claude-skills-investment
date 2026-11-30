@@ -1,0 +1,959 @@
+{
+ "slide": 174,
+ "chart_type": "stacked_column_100",
+ "variant": "connectors",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Vodafone Regional Performance"
+     }
+    ]
+   }
+  ],
+  "text": "Vodafone Regional Performance",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The UK is the 2"
+     },
+     {
+      "rPr": {
+       "baseline": "30000"
+      },
+      "text": "nd"
+     },
+     {
+      "rPr": {},
+      "text": " largest market for Vodafone but it has the lowest margin."
+     }
+    ]
+   }
+  ],
+  "text": "The UK is the 2nd largest market for Vodafone but it has the lowest margin.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   381000,
+   6477000,
+   1481496,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "connectors",
+   "features": [
+    "connectors",
+    "labels_inside",
+    "seg_labels_name_pct",
+    "side_column",
+    "underlined_text",
+    "white_text"
+   ],
+   "semantic": [
+    "side_column",
+    "segment_gaps_large",
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 16,
+     "share": 0.59
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "EBITDA Margin"
+     ]
+    },
+    "white_text": {
+     "n": 12
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "27%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_7"
+         },
+         "bold": false
+        },
+        {
+         "text": "35%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_6"
+         },
+         "bold": false
+        },
+        {
+         "text": "30%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_5"
+         },
+         "bold": false
+        },
+        {
+         "text": "30%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "24%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "33%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "22%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "31%",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "connectors": {
+     "count": 8,
+     "width_pt": [
+      1.27
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 7
+     },
+     "pen_class": "connector"
+    },
+    "table_columns_right": {
+     "cells": 9,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 12,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 44.73,
+     "T": 61.47,
+     "R": 525.04,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Germany",
+     "color": "014358"
+    },
+    {
+     "name": "UK",
+     "color": "F47421"
+    },
+    {
+     "name": "Italy",
+     "color": "22977C"
+    },
+    {
+     "name": "Spain",
+     "color": "90C73E"
+    },
+    {
+     "name": "Other Europe",
+     "color": "156475"
+    },
+    {
+     "name": "India",
+     "color": "318C7F"
+    },
+    {
+     "name": "Vodacom",
+     "color": "F9F46C"
+    },
+    {
+     "name": "Other AMAP",
+     "color": "66BC46"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Revenue"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Germany",
+       "value": null,
+       "share": 0.19518,
+       "color": "014358",
+       "label": [
+        "Germany 20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "UK",
+       "value": null,
+       "share": 0.15665,
+       "color": "F47421",
+       "label": [
+        "UK 16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Italy",
+       "value": null,
+       "share": 0.10766,
+       "color": "22977C",
+       "label": [
+        "Italy 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Spain",
+       "value": null,
+       "share": 0.09262,
+       "color": "90C73E",
+       "label": [
+        "Spain 9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Other Europe",
+       "value": null,
+       "share": 0.11652,
+       "color": "156475",
+       "label": [
+        "Other Europe 12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "India",
+       "value": null,
+       "share": 0.1069,
+       "color": "318C7F",
+       "label": [
+        "India 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Vodacom",
+       "value": null,
+       "share": 0.10558,
+       "color": "F9F46C",
+       "label": [
+        "Vodacom 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Other AMAP",
+       "value": null,
+       "share": 0.11888,
+       "color": "66BC46",
+       "label": [
+        "Other AMAP 12%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "EBITDA"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Germany",
+       "value": null,
+       "share": 0.21008,
+       "color": "014358",
+       "label": [
+        "Germany 21%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "UK",
+       "value": null,
+       "share": 0.11698,
+       "color": "F47421",
+       "label": [
+        "UK 12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Italy",
+       "value": null,
+       "share": 0.12271,
+       "color": "22977C",
+       "label": [
+        "Italy 12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Spain",
+       "value": null,
+       "share": 0.07788,
+       "color": "90C73E",
+       "label": [
+        "Spain 8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Other Europe",
+       "value": null,
+       "share": 0.12123,
+       "color": "156475",
+       "label": [
+        "Other Europe 12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "India",
+       "value": null,
+       "share": 0.11028,
+       "color": "318C7F",
+       "label": [
+        "India 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Vodacom",
+       "value": null,
+       "share": 0.12958,
+       "color": "F9F46C",
+       "label": [
+        "Vodacom 13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "Other AMAP",
+       "value": null,
+       "share": 0.11126,
+       "color": "66BC46",
+       "label": [
+        "Other AMAP 11%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Revenue"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "EBITDA"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Germany 20%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "UK 16%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Italy 11%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Spain 9%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Other Europe 12%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "India 11%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Vodacom 11%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Other AMAP 12%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Germany 21%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "UK 12%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Italy 12%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Spain 8%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Other Europe 12%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "India 11%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Vodacom 13%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "Other AMAP 11%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "27%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "35%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "33%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "22%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 7,
+       "stack": "s1"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "EBITDA Margin"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "Germany ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 64
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 8
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

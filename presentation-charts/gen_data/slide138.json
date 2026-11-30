@@ -1,0 +1,2174 @@
+{
+ "slide": 138,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Super Bowl Ad Spending"
+     }
+    ]
+   }
+  ],
+  "text": "Super Bowl Ad Spending",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Despite all the beer and food consumed during the Super Bowl, auto is the biggest spender on ads and Budweiser is the only beer company represented."
+     }
+    ]
+   }
+  ],
+  "text": "Despite all the beer and food consumed during the Super Bowl, auto is the biggest spender on ads and Budweiser is the only beer company represented.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source:  "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://mycmag.kantarmediana.com/misc/SuperBowlAdTracker.html",
+      "text": "Kantar Media"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source:  Kantar Media",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   565848,
+   6463324,
+   8737600,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    533400,
+    1752600,
+    8229600,
+    4876800
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "fill_repeats_in_stack",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "rotated_text",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 45,
+     "share": 0.55
+    },
+    "labels_above": {
+     "stacks": 7,
+     "labelled": 7
+    },
+    "rotated_text": {
+     "n": 16,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 56
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "72A5A5",
+      "7A6A2E",
+      "7A913A",
+      "B8D87A",
+      "CDE3E0"
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.23,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total = $331.8M"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 7,
+     "labelled": 7
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 56,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 36.92,
+     "T": 38.94,
+     "R": 606.85,
+     "B": 349.25,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Chrysler",
+     "color": "72A5A5"
+    },
+    {
+     "name": "Maserati Ghibli",
+     "color": "CDE3E0"
+    },
+    {
+     "name": "Audi Series A",
+     "color": "B8D87A"
+    },
+    {
+     "name": "Chevrolet Silverado",
+     "color": "7A913A"
+    },
+    {
+     "name": "Kia K",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Jaguar F-Type",
+     "color": "C9B86F"
+    },
+    {
+     "name": "Honda",
+     "color": "6ABABA"
+    },
+    {
+     "name": "Jeep Cherokee",
+     "color": "1F6665"
+    },
+    {
+     "name": "Volkswagen",
+     "color": "8C506E"
+    },
+    {
+     "name": "Chevrolet Full Line",
+     "color": "622442"
+    },
+    {
+     "name": "Toyota Highlander",
+     "color": "72A5A5"
+    },
+    {
+     "name": "Carmax",
+     "color": "CDE3E0"
+    },
+    {
+     "name": "WeatherTech",
+     "color": "B8D87A"
+    },
+    {
+     "name": "Hyundai Elantra",
+     "color": "7A913A"
+    },
+    {
+     "name": "Hyundai Genesis",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Coca-Cola Classic",
+     "color": "C9B86F"
+    },
+    {
+     "name": "Doritos",
+     "color": "6ABABA"
+    },
+    {
+     "name": "Chobani",
+     "color": "1F6665"
+    },
+    {
+     "name": "M&Ms Peanut",
+     "color": "8C506E"
+    },
+    {
+     "name": "Butterfinger",
+     "color": "622442"
+    },
+    {
+     "name": "Cheerios",
+     "color": "72A5A5"
+    },
+    {
+     "name": "Dannon Oikos",
+     "color": "CDE3E0"
+    },
+    {
+     "name": "Heinz",
+     "color": "B8D87A"
+    },
+    {
+     "name": "Pepsi",
+     "color": "7A913A"
+    },
+    {
+     "name": "Wonderful",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "T-Mobile Wireless",
+     "color": "C9B86F"
+    },
+    {
+     "name": "Go",
+     "color": "6ABABA"
+    },
+    {
+     "name": "Beats Music",
+     "color": "1F6665"
+    },
+    {
+     "name": "Microsoft",
+     "color": "8C506E"
+    },
+    {
+     "name": "Sonos",
+     "color": "622442"
+    },
+    {
+     "name": "Sprint Wireless",
+     "color": "72A5A5"
+    },
+    {
+     "name": "Squarespace",
+     "color": "CDE3E0"
+    },
+    {
+     "name": "Radio Shack",
+     "color": "B8D87A"
+    },
+    {
+     "name": "Bud Light",
+     "color": "7A913A"
+    },
+    {
+     "name": "Budweiser",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Budweiser Corporate",
+     "color": "C9B86F"
+    },
+    {
+     "name": "Bank of America",
+     "color": "6ABABA"
+    },
+    {
+     "name": "Intuit TurboTax",
+     "color": "1F6665"
+    },
+    {
+     "name": "Intuit QuickBook",
+     "color": "8C506E"
+    },
+    {
+     "name": "Geico",
+     "color": "622442"
+    },
+    {
+     "name": "Paramount",
+     "color": "72A5A5"
+    },
+    {
+     "name": "Sony Pictures",
+     "color": "CDE3E0"
+    },
+    {
+     "name": "Disney Pictures",
+     "color": "B8D87A"
+    },
+    {
+     "name": "H&M",
+     "color": "7A913A"
+    },
+    {
+     "name": "Sodastream",
+     "color": "7A6A2E"
+    },
+    {
+     "name": "Subway",
+     "color": "C9B86F"
+    },
+    {
+     "name": "Axe Peace",
+     "color": "6ABABA"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Auto"
+     ],
+     "total": [
+      "$121.8M"
+     ],
+     "width": 121.8034,
+     "width_kind": "value",
+     "total_label_value": 121.8,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Chrysler",
+       "value": 16.7999,
+       "share": 0.13793,
+       "color": "72A5A5",
+       "label": [
+        "Chrysler 200 $17M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Maserati Ghibli",
+       "value": 12.6002,
+       "share": 0.10345,
+       "color": "CDE3E0",
+       "label": [
+        "Maserati Ghibli $13M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Audi Series A",
+       "value": 8.4005,
+       "share": 0.06897,
+       "color": "B8D87A",
+       "label": [
+        "Audi Series A $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Chevrolet Silverado",
+       "value": 8.4005,
+       "share": 0.06897,
+       "color": "7A913A",
+       "label": [
+        "Chevrolet Silverado $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Kia K",
+       "value": 8.4005,
+       "share": 0.06897,
+       "color": "7A6A2E",
+       "label": [
+        "Kia K900 $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Jaguar F-Type",
+       "value": 8.4005,
+       "share": 0.06897,
+       "color": "C9B86F",
+       "label": [
+        "Jaguar F-Type $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Honda",
+       "value": 8.4005,
+       "share": 0.06897,
+       "color": "6ABABA",
+       "label": [
+        "Honda $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Jeep Cherokee",
+       "value": 8.4005,
+       "share": 0.06897,
+       "color": "1F6665",
+       "label": [
+        "Jeep Cherokee $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "Volkswagen",
+       "value": 8.4005,
+       "share": 0.06897,
+       "color": "8C506E",
+       "label": [
+        "Volkswagen $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Chevrolet Full Line",
+       "value": 8.4005,
+       "share": 0.06897,
+       "color": "622442",
+       "label": [
+        "Chevrolet Full Line $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_10",
+       "series": "Toyota Highlander",
+       "value": 8.4005,
+       "share": 0.06897,
+       "color": "72A5A5",
+       "label": [
+        "Toyota Highlander $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_11",
+       "series": "Carmax",
+       "value": 4.1997,
+       "share": 0.03448,
+       "color": "CDE3E0",
+       "label": [
+        "Carmax $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_12",
+       "series": "WeatherTech",
+       "value": 4.1997,
+       "share": 0.03448,
+       "color": "B8D87A",
+       "label": [
+        "WeatherTech $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_13",
+       "series": "Hyundai Elantra",
+       "value": 4.1997,
+       "share": 0.03448,
+       "color": "7A913A",
+       "label": [
+        "Hyundai Elantra $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_14",
+       "series": "Hyundai Genesis",
+       "value": 4.1997,
+       "share": 0.03448,
+       "color": "7A6A2E",
+       "label": [
+        "Hyundai Genesis $4M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Food & Drink"
+     ],
+     "total": [
+      "$65.1M"
+     ],
+     "width": 65.10170000000001,
+     "width_kind": "value",
+     "total_label_value": 65.1,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Coca-Cola Classic",
+       "value": 16.7997,
+       "share": 0.25806,
+       "color": "C9B86F",
+       "label": [
+        "Coca-Cola Classic $17M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Doritos",
+       "value": 8.3999,
+       "share": 0.12903,
+       "color": "6ABABA",
+       "label": [
+        "Doritos $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Chobani",
+       "value": 8.3999,
+       "share": 0.12903,
+       "color": "1F6665",
+       "label": [
+        "Chobani $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "M&Ms Peanut",
+       "value": 6.3004,
+       "share": 0.09678,
+       "color": "8C506E",
+       "label": [
+        "M&Ms Peanut $6M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Butterfinger",
+       "value": 4.2003,
+       "share": 0.06452,
+       "color": "622442",
+       "label": [
+        "Butterfinger $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Cheerios",
+       "value": 4.2003,
+       "share": 0.06452,
+       "color": "72A5A5",
+       "label": [
+        "Cheerios $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Dannon Oikos",
+       "value": 4.2003,
+       "share": 0.06452,
+       "color": "CDE3E0",
+       "label": [
+        "Dannon Oikos $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "Heinz",
+       "value": 4.2003,
+       "share": 0.06452,
+       "color": "B8D87A",
+       "label": [
+        "Heinz $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_8",
+       "series": "Pepsi",
+       "value": 4.2003,
+       "share": 0.06452,
+       "color": "7A913A",
+       "label": [
+        "Pepsi $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_9",
+       "series": "Wonderful",
+       "value": 4.2003,
+       "share": 0.06452,
+       "color": "7A6A2E",
+       "label": [
+        "Wonderful $4M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Tech"
+     ],
+     "total": [
+      "$58.8M"
+     ],
+     "width": 58.8014,
+     "width_kind": "value",
+     "total_label_value": 58.8,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "T-Mobile Wireless",
+       "value": 12.6003,
+       "share": 0.21429,
+       "color": "C9B86F",
+       "label": [
+        "T-Mobile Wireless",
+        "$13M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Go",
+       "value": 8.4002,
+       "share": 0.14286,
+       "color": "6ABABA",
+       "label": [
+        "Go $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Beats Music",
+       "value": 8.4002,
+       "share": 0.14286,
+       "color": "1F6665",
+       "label": [
+        "Beats Music $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Microsoft",
+       "value": 8.4002,
+       "share": 0.14286,
+       "color": "8C506E",
+       "label": [
+        "Microsoft $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Sonos",
+       "value": 8.4002,
+       "share": 0.14286,
+       "color": "622442",
+       "label": [
+        "Sonos $8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Sprint Wireless",
+       "value": 4.2001,
+       "share": 0.07143,
+       "color": "72A5A5",
+       "label": [
+        "Sprint Wireless $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "Squarespace",
+       "value": 4.2001,
+       "share": 0.07143,
+       "color": "CDE3E0",
+       "label": [
+        "Squarespace $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_7",
+       "series": "Radio Shack",
+       "value": 4.2001,
+       "share": 0.07143,
+       "color": "B8D87A",
+       "label": [
+        "Radio Shack $4M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Beer"
+     ],
+     "total": [
+      "$33.6M"
+     ],
+     "width": 33.6,
+     "width_kind": "value",
+     "total_label_value": 33.6,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Bud Light",
+       "value": 16.8,
+       "share": 0.5,
+       "color": "7A913A",
+       "label": [
+        "Bud Light",
+        "$17M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Budweiser",
+       "value": 8.4,
+       "share": 0.25,
+       "color": "7A6A2E",
+       "label": [
+        "Budweiser",
+        "$8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Budweiser Corporate",
+       "value": 8.4,
+       "share": 0.25,
+       "color": "C9B86F",
+       "label": [
+        "Budweiser",
+        "Corporate",
+        "$8M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Financial"
+     ],
+     "total": [
+      "$23.1M"
+     ],
+     "width": 23.1002,
+     "width_kind": "value",
+     "total_label_value": 23.1,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Bank of America",
+       "value": 8.4001,
+       "share": 0.36364,
+       "color": "6ABABA",
+       "label": [
+        " $8.4M",
+        "Bank of America"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Intuit TurboTax",
+       "value": 8.4001,
+       "share": 0.36364,
+       "color": "1F6665",
+       "label": [
+        " $8.4M",
+        "Intuit TurboTax"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Intuit QuickBook",
+       "value": 4.2,
+       "share": 0.18182,
+       "color": "8C506E",
+       "label": [
+        "Intuit",
+        " $4.2M",
+        "QuickBook"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Geico",
+       "value": 2.1,
+       "share": 0.09091,
+       "color": "622442",
+       "label": [
+        "Geico",
+        "$2M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Media"
+     ],
+     "total": [
+      "$12.6M"
+     ],
+     "width": 12.600000000000001,
+     "width_kind": "value",
+     "total_label_value": 12.6,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Paramount",
+       "value": 4.2,
+       "share": 0.33333,
+       "color": "72A5A5",
+       "label": [
+        "Paramount $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Sony Pictures",
+       "value": 4.2,
+       "share": 0.33333,
+       "color": "CDE3E0",
+       "label": [
+        "Sony Pictures $4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Disney Pictures",
+       "value": 4.2,
+       "share": 0.33333,
+       "color": "B8D87A",
+       "label": [
+        "Disney Pictures $4M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Other"
+     ],
+     "total": [
+      "$16.8M"
+     ],
+     "width": 16.8,
+     "width_kind": "value",
+     "total_label_value": 16.8,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "H&M",
+       "value": 4.2,
+       "share": 0.25,
+       "color": "7A913A",
+       "label": [
+        "H&M",
+        "$4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Sodastream",
+       "value": 4.2,
+       "share": 0.25,
+       "color": "7A6A2E",
+       "label": [
+        "$4.2M",
+        "Sodastream"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Subway",
+       "value": 4.2,
+       "share": 0.25,
+       "color": "C9B86F",
+       "label": [
+        "$4.2M",
+        "Subway"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "Axe Peace",
+       "value": 4.2,
+       "share": 0.25,
+       "color": "6ABABA",
+       "label": [
+        "$4.2M",
+        "Axe Peace "
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Auto"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Food & Drink"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Tech"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Beer"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Financial"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Media"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Chrysler 200 $17M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Maserati Ghibli $13M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Audi Series A $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Chevrolet Silverado $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Kia K900 $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Jaguar F-Type $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Honda $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Jeep Cherokee $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "Volkswagen $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_9",
+      "lines": [
+       "Chevrolet Full Line $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_10",
+      "lines": [
+       "Toyota Highlander $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_11",
+      "lines": [
+       "Carmax $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_12",
+      "lines": [
+       "WeatherTech $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_13",
+      "lines": [
+       "Hyundai Elantra $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_14",
+      "lines": [
+       "Hyundai Genesis $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Coca-Cola Classic $17M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Doritos $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Chobani $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "M&Ms Peanut $6M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Butterfinger $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Cheerios $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Dannon Oikos $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "Heinz $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_8",
+      "lines": [
+       "Pepsi $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_9",
+      "lines": [
+       "Wonderful $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "T-Mobile Wireless",
+       "$13M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Go $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Beats Music $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Microsoft $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Sonos $8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Sprint Wireless $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_6",
+      "lines": [
+       "Squarespace $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_7",
+      "lines": [
+       "Radio Shack $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Bud Light",
+       "$17M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Budweiser",
+       "$8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Budweiser",
+       "Corporate",
+       "$8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       " $8.4M",
+       "Bank of America"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       " $8.4M",
+       "Intuit TurboTax"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "Intuit",
+       " $4.2M",
+       "QuickBook"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "Geico",
+       "$2M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Paramount $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "Sony Pictures $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Disney Pictures $4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "H&M",
+       "$4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "$4.2M",
+       "Sodastream"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s6_2",
+      "lines": [
+       "$4.2M",
+       "Subway"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s6_3",
+      "lines": [
+       "$4.2M",
+       "Axe Peace "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$121.8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$65.1M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$58.8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$33.6M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$23.1M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$12.6M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$16.8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total = $331.8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 188
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.84,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.23,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

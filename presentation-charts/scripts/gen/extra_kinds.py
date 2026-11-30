@@ -1,4 +1,4 @@
-"""scripts/gen/extra_kinds.py - chart kinds added from a review of 118 consulting and bank decks.
+"""src/gen/extra_kinds.py - chart kinds added from a review of 118 consulting and bank decks.
 
 Each kind is draw_<type>(job, spec): native shapes only, through the common primitives and the calibrated text box,
 inside the chart box, in the gallery's colours (RAMPS) and Arial. spec = the user's plain data (see EXAMPLES).

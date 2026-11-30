@@ -1,0 +1,1054 @@
+{
+ "slide": 57,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Exports from Least Developed Countries"
+     }
+    ]
+   }
+  ],
+  "text": "Exports from Least Developed Countries",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Energy and manufacturing dominate LDC exports to developed countries with Angola and Bangladesh leading each category. "
+     }
+    ]
+   }
+  ],
+  "text": "Energy and manufacturing dominate LDC exports to developed countries with Angola and Bangladesh leading each category. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.wto.org/english/res_e/statis_e/its2015_e/its15_world_trade_dev_e.htm",
+      "text": "World Trade Organization"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: World Trade Organization",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   455930,
+   6464175,
+   1946495,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1980125,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name_value",
+    "segment_order_varies",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total",
+    "seg_labels_name_value"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0%",
+       "20%",
+       "40%",
+       "60%",
+       "80%",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 18,
+     "share": 0.55
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "white_text": {
+     "n": 7
+    },
+    "segment_order_varies": {
+     "stacks": 3,
+     "key_sources": {
+      "name": 17
+     },
+     "n_conflicts": 1,
+     "conflicts": [
+      [
+       "Bangladesh",
+       "Myanmar"
+      ]
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.27,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "$192B"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 7,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 37.13,
+     "T": 48.56,
+     "R": 605.14,
+     "B": 302.95,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Angola",
+     "color": "D89C00"
+    },
+    {
+     "name": "Sudan",
+     "color": "8CB93F"
+    },
+    {
+     "name": "Equatorial Guinea",
+     "color": "4C9045"
+    },
+    {
+     "name": "Yemen",
+     "color": "71BDFF"
+    },
+    {
+     "name": "Myanmar",
+     "color": "FFC221"
+    },
+    {
+     "name": "Other",
+     "color": "A9A9A9"
+    },
+    {
+     "name": "Bangladesh",
+     "color": "6094C1"
+    },
+    {
+     "name": "Cambodia",
+     "color": "465C1F"
+    },
+    {
+     "name": "Uganda",
+     "color": "A1A1A1"
+    },
+    {
+     "name": "Ethiopia",
+     "color": "4C9045"
+    },
+    {
+     "name": "Laos",
+     "color": "00294D"
+    },
+    {
+     "name": "Mozambique",
+     "color": "8CB93F"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Fuels and Mining Products"
+     ],
+     "total": [
+      "$111B"
+     ],
+     "width": 110.9988,
+     "width_kind": "value",
+     "total_label_value": 111.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Angola",
+       "value": 55.6132,
+       "share": 0.50102,
+       "color": "D89C00",
+       "label": [
+        "Angola $56B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Sudan",
+       "value": 11.6583,
+       "share": 0.10503,
+       "color": "8CB93F",
+       "label": [
+        "Sudan $12B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Equatorial Guinea",
+       "value": 11.6583,
+       "share": 0.10503,
+       "color": "4C9045",
+       "label": [
+        "Equatorial Guinea $12B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Yemen",
+       "value": 5.7598,
+       "share": 0.05189,
+       "color": "71BDFF",
+       "label": [
+        "Yemen $6B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Myanmar",
+       "value": 5.7542,
+       "share": 0.05184,
+       "color": "FFC221",
+       "label": [
+        "Myanmar $6B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Other",
+       "value": 20.555,
+       "share": 0.18518,
+       "color": "A9A9A9",
+       "label": [
+        "Other $21B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Manufactures"
+     ],
+     "total": [
+      "$62B"
+     ],
+     "width": 61.9993,
+     "width_kind": "value",
+     "total_label_value": 62.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Bangladesh",
+       "value": 29.197,
+       "share": 0.47092,
+       "color": "6094C1",
+       "label": [
+        "Bangladesh $29B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Myanmar",
+       "value": 13.6456,
+       "share": 0.22009,
+       "color": "FFC221",
+       "label": [
+        "Myanmar $14B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Cambodia",
+       "value": 10.3056,
+       "share": 0.16622,
+       "color": "465C1F",
+       "label": [
+        "Cambodia $10B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Other",
+       "value": 8.8511,
+       "share": 0.14276,
+       "color": "A9A9A9",
+       "label": [
+        "Other $9B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Agricultural Products"
+     ],
+     "total": [
+      "$19B"
+     ],
+     "width": 18.9999,
+     "width_kind": "value",
+     "total_label_value": 19.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Myanmar",
+       "value": 3.0269,
+       "share": 0.15931,
+       "color": "FFC221",
+       "label": [
+        "Myanmar",
+        "$3B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Uganda",
+       "value": 1.4712,
+       "share": 0.07743,
+       "color": "A1A1A1",
+       "label": [
+        "Uganda $1B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Ethiopia",
+       "value": 1.4351,
+       "share": 0.07553,
+       "color": "4C9045",
+       "label": [
+        "Ethiopia $1B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Laos",
+       "value": 1.4341,
+       "share": 0.07548,
+       "color": "00294D",
+       "label": [
+        "Laos $1B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Bangladesh",
+       "value": 1.1107,
+       "share": 0.05846,
+       "color": "6094C1",
+       "label": [
+        "Bangladesh $1B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Mozambique",
+       "value": 1.0857,
+       "share": 0.05714,
+       "color": "8CB93F",
+       "label": [
+        "Mozambique $1B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "Other",
+       "value": 9.4362,
+       "share": 0.49664,
+       "color": "A9A9A9",
+       "label": [
+        "Other $9B"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0%",
+      "value": 0.0
+     },
+     {
+      "text": "20%",
+      "value": 20.0
+     },
+     {
+      "text": "40%",
+      "value": 40.0
+     },
+     {
+      "text": "60%",
+      "value": 60.0
+     },
+     {
+      "text": "80%",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Fuels and Mining Products"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Manufactures"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Agricultural",
+       "Products"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_5",
+      "lines": [
+       "Other $21B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Angola $56B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Sudan $12B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Equatorial Guinea $12B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Yemen $6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Myanmar $6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Other $9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Bangladesh $29B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Myanmar $14B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Cambodia $10B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_6",
+      "lines": [
+       "Other $9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Bangladesh $1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Myanmar",
+       "$3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Laos $1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Uganda $1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Mozambique $1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Ethiopia $1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$111B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$62B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$19B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "$192B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Other $",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 68
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

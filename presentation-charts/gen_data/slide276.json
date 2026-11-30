@@ -1,0 +1,1498 @@
+{
+ "slide": 276,
+ "chart_type": "stacked_column_100",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Meat Consumption by Country and Type"
+     }
+    ]
+   }
+  ],
+  "text": "Meat Consumption by Country and Type",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   457200,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Both amount of meat consumed and mix of meat type varies greatly by country with the US consuming over 100 kg per person and India under 4 kg per person."
+     }
+    ]
+   }
+  ],
+  "text": "Both amount of meat consumed and mix of meat type varies greatly by country with the US consuming over 100 kg per person and India under 4 kg per person.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit fontScale=\"92500\"/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1215795,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "text": "Source: Food and Agriculture Organization of the United Nations (FAO) as reported in "
+     },
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "hlink": "https://ourworldindata.org/meat-and-seafood-production-consumption",
+      "text": "Our World of Data"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1000"
+    }
+   }
+  ],
+  "text": "Source: Food and Agriculture Organization of the United Nations (FAO) as reported in Our World of Data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   448452,
+   6487572,
+   6664588,
+   246221
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    718002,
+    2971800,
+    7760418,
+    3075742
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "connectors",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "value_labels_top",
+    "shared_widths"
+   ],
+   "options": {
+    "legend": {
+     "n": 5,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 24,
+     "share": 0.67
+    },
+    "labels_above": {
+     "stacks": 11,
+     "labelled": 6
+    },
+    "connectors": {
+     "count": 30,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 10,
+      "sloped": 20
+     },
+     "pen_class": "connector"
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 0.0,
+     "T": 38.75,
+     "R": 610.44,
+     "B": 196.17,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 10.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": "Other",
+     "color": "D2D0CD"
+    },
+    {
+     "name": "Mutton & goat",
+     "color": "3DE097"
+    },
+    {
+     "name": "Beef & buffalo",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Poultry",
+     "color": "8695BD"
+    },
+    {
+     "name": "Pigmeat",
+     "color": "C4EB5E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "United States"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Other",
+       "value": 0.7034,
+       "share": 0.00704,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Mutton & goat",
+       "value": 0.3733,
+       "share": 0.00374,
+       "color": "3DE097",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Beef & buffalo",
+       "value": 31.4596,
+       "share": 0.31478,
+       "color": "FF9C52",
+       "label": [
+        "31%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Poultry",
+       "value": 43.4131,
+       "share": 0.43438,
+       "color": "8695BD",
+       "label": [
+        "43%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Pigmeat",
+       "value": 23.994,
+       "share": 0.24008,
+       "color": "C4EB5E",
+       "label": [
+        "24%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "Argentina"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Other",
+       "value": 0.9695,
+       "share": 0.0097,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Mutton & goat",
+       "value": 1.4539,
+       "share": 0.01455,
+       "color": "3DE097",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Beef & buffalo",
+       "value": 51.7002,
+       "share": 0.51729,
+       "color": "FF9C52",
+       "label": [
+        "52%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Poultry",
+       "value": 36.0263,
+       "share": 0.36047,
+       "color": "8695BD",
+       "label": [
+        "36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Pigmeat",
+       "value": 9.7937,
+       "share": 0.09799,
+       "color": "C4EB5E",
+       "label": [
+        "10%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "China"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Other",
+       "value": 1.8913,
+       "share": 0.01892,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Mutton & goat",
+       "value": 4.9952,
+       "share": 0.04998,
+       "color": "3DE097",
+       "label": [
+        "5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Beef & buffalo",
+       "value": 8.4553,
+       "share": 0.0846,
+       "color": "FF9C52",
+       "label": [
+        "8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Poultry",
+       "value": 22.1967,
+       "share": 0.22209,
+       "color": "8695BD",
+       "label": [
+        "22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Pigmeat",
+       "value": 62.4036,
+       "share": 0.62439,
+       "color": "C4EB5E",
+       "label": [
+        "62%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "Nigeria"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Other",
+       "value": 10.32,
+       "share": 0.10326,
+       "color": "D2D0CD",
+       "label": [
+        "10%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Mutton & goat",
+       "value": 29.5486,
+       "share": 0.29566,
+       "color": "3DE097",
+       "label": [
+        "30%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Beef & buffalo",
+       "value": 25.3114,
+       "share": 0.25326,
+       "color": "FF9C52",
+       "label": [
+        "25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Poultry",
+       "value": 18.7937,
+       "share": 0.18805,
+       "color": "8695BD",
+       "label": [
+        "19%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_4",
+       "series": "Pigmeat",
+       "value": 15.9691,
+       "share": 0.15978,
+       "color": "C4EB5E",
+       "label": [
+        "16%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": [
+      "India"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Other",
+       "value": 3.7921,
+       "share": 0.03794,
+       "color": "D2D0CD",
+       "label": [
+        "4%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Mutton & goat",
+       "value": 15.7088,
+       "share": 0.15718,
+       "color": "3DE097",
+       "label": [
+        "16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Beef & buffalo",
+       "value": 21.9389,
+       "share": 0.21951,
+       "color": "FF9C52",
+       "label": [
+        "22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Poultry",
+       "value": 50.9193,
+       "share": 0.50948,
+       "color": "8695BD",
+       "label": [
+        "51%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_4",
+       "series": "Pigmeat",
+       "value": 7.5836,
+       "share": 0.07588,
+       "color": "C4EB5E",
+       "label": [
+        "8%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": [
+      "World"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Other",
+       "value": 2.2659,
+       "share": 0.02267,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Mutton & goat",
+       "value": 4.4169,
+       "share": 0.04419,
+       "color": "3DE097",
+       "label": [
+        "4%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Beef & buffalo",
+       "value": 21.5516,
+       "share": 0.21564,
+       "color": "FF9C52",
+       "label": [
+        "22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Poultry",
+       "value": 34.6632,
+       "share": 0.34683,
+       "color": "8695BD",
+       "label": [
+        "35%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "Pigmeat",
+       "value": 37.0452,
+       "share": 0.37066,
+       "color": "C4EB5E",
+       "label": [
+        "37%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_2",
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "43%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "52%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "10%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "36%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "5%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "62%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "22%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "10%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "30%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "25%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_4",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "19%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "4%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "22%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_4",
+      "lines": [
+       "8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "51%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "4%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "22%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_4",
+      "lines": [
+       "37%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "35%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "United States"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Argentina"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "China"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Nigeria"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "India"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "World"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": null,
+      "lines": [
+       "Consumption mix by type of meat"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Pigmeat"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "C4EB5E"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Poultry"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "8695BD"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Beef & buffalo"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF9C52"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Mutton & goat"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3DE097"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "D2D0CD"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 30
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    718002,
+    1752600,
+    7760418,
+    1676400
+   ],
+   "chart_type": "column",
+   "variant": "sub_chart",
+   "features": [
+    "labels_above",
+    "ref_line",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "value_labels_top",
+    "shared_widths"
+   ],
+   "options": {
+    "ref_line": {
+     "count": 1,
+     "orient": [
+      "h"
+     ],
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "custom[7.0, 4.0, 7.0, 4.0]"
+     ]
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 5,
+     "derived": true
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 40.17,
+     "R": 508.7,
+     "B": 117.61,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "Per capita meat consumption 115.1kg"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "107.3kg"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "61.8kg"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "9.2kg"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": [
+      "3.7kg"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Per capita meat consumption",
+       "115.1kg"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "107.3kg"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "61.8kg"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "9.2kg"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "3.7kg"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "World average 43kg per person"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "kg",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 20
+    },
+    {
+     "role": "ref_line",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s1_0 has no value",
+     "segment s2_0 has no value",
+     "segment s3_0 has no value",
+     "segment s4_0 has no value",
+     "values recovered for 0 of 5 items",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s1_0 has no value",
+   "segment s2_0 has no value",
+   "segment s3_0 has no value",
+   "segment s4_0 has no value",
+   "values recovered for 0 of 5 items",
+   "spec generate_ok is False"
+  ]
+ }
+}

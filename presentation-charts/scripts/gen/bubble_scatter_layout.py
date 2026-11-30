@@ -5,11 +5,11 @@ Everything here works in CHART POINTS relative to the chart box top-left (common
                  (broken / hand-spaced axes). invert() is the exact inverse (the extractor uses it).
   circle_path    4-Bezier circle (GDI+ AddEllipse kappa), as common.path subpaths.
   marker_path    scatter marker glyphs: square, diamond, circle, triangle.
-  rules          the reference-tool layout rules (Layout Computed, the scored Generate mode). Every constant below was measured
+  rules          the gallery layout rules (Layout Computed, the scored Generate mode). Every constant below was measured
                  on the 31 family charts from the calibration file (bubble_scatter_extract.py --rules); none is a
                  per-slide value.
 
-the reference tool's own defaults, measured (H, W = chart box height, width in pt):
+gallery's own defaults, measured (H, W = chart box height, width in pt):
   plot area          margins left 0.135 W, top 0.16 H, right 0.19 W, bottom 0.19 H (exact, +-0.03 pt, on the 16 charts
                      whose plot area was not resized by hand: 83 96 104 134 141 149 155 161 172 189 196 ...)
   tick mark          outward length 0.008725 H (all 16 default charts); labels of an axis without marks sit as if the
@@ -184,7 +184,7 @@ def marker_path(shape, cx, cy, w, h=None):
 
 # ------------------------------------------------------------------------------------------------ text helpers
 def pen_x_for(s, st, x, align):
-    """pen x of a string aligned at x. The reference tool centres the GDI+ LAYOUT box on x (origin = x - advance / 2), so a centred
+    """pen x of a string aligned at x. gallery centres the GDI+ LAYOUT box on x (origin = x - advance / 2), so a centred
     string's pen sits one pad (size / 6) right of x - advance / 2 (measured: x tick labels, size-key captions, x titles
     all show +pad, IQR <= 0.16 pt)."""
     wd = C.text_width(s, st)

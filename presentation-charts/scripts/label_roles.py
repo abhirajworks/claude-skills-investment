@@ -373,7 +373,7 @@ def assign(ctype, orient, labels, stacks, lines, recovery, box_emu, det=None):
                                                                        or abs(b[0] + b[2] - bm[0] - bm[2]) <= 3):
                     setr(l, m['role']); l['continues'] = m['i']; break
     continuation()
-    # second pass for strings outside P (bar_mosaic width-axis titles, combo right-axis titles, 'Low'/'High' axis ends)
+    # second pass for strings outside P (bar_mekko width-axis titles, combo right-axis titles, 'Low'/'High' axis ends)
     rest = [l for l in labels if free(l)]
     num_rest = [l for l in rest if label_numbers(l['text'])]
     for grp in (columns(num_rest), rows(num_rest)):

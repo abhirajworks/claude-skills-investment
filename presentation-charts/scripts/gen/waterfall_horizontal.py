@@ -124,7 +124,7 @@ def build(prs, job):
             lines = r.get('lines') or []
             y0 = s['cy'] - _mid(ls) - (len(lines) - 1) * C.line_pitch(ls) / 2.0
             for k, t in enumerate(lines):
-                # advance right end = axis - one space - 0.35 pt (the reference tool right-aligns 'label ' with a trailing blank)
+                # advance right end = axis - one space - 0.35 pt (gallery right-aligns 'label ' with a trailing blank)
                 WF.put_r(job, t, pl - C.text_width(' ', ls) - 0.35 - ls.size / 6.0, y0 + k * C.line_pitch(ls), ls, 'cat')
     for r in (ch.get('labels') or {}).get('axis_title', []):
         ls = C.label_style(r, st)

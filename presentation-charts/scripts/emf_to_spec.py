@@ -37,8 +37,8 @@ from dedupe import dedupe_texts
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(W, 'examples')
 HORIZONTAL = ('bar_horizontal', 'bar_horizontal_stacked', 'bar_horizontal_stacked_100', 'bar_horizontal_clustered',
-              'waterfall_horizontal', 'floating_bar', 'gantt')  # stacked_bar_mosaic (12) is vertical
-PCT_TYPES = ('mosaic', 'stacked_column_100', 'bar_horizontal_stacked_100')
+              'waterfall_horizontal', 'floating_bar', 'gantt')  # stacked_bar_mekko (12) is vertical
+PCT_TYPES = ('marimekko', 'stacked_column_100', 'bar_horizontal_stacked_100')
 RV_TYPES = ('pie', 'bubble', 'scatter', 'line', 'combo_column_line', 'area_stacked', 'area_100', 'gantt')
 REP = [13, 6, 16, 112, 2, 66, 280, 20, 38, 26, 221, 238, 40, 202, 5, 54, 42, 7, 36, 259]
 
@@ -331,7 +331,7 @@ def chart_spec(emf, sub, derived):
                     value_axis['fit_space'] = 'log10' if f2['scale'] == 'log' else 'linear'
                     value_axis['fit_ticks'] = f2['n']
 
-    # fallback (slide 40): a tick-anchored numeric column the derived detector rejects because the reference tool prints negative
+    # fallback (slide 40): a tick-anchored numeric column the derived detector rejects because gallery prints negative
     # values without a sign (an 'unsigned mirrored' axis: 80 60 40 20 0 20 40). Strings whose centre sits within 3 pt
     # of a short black tick, left of it (v) / below it (h); values beyond the '0' tick are negated.
     if value_axis is None:
@@ -505,13 +505,13 @@ def chart_spec(emf, sub, derived):
 
     # ---- round 3 (grill-2 Q4): cross-check every numeric label attached to a segment or a stack.
     # A label may carry two numbers ("3.0B (38%)", "$50B (13%)"); each is checked. For each label the candidate
-    # meanings are computed, and ONE meaning per (chart, role, is_pct) is chosen by majority (the reference tool sets the label
+    # meanings are computed, and ONE meaning per (chart, role, is_pct) is chosen by majority (gallery sets the label
     # content per chart: value | % of column | % of total | end position):
     #   value        segment value (extent x |a|, or label_fit k x extent); stack: sum of segment values
     #   end_value    the axis value at the far edge (top / right end) - floating bars and axes whose baseline != 0 (179, 289)
     #   share_stack  100 x segment extent / stack extent
-    #   share_total  100 x segment area / all segments area (mosaic '% of total', 4, 53); stack: 100 x stack area / total
-    #   share_width  stack only: 100 x stack width / total width (mosaic column % on top, 4)
+    #   share_total  100 x segment area / all segments area (marimekko '% of total', 4, 53); stack: 100 x stack area / total
+    #   share_width  stack only: 100 x stack width / total width (marimekko column % on top, 4)
     #   share_max    segment: 100 x extent / the largest stack extent (waterfall % of the start bar, 60, 74)
     # Agreement: |got - label| <= half a unit of the label's last digit + 2% of the label.
     segs_by_id = {sg['id']: sg for st in stacks for sg in st['segments']}

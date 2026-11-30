@@ -427,8 +427,8 @@ def derive(prims, box_emu, ctype):
         e = dict(n=len(g), scale='broken' if id(g) in BROKEN3 else arith(g, 'cx'), pct=max(g, key=lambda d: d['v'])['pct'], ticks=tick_near(g, False),
                  values=[d['t']['text'] for d in o], position='top' if cy < py0 else 'bottom',
                  reversed=o[0]['v'] > o[-1]['v'])
-        if ctype == 'mosaic':
-            e['meaning'] = 'column_width'  # a mosaic x axis measures column widths (112, 278), not values
+        if ctype == 'marimekko':
+            e['meaning'] = 'column_width'  # a marimekko x axis measures column widths (112, 278), not values
         F.setdefault('value_axis_x', []).append(e)
 
     # ---- axis break
@@ -649,14 +649,14 @@ def derive(prims, box_emu, ctype):
     # for horizontal); if any two fills appear in opposite relative order in two stacks, the per-stack segment order
     # differs, and a series x stacks matrix cannot rebuild the chart. details: stacks, conflicting fill pairs
     STACKED = ('bar_horizontal_stacked', 'bar_horizontal_stacked_100', 'stacked_column', 'stacked_column_100',
-               'mosaic', 'bar_mosaic', 'stacked_column_breakout', 'stacked_bar_mosaic')
+               'marimekko', 'bar_mekko', 'stacked_column_breakout', 'stacked_bar_mekko')
     if ctype in STACKED:
         # round 3 (grill-2 Q1): the series key of a segment is its NAME, not its colour. Name = the non-numeric words of
         # the strings whose centre lies inside the segment ("Other 930 (16%)" -> "Other"; "Russian"+"Federation"+
         # "698 (71%)" -> "Russian Federation"); else the legend entry of that fill; else the fill. Pairs of one key
         # with itself are never conflicts. A fill that repeats inside one stack is reported as fill_repeats_in_stack
         # (colour is then a per-segment attribute, not a series identity: one hue per column, slides 1, 6, 33, 283).
-        hor = ctype.startswith('bar_horizontal')  # stacked_bar_mosaic (12) is vertical
+        hor = ctype.startswith('bar_horizontal')  # stacked_bar_mekko (12) is vertical
         leg_name = {}
         for s_, t_ in sw:
             for q in prims:

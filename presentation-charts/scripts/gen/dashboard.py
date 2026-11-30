@@ -141,11 +141,11 @@ class ScaleHook:
         self._undo = []
 
     def _patch_module(self):
-        """builders that do not make a C.Scale: bar_mosaic (computed_layout returns the value range and the plot top and
+        """builders that do not make a C.Scale: bar_mekko (computed_layout returns the value range and the plot top and
         bottom), bar_horizontal (publishes chart['_sink'] and reads chart['layout']['vpp'], a hook in its fit())."""
         name = getattr(self.mod, '__name__', '')
         hook = self
-        if name.endswith('bar_mosaic') and hasattr(self.mod, 'computed_layout'):
+        if name.endswith('bar_mekko') and hasattr(self.mod, 'computed_layout'):
             orig = self.mod.computed_layout
 
             def computed_layout(job, M, lay, plot):
@@ -384,7 +384,7 @@ def build(prs, job):
     if found:
         raise RuntimeError('builder %s refused by the input guard (%d forbidden fields, first: %s)' % (fid, len(found), found[0][:90]))
     k = _panel_index(job)
-    off = os.environ.get('REF_DASH_SHARED', '1') == '0'      # ablation switch: draw every panel on its own scale and row
+    off = os.environ.get('MEKKO_DASH_SHARED', '1') == '0'      # ablation switch: draw every panel on its own scale and row
     vpp = None if off else plan(job).get(k)
     if vpp and _free(job.chart):
         _retick(job.chart, vpp)
@@ -452,7 +452,7 @@ def _expand(panel):
         if panel['spec'].get('plot_area'):
             ch['options'] = {'plot_area': dict(panel['spec']['plot_area'], unit='pt')}
     else:
-        raise ValueError('panel needs "chart" (a gen_data chart record, e.g. one chart of a bar_mosaic or bubble_scatter page file) or "family" '
+        raise ValueError('panel needs "chart" (a gen_data chart record, e.g. one chart of a bar_mekko or bubble_scatter page file) or "family" '
                          'waterfall | column | stacked_column | stacked_column_100 | bar_horizontal (5 types) | line (area) with "spec"')
     if box:
         ch['placement_emu'] = [C.E(v) for v in box]
@@ -480,7 +480,7 @@ def align_rows(charts):
         else:
             rows.append(dict(k=[ch], y0=y, y1=y + h))
     for row in rows:
-        ks = [k for k in row['k'] if LY.given_plot(charts[k]) is None and LY.group_of(charts[k].get('chart_type')) in ('column', 'mosaic', 'line')]
+        ks = [k for k in row['k'] if LY.given_plot(charts[k]) is None and LY.group_of(charts[k].get('chart_type')) in ('column', 'gallery', 'line')]
         if len(ks) < 2:
             continue
         laid = {}
@@ -584,7 +584,7 @@ def make(spec, out=None, render=False):
                             '-Pptx', out, '-OutDir', d], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=100)
         pngs = sorted(glob.glob(os.path.join(d, 'slide*.png')))
         if not pngs:
-            raise SystemExit('RENDER FAILED or blocked (the reference tool "Welcome" dialog must be closed by a person; never clicked by script)')
+            raise SystemExit('RENDER FAILED or blocked (the the original charting tool "Welcome" dialog must be closed by a person; never clicked by script)')
     return out, pngs
 
 

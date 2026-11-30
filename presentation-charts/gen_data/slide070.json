@@ -1,0 +1,1321 @@
+{
+ "slide": 70,
+ "chart_type": "waterfall",
+ "variant": "stacked_steps",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Open Tennis Prize Money"
+     }
+    ]
+   }
+  ],
+  "text": "US Open Tennis Prize Money",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Men and Women’s singles players earn equal prize money, but doubles players get a much smaller share of the prize pool. "
+     }
+    ]
+   }
+  ],
+  "text": "Men and Women’s singles players earn equal prize money, but doubles players get a much smaller share of the prize pool. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "text": "Source: US Open"
+     }
+    ]
+   }
+  ],
+  "text": "Source: US Open",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   228600,
+   6477000,
+   1183337,
+   246221
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    304800,
+    1295400,
+    8232140,
+    4879340
+   ],
+   "chart_type": "waterfall",
+   "variant": "stacked_steps",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "connectors",
+    "data_rows",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "stacked_steps",
+    "total_bar",
+    "value_labels_top",
+    "white_text"
+   ],
+   "semantic": [
+    "stacked_steps",
+    "data_rows:3",
+    "value_labels_top"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "legend": {
+     "n": 1,
+     "position": "top",
+     "swatch": [
+      "line_dash"
+     ],
+     "line_samples": 1
+    },
+    "labels_inside": {
+     "n": 10,
+     "share": 0.16
+    },
+    "labels_above": {
+     "stacks": 11,
+     "labelled": 11
+    },
+    "white_text": {
+     "n": 3
+    },
+    "col_totals": {
+     "stacks": 11,
+     "labelled": 11
+    },
+    "data_rows": {
+     "n": 3
+    },
+    "connectors": {
+     "count": 9,
+     "width_pt": [
+      1.5
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 9
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 11,
+     "kinds": {
+      "start": 1,
+      "delta": 9,
+      "end": 1
+     },
+     "seq": "S+++++++++E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "stacked_steps": {
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+     ],
+     "derived": true
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 3,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 90.86,
+     "T": 79.93,
+     "R": 635.12,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4998,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Women's Singles",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Men's Singles",
+     "color": "3B4254"
+    },
+    {
+     "name": "Doubles/Mixed",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Other",
+     "color": "D2D0CD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Qualifying"
+     ],
+     "total": [
+      "$1.9M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Women's Singles",
+       "value": 0.9692,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Men's Singles",
+       "value": 0.9692,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Round of 128"
+     ],
+     "total": [
+      "$5.5M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Women's Singles",
+       "value": 2.7718,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Men's Singles",
+       "value": 2.7718,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Round of 64"
+     ],
+     "total": [
+      "$5.9M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Women's Singles",
+       "value": 2.4699,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Men's Singles",
+       "value": 2.4699,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Doubles/Mixed",
+       "value": 0.969,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Round of 32"
+     ],
+     "total": [
+      "$5.3M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Women's Singles",
+       "value": 2.2398,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Men's Singles",
+       "value": 2.2398,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Doubles/Mixed",
+       "value": 0.8639,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Round of 16"
+     ],
+     "total": [
+      "$4.5M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Women's Singles",
+       "value": 1.8799,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Men's Singles",
+       "value": 1.8799,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Doubles/Mixed",
+       "value": 0.7199,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Quarters"
+     ],
+     "total": [
+      "$4.3M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Women's Singles",
+       "value": 1.7998,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Men's Singles",
+       "value": 1.7998,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Doubles/Mixed",
+       "value": 0.6599,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Semis"
+     ],
+     "total": [
+      "$4.2M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Women's Singles",
+       "value": 1.7499,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Men's Singles",
+       "value": 1.7499,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Doubles/Mixed",
+       "value": 0.6599,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Runner-Up"
+     ],
+     "total": [
+      "$4.2M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Women's Singles",
+       "value": 1.7499,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Men's Singles",
+       "value": 1.7499,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "Doubles/Mixed",
+       "value": 0.6899,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Winner"
+     ],
+     "total": [
+      "$8.4M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Women's Singles",
+       "value": 3.4997,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Men's Singles",
+       "value": 3.4997,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_2",
+       "series": "Doubles/Mixed",
+       "value": 1.3998,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Other"
+     ],
+     "total": [
+      "$2.1M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Other",
+       "value": 2.0779,
+       "share": null,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "Grand Total"
+     ],
+     "total": [
+      "$46.3M"
+     ],
+     "width": 0.09091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "Women's Singles",
+       "value": 19.1297,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Women's",
+        "Singles",
+        "41%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s10_1",
+       "series": "Men's Singles",
+       "value": 19.1297,
+       "share": null,
+       "color": "3B4254",
+       "label": [
+        "Men's",
+        "Singles",
+        "41%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s10_2",
+       "series": "Doubles/Mixed",
+       "value": 5.9626,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "Doubles/Mixed",
+        "13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s10_3",
+       "series": "Other",
+       "value": 2.0779,
+       "share": null,
+       "color": "D2D0CD",
+       "label": [
+        "Other",
+        "4%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Qualifying"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Round of",
+       "128"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Round of",
+       "64"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Round of",
+       "32"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Round of",
+       "16"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Quarters"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Semis"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Runner-Up"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Winner"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Grand",
+       "Total"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$1.9M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$5.5M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$5.9M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$5.3M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$4.5M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$4.3M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$4.2M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "$4.2M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "$8.4M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "$2.1M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "$46.3M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s10_0",
+      "lines": [
+       "Women's",
+       "Singles",
+       "41%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_1",
+      "lines": [
+       "Men's",
+       "Singles",
+       "41%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_2",
+      "lines": [
+       "Doubles/Mixed",
+       "13%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_3",
+      "lines": [
+       "Other",
+       "4%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "$43,313"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$77,188",
+       "$15,141"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$140,000",
+       "$24,500",
+       "$5,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$235,000",
+       "$40,000",
+       "$1,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$450,000",
+       "$75,000",
+       "$15,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$875,000",
+       "$150,000",
+       "$30,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$1,750,000",
+       "$310,000",
+       "$70,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$3,500,000",
+       "$625,000",
+       "$150,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s8"
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": null,
+      "lines": [
+       "Singles (per player)",
+       "Doubles (per team)",
+       "Mixed (per team)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 120
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 10
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,410 @@
+{
+ "slide": 194,
+ "chart_type": "pie",
+ "variant": "labels_inside",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Smartphone Market Share"
+     }
+    ]
+   }
+  ],
+  "text": "Smartphone Market Share",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "In Q1 2017, the top 5 manufacturers controlled 58% of the global smartphone market."
+     }
+    ]
+   }
+  ],
+  "text": "In Q1 2017, the top 5 manufacturers controlled 58% of the global smartphone market.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Gartner"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Gartner",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6477000,
+   1005403,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "pie",
+   "variant": "labels_inside",
+   "features": [
+    "curves",
+    "labels_inside",
+    "slice_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "slice_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 6,
+     "share": 1.0
+    },
+    "white_text": {
+     "n": 1
+    },
+    "curves": {
+     "n": 12
+    },
+    "slice_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct",
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 176.62,
+     "T": 61.47,
+     "R": 449.27,
+     "B": 312.67,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Other Vivo",
+     "color": "EA4D34"
+    },
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Oppo",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Apple Huawei",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Samsung",
+     "color": "3B4254"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.22949,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Other Vivo",
+       "value": null,
+       "share": null,
+       "color": "EA4D34",
+       "label": [
+        "Other 42%",
+        "Vivo 7%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.10033,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#43C2D1",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.10032,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Oppo",
+       "value": null,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "Oppo 8%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.16697,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Apple Huawei",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Apple 14%",
+        "Huawei 9%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.20924,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.19365,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Samsung",
+       "value": null,
+       "share": null,
+       "color": "3B4254",
+       "label": [
+        "Samsung 21%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Other 42%",
+       "Vivo 7%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Apple 14%",
+       "Huawei 9%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Samsung 21%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Oppo 8%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "Other ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    }
+   ],
+   "slices": [
+    {
+     "fill": "EA4D34",
+     "a0": 119.95805519159731,
+     "a1": 269.99988797320344,
+     "sweep": 150.04183278160613,
+     "share": 41.678291050162755
+    },
+    {
+     "fill": "43C2D1",
+     "a0": 95.47468882933332,
+     "a1": 119.9580621843929,
+     "sweep": 24.483373355059584,
+     "share": 6.8009377229299535
+    },
+    {
+     "fill": "6E7A9C",
+     "a0": 66.1784012584168,
+     "a1": 95.47469016533749,
+     "sweep": 29.296288906920694,
+     "share": 8.137858843203773
+    },
+    {
+     "fill": "A9CF41",
+     "a0": 33.794435838797526,
+     "a1": 66.17841406879215,
+     "sweep": 32.383978229994625,
+     "share": 8.995550407574823
+    },
+    {
+     "fill": "FF9C52",
+     "a0": -15.465155585402027,
+     "a1": 33.794398956606216,
+     "sweep": 49.259554542008246,
+     "share": 13.683210962848714
+    },
+    {
+     "fill": "3B4254",
+     "a0": -90.00011202679654,
+     "a1": -15.465175829897337,
+     "sweep": 74.53493619689921,
+     "share": 20.704151013279983
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

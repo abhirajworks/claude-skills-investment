@@ -5,11 +5,11 @@ placement, annotations and colour logic. Plus 6 valuation charts (football field
 sensitivity table, share price with events, multiple over time). All are native, editable PowerPoint shapes on a
 **16:9 slide** (13.33 x 7.5 in).
 
-Run every command from the skill folder (`presentation-charts`).
+Run every command from this skill's folder.
 
 ## Pick a form
-- See every form as a picture in `reference/chart-library.pdf`, section "Chart forms". Pages 47 and 48 list each
-  form with its page number. Read that page before you build.
+- See every form as a picture in the chart library, section "Chart forms" (`reference/chart-library.pdf`; the page of
+  form N is `form_to_page` in `reference/chart-library-index.json`). Read that page before you build.
 - `python scripts/gen/extra_make.py --list` prints every form with its kind and sample title.
 
 ## Build one

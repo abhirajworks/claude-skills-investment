@@ -1,0 +1,1176 @@
+{
+ "slide": 117,
+ "chart_type": "marimekko",
+ "variant": "data_rows",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Restaurant Geographic Mix"
+     }
+    ]
+   }
+  ],
+  "text": "US Restaurant Geographic Mix",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Most of the large national chains are still strongest in their home region."
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "Most of the large national chains are still strongest in their home region.\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "800"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   384918,
+   6477000,
+   1367682,
+   215444
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    454660,
+    1600200,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "data_rows",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "data_rows",
+    "labels_inside",
+    "seg_labels_name",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "data_rows:1",
+    "seg_labels_name"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 7,
+     "share": 0.23
+    },
+    "white_text": {
+     "n": 2
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.27,
+     "edges": "top_right"
+    },
+    "axis_title": {
+     "n": 5,
+     "texts": [
+      "% of Locations",
+      "Region of",
+      "Origin",
+      "Cheesecake"
+     ]
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 6,
+     "derived": true
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 2,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 69.62,
+     "T": 49.49,
+     "R": 597.64,
+     "B": 310.84,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Midwest",
+     "color": "2B4D63"
+    },
+    {
+     "name": "West",
+     "color": "B4D28E"
+    },
+    {
+     "name": "South",
+     "color": "71B1CF"
+    },
+    {
+     "name": "Mid Atlantic",
+     "color": "94CAC2"
+    },
+    {
+     "name": "SW",
+     "color": "477793"
+    },
+    {
+     "name": "Florida",
+     "color": "AEC45F"
+    },
+    {
+     "name": "New England",
+     "color": "EACD6C"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Applebees"
+     ],
+     "total": null,
+     "width": 27.1463,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Midwest",
+       "value": 30.0001,
+       "share": 0.3,
+       "color": "2B4D63",
+       "label": [
+        "Midwest"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "West",
+       "value": 14.0001,
+       "share": 0.14,
+       "color": "B4D28E",
+       "label": [
+        "West"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "South",
+       "value": 21.9999,
+       "share": 0.22,
+       "color": "71B1CF",
+       "label": [
+        "South"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Mid Atlantic",
+       "value": 15.0,
+       "share": 0.15,
+       "color": "94CAC2",
+       "label": [
+        "Mid Atlantic"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "SW",
+       "value": 9.0002,
+       "share": 0.09,
+       "color": "477793",
+       "label": [
+        "SW"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Florida",
+       "value": 5.9999,
+       "share": 0.06,
+       "color": "AEC45F",
+       "label": [
+        "Florida"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "New England",
+       "value": 3.9999,
+       "share": 0.04,
+       "color": "EACD6C",
+       "label": [
+        "New England"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Panera"
+     ],
+     "total": null,
+     "width": 25.1633,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Midwest",
+       "value": 30.303,
+       "share": 0.30303,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "West",
+       "value": 13.1314,
+       "share": 0.13131,
+       "color": "B4D28E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "South",
+       "value": 16.1616,
+       "share": 0.16162,
+       "color": "71B1CF",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Mid Atlantic",
+       "value": 17.1716,
+       "share": 0.17172,
+       "color": "94CAC2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "SW",
+       "value": 7.0707,
+       "share": 0.07071,
+       "color": "477793",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Florida",
+       "value": 9.0909,
+       "share": 0.09091,
+       "color": "AEC45F",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "New England",
+       "value": 7.0707,
+       "share": 0.07071,
+       "color": "EACD6C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Chipotle"
+     ],
+     "total": null,
+     "width": 21.8292,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Midwest",
+       "value": 28.125,
+       "share": 0.28125,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "West",
+       "value": 27.0832,
+       "share": 0.27083,
+       "color": "B4D28E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "South",
+       "value": 10.4168,
+       "share": 0.10417,
+       "color": "71B1CF",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Mid Atlantic",
+       "value": 15.6251,
+       "share": 0.15625,
+       "color": "94CAC2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "SW",
+       "value": 12.4999,
+       "share": 0.125,
+       "color": "477793",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Florida",
+       "value": 5.2082,
+       "share": 0.05208,
+       "color": "AEC45F",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "New England",
+       "value": 1.0417,
+       "share": 0.01042,
+       "color": "EACD6C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Chilis"
+     ],
+     "total": null,
+     "width": 18.1202,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Midwest",
+       "value": 15.1517,
+       "share": 0.15152,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "West",
+       "value": 16.1616,
+       "share": 0.16162,
+       "color": "B4D28E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "South",
+       "value": 21.2121,
+       "share": 0.21212,
+       "color": "71B1CF",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Mid Atlantic",
+       "value": 8.0806,
+       "share": 0.08081,
+       "color": "94CAC2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_4",
+       "series": "SW",
+       "value": 23.2323,
+       "share": 0.23232,
+       "color": "477793",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_5",
+       "series": "Florida",
+       "value": 11.1112,
+       "share": 0.11111,
+       "color": "AEC45F",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_6",
+       "series": "New England",
+       "value": 5.0504,
+       "share": 0.0505,
+       "color": "EACD6C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "PF Changs"
+     ],
+     "total": null,
+     "width": 5.3321,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Midwest",
+       "value": 14.1414,
+       "share": 0.14141,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "West",
+       "value": 23.2323,
+       "share": 0.23232,
+       "color": "B4D28E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "South",
+       "value": 13.1314,
+       "share": 0.13131,
+       "color": "71B1CF",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Mid Atlantic",
+       "value": 8.0806,
+       "share": 0.08081,
+       "color": "94CAC2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_4",
+       "series": "SW",
+       "value": 29.2931,
+       "share": 0.29293,
+       "color": "477793",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_5",
+       "series": "Florida",
+       "value": 10.1009,
+       "share": 0.10101,
+       "color": "AEC45F",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_6",
+       "series": "New England",
+       "value": 2.0203,
+       "share": 0.0202,
+       "color": "EACD6C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 2.409,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Midwest",
+       "value": 14.1414,
+       "share": 0.14141,
+       "color": "2B4D63",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "West",
+       "value": 29.2931,
+       "share": 0.29293,
+       "color": "B4D28E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "South",
+       "value": 11.1112,
+       "share": 0.11111,
+       "color": "71B1CF",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Mid Atlantic",
+       "value": 18.1819,
+       "share": 0.18182,
+       "color": "94CAC2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "SW",
+       "value": 12.1211,
+       "share": 0.12121,
+       "color": "477793",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_5",
+       "series": "Florida",
+       "value": 9.0909,
+       "share": 0.09091,
+       "color": "AEC45F",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_6",
+       "series": "New England",
+       "value": 6.0608,
+       "share": 0.06061,
+       "color": "EACD6C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Applebees"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Panera"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Chipotle"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Chilis"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "PF",
+       "Changs"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "West"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "South"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Midwest"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "West"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "SW"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "SW"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Midwest"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "West"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "South"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Mid Atlantic"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "SW"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Florida"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "New England"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "% of Locations"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Cheesecake",
+       "Factory"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Region of",
+       "Origin"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 168
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

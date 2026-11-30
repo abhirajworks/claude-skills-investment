@@ -1,0 +1,3398 @@
+{
+ "slide": 22,
+ "chart_type": "stacked_column",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Craft Liquors Rapid Growth"
+     }
+    ]
+   }
+  ],
+  "text": "Craft Liquors Rapid Growth",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Sales are growing at over 20% per year and will reach 10% share (in $) by 2022"
+     }
+    ]
+   }
+  ],
+  "text": "Sales are growing at over 20% per year and will reach 10% share (in $) by 2022",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.theiwsr.com/Report%20Download%20Samples/2018/IWSR%20US%20Craft%20Spirits%20Report%202018_SAMPLE.pdf",
+      "text": "IWSR"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: IWSR",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6407932,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    495300,
+    1580913,
+    5486400,
+    2441448
+   ],
+   "chart_type": "stacked_column",
+   "variant": "sub_chart",
+   "features": [
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "cagr_column",
+    "col_totals",
+    "data_rows",
+    "highlight_series",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "legend_inline",
+    "seg_labels_value",
+    "underlined_text",
+    "white_text"
+   ],
+   "semantic": [
+    "highlight_series",
+    "cagr_column",
+    "data_rows:1",
+    "col_totals",
+    "seg_labels_value",
+    "legend_inline"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "axis_break": {
+     "count": 1,
+     "style": "zigzag"
+    },
+    "legend": {
+     "n": 2,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 18,
+     "share": 0.31
+    },
+    "labels_above": {
+     "stacks": 9,
+     "labelled": 9
+    },
+    "underlined_text": {
+     "n": 2,
+     "examples": [
+      "CAGR",
+      "CAGR"
+     ]
+    },
+    "white_text": {
+     "n": 9
+    },
+    "col_totals": {
+     "stacks": 9,
+     "labelled": 9
+    },
+    "cagr_column": {
+     "columns": [
+      {
+       "kind": "cagr",
+       "side": "right",
+       "header": "CAGR 2014-2017",
+       "cells": [
+        {
+         "text": "21.3%",
+         "anchor": {
+          "stack": "s8",
+          "segment": "s8_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "1.0%",
+         "anchor": {
+          "stack": "s8",
+          "segment": "s8_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      },
+      {
+       "kind": "cagr",
+       "side": "right",
+       "header": "CAGR 2017-2022",
+       "cells": [
+        {
+         "text": "23.8%",
+         "anchor": {
+          "stack": "s8",
+          "segment": "s8_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "1.7%",
+         "anchor": {
+          "stack": "s8",
+          "segment": "s8_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "axis_title": {
+     "n": 2,
+     "texts": [
+      "% Craft",
+      "Share "
+     ]
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": "Craft",
+       "anchor": {
+        "stack": "s8",
+        "segment": "s8_1"
+       },
+       "multiline": false
+      },
+      {
+       "text": " Non-Craft",
+       "anchor": {
+        "stack": "s8",
+        "segment": "s8_0"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": true,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 9,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 21.17,
+     "T": 27.99,
+     "R": 296.78,
+     "B": 155.72,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4995,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 8.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": " Non-Craft",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "Craft",
+     "color": "FF0000"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2014 1.9%"
+     ],
+     "total": [
+      "209M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "205M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "4M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "2015 2.3%"
+     ],
+     "total": [
+      "215M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "210M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "5M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "2016 2.7%"
+     ],
+     "total": [
+      "221M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "215M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "6M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "2017 3.3%"
+     ],
+     "total": [
+      "226M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "219M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "8M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "2018f 4.0%"
+     ],
+     "total": [
+      "230M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "221M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "9M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "2019f 4.8%"
+     ],
+     "total": [
+      "235M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "224M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "11M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "2020f 5.8%"
+     ],
+     "total": [
+      "240M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "226M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "14M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "2021f 6.8%"
+     ],
+     "total": [
+      "245M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "228M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "17M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "2022f 7.9%"
+     ],
+     "total": [
+      "249M"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "229M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "20M"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2014",
+       "1.9%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "2015",
+       "2.3%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "2016",
+       "2.7%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "2017",
+       "3.3%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "2018f",
+       "4.0%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "2019f",
+       "4.8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "2020f",
+       "5.8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "2021f",
+       "6.8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "2022f",
+       "7.9%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "4M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "5M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "215M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "6M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "219M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "8M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "221M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "9M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "224M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "11M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "226M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "14M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "228M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "17M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "229M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_1",
+      "lines": [
+       "20M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "205M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "210M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "209M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "215M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "221M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "226M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "230M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "235M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "240M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "245M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "249M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "cagr_cell": [
+     {
+      "target": null,
+      "lines": [
+       "CAGR"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "CAGR"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2014-2017"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2017-2022"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "21.3%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "23.8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.0%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1.7%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s8"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Volume ('000,000s of nine-liter cases)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "% Craft",
+       "Share "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Craft"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF0000"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Non-Craft"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "BDBBBB"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "cagr_cell": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s0_1 has no value",
+     "segment s1_0 has no value",
+     "segment s1_1 has no value",
+     "segment s2_0 has no value",
+     "segment s2_1 has no value",
+     "segment s3_0 has no value",
+     "segment s3_1 has no value",
+     "segment s4_0 has no value",
+     "segment s4_1 has no value",
+     "segment s5_0 has no value",
+     "segment s5_1 has no value"
+    ]
+   }
+  },
+  {
+   "placement_emu": [
+    6011452,
+    1580913,
+    2743200,
+    4882896
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "connectors",
+    "highlight_series",
+    "labels_above",
+    "labels_inside",
+    "legend_inline",
+    "seg_labels_value",
+    "white_text"
+   ],
+   "semantic": [
+    "highlight_series",
+    "col_totals",
+    "seg_labels_value",
+    "legend_inline"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "labels_inside": {
+     "n": 8,
+     "share": 0.47
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 1
+    },
+    "white_text": {
+     "n": 2
+    },
+    "connectors": {
+     "count": 4,
+     "width_pt": [
+      1.5
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 3
+     },
+     "pen_class": "connector"
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": "Exports",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_3"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Other U.S. States",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_2"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Home state sales,  outside of DSP",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_1"
+       },
+       "multiline": true
+      },
+      {
+       "text": "Sales at distilled spirits plants (DSP)",
+       "anchor": {
+        "stack": "s1",
+        "segment": "s1_0"
+       },
+       "multiline": true
+      }
+     ],
+     "swatches": false,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 2,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 9.29,
+     "T": 19.22,
+     "R": 148.82,
+     "B": 349.49,
+     "unit": "pt"
+    },
+    "bar_gap": 0.21,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 8.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": "#55565A",
+     "color": "55565A"
+    },
+    {
+     "name": "#99999A",
+     "color": "99999A"
+    },
+    {
+     "name": "#BDBBBB",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "#DBD9D6",
+     "color": "DBD9D6"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Volume"
+     ],
+     "total": [
+      "Craft Sales by Location in 2017"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#55565A",
+       "value": 19.3365,
+       "share": 0.19336,
+       "color": "55565A",
+       "label": [
+        "19%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#99999A",
+       "value": 26.8755,
+       "share": 0.26875,
+       "color": "99999A",
+       "label": [
+        "27%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "#BDBBBB",
+       "value": 46.6329,
+       "share": 0.46633,
+       "color": "BDBBBB",
+       "label": [
+        "47%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "#DBD9D6",
+       "value": 7.1551,
+       "share": 0.07155,
+       "color": "DBD9D6",
+       "label": [
+        "7%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Value"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#55565A",
+       "value": 16.4303,
+       "share": 0.1643,
+       "color": "55565A",
+       "label": [
+        "16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "#99999A",
+       "value": 30.8796,
+       "share": 0.30879,
+       "color": "99999A",
+       "label": [
+        "31%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "#BDBBBB",
+       "value": 44.0634,
+       "share": 0.44063,
+       "color": "BDBBBB",
+       "label": [
+        "44%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "#DBD9D6",
+       "value": 8.6267,
+       "share": 0.08627,
+       "color": "DBD9D6",
+       "label": [
+        "9%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Volume"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Value"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "19%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "27%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "47%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "7%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "31%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "44%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "9%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Craft Sales by Location in 2017"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "Exports"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Other U.S. States"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Home state sales, ",
+       "outside of DSP"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Sales at distilled",
+       "spirits plants (DSP)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Craft Sales by Location in ",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    495300,
+    3962400,
+    5486400,
+    2441448
+   ],
+   "chart_type": "stacked_column",
+   "variant": "sub_chart",
+   "features": [
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "cagr_column",
+    "col_totals",
+    "data_rows",
+    "highlight_series",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "legend_inline",
+    "seg_labels_value",
+    "underlined_text",
+    "white_text"
+   ],
+   "semantic": [
+    "highlight_series",
+    "cagr_column",
+    "data_rows:1",
+    "col_totals",
+    "seg_labels_value",
+    "legend_inline"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "axis_break": {
+     "count": 1,
+     "style": "zigzag"
+    },
+    "legend": {
+     "n": 2,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 18,
+     "share": 0.31
+    },
+    "labels_above": {
+     "stacks": 9,
+     "labelled": 9
+    },
+    "underlined_text": {
+     "n": 2,
+     "examples": [
+      "CAGR",
+      "CAGR"
+     ]
+    },
+    "white_text": {
+     "n": 9
+    },
+    "col_totals": {
+     "stacks": 9,
+     "labelled": 9
+    },
+    "cagr_column": {
+     "columns": [
+      {
+       "kind": "cagr",
+       "side": "right",
+       "header": "CAGR 2014-2017",
+       "cells": [
+        {
+         "text": "21.7%",
+         "anchor": {
+          "stack": "s8",
+          "segment": "s8_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "2.0%",
+         "anchor": {
+          "stack": "s8",
+          "segment": "s8_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      },
+      {
+       "kind": "cagr",
+       "side": "right",
+       "header": "CAGR 2017-2022",
+       "cells": [
+        {
+         "text": "28.7%",
+         "anchor": {
+          "stack": "s8",
+          "segment": "s8_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "3.2%",
+         "anchor": {
+          "stack": "s8",
+          "segment": "s8_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "axis_title": {
+     "n": 2,
+     "texts": [
+      "% Craft",
+      "Share "
+     ]
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": "Craft",
+       "anchor": {
+        "stack": "s8",
+        "segment": "s8_1"
+       },
+       "multiline": false
+      },
+      {
+       "text": " Non-Craft",
+       "anchor": {
+        "stack": "s8",
+        "segment": "s8_0"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": true,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 9,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 21.17,
+     "T": 25.73,
+     "R": 296.78,
+     "B": 155.72,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4995,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 8.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": " Non-Craft",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "Craft",
+     "color": "FF0000"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2014 2.3%"
+     ],
+     "total": [
+      "77B"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "75B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "2B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "2015 3.0%"
+     ],
+     "total": [
+      "81B"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "79B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "2B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "2016 3.8%"
+     ],
+     "total": [
+      "86B"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "83B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "3B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "2017 4.6%"
+     ],
+     "total": [
+      "89B"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "85B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "4B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "2018f 5.6%"
+     ],
+     "total": [
+      "92B"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "87B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "5B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "2019f 6.7%"
+     ],
+     "total": [
+      "95B"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "89B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "6B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "2020f 8.0%"
+     ],
+     "total": [
+      "98B"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "91B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "8B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "2021f 9.1%"
+     ],
+     "total": [
+      "102B"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "93B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "9B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "2022f 10.4%"
+     ],
+     "total": [
+      "105B"
+     ],
+     "width": 0.11111,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": " Non-Craft",
+       "value": null,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "94B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Craft",
+       "value": null,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "11B"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2014",
+       "2.3%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "2015",
+       "3.0%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "2016",
+       "3.8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "2017",
+       "4.6%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "2018f",
+       "5.6%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "2019f",
+       "6.7%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "2020f",
+       "8.0%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "2021f",
+       "9.1%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "2022f",
+       "10.4%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "2B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "2B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "83B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "3B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "85B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "4B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "87B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "5B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "89B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "6B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "91B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "8B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "93B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "9B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "94B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_1",
+      "lines": [
+       "11B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "75B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "79B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "77B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "81B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "86B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "89B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "92B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "95B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "98B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "102B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "105B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "cagr_cell": [
+     {
+      "target": null,
+      "lines": [
+       "CAGR"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "CAGR"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2014-2017"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2017-2022"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "21.7%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "28.7%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2.0%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3.2%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s8"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Value* (‘000,000,000s of U.S. dollars)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "% Craft",
+       "Share "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Craft"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF0000"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Non-Craft"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "BDBBBB"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "cagr_cell": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s0_1 has no value",
+     "segment s1_0 has no value",
+     "segment s1_1 has no value",
+     "segment s2_0 has no value",
+     "segment s2_1 has no value",
+     "segment s3_0 has no value",
+     "segment s3_1 has no value",
+     "segment s4_0 has no value",
+     "segment s4_1 has no value",
+     "segment s5_0 has no value",
+     "segment s5_1 has no value"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s0_1 has no value",
+   "segment s1_0 has no value",
+   "segment s1_1 has no value",
+   "segment s2_0 has no value",
+   "segment s2_1 has no value",
+   "segment s3_0 has no value",
+   "segment s3_1 has no value",
+   "segment s4_0 has no value",
+   "segment s4_1 has no value",
+   "segment s5_0 has no value",
+   "segment s5_1 has no value",
+   "segment s0_0 has no value",
+   "segment s0_1 has no value",
+   "segment s1_0 has no value",
+   "segment s1_1 has no value",
+   "segment s2_0 has no value",
+   "segment s2_1 has no value",
+   "segment s3_0 has no value",
+   "segment s3_1 has no value"
+  ]
+ }
+}

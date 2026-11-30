@@ -1,0 +1,2033 @@
+{
+ "slide": 18,
+ "chart_type": "clustered_column",
+ "variant": "many_series",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "India’s Toilet Building Initiative"
+     }
+    ]
+   }
+  ],
+  "text": "India’s Toilet Building Initiative",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "India has built almost 90M indoor toilets over the past 5 years. 90% of the Indian population now has indoor toilets, up from 43% in 2015."
+     }
+    ]
+   }
+  ],
+  "text": "India has built almost 90M indoor toilets over the past 5 years. 90% of the Indian population now has indoor toilets, up from 43% in 2015.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://sbm.gov.in/sbmdashboard/IHHL.aspx",
+      "text": "India Ministry of Drinking Water and Sanitation"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: India Ministry of Drinking Water and Sanitation",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6407932,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    509406,
+    1594104,
+    8229600,
+    4882896
+   ],
+   "chart_type": "clustered_column",
+   "variant": "many_series",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "bold_text",
+    "colored_lines",
+    "data_rows",
+    "grey_lines",
+    "group_labels",
+    "legend",
+    "marker_labels",
+    "marker_series",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "marker_labels",
+    "group_labels",
+    "data_rows:1"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 13,
+     "position": "inside",
+     "swatch": [
+      "line_dash",
+      "square"
+     ],
+     "line_samples": 1
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "89,096,566"
+     ]
+    },
+    "colored_lines": [
+     {
+      "color": "DDDDDD",
+      "width_pt": 1.5,
+      "role": "grey_line",
+      "count": 6
+     }
+    ],
+    "grey_lines": {
+     "count": 6
+    },
+    "axis_title": {
+     "n": 4,
+     "texts": [
+      "% of Population with Indoor Toilets in India and its 12 Largest Indian States",
+      "Toilets",
+      "Constructed",
+      "89,096,566"
+     ]
+    },
+    "marker_series": {
+     "count": 5,
+     "width_pt": [
+      1.5
+     ],
+     "dash": [
+      "custom"
+     ],
+     "color": [
+      "808080"
+     ],
+     "geometry": {
+      "h": 5
+     },
+     "pen_class": "marker",
+     "legend_sample": true
+    },
+    "color_by_category": {
+     "fills": 12,
+     "derived": true
+    },
+    "gap_columns": {
+     "at": [
+      11,
+      23,
+      35,
+      47
+     ],
+     "median_pt": 0.0,
+     "derived": true
+    },
+    "marker_labels": {
+     "n": 5,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 44.35,
+     "T": 48.44,
+     "R": 544.68,
+     "B": 304.51,
+     "unit": "pt"
+    },
+    "cluster_gap": 2.6393,
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Andhra",
+     "color": "164145"
+    },
+    {
+     "name": "Gujarat Karnataka Madhya",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "#69EAFA",
+     "color": "69EAFA"
+    },
+    {
+     "name": "#405019",
+     "color": "405019"
+    },
+    {
+     "name": "Maharashtra Rajasthan Tamil Nadu Uttar Pradesh West Bengal Telangana Bihar Odisha",
+     "color": "7C9930"
+    },
+    {
+     "name": "#C4EB5E",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "#844210",
+     "color": "844210"
+    },
+    {
+     "name": "#D98545",
+     "color": "D98545"
+    },
+    {
+     "name": "#FFB885",
+     "color": "FFB885"
+    },
+    {
+     "name": "#13442E",
+     "color": "13442E"
+    },
+    {
+     "name": "#35C483",
+     "color": "35C483"
+    },
+    {
+     "name": "#45FFAA",
+     "color": "45FFAA"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Andhra",
+       "value": 49.1299,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Gujarat Karnataka Madhya",
+       "value": 42.8099,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#69EAFA",
+       "value": 51.59,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#405019",
+       "value": 33.95,
+       "share": null,
+       "color": "405019",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Maharashtra Rajasthan Tamil Nadu Uttar Pradesh West Bengal Telangana Bihar Odisha",
+       "value": 53.9399,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "2014-15 4,895,859"
+     ],
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#C4EB5E",
+       "value": 32.6499,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#844210",
+       "value": 52.2999,
+       "share": null,
+       "color": "844210",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#D98545",
+       "value": 33.6199,
+       "share": null,
+       "color": "D98545",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#FFB885",
+       "value": 59.3502,
+       "share": null,
+       "color": "FFB885",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#13442E",
+       "value": 30.4201,
+       "share": null,
+       "color": "13442E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#35C483",
+       "value": 29.6399,
+       "share": null,
+       "color": "35C483",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#45FFAA",
+       "value": 12.9799,
+       "share": null,
+       "color": "45FFAA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "Andhra",
+       "value": 54.1202,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "Gujarat Karnataka Madhya",
+       "value": 60.8802,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": "#69EAFA",
+       "value": 59.1401,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s15_0",
+       "series": "#405019",
+       "value": 45.0498,
+       "share": null,
+       "color": "405019",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s16",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s16_0",
+       "series": "Maharashtra Rajasthan Tamil Nadu Uttar Pradesh West Bengal Telangana Bihar Odisha",
+       "value": 61.9202,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s17",
+     "category": [
+      "2015-16"
+     ],
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s17_0",
+       "series": "#C4EB5E",
+       "value": 52.5498,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s18",
+     "category": [
+      "12,558,940"
+     ],
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s18_0",
+       "series": "#844210",
+       "value": 62.42,
+       "share": null,
+       "color": "844210",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s19",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s19_0",
+       "series": "#D98545",
+       "value": 36.38,
+       "share": null,
+       "color": "D98545",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s20",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s20_0",
+       "series": "#FFB885",
+       "value": 69.73,
+       "share": null,
+       "color": "FFB885",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s21",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s21_0",
+       "series": "#13442E",
+       "value": 36.06,
+       "share": null,
+       "color": "13442E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s22",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s22_0",
+       "series": "#35C483",
+       "value": 32.33,
+       "share": null,
+       "color": "35C483",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s23",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s23_0",
+       "series": "#45FFAA",
+       "value": 29.5601,
+       "share": null,
+       "color": "45FFAA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s24",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s24_0",
+       "series": "Andhra",
+       "value": 65.22,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s25",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s25_0",
+       "series": "Gujarat Karnataka Madhya",
+       "value": 91.5499,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s26",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s26_0",
+       "series": "#69EAFA",
+       "value": 69.3901,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s27",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s27_0",
+       "series": "#405019",
+       "value": 65.7601,
+       "share": null,
+       "color": "405019",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s28",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s28_0",
+       "series": "Maharashtra Rajasthan Tamil Nadu Uttar Pradesh West Bengal Telangana Bihar Odisha",
+       "value": 79.2501,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s29",
+     "category": [
+      "2016-17"
+     ],
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s29_0",
+       "series": "#C4EB5E",
+       "value": 78.8398,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s30",
+     "category": [
+      "21,819,965"
+     ],
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s30_0",
+       "series": "#844210",
+       "value": 74.57,
+       "share": null,
+       "color": "844210",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s31",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s31_0",
+       "series": "#D98545",
+       "value": 43.3301,
+       "share": null,
+       "color": "D98545",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s32",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s32_0",
+       "series": "#FFB885",
+       "value": 86.56,
+       "share": null,
+       "color": "FFB885",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s33",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s33_0",
+       "series": "#13442E",
+       "value": 48.2902,
+       "share": null,
+       "color": "13442E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s34",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s34_0",
+       "series": "#35C483",
+       "value": 37.84,
+       "share": null,
+       "color": "35C483",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s35",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s35_0",
+       "series": "#45FFAA",
+       "value": 45.3201,
+       "share": null,
+       "color": "45FFAA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s36",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s36_0",
+       "series": "Andhra",
+       "value": 96.3301,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s37",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s37_0",
+       "series": "Gujarat Karnataka Madhya",
+       "value": 99.98,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s38",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s38_0",
+       "series": "#69EAFA",
+       "value": 89.7699,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s39",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s39_0",
+       "series": "#405019",
+       "value": 91.6899,
+       "share": null,
+       "color": "405019",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s40",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s40_0",
+       "series": "Maharashtra Rajasthan Tamil Nadu Uttar Pradesh West Bengal Telangana Bihar Odisha",
+       "value": 99.6201,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s41",
+     "category": [
+      "2017-18"
+     ],
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s41_0",
+       "series": "#C4EB5E",
+       "value": 99.9999,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s42",
+     "category": [
+      "29,792,287"
+     ],
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s42_0",
+       "series": "#844210",
+       "value": 97.9399,
+       "share": null,
+       "color": "844210",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s43",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s43_0",
+       "series": "#D98545",
+       "value": 65.87,
+       "share": null,
+       "color": "D98545",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s44",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s44_0",
+       "series": "#FFB885",
+       "value": 94.24,
+       "share": null,
+       "color": "FFB885",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s45",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s45_0",
+       "series": "#13442E",
+       "value": 72.8499,
+       "share": null,
+       "color": "13442E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s46",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s46_0",
+       "series": "#35C483",
+       "value": 59.4299,
+       "share": null,
+       "color": "35C483",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s47",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s47_0",
+       "series": "#45FFAA",
+       "value": 55.0299,
+       "share": null,
+       "color": "45FFAA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s48",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s48_0",
+       "series": "Andhra",
+       "value": 99.9999,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s49",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s49_0",
+       "series": "Gujarat Karnataka Madhya",
+       "value": 99.9999,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s50",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s50_0",
+       "series": "#69EAFA",
+       "value": 99.9999,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s51",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s51_0",
+       "series": "#405019",
+       "value": 99.9999,
+       "share": null,
+       "color": "405019",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s52",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s52_0",
+       "series": "Maharashtra Rajasthan Tamil Nadu Uttar Pradesh West Bengal Telangana Bihar Odisha",
+       "value": 99.9999,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s53",
+     "category": [
+      "2018-19"
+     ],
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s53_0",
+       "series": "#C4EB5E",
+       "value": 99.9999,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s54",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s54_0",
+       "series": "#844210",
+       "value": 99.9999,
+       "share": null,
+       "color": "844210",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s55",
+     "category": [
+      "18,756,477"
+     ],
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s55_0",
+       "series": "#D98545",
+       "value": 99.96,
+       "share": null,
+       "color": "D98545",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s56",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s56_0",
+       "series": "#FFB885",
+       "value": 97.9399,
+       "share": null,
+       "color": "FFB885",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s57",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s57_0",
+       "series": "#13442E",
+       "value": 93.7499,
+       "share": null,
+       "color": "13442E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s58",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s58_0",
+       "series": "#35C483",
+       "value": 84.27,
+       "share": null,
+       "color": "35C483",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s59",
+     "category": null,
+     "total": null,
+     "width": 0.01667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s59_0",
+       "series": "#45FFAA",
+       "value": 72.74,
+       "share": null,
+       "color": "45FFAA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s5",
+      "lines": [
+       "2014-15",
+       "4,895,859"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s17",
+      "lines": [
+       "2015-16"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s29",
+      "lines": [
+       "2016-17"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s41",
+      "lines": [
+       "2017-18"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s53",
+      "lines": [
+       "2018-19"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s18",
+      "lines": [
+       "12,558,940"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s30",
+      "lines": [
+       "21,819,965"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s42",
+      "lines": [
+       "29,792,287"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s55",
+      "lines": [
+       "18,756,477"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "% of Population with Indoor Toilets in India and its 12 Largest Indian States"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s15"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Toilets",
+       "Constructed"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "89,096,566"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s59"
+      }
+     }
+    ],
+    "marker": [
+     {
+      "target": null,
+      "lines": [
+       "88.9%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s59"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "82.6%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s47"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "64.2%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s35"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "50.6%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s23"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "42.8%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s11"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Andhra"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "164145"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Gujarat",
+       "Karnataka",
+       "Madhya"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3AA6B3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Maharashtra",
+       "Rajasthan",
+       "Tamil Nadu",
+       "Uttar Pradesh",
+       "West Bengal",
+       "Telangana",
+       "Bihar",
+       "Odisha"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "7C9930"
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "Pradesh"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s59"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Pradesh"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s59"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Entire",
+       "Country"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s59"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 240
+    },
+    {
+     "role": "dashed_mark",
+     "color": "808080",
+     "width_pt": 1.5,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 10
+    },
+    {
+     "role": "grid",
+     "color": "DDDDDD",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "dashed_mark",
+     "color": "808080",
+     "width_pt": 1.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

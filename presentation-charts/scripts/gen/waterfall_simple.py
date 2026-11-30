@@ -120,7 +120,7 @@ def _fv(v, fmt):
 
 
 def half_up(v, d):
-    """v rounded half away from zero to d decimals, as the reference tool / PowerPoint / Excel print it (55.25 -> 55.3; Python's
+    """v rounded half away from zero to d decimals, as gallery / PowerPoint / Excel print it (55.25 -> 55.3; Python's
     round() gives 55.2). common.fmt_value rounds half to even; it gets the already rounded value."""
     from decimal import Decimal, ROUND_HALF_UP
     try:
@@ -210,7 +210,7 @@ def expand(sp):
             gid = '%s_%d' % (sid, j)
             if s.get('segments') and not g.get('color'):
                 # a stacked step: each series keeps one colour from the gallery series palette (first series = the
-                # total colour, then the reference-tool ramp), so the segments and the legend can be told apart
+                # total colour, then the gallery ramp), so the segments and the legend can be told apart
                 nm_ = g.get('name') or ('#%d' % j)
                 if nm_ not in seen_series:
                     pal = [default] + [c_ for c_ in C.DEFAULT_SERIES if c_.upper() != default.upper()]

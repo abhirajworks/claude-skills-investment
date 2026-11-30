@@ -1,0 +1,1582 @@
+{
+ "slide": 23,
+ "chart_type": "bubble",
+ "variant": "size_key",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Technology Markets in North America"
+     }
+    ]
+   }
+  ],
+  "text": "Technology Markets in North America",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "While San Francisco is the still the largest market for technology jobs, Toronto is the fastest growing and it offers companies significantly lower wage costs. "
+     }
+    ]
+   }
+  ],
+  "text": "While San Francisco is the still the largest market for technology jobs, Toronto is the fastest growing and it offers companies significantly lower wage costs. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.cbre.com/research-and-reports/Scoring-Tech-Talent-in-North-America-2018",
+      "text": "CBRE Scoring Tech Talent in North America 2018"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: CBRE Scoring Tech Talent in North America 2018",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   455930,
+   6489709,
+   3933718,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    464003,
+    1596712,
+    8229207,
+    4803782
+   ],
+   "chart_type": "bubble",
+   "variant": "size_key",
+   "features": [
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "bubble_size_key",
+    "color_by_category",
+    "curves",
+    "labels_inside",
+    "legend",
+    "plot_lines",
+    "point_labels",
+    "value_axis_x",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "bubble_size_key",
+    "point_labels",
+    "color_by_category"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 4,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 5,
+      "scale": "linear_sparse",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "70,000",
+       "90,000",
+       "110,000",
+       "130,000",
+       "$140,000"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 11,
+      "scale": "linear_sparse",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "-5",
+       "15",
+       "20",
+       "25",
+       "30",
+       "35",
+       "40",
+       "45",
+       "50",
+       "55",
+       "60%"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "axis_break": {
+     "count": 1,
+     "style": "parallelogram"
+    },
+    "legend": {
+     "n": 4,
+     "position": "right",
+     "swatch": [
+      "circle"
+     ]
+    },
+    "labels_inside": {
+     "n": 19,
+     "share": 0.36
+    },
+    "white_text": {
+     "n": 1
+    },
+    "curves": {
+     "n": 42
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Average Technology Salary"
+     ]
+    },
+    "plot_lines": {
+     "aliases": [
+      "crosshair_lines"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.5,
+       "color": "000000",
+       "value": 102500.796
+      },
+      {
+       "orient": "v",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.5,
+       "color": "000000",
+       "value": 19.956
+      }
+     ]
+    },
+    "bubble_size_key": {
+     "captions": [
+      "150,000",
+      "Total Tech",
+      "Jobs"
+     ],
+     "derived": true
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 52.49,
+     "T": 60.52,
+     "R": 571.51,
+     "B": 315.08,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "D.C. Boston",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Washington",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Minneapolis",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Los Angeles",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Low",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Dallas",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Seattle New York Philadelphia",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Phoenix",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Austin",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "High",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Montreal",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Denver",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Detroit",
+     "color": "FF9C52"
+    },
+    {
+     "name": "SF Bay Area",
+     "color": "2B303D"
+    },
+    {
+     "name": "Atlanta",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Toronto",
+     "color": "FF9C52"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.05038,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "D.C. Boston",
+       "value": 14364.2082,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        " D.C.",
+        "Boston"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.07433,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Washington",
+       "value": 21194.7485,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Washington"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.04594,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Minneapolis",
+       "value": 13098.7434,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "Minneapolis"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.05449,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Los Angeles",
+       "value": 15538.3792,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "Los Angeles"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.04506,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Low",
+       "value": 12847.6853,
+       "share": null,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.05584,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Low",
+       "value": 15923.9033,
+       "share": null,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.05983,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Dallas",
+       "value": 17059.8518,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "Dallas "
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.07524,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Seattle New York Philadelphia",
+       "value": 21453.7811,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Seattle",
+        "New",
+        "York",
+        "Philadelphia"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.04322,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Phoenix",
+       "value": 12322.7456,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "Phoenix"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.04196,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Austin",
+       "value": 11964.9947,
+       "share": null,
+       "color": "6E7A9C",
+       "label": [
+        "Austin"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": null,
+     "width": 0.05683,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "Low",
+       "value": 16205.4843,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": null,
+     "width": 0.03936,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "High",
+       "value": 11223.6446,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": null,
+     "total": null,
+     "width": 0.05323,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "Montreal",
+       "value": 15178.9784,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Montreal",
+        "20"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": null,
+     "total": null,
+     "width": 0.04713,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "Denver",
+       "value": 13439.7205,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Denver"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": [
+      "Growth in Technology Jobs (2012-2017)"
+     ],
+     "total": null,
+     "width": 0.04347,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": "Detroit",
+       "value": 12396.1657,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Detroit"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "category": null,
+     "total": null,
+     "width": 0.0856,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s15_0",
+       "series": "SF Bay Area",
+       "value": 24409.5572,
+       "share": null,
+       "color": "2B303D",
+       "label": [
+        "SF Bay Area"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s16",
+     "category": null,
+     "total": null,
+     "width": 0.05478,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s16_0",
+       "series": "Atlanta",
+       "value": 15619.7737,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Atlanta"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s17",
+     "category": null,
+     "total": null,
+     "width": 0.0733,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s17_0",
+       "series": "Toronto",
+       "value": 20902.4432,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Toronto"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear_sparse",
+    "ticks": [
+     {
+      "text": "70,000",
+      "value": 70000.0
+     },
+     {
+      "text": "90,000",
+      "value": 90000.0
+     },
+     {
+      "text": "110,000",
+      "value": 110000.0
+     },
+     {
+      "text": "130,000",
+      "value": 130000.0
+     },
+     {
+      "text": "$140,000",
+      "value": 140000.0
+     }
+    ]
+   },
+   "labels": {
+    "segment": [
+     {
+      "target": "s12_0",
+      "lines": [
+       "Montreal",
+       "20"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s15_0",
+      "lines": [
+       "SF Bay Area"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "Seattle",
+       "New",
+       "York",
+       "Philadelphia"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s17_0",
+      "lines": [
+       "Toronto"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s16_0",
+      "lines": [
+       "Atlanta"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       " D.C.",
+       "Boston"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13_0",
+      "lines": [
+       "Denver"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s14_0",
+      "lines": [
+       "Detroit"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Washington"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "Dallas "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Los Angeles"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Minneapolis"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "Phoenix"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_0",
+      "lines": [
+       "Austin"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s14",
+      "lines": [
+       "Growth in Technology Jobs (2012-2017)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "$140,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "130,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "110,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "90,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "70,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-5"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "15"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "25"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "30"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "35"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "45"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "50"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "55"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "size_key_caption": [
+     {
+      "target": null,
+      "lines": [
+       "150,000",
+       "Total Tech",
+       "Jobs"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Average Technology Salary"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "point_label": [
+     {
+      "target": null,
+      "lines": [
+       "Growth &",
+       "Cost"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s17"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Growth",
+       "Low Cost"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s17"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Growth &",
+       "Cost"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s17"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Growth",
+       "High Cost"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s17"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Houston"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Chicago"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "High"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "2B303D"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "High"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF9C52"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Low"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "6E7A9C"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Low"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 18
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "size_key",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "2B303D",
+     "size": 329199.4052746562
+    },
+    {
+     "fill": "A9CF41",
+     "size": 254299.44043395293
+    },
+    {
+     "fill": "A9CF41",
+     "size": 248199.48938028177
+    },
+    {
+     "fill": "FF9C52",
+     "size": 241399.65928059432
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 160799.5905897618
+    },
+    {
+     "fill": "A9CF41",
+     "size": 145099.74210446305
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 140099.73895095356
+    },
+    {
+     "fill": "FF9C52",
+     "size": 134799.73886953367
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 133399.680564827
+    },
+    {
+     "fill": "FF9C52",
+     "size": 127299.75208554252
+    },
+    {
+     "fill": "A9CF41",
+     "size": 113999.77674598165
+    },
+    {
+     "fill": "FF9C52",
+     "size": 99799.75180757158
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 94799.76521613536
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 91199.80424281785
+    },
+    {
+     "fill": "FF9C52",
+     "size": 84899.74495386526
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 83899.80110928495
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 79099.79477984706
+    },
+    {
+     "fill": "FF9C52",
+     "size": 69599.8410451418
+    },
+    {
+     "fill": "2B303D",
+     "size": 3719.9996815509003
+    },
+    {
+     "fill": "FF9C52",
+     "size": 3719.9996815509003
+    },
+    {
+     "fill": "6E7A9C",
+     "size": 3719.9996815509003
+    },
+    {
+     "fill": "A9CF41",
+     "size": 3719.9996815509003
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

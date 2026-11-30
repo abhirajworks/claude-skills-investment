@@ -1,0 +1,2026 @@
+{
+ "slide": 218,
+ "chart_type": "bar_horizontal_stacked_100",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Aquatic Litter Materials and Sources"
+     }
+    ]
+   }
+  ],
+  "text": "Aquatic Litter Materials and Sources",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   408670,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Plastics are the most common material across all aquatic environments. The most common litter source was take-out items like plastic bags and food wrappers."
+     }
+    ]
+   }
+  ],
+  "text": "Plastics are the most common material across all aquatic environments. The most common litter source was take-out items like plastic bags and food wrappers.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit fontScale=\"92500\"/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1215795,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "hlink": "https://www.nature.com/articles/s41893-021-00720-8",
+      "text": "Nature Sustainability"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: Nature Sustainability",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   402970,
+   6489709,
+   6094489,
+   261610
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    533153,
+    1750913,
+    4114800,
+    4791456
+   ],
+   "chart_type": "bar_horizontal_stacked_100",
+   "variant": "sub_chart",
+   "features": [
+    "axis_title",
+    "chart_titles",
+    "labels_inside",
+    "legend",
+    "seg_labels_pct",
+    "segment_order_varies"
+   ],
+   "semantic": [
+    "seg_labels_pct",
+    "chart_titles"
+   ],
+   "options": {
+    "legend": {
+     "n": 4,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 15,
+     "share": 0.47
+    },
+    "segment_order_varies": {
+     "stacks": 8,
+     "key_sources": {
+      "legend": 29
+     },
+     "n_conflicts": 2,
+     "conflicts": [
+      [
+       "Glass/ceramics",
+       "Metal"
+      ],
+      [
+       "Metal",
+       "Glass/ceramics"
+      ]
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Materials"
+     ]
+    },
+    "chart_titles": {
+     "texts": [
+      "Materials"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "table_columns_left": {
+     "cells": 12,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 56.38,
+     "T": 24.9,
+     "R": 323.35,
+     "B": 344.83,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5002,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.75
+   },
+   "series": [
+    {
+     "name": "Plastics",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Metal",
+     "color": "D98545"
+    },
+    {
+     "name": "Glass/ceramics",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Others",
+     "color": "CAC8C8"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Deep seafloor"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Plastics",
+       "value": 77.2445,
+       "share": 0.77267,
+       "color": "43C2D1",
+       "label": [
+        "77%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Metal",
+       "value": 13.1112,
+       "share": 0.13115,
+       "color": "D98545",
+       "label": [
+        "13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Glass/ceramics",
+       "value": 3.9142,
+       "share": 0.03915,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Others",
+       "value": 5.7007,
+       "share": 0.05702,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Nearshore seafloor"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Plastics",
+       "value": 64.2337,
+       "share": 0.64253,
+       "color": "43C2D1",
+       "label": [
+        "64%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Metal",
+       "value": 13.5366,
+       "share": 0.13541,
+       "color": "D98545",
+       "label": [
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Glass/ceramics",
+       "value": 8.101,
+       "share": 0.08103,
+       "color": "C4EB5E",
+       "label": [
+        "8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Others",
+       "value": 14.0994,
+       "share": 0.14104,
+       "color": "CAC8C8",
+       "label": [
+        "14%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Open waters"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Plastics",
+       "value": 96.7401,
+       "share": 0.96769,
+       "color": "43C2D1",
+       "label": [
+        "97%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Metal",
+       "value": 1.7577,
+       "share": 0.01758,
+       "color": "D98545",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Glass/ceramics",
+       "value": 0.3325,
+       "share": 0.00333,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Others",
+       "value": 1.1402,
+       "share": 0.01141,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Nearshore waters"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Plastics",
+       "value": 94.2009,
+       "share": 0.94229,
+       "color": "43C2D1",
+       "label": [
+        "94%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Glass/ceramics",
+       "value": 0.4778,
+       "share": 0.00478,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Metal",
+       "value": 0.1988,
+       "share": 0.00199,
+       "color": "D98545",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Others",
+       "value": 5.093,
+       "share": 0.05094,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Shoreline"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Plastics",
+       "value": 82.7647,
+       "share": 0.82789,
+       "color": "43C2D1",
+       "label": [
+        "83%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Glass/ceramics",
+       "value": 4.2845,
+       "share": 0.04286,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Metal",
+       "value": 4.1029,
+       "share": 0.04104,
+       "color": "D98545",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Others",
+       "value": 8.8184,
+       "share": 0.08821,
+       "color": "CAC8C8",
+       "label": [
+        "9%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Riverbed"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Plastics",
+       "value": 48.9357,
+       "share": 0.4895,
+       "color": "43C2D1",
+       "label": [
+        "49%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Glass/ceramics",
+       "value": 16.5431,
+       "share": 0.16548,
+       "color": "C4EB5E",
+       "label": [
+        "17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Metal",
+       "value": 16.0237,
+       "share": 0.16028,
+       "color": "D98545",
+       "label": [
+        "16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Others",
+       "value": 18.4681,
+       "share": 0.18474,
+       "color": "CAC8C8",
+       "label": [
+        "18%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "River waters"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Plastics",
+       "value": 95.179,
+       "share": 0.95207,
+       "color": "43C2D1",
+       "label": [
+        "95%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Metal",
+       "value": 0.9762,
+       "share": 0.00976,
+       "color": "D98545",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Glass/ceramics",
+       "value": 0.7957,
+       "share": 0.00796,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "Others",
+       "value": 3.0196,
+       "share": 0.0302,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s6",
+      "lines": [
+       "River",
+       "waters"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Riverbed"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Shoreline"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Nearshore",
+       "waters"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Open",
+       "waters"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Nearshore",
+       "seafloor"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Deep",
+       "seafloor"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s6_0",
+      "lines": [
+       "95%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "49%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "18%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "83%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "94%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "97%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "64%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "77%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Materials"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Plastics"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Glass/ceramics"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "C4EB5E"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Metal"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "D98545"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Others"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "CAC8C8"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 112
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    4798258,
+    1750913,
+    4114800,
+    4791456
+   ],
+   "chart_type": "bar_horizontal_stacked_100",
+   "variant": "sub_chart",
+   "features": [
+    "axis_title",
+    "chart_titles",
+    "labels_inside",
+    "legend",
+    "seg_labels_pct",
+    "segment_order_varies"
+   ],
+   "semantic": [
+    "seg_labels_pct",
+    "chart_titles"
+   ],
+   "options": {
+    "legend": {
+     "n": 3,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 19,
+     "share": 0.54
+    },
+    "segment_order_varies": {
+     "stacks": 8,
+     "key_sources": {
+      "legend": 24,
+      "fill": 5
+     },
+     "n_conflicts": 4,
+     "conflicts": [
+      [
+       "Industrial/household",
+       "Ocean/waterway"
+      ],
+      [
+       "Ocean/waterway",
+       "Industrial/household"
+      ],
+      [
+       "Ocean/waterway",
+       "Take-out consumer"
+      ],
+      [
+       "Take-out consumer",
+       "Ocean/waterway"
+      ]
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Sources"
+     ]
+    },
+    "chart_titles": {
+     "texts": [
+      "Sources"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "table_columns_left": {
+     "cells": 12,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 2.92,
+     "T": 24.9,
+     "R": 270.86,
+     "B": 344.83,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5002,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.75
+   },
+   "series": [
+    {
+     "name": "Take-out consumer",
+     "color": "35C483"
+    },
+    {
+     "name": "Industrial/household",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Ocean/waterway",
+     "color": "EA4D34"
+    },
+    {
+     "name": "#CAC8C8",
+     "color": "CAC8C8"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Deep seafloor"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Take-out consumer",
+       "value": 79.694,
+       "share": 0.79873,
+       "color": "35C483",
+       "label": [
+        "80%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Industrial/household",
+       "value": 10.5761,
+       "share": 0.106,
+       "color": "6E7A9C",
+       "label": [
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Ocean/waterway",
+       "value": 8.915,
+       "share": 0.08935,
+       "color": "EA4D34",
+       "label": [
+        "9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "#CAC8C8",
+       "value": 0.5913,
+       "share": 0.00593,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Nearshore seafloor"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Take-out consumer",
+       "value": 63.1636,
+       "share": 0.63305,
+       "color": "35C483",
+       "label": [
+        "63%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Ocean/waterway",
+       "value": 19.5473,
+       "share": 0.19591,
+       "color": "EA4D34",
+       "label": [
+        "20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Industrial/household",
+       "value": 12.3043,
+       "share": 0.12332,
+       "color": "6E7A9C",
+       "label": [
+        "12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "#CAC8C8",
+       "value": 4.7612,
+       "share": 0.04772,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Open waters"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Ocean/waterway",
+       "value": 65.9419,
+       "share": 0.6609,
+       "color": "EA4D34",
+       "label": [
+        "66%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Take-out consumer",
+       "value": 24.5997,
+       "share": 0.24655,
+       "color": "35C483",
+       "label": [
+        "25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Industrial/household",
+       "value": 8.1382,
+       "share": 0.08156,
+       "color": "6E7A9C",
+       "label": [
+        "8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "#CAC8C8",
+       "value": 1.0966,
+       "share": 0.01099,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Nearshore waters"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Take-out consumer",
+       "value": 86.6588,
+       "share": 0.86853,
+       "color": "35C483",
+       "label": [
+        "87%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Ocean/waterway",
+       "value": 8.101,
+       "share": 0.08119,
+       "color": "EA4D34",
+       "label": [
+        "8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Industrial/household",
+       "value": 4.8591,
+       "share": 0.0487,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "#CAC8C8",
+       "value": 0.1579,
+       "share": 0.00158,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Shoreline"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Take-out consumer",
+       "value": 76.2864,
+       "share": 0.76457,
+       "color": "35C483",
+       "label": [
+        "76%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Ocean/waterway",
+       "value": 11.3979,
+       "share": 0.11423,
+       "color": "EA4D34",
+       "label": [
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Industrial/household",
+       "value": 4.8755,
+       "share": 0.04886,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "#CAC8C8",
+       "value": 7.2166,
+       "share": 0.07233,
+       "color": "CAC8C8",
+       "label": [
+        "7%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Riverbed"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Take-out consumer",
+       "value": 49.254,
+       "share": 0.49364,
+       "color": "35C483",
+       "label": [
+        "49%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Ocean/waterway",
+       "value": 27.032,
+       "share": 0.27093,
+       "color": "EA4D34",
+       "label": [
+        "27%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Industrial/household",
+       "value": 22.3542,
+       "share": 0.22404,
+       "color": "6E7A9C",
+       "label": [
+        "22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "#CAC8C8",
+       "value": 1.1361,
+       "share": 0.01139,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "River waters"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Take-out consumer",
+       "value": 87.8441,
+       "share": 0.88041,
+       "color": "35C483",
+       "label": [
+        "88%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Ocean/waterway",
+       "value": 8.9749,
+       "share": 0.08995,
+       "color": "EA4D34",
+       "label": [
+        "9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Industrial/household",
+       "value": 1.3834,
+       "share": 0.01386,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "#CAC8C8",
+       "value": 1.5744,
+       "share": 0.01578,
+       "color": "CAC8C8",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s6",
+      "lines": [
+       "River",
+       "waters"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Riverbed"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Shoreline"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Nearshore",
+       "waters"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Open",
+       "waters"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Nearshore",
+       "seafloor"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Deep",
+       "seafloor"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s6_1",
+      "lines": [
+       "9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "88%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "22%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "27%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "49%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "76%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "87%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "66%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "12%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "63%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "80%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Sources"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Take-out consumer"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "35C483"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Ocean/waterway"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "EA4D34"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Industrial/household"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "6E7A9C"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 112
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

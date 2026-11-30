@@ -1,0 +1,432 @@
+{
+ "slide": 197,
+ "chart_type": "stacked_column_breakout",
+ "variant": "plain",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Vodafone Data Penetration"
+     }
+    ]
+   }
+  ],
+  "text": "Vodafone Data Penetration",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Only 34% of Vodafone data customers are using more than 500 MB per month, leaving significant upside as data usage grows."
+     }
+    ]
+   }
+  ],
+  "text": "Only 34% of Vodafone data customers are using more than 500 MB per month, leaving significant upside as data usage grows.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source Company data"
+     }
+    ]
+   }
+  ],
+  "text": "Source Company data",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6524218,
+   1481496,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1752600,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_breakout",
+   "variant": "plain",
+   "features": [
+    "breakout_lines",
+    "highlight_series",
+    "labels_inside",
+    "seg_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "highlight_series",
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 12,
+     "share": 0.86
+    },
+    "white_text": {
+     "n": 6
+    },
+    "breakout_lines": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "sloped": 1,
+      "h": 1
+     },
+     "pen_class": "breakout_line"
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 6,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 71.3,
+     "T": 61.47,
+     "R": 525.04,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Do Not Use Data",
+     "color": "FF0000"
+    },
+    {
+     "name": "Use Data",
+     "color": "80C6E4"
+    },
+    {
+     "name": "<",
+     "color": "477793"
+    },
+    {
+     "name": "#558BA7",
+     "color": "558BA7"
+    },
+    {
+     "name": "#639DBB",
+     "color": "639DBB"
+    },
+    {
+     "name": "+",
+     "color": "71B1CF"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "All Customers"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Do Not Use Data",
+       "value": 49.75,
+       "share": null,
+       "color": "FF0000",
+       "label": [
+        "Do Not Use Data",
+        "50%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Use Data",
+       "value": 49.75,
+       "share": null,
+       "color": "80C6E4",
+       "label": [
+        "Use Data",
+        "50%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Data Customers"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "<",
+       "value": 36.1819,
+       "share": null,
+       "color": "477793",
+       "label": [
+        "<100 MB",
+        "36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "#558BA7",
+       "value": 15.0758,
+       "share": null,
+       "color": "558BA7",
+       "label": [
+        "100-250 MB",
+        "15%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "#639DBB",
+       "value": 14.0706,
+       "share": null,
+       "color": "639DBB",
+       "label": [
+        "250-500 MB",
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "+",
+       "value": 34.1718,
+       "share": null,
+       "color": "71B1CF",
+       "label": [
+        "500 MB +",
+        "34%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "All Customers"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Data Customers"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Do Not Use Data",
+       "50%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Use Data",
+       "50%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "<100 MB",
+       "36%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "100-250 MB",
+       "15%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "250-500 MB",
+       "14%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "500 MB +",
+       "34%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 24
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

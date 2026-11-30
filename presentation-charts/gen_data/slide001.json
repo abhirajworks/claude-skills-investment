@@ -1,0 +1,1211 @@
+{
+ "slide": 1,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "World’s Largest Unicorns"
+     }
+    ]
+   }
+  ],
+  "text": "World’s Largest Unicorns",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Twelve of the 20 unicorns with over $10B value are in the US, 5 in China and 3 in the rest of the world."
+     }
+    ]
+   }
+  ],
+  "text": "Twelve of the 20 unicorns with over $10B value are in the US, 5 in China and 3 in the rest of the world.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1219200,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: CB Insights"
+     }
+    ]
+   }
+  ],
+  "text": "Source: CB Insights",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "col_totals",
+    "data_rows",
+    "fill_repeats_in_stack",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "one_hue_per_column",
+    "pct_of_total_row",
+    "rotated_text",
+    "seg_labels_name_value",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "seg_labels_name_value",
+    "col_totals",
+    "grand_total",
+    "pct_of_total_row",
+    "one_hue_per_column"
+   ],
+   "options": {
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 17,
+     "share": 0.41
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "rotated_text": {
+     "n": 5,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "43C2D1",
+      "8695BD",
+      "A9CF41"
+     ]
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "$523B"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "pct_of_total_row": {},
+    "one_hue_per_column": {
+     "stacks": 3,
+     "hues": 3
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 32.41,
+     "T": 38.42,
+     "R": 602.83,
+     "B": 329.04,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Uber",
+     "color": "43C2D1"
+    },
+    {
+     "name": "WeWork",
+     "color": "43C2D1"
+    },
+    {
+     "name": "JUUL Labs",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Airbnb",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Stripe",
+     "color": "43C2D1"
+    },
+    {
+     "name": "SpaceX",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Lyft",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Epic Games",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Palantir Technologies",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Samumed",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Pinterest",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Infor",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Bytedance",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Didi Chuxing",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Lu.com",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Bitmain Technologies",
+     "color": "A9CF41"
+    },
+    {
+     "name": "DJI Innovations",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Global Switch",
+     "color": "8695BD"
+    },
+    {
+     "name": "Grab",
+     "color": "8695BD"
+    },
+    {
+     "name": "One mmunications",
+     "color": "8695BD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "United States"
+     ],
+     "total": [
+      "$300B"
+     ],
+     "width": 300.003,
+     "width_kind": "value",
+     "total_label_value": 300.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Uber",
+       "value": 72.06,
+       "share": 0.2402,
+       "color": "43C2D1",
+       "label": [
+        "Uber $72B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "WeWork",
+       "value": 47.04,
+       "share": 0.1568,
+       "color": "43C2D1",
+       "label": [
+        "WeWork $47B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "JUUL Labs",
+       "value": 38.031,
+       "share": 0.12677,
+       "color": "43C2D1",
+       "label": [
+        "JUUL Labs $38B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Airbnb",
+       "value": 29.274,
+       "share": 0.09758,
+       "color": "43C2D1",
+       "label": [
+        "Airbnb $29B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Stripe",
+       "value": 20.268,
+       "share": 0.06756,
+       "color": "43C2D1",
+       "label": [
+        "Stripe $20B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "SpaceX",
+       "value": 18.534,
+       "share": 0.06178,
+       "color": "43C2D1",
+       "label": [
+        "SpaceX $19B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Lyft",
+       "value": 15.114,
+       "share": 0.05038,
+       "color": "43C2D1",
+       "label": [
+        "Lyft $15B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Epic Games",
+       "value": 15.012,
+       "share": 0.05004,
+       "color": "43C2D1",
+       "label": [
+        "Epic Games $15B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "Palantir Technologies",
+       "value": 12.195,
+       "share": 0.04065,
+       "color": "43C2D1",
+       "label": [
+        "Palantir Technologies $12B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Samumed",
+       "value": 12.009,
+       "share": 0.04003,
+       "color": "43C2D1",
+       "label": [
+        "Samumed $12B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_10",
+       "series": "Pinterest",
+       "value": 10.458,
+       "share": 0.03486,
+       "color": "43C2D1",
+       "label": [
+        "Pinterest $10B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_11",
+       "series": "Infor",
+       "value": 10.008,
+       "share": 0.03336,
+       "color": "43C2D1",
+       "label": [
+        "Infor $10B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "China"
+     ],
+     "total": [
+      "$191B"
+     ],
+     "width": 191.0019,
+     "width_kind": "value",
+     "total_label_value": 191.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Bytedance",
+       "value": 75.0,
+       "share": 0.39267,
+       "color": "A9CF41",
+       "label": [
+        "Bytedance $75B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Didi Chuxing",
+       "value": 56.0012,
+       "share": 0.2932,
+       "color": "A9CF41",
+       "label": [
+        "Didi Chuxing $56B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Lu.com",
+       "value": 37.9994,
+       "share": 0.19895,
+       "color": "A9CF41",
+       "label": [
+        "Lu.com $38B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Bitmain Technologies",
+       "value": 12.0005,
+       "share": 0.06283,
+       "color": "A9CF41",
+       "label": [
+        "Bitmain Technologies $12B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "DJI Innovations",
+       "value": 10.0008,
+       "share": 0.05236,
+       "color": "A9CF41",
+       "label": [
+        "DJI Innovations $10B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Rest of World"
+     ],
+     "total": [
+      "$32B"
+     ],
+     "width": 32.0,
+     "width_kind": "value",
+     "total_label_value": 32.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Global Switch",
+       "value": 11.055,
+       "share": 0.34547,
+       "color": "8695BD",
+       "label": [
+        "Global Switch $11B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Grab",
+       "value": 10.9712,
+       "share": 0.34285,
+       "color": "8695BD",
+       "label": [
+        "Grab $11B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "One mmunications",
+       "value": 9.9738,
+       "share": 0.31168,
+       "color": "8695BD",
+       "label": [
+        "$10B",
+        "One97",
+        "Communications"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "United States"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "China"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Rest of",
+       "World"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Uber $72B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "WeWork $47B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "JUUL Labs $38B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Airbnb $29B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Stripe $20B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "SpaceX $19B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Lyft $15B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Epic Games $15B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "Palantir Technologies $12B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_9",
+      "lines": [
+       "Samumed $12B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_10",
+      "lines": [
+       "Pinterest $10B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_11",
+      "lines": [
+       "Infor $10B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Bytedance $75B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Didi Chuxing $56B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Lu.com $38B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Bitmain Technologies $12B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "DJI Innovations $10B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Global Switch $11B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Grab $11B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "$10B",
+       "One97",
+       "Communications"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$300B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$191B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$32B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "57%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "37%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": null,
+      "lines": [
+       "% of Total Value"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "$523B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Uber $",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 81
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

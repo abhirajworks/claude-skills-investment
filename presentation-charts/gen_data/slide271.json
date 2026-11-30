@@ -1,0 +1,1557 @@
+{
+ "slide": 271,
+ "chart_type": "marimekko",
+ "variant": "avg_line",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Air Travel CO"
+     },
+     {
+      "rPr": {
+       "baseline": "-25000"
+      },
+      "text": "2"
+     },
+     {
+      "rPr": {},
+      "text": " "
+     },
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Emissions"
+     }
+    ],
+    "end_rPr": {}
+   }
+  ],
+  "text": "Air Travel CO2 Emissions",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+  "xfrm_emu": [
+   410008,
+   145029,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Ten countries account for 60% of air travel emissions with US and China at the top. 41% of emissions are from domestic and 59% from international flights."
+     }
+    ]
+   }
+  ],
+  "text": "Ten countries account for 60% of air travel emissions with US and China at the top. 41% of emissions are from domestic and 59% from international flights.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   410008,
+   899657,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://theicct.org/sites/default/files/publications/ICCT_CO2-commercl-aviation-2018_20190918.pdf",
+      "text": "International Council on Clean Transportation"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: International Council on Clean Transportation",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   395486,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    395486,
+    1483009,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "avg_line",
+   "features": [
+    "axis_title",
+    "col_totals",
+    "fill_repeats_in_stack",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "ref_line",
+    "rotated_text",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total"
+   ],
+   "options": {
+    "ref_line": {
+     "count": 1,
+     "orient": [
+      "h"
+     ],
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "custom[7.0, 4.0, 7.0, 4.0]"
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 2,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 21,
+     "share": 0.31
+    },
+    "labels_above": {
+     "stacks": 13,
+     "labelled": 11
+    },
+    "rotated_text": {
+     "n": 7,
+     "angles": [
+      -45
+     ],
+     "glyph_runs": 0
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "A9CF41"
+     ]
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "747MMT"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 11,
+     "labelled": 11
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "CO₂ Emissions in Millions of Metric Tons"
+     ]
+    },
+    "negatives": {
+     "labels": [
+      "(24%)",
+      "(13%)",
+      "(4%)",
+      "(3%)"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 31.76,
+     "T": 53.4,
+     "R": 612.55,
+     "B": 322.48,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 7.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "Domestic",
+     "color": "43C2D1"
+    },
+    {
+     "name": "International",
+     "color": "A9CF41"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "United States"
+     ],
+     "total": [
+      "182 (24%)"
+     ],
+     "width": 182.0,
+     "width_kind": "value",
+     "total_label_value": 182.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Domestic",
+       "value": 126.1679,
+       "share": 0.69323,
+       "color": "43C2D1",
+       "label": [
+        "126"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "International",
+       "value": 55.8321,
+       "share": 0.30677,
+       "color": "A9CF41",
+       "label": [
+        "56"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "China"
+     ],
+     "total": [
+      "95 (13%)"
+     ],
+     "width": 95.0,
+     "width_kind": "value",
+     "total_label_value": 95.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Domestic",
+       "value": 64.5981,
+       "share": 0.67998,
+       "color": "43C2D1",
+       "label": [
+        "65"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "International",
+       "value": 30.4019,
+       "share": 0.32002,
+       "color": "A9CF41",
+       "label": [
+        "30"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "UK Japan"
+     ],
+     "total": [
+      "30 (4%)"
+     ],
+     "width": 30.0,
+     "width_kind": "value",
+     "total_label_value": 30.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Domestic",
+       "value": 1.5171,
+       "share": 0.05057,
+       "color": "43C2D1",
+       "label": [
+        "2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "International",
+       "value": 28.4829,
+       "share": 0.94943,
+       "color": "A9CF41",
+       "label": [
+        "28"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Germany"
+     ],
+     "total": [
+      "23 (3%)"
+     ],
+     "width": 23.0,
+     "width_kind": "value",
+     "total_label_value": 23.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Domestic",
+       "value": 9.2375,
+       "share": 0.40163,
+       "color": "43C2D1",
+       "label": [
+        "9"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "International",
+       "value": 13.7625,
+       "share": 0.59837,
+       "color": "A9CF41",
+       "label": [
+        "14"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "India"
+     ],
+     "total": [
+      "22 (3%)"
+     ],
+     "width": 22.0,
+     "width_kind": "value",
+     "total_label_value": 22.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Domestic",
+       "value": 1.5158,
+       "share": 0.0689,
+       "color": "43C2D1",
+       "label": [
+        "2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "International",
+       "value": 20.4842,
+       "share": 0.9311,
+       "color": "A9CF41",
+       "label": [
+        "21"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "UAE"
+     ],
+     "total": [
+      "19 (3%)"
+     ],
+     "width": 19.0,
+     "width_kind": "value",
+     "total_label_value": 19.0,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Domestic",
+       "value": 10.5743,
+       "share": 0.55654,
+       "color": "43C2D1",
+       "label": [
+        "11"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "International",
+       "value": 8.4257,
+       "share": 0.44346,
+       "color": "A9CF41",
+       "label": [
+        "9"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Spain Australia"
+     ],
+     "total": [
+      "21 (3%)"
+     ],
+     "width": 21.0,
+     "width_kind": "value",
+     "total_label_value": 21.0,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Domestic",
+       "value": 0.0013,
+       "share": 6e-05,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "International",
+       "value": 20.9987,
+       "share": 0.99994,
+       "color": "A9CF41",
+       "label": [
+        "21"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": [
+      "19 (2%)"
+     ],
+     "width": 18.9999,
+     "width_kind": "value",
+     "total_label_value": 19.0,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Domestic",
+       "value": 2.9497,
+       "share": 0.15525,
+       "color": "43C2D1",
+       "label": [
+        "3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "International",
+       "value": 16.0502,
+       "share": 0.84475,
+       "color": "A9CF41",
+       "label": [
+        "16"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "France"
+     ],
+     "total": [
+      "19 (3%)"
+     ],
+     "width": 19.0,
+     "width_kind": "value",
+     "total_label_value": 19.0,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Domestic",
+       "value": 6.6519,
+       "share": 0.3501,
+       "color": "43C2D1",
+       "label": [
+        "7"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "International",
+       "value": 12.3481,
+       "share": 0.6499,
+       "color": "A9CF41",
+       "label": [
+        "12"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": [
+      "19 (3%)"
+     ],
+     "width": 19.0,
+     "width_kind": "value",
+     "total_label_value": 19.0,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Domestic",
+       "value": 4.4933,
+       "share": 0.23649,
+       "color": "43C2D1",
+       "label": [
+        "5"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "International",
+       "value": 14.5067,
+       "share": 0.76351,
+       "color": "A9CF41",
+       "label": [
+        "15"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "Rest of the World"
+     ],
+     "total": [
+      "297 (40%)"
+     ],
+     "width": 297.0,
+     "width_kind": "value",
+     "total_label_value": 297.0,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "Domestic",
+       "value": 75.141,
+       "share": 0.253,
+       "color": "43C2D1",
+       "label": [
+        "75"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s10_1",
+       "series": "International",
+       "value": 221.859,
+       "share": 0.747,
+       "color": "A9CF41",
+       "label": [
+        "222"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "United States"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "China"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "UK",
+       "Japan"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Germany"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "India"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "UAE"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Spain",
+       "Australia"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "France"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Rest of the World"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "126"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "56"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "65"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "30"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "28"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "9"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "14"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "21"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "11"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "9"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "21"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "3"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "16"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "7"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_1",
+      "lines": [
+       "12"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_0",
+      "lines": [
+       "5"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_1",
+      "lines": [
+       "15"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_0",
+      "lines": [
+       "75"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_1",
+      "lines": [
+       "222"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "182",
+       "(24%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "95",
+       "(13%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "30",
+       "(4%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "23",
+       "(3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "22",
+       "(3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "19",
+       "(3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "21",
+       "(3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "19",
+       "(2%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "19",
+       "(3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "19",
+       "(3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "297",
+       "(40%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "World-",
+       "wide",
+       "41%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s10"
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "747MMT"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "CO₂ Emissions in Millions of Metric Tons"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Domestic"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "International"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 89
+    },
+    {
+     "role": "ref_line",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

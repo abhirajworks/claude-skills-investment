@@ -1,0 +1,3034 @@
+{
+ "slide": 29,
+ "chart_type": "waterfall",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Apple’s Q4 Rebound"
+     }
+    ]
+   }
+  ],
+  "text": "Apple’s Q4 Rebound",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Apple’s revenue was up from Q4 2016. While iPhone’s accounted for 55% of revenue, the biggest revenue growth came from services."
+     }
+    ]
+   }
+  ],
+  "text": "Apple’s revenue was up from Q4 2016. While iPhone’s accounted for 55% of revenue, the biggest revenue growth came from services.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1143000,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Company Information"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company Information",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   474754,
+   6489709,
+   3933718,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    4465094,
+    4239260,
+    3990340,
+    2313940
+   ],
+   "chart_type": "waterfall",
+   "variant": "sub_chart",
+   "features": [
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "col_totals",
+    "color_by_category",
+    "connectors",
+    "labels_above",
+    "negatives",
+    "total_bar"
+   ],
+   "semantic": [
+    "negatives",
+    "col_totals",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      0.6
+     ]
+    },
+    "axis_break": {
+     "count": 2,
+     "style": "zigzag"
+    },
+    "labels_above": {
+     "stacks": 7,
+     "labelled": 6
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Revenue Growth by Region ($ billions)"
+     ]
+    },
+    "connectors": {
+     "count": 6,
+     "width_pt": [
+      0.6
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 6
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 7,
+     "kinds": {
+      "start": 1,
+      "delta": 5,
+      "end": 1
+     },
+     "seq": "S+++-+E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "color_by_category": {
+     "colors": 5,
+     "deltas": 5,
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 7,
+     "labelled": 6,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "-$0.5B"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Revenue Growth by Region ($ billions)"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 6.63,
+     "T": 30.46,
+     "R": 306.76,
+     "B": 147.58,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5003,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 0.6
+   },
+   "series": [
+    {
+     "name": "#7C9930",
+     "color": "7C9930"
+    },
+    {
+     "name": "#164145",
+     "color": "164145"
+    },
+    {
+     "name": "#27717A",
+     "color": "27717A"
+    },
+    {
+     "name": "#3AA6B3",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#69EAFA",
+     "color": "69EAFA"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Q4 2016"
+     ],
+     "total": [
+      "$46.9B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#7C9930",
+       "value": 2.4555,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Americas"
+     ],
+     "total": [
+      "$2.9B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#164145",
+       "value": 2.8732,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Europe"
+     ],
+     "total": [
+      "$2.2B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#27717A",
+       "value": 2.1694,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "China"
+     ],
+     "total": [
+      "$1.0B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#3AA6B3",
+       "value": 1.0171,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Japan"
+     ],
+     "total": null,
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#43C2D1",
+       "value": 0.4665,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Rest of Pacific"
+     ],
+     "total": [
+      "$0.1B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#69EAFA",
+       "value": 0.1402,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Q4 2017"
+     ],
+     "total": [
+      "$52.6B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#7C9930",
+       "value": 8.189,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Q4 2016"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Americas"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Europe"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "China"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Japan"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Rest of",
+       "Pacific"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Q4 2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$46.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$2.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$2.2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$1.0B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$0.1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$52.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Revenue Growth by Region ($ billions)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "-$0.5B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.6,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 28
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 0.6,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.6,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.6,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    455930,
+    1728146,
+    3990340,
+    2313940
+   ],
+   "chart_type": "stacked_column",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "cagr_column",
+    "chart_titles",
+    "col_totals",
+    "labels_above",
+    "legend",
+    "legend_inline",
+    "marker_series",
+    "negatives",
+    "underlined_text"
+   ],
+   "semantic": [
+    "negatives",
+    "cagr_column",
+    "col_totals",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      0.6
+     ]
+    },
+    "legend": {
+     "n": 5,
+     "position": "right",
+     "swatch": [
+      "line_dash",
+      "square"
+     ],
+     "line_samples": 1
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "CAGR"
+     ]
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "cagr_column": {
+     "columns": [
+      {
+       "kind": "cagr",
+       "side": "right",
+       "header": "CAGR",
+       "cells": [
+        {
+         "text": "Q4 2015-17",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "1%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "-5%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "3%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "16%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "1%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "marker_series": {
+     "count": 3,
+     "width_pt": [
+      1.2
+     ],
+     "dash": [
+      "custom"
+     ],
+     "color": [
+      "55565A"
+     ],
+     "geometry": {
+      "h": 3
+     },
+     "pen_class": "marker",
+     "legend_sample": true
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": "Net sales",
+       "anchor": {
+        "stack": "s2",
+        "segment": "s2_3"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Cost of sales",
+       "anchor": {
+        "stack": "s2",
+        "segment": "s2_2"
+       },
+       "multiline": false
+      },
+      {
+       "text": "R&D",
+       "anchor": {
+        "stack": "s2",
+        "segment": "s2_2"
+       },
+       "multiline": false
+      },
+      {
+       "text": "SG&A",
+       "anchor": {
+        "stack": "s2",
+        "segment": "s2_0"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": true,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "-$35B",
+      "-$39B"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Quarterly P&L Comparison ($ billions)"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 0.66,
+     "T": 28.98,
+     "R": 207.28,
+     "B": 151.77,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 0.6
+   },
+   "series": [
+    {
+     "name": "SG&A",
+     "color": "69EAFA"
+    },
+    {
+     "name": "R&D",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Cost of sales",
+     "color": "164145"
+    },
+    {
+     "name": "Net sales",
+     "color": "A9CF41"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Q4 2015"
+     ],
+     "total": [
+      "$52B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "SG&A",
+       "value": 2.1464,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "R&D",
+       "value": 1.2862,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Cost of sales",
+       "value": 17.9329,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Net sales",
+       "value": 29.8374,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Q4 2016"
+     ],
+     "total": [
+      "$47B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "SG&A",
+       "value": 2.0174,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "R&D",
+       "value": 1.489,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Cost of sales",
+       "value": 16.8239,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Net sales",
+       "value": 27.1439,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Q4 2017"
+     ],
+     "total": [
+      "$53B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "SG&A",
+       "value": 2.2098,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "R&D",
+       "value": 1.7365,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Cost of sales",
+       "value": 18.9147,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Net sales",
+       "value": 30.4618,
+       "share": null,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$52B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$47B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$53B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_bottom": [
+     {
+      "target": "s2",
+      "lines": [
+       "-$39B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Q4 2015"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Q4 2016"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Q4 2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-$37B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Operating",
+       "income"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-$35B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "cagr_cell": [
+     {
+      "target": null,
+      "lines": [
+       "CAGR"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Q4 2015-17"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s2"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Quarterly P&L Comparison ($ billions)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Net sales"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Cost of sales"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "164145"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "R&D"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3AA6B3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "SG&A"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "69EAFA"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "cagr_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.6,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "dashed_mark",
+     "color": "55565A",
+     "width_pt": 1.2,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 3
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.6,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "dashed_mark",
+     "color": "55565A",
+     "width_pt": 1.2,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    4447574,
+    1727147,
+    3337900,
+    2317000
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "bold_text",
+    "cagr_column",
+    "chart_titles",
+    "connectors",
+    "labels_inside",
+    "legend",
+    "negatives",
+    "side_total_value",
+    "underlined_text",
+    "white_text"
+   ],
+   "semantic": [
+    "negatives",
+    "cagr_column",
+    "chart_titles"
+   ],
+   "options": {
+    "legend": {
+     "n": 5,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 15,
+     "share": 0.44
+    },
+    "bold_text": {
+     "n": 2,
+     "examples": [
+      "Total",
+      "%"
+     ]
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "CAGR"
+     ]
+    },
+    "white_text": {
+     "n": 6
+    },
+    "cagr_column": {
+     "columns": [
+      {
+       "kind": "cagr",
+       "side": "right",
+       "header": "CAGR Total",
+       "cells": [
+        {
+         "text": "Q4 2013-17",
+         "anchor": {},
+         "bold": false
+        },
+        {
+         "text": "14%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "19%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "6%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "-6%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "10%",
+         "anchor": {
+          "stack": "s2",
+          "segment": "s2_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": {
+        "text": " 9",
+        "rule": false,
+        "caption": "Total"
+       }
+      }
+     ]
+    },
+    "connectors": {
+     "count": 10,
+     "width_pt": [
+      0.6
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 2,
+      "sloped": 8
+     },
+     "pen_class": "connector"
+    },
+    "side_total_value": {
+     "count": 1,
+     "totals": [
+      {
+       "text": " 9",
+       "rule": false,
+       "caption": "Total"
+      }
+     ],
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Revenue by Segment"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 6,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 0.55,
+     "T": 21.15,
+     "R": 157.93,
+     "B": 161.95,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5004,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 8.0,
+    "separator_width_pt": 0.6
+   },
+   "series": [
+    {
+     "name": "#164145",
+     "color": "164145"
+    },
+    {
+     "name": "#3AA6B3",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "#69EAFA",
+     "color": "69EAFA"
+    },
+    {
+     "name": "#C4EB5E",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Other Products Services Mac iPad iPhone",
+     "color": "586B22"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Q4 2013"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#164145",
+       "value": 52.0659,
+       "share": 0.52066,
+       "color": "164145",
+       "label": [
+        "52%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#3AA6B3",
+       "value": 16.5082,
+       "share": 0.16508,
+       "color": "3AA6B3",
+       "label": [
+        "17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "#69EAFA",
+       "value": 15.0089,
+       "share": 0.15009,
+       "color": "69EAFA",
+       "label": [
+        "15%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "#C4EB5E",
+       "value": 11.3682,
+       "share": 0.11368,
+       "color": "C4EB5E",
+       "label": [
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Other Products Services Mac iPad iPhone",
+       "value": 5.0491,
+       "share": 0.05049,
+       "color": "586B22",
+       "label": [
+        "5%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Q4 2015"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#164145",
+       "value": 62.5405,
+       "share": 0.6254,
+       "color": "164145",
+       "label": [
+        "63%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "#3AA6B3",
+       "value": 8.3028,
+       "share": 0.08303,
+       "color": "3AA6B3",
+       "label": [
+        "8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "#69EAFA",
+       "value": 13.3625,
+       "share": 0.13363,
+       "color": "69EAFA",
+       "label": [
+        "13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "#C4EB5E",
+       "value": 9.8752,
+       "share": 0.09875,
+       "color": "C4EB5E",
+       "label": [
+        "10%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Other Products Services Mac iPad iPhone",
+       "value": 5.9185,
+       "share": 0.05918,
+       "color": "586B22",
+       "label": [
+        "6%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Q4 2017"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#164145",
+       "value": 54.8621,
+       "share": 0.54862,
+       "color": "164145",
+       "label": [
+        "55%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "#3AA6B3",
+       "value": 9.1884,
+       "share": 0.09188,
+       "color": "3AA6B3",
+       "label": [
+        "9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "#69EAFA",
+       "value": 13.6367,
+       "share": 0.13637,
+       "color": "69EAFA",
+       "label": [
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "#C4EB5E",
+       "value": 16.168,
+       "share": 0.16168,
+       "color": "C4EB5E",
+       "label": [
+        "16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Other Products Services Mac iPad iPhone",
+       "value": 6.145,
+       "share": 0.06145,
+       "color": "586B22",
+       "label": [
+        "6%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Q4 2013"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Q4 2015"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Q4 2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "52%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "15%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "63%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "55%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "cagr_cell": [
+     {
+      "target": null,
+      "lines": [
+       "CAGR"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Q4 2013-17",
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "19%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "-6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Total"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " 9"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 6,
+       "stack": "s2"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Revenue by Segment"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Other Products",
+       "Services",
+       "Mac",
+       "iPad",
+       "iPhone"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "586B22"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "cagr_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.6,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 60
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.6,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 10
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    474754,
+    4239260,
+    3990340,
+    2313940
+   ],
+   "chart_type": "waterfall",
+   "variant": "sub_chart",
+   "features": [
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "col_totals",
+    "color_by_category",
+    "connectors",
+    "labels_above",
+    "total_bar"
+   ],
+   "semantic": [
+    "col_totals",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      0.6
+     ]
+    },
+    "axis_break": {
+     "count": 2,
+     "style": "zigzag"
+    },
+    "labels_above": {
+     "stacks": 7,
+     "labelled": 7
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Revenue Growth by Segment ($ billions)"
+     ]
+    },
+    "connectors": {
+     "count": 6,
+     "width_pt": [
+      0.6
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 6
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 7,
+     "kinds": {
+      "start": 1,
+      "delta": 5,
+      "end": 1
+     },
+     "seq": "S+++++E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "color_by_category": {
+     "colors": 5,
+     "deltas": 5,
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 7,
+     "labelled": 7,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Revenue Growth by Segment ($ billions)"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 6.63,
+     "T": 34.95,
+     "R": 306.76,
+     "B": 147.58,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5003,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 0.6
+   },
+   "series": [
+    {
+     "name": "#7C9930",
+     "color": "7C9930"
+    },
+    {
+     "name": "#164145",
+     "color": "164145"
+    },
+    {
+     "name": "#27717A",
+     "color": "27717A"
+    },
+    {
+     "name": "#3AA6B3",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#69EAFA",
+     "color": "69EAFA"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Q4 2016"
+     ],
+     "total": [
+      "$46.9B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#7C9930",
+       "value": 2.4841,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "iPhone"
+     ],
+     "total": [
+      "$0.7B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#164145",
+       "value": 0.6948,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "iPad"
+     ],
+     "total": [
+      "$0.6B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#27717A",
+       "value": 0.5833,
+       "share": null,
+       "color": "27717A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Mac"
+     ],
+     "total": [
+      "$1.4B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#3AA6B3",
+       "value": 1.4492,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Services"
+     ],
+     "total": [
+      "$2.2B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#43C2D1",
+       "value": 2.2038,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Other Products"
+     ],
+     "total": [
+      "$0.9B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#69EAFA",
+       "value": 0.8689,
+       "share": null,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Q4 2017"
+     ],
+     "total": [
+      "$52.6B"
+     ],
+     "width": 0.14286,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#7C9930",
+       "value": 8.2841,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Q4 2016"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "iPhone"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "iPad"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Mac"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Services"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Other",
+       "Products"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Q4 2017"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$46.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$0.7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$0.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$1.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$2.2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$0.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$52.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Revenue Growth by Segment ($ billions)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.6,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 28
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 0.6,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.6,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.6,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

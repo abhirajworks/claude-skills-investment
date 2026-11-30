@@ -3,7 +3,7 @@
 PowerPoint COM is a single process: two Presentations.Open/Export calls from two builders would interleave, and a
 Quit from one would kill the other's render. Every render goes through RenderLock (PROTO/gen/render.lock):
 
-    with RenderLock(owner='mosaic', timeout=90):
+    with RenderLock(owner='marimekko', timeout=90):
         ... render ...
 
 * acquire = atomic create (O_CREAT | O_EXCL) of the lock file holding {pid, owner, host, t}.

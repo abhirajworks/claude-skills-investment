@@ -14,7 +14,7 @@ layout_fit.py; layout_check.py scores the result against the measured plot frame
 
 WHAT THE PLOT FRAME MEANS (the truth layout_fit.py fits against, ADR-0021):
   * stack types: the box that holds every bar / column / tile. In the category direction it runs half a gap beyond the
-    first and last bar (the reference tool centres each bar in its category slot; the category axis line spans exactly this). In
+    first and last bar (gallery centres each bar in its category slot; the category axis line spans exactly this). In
     the value direction it runs from the lowest to the highest ink, widened to the
     first and last value-axis tick when the chart shows a value axis in that direction. A builder maps its own value
     range onto it: ticks lo..hi when an axis is shown, else min(0, data min)..data max (100 % for 100 % charts).
@@ -23,22 +23,22 @@ WHAT THE PLOT FRAME MEANS (the truth layout_fit.py fits against, ADR-0021):
   * pie: the circle's box (diameter = the smaller side of the free area, centred).
 THE MODEL: inset_e = max(template_e x box side, need_e + margin_e) per edge (layout.predict_insets, ADR-0021):
 need = measured furniture room (strings x learned coefficients), margin = the gallery's typical white space on that edge,
-template = the reference tool plot-area default as a box fraction, options['plot_area'] = 'ref_default' | 'compact' | 'fill' |
+template = gallery plot-area default as a box fraction, options['plot_area'] = 'mekko_default' | 'compact' | 'fill' |
 {L, T, R, B fractions} when the user sets it. Error vs the gallery (5-fold CV, 350 sub-charts): per-edge medians
 L 11 / T 11 / R 21 / B 9 pt, worst edge 34 pt; the floor is the authors' hand-placed white space (IQR 10-30 pt).
 SLOTS: n stacks share the category extent; slot size is proportional to stacks[].width for width-encoded types
-(mosaic, bar_mosaic, stacked_bar_mosaic) and equal otherwise; gap between slots = gap_ratio x mean slot size
+(marimekko, bar_mekko, stacked_bar_mekko) and equal otherwise; gap between slots = gap_ratio x mean slot size
 (options['bar_gap'] when the user gives it, else the gallery default for the type, 0.5 for columns and bars,
-0 for mosaics), with half a gap before the first and after the last bar; options['gap_columns'].at = k puts one empty
+0 for gallery charts), with half a gap before the first and after the last bar; options['gap_columns'].at = k puts one empty
 slot after stack k, and a clustered chart puts no gap inside a cluster and cluster_gap x bar between clusters.
 Slots are [] for pie, gantt, area, line, bubble and scatter (their stacks are not category slots).
 
-A mosaic with options['gap_columns'].at = k has a plain gap of cluster_gap x mean bar after column k (default 0.13).
+A gallery with options['gap_columns'].at = k has a plain gap of cluster_gap x mean bar after column k (default 0.13).
 
-USER SETTINGS (ADR-0022): the plot area and the bar gap are chart SETTINGS a reference-tool user sets, like the chart box.
+USER SETTINGS (ADR-0022): the plot area and the bar gap are chart SETTINGS a gallery user sets, like the chart box.
   options['plot_area'] = {'L': x0, 'T': y0, 'R': x1, 'B': y1, 'unit': 'pt'}   edge positions of the plot frame in pt,
         chart box top-left origin (the frame this module returns as lay.plot = (x0, y0, x1 - x0, y1 - y0)).
-        Legacy forms still work: a template name ('ref_default' | 'compact' | 'fill') or a dict of box FRACTIONS
+        Legacy forms still work: a template name ('mekko_default' | 'compact' | 'fill') or a dict of box FRACTIONS
         (inset form, no 'unit' key and every value <= 1.0).
   options['bar_gap']   = gap / bar size (the unit of gap_ratio(); 0.5 = a gap half as wide as a bar).
   options['cluster_gap'] = gap between clusters / bar size, for clustered charts with options['gap_columns'].
@@ -54,12 +54,12 @@ if HERE not in sys.path:
 import common as C  # noqa: E402
 
 EMU_PT = 12700.0
-WIDTH_TYPES = {'mosaic', 'bar_mosaic', 'stacked_bar_mosaic'}
+WIDTH_TYPES = {'marimekko', 'bar_mekko', 'stacked_bar_mekko'}
 FRAME_TYPES = {'bubble', 'scatter'}
 NO_SLOT_TYPES = {'pie', 'gantt', 'area_stacked', 'area_100', 'line', 'bubble', 'scatter'}  # stacks are not category slots
 CLUSTER_TYPES = {'clustered_column', 'bar_horizontal_clustered', 'combo_column_line'}
 GROUPS = {
-    'mosaic': {'mosaic', 'bar_mosaic', 'stacked_bar_mosaic'},
+    'gallery': {'marimekko', 'bar_mekko', 'stacked_bar_mekko'},
     'column': {'column', 'stacked_column', 'stacked_column_100', 'clustered_column', 'stacked_column_breakout',
                'waterfall', 'combo_column_line', 'floating_column', 'area_stacked', 'area_100'},
     'bar': {'bar_horizontal', 'bar_horizontal_stacked', 'bar_horizontal_stacked_100', 'bar_horizontal_clustered',
@@ -67,12 +67,12 @@ GROUPS = {
     'frame': FRAME_TYPES, 'line': {'line'}, 'gantt': {'gantt'}, 'pie': {'pie'},
 }
 EDGES = ('L', 'T', 'R', 'B')
-# the reference tool plot-area templates, as fractions of the chart box (L, R of the width; T, B of the height), measured on
-# the gallery: 'ref_default' is the new-chart plot area (87.5 / 61.2 / 123.2 / 73.0 pt on the 648 x 384 pt box, exact
+# the original charting tool plot-area templates, as fractions of the chart box (L, R of the width; T, B of the height), measured on
+# the gallery: 'mekko_default' is the new-chart plot area (87.5 / 61.2 / 123.2 / 73.0 pt on the 648 x 384 pt box, exact
 # on 20 charts and on 1-3 edges of 150 more); 'compact' the 10 % variant (32.4 / 38.4 / 45.4 / 38.4 pt); 'fill' puts
 # the plot edge wherever the furniture needs it.
 TEMPLATES = {
-    'ref_default': {'L': 0.135, 'T': 0.1595, 'R': 0.19, 'B': 0.19},
+    'mekko_default': {'L': 0.135, 'T': 0.1595, 'R': 0.19, 'B': 0.19},
     'compact': {'L': 0.05, 'T': 0.10, 'R': 0.07, 'B': 0.10},
     'fill': {'L': 0.0, 'T': 0.0, 'R': 0.0, 'B': 0.0},
 }
@@ -437,14 +437,14 @@ def compute_slots(chart, start, extent, params=None):
     P = params or _params() or {}
     if t in WIDTH_TYPES:
         gg = given_gap(chart)
-        r = max(0.0, gg) if gg is not None else 0.0     # mosaics have no gap unless the user sets one
+        r = max(0.0, gg) if gg is not None else 0.0     # gallery charts have no gap unless the user sets one
     else:
         r = gap_ratio(chart, P)
     breaks = set((o.get('gap_columns') or {}).get('at') or [])   # a wider gap after stack k (k in at)
     clustered = bool(breaks) and t in CLUSTER_TYPES
     if t in WIDTH_TYPES and breaks:
-        # a break in a mosaic is a plain gap of cluster_gap x mean bar between the two columns (no empty slot, no half gap)
-        c = float(o.get('cluster_gap') if o.get('cluster_gap') is not None else P.get('ref_break_gap', 0.13))
+        # a break in a gallery is a plain gap of cluster_gap x mean bar between the two columns (no empty slot, no half gap)
+        c = float(o.get('cluster_gap') if o.get('cluster_gap') is not None else P.get('mekko_break_gap', 0.13))
         gu = [c if k in breaks else r for k in range(n - 1)]
         margin = 0.0
     elif clustered:

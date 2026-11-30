@@ -1,0 +1,1094 @@
+{
+ "slide": 27,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "World’s Largest Asset Managers"
+     }
+    ]
+   }
+  ],
+  "text": "World’s Largest Asset Managers",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Most of the world’s largest asset managers are grouped in the Northeast US. Eight of the 14 firms that manage $1T or more are in the NY, Boston or Philadelphia areas."
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "1600"
+    }
+   }
+  ],
+  "text": "Most of the world’s largest asset managers are grouped in the Northeast US. Eight of the 14 firms that manage $1T or more are in the NY, Boston or Philadelphia areas.\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://www.visualcapitalist.com/chart-trillion-dollar-club/",
+      "text": "Visual Capitalist"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "."
+     }
+    ]
+   }
+  ],
+  "text": "Source: Visual Capitalist.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   510266,
+   6436441,
+   3933718,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457200,
+    2057447,
+    7993625,
+    4185085
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "col_totals",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "one_hue_per_column",
+    "seg_labels_name_value",
+    "value_axis_y",
+    "white_text",
+    "white_text_on_dark"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total",
+    "seg_labels_name_value",
+    "white_text_on_dark"
+   ],
+   "options": {
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 33,
+     "share": 0.63
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "white_text": {
+     "n": 18
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "$29.8T"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "one_hue_per_column": {
+     "stacks": 4,
+     "hues": 4
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 18,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 31.47,
+     "T": 32.18,
+     "R": 590.72,
+     "B": 296.58,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "BlackRock Inc.",
+     "color": "164145"
+    },
+    {
+     "name": "J.P. Morgan Asset Management",
+     "color": "27717A"
+    },
+    {
+     "name": "BNY Mellon",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "PGIM",
+     "color": "69EAFA"
+    },
+    {
+     "name": "State Street Global Advisors",
+     "color": "405019"
+    },
+    {
+     "name": "Fidelity Investments",
+     "color": "7C9930"
+    },
+    {
+     "name": "Wellington Management",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Vanguard Group",
+     "color": "35C483"
+    },
+    {
+     "name": "Pimco (Newport Beach, CA)",
+     "color": "2B303D"
+    },
+    {
+     "name": "Capital Group (Los Angeles)",
+     "color": "4E5870"
+    },
+    {
+     "name": "Northern Trust (Chicago)",
+     "color": "8695BD"
+    },
+    {
+     "name": "Amundi (France)",
+     "color": "844210"
+    },
+    {
+     "name": "Legal & General Investment Management (UK)",
+     "color": "9E3423"
+    },
+    {
+     "name": "Government Pension Investment Fund (Japan)",
+     "color": "EA4D34"
+    },
+    {
+     "name": "Norges Bank Investment Management (Norway)",
+     "color": "FF8673"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "New York Metropolitan Area"
+     ],
+     "total": [
+      "$10.4T"
+     ],
+     "width": 10.4,
+     "width_kind": "value",
+     "total_label_value": 10.4,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "BlackRock Inc.",
+       "value": 5.7,
+       "share": 0.54808,
+       "color": "164145",
+       "label": [
+        "BlackRock Inc. $5.7T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "J.P. Morgan Asset Management",
+       "value": 1.9,
+       "share": 0.18269,
+       "color": "27717A",
+       "label": [
+        "J.P. Morgan Asset Management $1.9T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "BNY Mellon",
+       "value": 1.8,
+       "share": 0.17308,
+       "color": "3AA6B3",
+       "label": [
+        "BNY Mellon $1.8T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "PGIM",
+       "value": 1.0,
+       "share": 0.09615,
+       "color": "69EAFA",
+       "label": [
+        "PGIM $1.0T"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Boston Metropolitan Area"
+     ],
+     "total": [
+      "$5.9T"
+     ],
+     "width": 5.9,
+     "width_kind": "value",
+     "total_label_value": 5.9,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "State Street Global Advisors",
+       "value": 2.6,
+       "share": 0.44068,
+       "color": "405019",
+       "label": [
+        "State Street Global",
+        "Advisors $2.6T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Fidelity Investments",
+       "value": 2.3,
+       "share": 0.38983,
+       "color": "7C9930",
+       "label": [
+        "Fidelity Investments",
+        "$2.3T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Wellington Management",
+       "value": 1.0,
+       "share": 0.16949,
+       "color": "C4EB5E",
+       "label": [
+        "Wellington",
+        "Management $1.0T"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Philadelphia Metropolitan Area"
+     ],
+     "total": [
+      "$4.4T"
+     ],
+     "width": 4.4,
+     "width_kind": "value",
+     "total_label_value": 4.4,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Vanguard Group",
+       "value": 4.4,
+       "share": 1.0,
+       "color": "35C483",
+       "label": [
+        "Vanguard Group",
+        "$4.4T"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Rest of US"
+     ],
+     "total": [
+      "$4.0T"
+     ],
+     "width": 4.0,
+     "width_kind": "value",
+     "total_label_value": 4.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Pimco (Newport Beach, CA)",
+       "value": 1.6,
+       "share": 0.4,
+       "color": "2B303D",
+       "label": [
+        "Pimco (Newport",
+        "Beach, CA)",
+        "$1.6T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Capital Group (Los Angeles)",
+       "value": 1.4,
+       "share": 0.35,
+       "color": "4E5870",
+       "label": [
+        "Capital Group",
+        "(Los Angeles)",
+        "$1.4T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Northern Trust (Chicago)",
+       "value": 1.0,
+       "share": 0.25,
+       "color": "8695BD",
+       "label": [
+        "Northern Trust",
+        "(Chicago) $1.0T"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Rest of World"
+     ],
+     "total": [
+      "$5.1T"
+     ],
+     "width": 5.1,
+     "width_kind": "value",
+     "total_label_value": 5.1,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Amundi (France)",
+       "value": 1.6,
+       "share": 0.31373,
+       "color": "844210",
+       "label": [
+        "Amundi (France)",
+        "$1.6T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Legal & General Investment Management (UK)",
+       "value": 1.3,
+       "share": 0.2549,
+       "color": "9E3423",
+       "label": [
+        "Legal & General",
+        "Investment",
+        "Management (UK)",
+        "$1.3T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Government Pension Investment Fund (Japan)",
+       "value": 1.2,
+       "share": 0.23529,
+       "color": "EA4D34",
+       "label": [
+        "Government Pension",
+        "Investment Fund",
+        "(Japan) $1.2T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Norges Bank Investment Management (Norway)",
+       "value": 1.0,
+       "share": 0.19608,
+       "color": "FF8673",
+       "label": [
+        "Norges Bank",
+        "Investment",
+        "Management (Norway)",
+        "$1.0T"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "New York Metropolitan Area"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Boston Metropolitan Area"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Philadelphia",
+       "Metropolitan Area"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Rest of US"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Rest of World"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "BlackRock Inc. $5.7T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "BNY Mellon $1.8T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "J.P. Morgan Asset Management $1.9T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "PGIM $1.0T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Fidelity Investments",
+       "$2.3T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "State Street Global",
+       "Advisors $2.6T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Wellington",
+       "Management $1.0T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Vanguard Group",
+       "$4.4T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Capital Group",
+       "(Los Angeles)",
+       "$1.4T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Northern Trust",
+       "(Chicago) $1.0T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Pimco (Newport",
+       "Beach, CA)",
+       "$1.6T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Amundi (France)",
+       "$1.6T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Legal & General",
+       "Investment",
+       "Management (UK)",
+       "$1.3T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "Government Pension",
+       "Investment Fund",
+       "(Japan) $1.2T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "Norges Bank",
+       "Investment",
+       "Management (Norway)",
+       "$1.0T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$10.4T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$5.9T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$4.4T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$4.0T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$5.1T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "$29.8T"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "T",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "T",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 60
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

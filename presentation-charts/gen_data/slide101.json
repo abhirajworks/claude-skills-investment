@@ -1,0 +1,698 @@
+{
+ "slide": 101,
+ "chart_type": "bar_mekko",
+ "variant": "profit_pool",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Coffee Industry Profit Pool"
+     }
+    ]
+   }
+  ],
+  "text": "US Coffee Industry Profit Pool",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Most of the profits in the value chain go to processors and coffee shops."
+     }
+    ]
+   }
+  ],
+  "text": "Most of the profits in the value chain go to processors and coffee shops.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "+mj-lt",
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "+mj-lt",
+      "text": "Gottfredson"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "+mj-lt",
+      "text": " and "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "+mj-lt",
+      "text": "Schaubert"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "+mj-lt",
+      "text": ", The Breakthrough Imperative, Collins, 2008"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Gottfredson and Schaubert, The Breakthrough Imperative, Collins, 2008",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   381000,
+   6389926,
+   5943600,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1900079,
+    8232140,
+    4500721
+   ],
+   "chart_type": "bar_mekko",
+   "variant": "profit_pool",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "grand_total",
+    "labels_above",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "axis_title",
+    "labels_below",
+    "grand_total"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.17
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 5,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "5",
+       "10",
+       "15",
+       "20%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "grand_total": {
+     "texts": [
+      "Sales (Total=$31B)"
+     ],
+     "placement": [
+      "outside_plot"
+     ]
+    },
+    "axis_title": {
+     "n": 3,
+     "texts": [
+      "Profit Margin",
+      "Commercial",
+      "Machinery"
+     ]
+    },
+    "labels_above": {
+     "aliases": [
+      "labels_below"
+     ],
+     "params": {
+      "side": "below"
+     }
+    },
+    "color_by_category": {
+     "fills": 8,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 100.47,
+     "T": 33.93,
+     "R": 587.92,
+     "B": 264.53,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.17
+   },
+   "series": [
+    {
+     "name": "#4A6E7C",
+     "color": "4A6E7C"
+    },
+    {
+     "name": "#99C9D5",
+     "color": "99C9D5"
+    },
+    {
+     "name": "#A8AE64",
+     "color": "A8AE64"
+    },
+    {
+     "name": "#5E6939",
+     "color": "5E6939"
+    },
+    {
+     "name": "#660033",
+     "color": "660033"
+    },
+    {
+     "name": "#294957",
+     "color": "294957"
+    },
+    {
+     "name": "#7AA4B1",
+     "color": "7AA4B1"
+    },
+    {
+     "name": "#D4D880",
+     "color": "D4D880"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Farm"
+     ],
+     "total": null,
+     "width": 0.05806,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#4A6E7C",
+       "value": 1.0,
+       "share": null,
+       "color": "4A6E7C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.00968,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#99C9D5",
+       "value": 3.0,
+       "share": null,
+       "color": "99C9D5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Traders"
+     ],
+     "total": null,
+     "width": 0.03548,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#A8AE64",
+       "value": 3.0,
+       "share": null,
+       "color": "A8AE64",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Exporters Processing"
+     ],
+     "total": null,
+     "width": 0.40968,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#5E6939",
+       "value": 13.0,
+       "share": null,
+       "color": "5E6939",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Retailer"
+     ],
+     "total": null,
+     "width": 0.10323,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#660033",
+       "value": 5.0,
+       "share": null,
+       "color": "660033",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Home Coffee Shop Machinery"
+     ],
+     "total": null,
+     "width": 0.33871,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#294957",
+       "value": 11.0,
+       "share": null,
+       "color": "294957",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.03548,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#7AA4B1",
+       "value": 6.0,
+       "share": null,
+       "color": "7AA4B1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.00968,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#D4D880",
+       "value": 17.0,
+       "share": null,
+       "color": "D4D880",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "5",
+      "value": 5.0
+     },
+     {
+      "text": "10",
+      "value": 10.0
+     },
+     {
+      "text": "15",
+      "value": 15.0
+     },
+     {
+      "text": "20%",
+      "value": 20.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s4",
+      "lines": [
+       "Retailer"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Home",
+       "Coffee Shop",
+       "Machinery"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Farm"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Traders"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Exporters",
+       "Processing"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Production"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "15"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "5"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Profit Margin"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Commercial",
+       "Machinery"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s7"
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Sales (Total=$31B)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.17,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 32
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.17,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 5
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.78,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.17,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.78,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

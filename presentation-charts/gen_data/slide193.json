@@ -1,0 +1,1062 @@
+{
+ "slide": 193,
+ "chart_type": "bar_horizontal",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Attributes by Customer Segment"
+     }
+    ]
+   }
+  ],
+  "text": "Attributes by Customer Segment",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Rationals rated quality as the most important attribute while Partners valued local presence the most. Neither segment placed much importance on company ownership.  "
+     }
+    ]
+   }
+  ],
+  "text": "Rationals rated quality as the most important attribute while Partners valued local presence the most. Neither segment placed much importance on company ownership.  ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Customer Research"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Customer Research",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6566356,
+   3022600,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    323668,
+    1769273,
+    4019732,
+    4707727
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "highlight_bar",
+    "labels_at_end",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "value_labels_end",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.22
+     ]
+    },
+    "labels_at_end": {
+     "rows": 6,
+     "labelled": 6
+    },
+    "axis_title": {
+     "n": 2,
+     "texts": [
+      "Customer Segment: Rationals",
+      "Average Importance Rating(1-10)"
+     ]
+    },
+    "value_labels_end": {
+     "bars": 6,
+     "labelled": 6,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 6,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "55565A",
+     "highlight": [
+      "C4EB5E",
+      "FF9C52"
+     ],
+     "bars": 2,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Customer Segment: Rationals"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 104.83,
+     "T": 38.5,
+     "R": 271.13,
+     "B": 352.24,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 13.0,
+    "separator_width_pt": 1.22
+   },
+   "series": [
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#55565A",
+     "color": "55565A"
+    },
+    {
+     "name": "#C4EB5E",
+     "color": "C4EB5E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Consistent Quality"
+     ],
+     "total": [
+      "8.7"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#FF9C52",
+       "value": 8.7,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Global Presence"
+     ],
+     "total": [
+      "7.8"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#55565A",
+       "value": 7.8,
+       "share": null,
+       "color": "55565A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Local Presence"
+     ],
+     "total": [
+      "7.0"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#55565A",
+       "value": 7.0,
+       "share": null,
+       "color": "55565A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Global Consistency"
+     ],
+     "total": [
+      "6.5"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#55565A",
+       "value": 6.5,
+       "share": null,
+       "color": "55565A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Brand Strength"
+     ],
+     "total": [
+      "6.2"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#55565A",
+       "value": 6.2,
+       "share": null,
+       "color": "55565A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Company Owned"
+     ],
+     "total": [
+      "5.8"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#C4EB5E",
+       "value": 5.8,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s5",
+      "lines": [
+       "Company",
+       "Owned"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Brand",
+       "Strength"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Global",
+       "Consistency"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Local Presence"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Global",
+       "Presence"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Consistent",
+       "Quality"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_end": [
+     {
+      "target": "s5",
+      "lines": [
+       "5.8"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "6.2"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "6.5"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "7.0"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "7.8"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "8.7"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Customer Segment: Rationals"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Average Importance Rating(1-10)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 24
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    4267200,
+    1769273,
+    4019732,
+    4707727
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "highlight_bar",
+    "labels_at_end",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "value_labels_end",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.22
+     ]
+    },
+    "labels_at_end": {
+     "rows": 6,
+     "labelled": 6
+    },
+    "axis_title": {
+     "n": 2,
+     "texts": [
+      "Customer Segment: Partners",
+      "Average Importance Rating(1-10)"
+     ]
+    },
+    "value_labels_end": {
+     "bars": 6,
+     "labelled": 6,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "55565A",
+     "highlight": [
+      "C4EB5E",
+      "FF9C52"
+     ],
+     "bars": 2,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Customer Segment: Partners"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 104.83,
+     "T": 38.5,
+     "R": 261.58,
+     "B": 353.09,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 13.0,
+    "separator_width_pt": 1.22
+   },
+   "series": [
+    {
+     "name": "#55565A",
+     "color": "55565A"
+    },
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#C4EB5E",
+     "color": "C4EB5E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Consistent Quality"
+     ],
+     "total": [
+      "8.0"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#55565A",
+       "value": 8.0,
+       "share": null,
+       "color": "55565A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Global Presence"
+     ],
+     "total": [
+      "7.3"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#55565A",
+       "value": 7.3,
+       "share": null,
+       "color": "55565A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Local Presence"
+     ],
+     "total": [
+      "8.2"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#FF9C52",
+       "value": 8.2,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Global Consistency"
+     ],
+     "total": [
+      "6.0"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#55565A",
+       "value": 6.0,
+       "share": null,
+       "color": "55565A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Brand Strength"
+     ],
+     "total": [
+      "5.2"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#55565A",
+       "value": 5.2,
+       "share": null,
+       "color": "55565A",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Company Owned"
+     ],
+     "total": [
+      "4.5"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#C4EB5E",
+       "value": 4.5,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s5",
+      "lines": [
+       "Company",
+       "Owned"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Brand",
+       "Strength"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Global",
+       "Consistency"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Local Presence"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Global",
+       "Presence"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Consistent",
+       "Quality"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_end": [
+     {
+      "target": "s5",
+      "lines": [
+       "4.5"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "5.2"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "6.0"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "8.2"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "7.3"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "8.0"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 13.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Customer Segment: Partners"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Average Importance Rating(1-10)"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 24
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

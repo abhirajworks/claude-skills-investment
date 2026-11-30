@@ -1,0 +1,1319 @@
+{
+ "slide": 59,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "US Government Spending by Mission"
+     }
+    ]
+   }
+  ],
+  "text": "US Government Spending by Mission",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Federal, state and local governments spent $5.4 trillion in 2014. Spending is categorized by the 4 government missions found in the US Constitution."
+     }
+    ]
+   }
+  ],
+  "text": "Federal, state and local governments spent $5.4 trillion in 2014. Spending is categorized by the 4 government missions found in the US Constitution.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.usafacts.org/",
+      "text": "USAFacts"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: USAFacts\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   490570,
+   6248400,
+   5986430,
+   392415
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1761475,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "rotated_text",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      0.42
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 28,
+     "share": 0.48
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "rotated_text": {
+     "n": 3,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 18
+    },
+    "leader_lines": {
+     "count": 1,
+     "styles": {
+      "elbow": 1
+     }
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.27,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total ="
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Federal, State and Local Government Spending by Mission in 2014 ($ billions)"
+     ]
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 5,
+     "derived": true
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 18,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 37.69,
+     "T": 41.0,
+     "R": 596.47,
+     "B": 311.35,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Social Security",
+     "color": "164145"
+    },
+    {
+     "name": "Education",
+     "color": "27717A"
+    },
+    {
+     "name": "Medicare (net of premiums)",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Employee Retirement and Disability Benefits (net offsets)",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Interest on Debt (net of interest on investments)",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Other (includes energy, environment, and agriculture)",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "Non-Cash Programs for Aid to the Disadvantaged (includes Medicaid, housing, childcare, food)",
+     "color": "586B22"
+    },
+    {
+     "name": "Economy and Infrastructure",
+     "color": "7C9930"
+    },
+    {
+     "name": "Cash Programs for Aid to the Disadvantaged",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Health (excludes Medicare/Medicaid)",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Other",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "National Defense",
+     "color": "3B4254"
+    },
+    {
+     "name": "Support for Veterans",
+     "color": "4E5870"
+    },
+    {
+     "name": "Corrections w Enforcement and",
+     "color": "8695BD"
+    },
+    {
+     "name": "Justice System",
+     "color": "844210"
+    },
+    {
+     "name": "Fire Protection",
+     "color": "B7703B"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Secure the Blessings of Liberty to Ourselves and Our Posterity"
+     ],
+     "total": [
+      "2,789"
+     ],
+     "width": 2789.0279,
+     "width_kind": "value",
+     "total_label_value": 2789.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Social Security",
+       "value": 850.4777,
+       "share": 0.30494,
+       "color": "164145",
+       "label": [
+        "Social Security 851"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Education",
+       "value": 785.8844,
+       "share": 0.28178,
+       "color": "27717A",
+       "label": [
+        "Education 786"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Medicare (net of premiums)",
+       "value": 511.5863,
+       "share": 0.18343,
+       "color": "3AA6B3",
+       "label": [
+        "Medicare (net of premiums) 512"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Employee Retirement and Disability Benefits (net offsets)",
+       "value": 313.6788,
+       "share": 0.11247,
+       "color": "43C2D1",
+       "label": [
+        "Employee Retirement and Disability Benefits (net offsets) 314"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Interest on Debt (net of interest on investments)",
+       "value": 217.9882,
+       "share": 0.07816,
+       "color": "69EAFA",
+       "label": [
+        "Interest on Debt (net of interest on investments) 218"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Other (includes energy, environment, and agriculture)",
+       "value": 109.4125,
+       "share": 0.03923,
+       "color": "DBD9D6",
+       "label": [
+        "Other (includes energy, environment, and agriculture) 109"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Promote the General Welfare"
+     ],
+     "total": [
+      "1,232"
+     ],
+     "width": 1232.0123,
+     "width_kind": "value",
+     "total_label_value": 1232.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Non-Cash Programs for Aid to the Disadvantaged (includes Medicaid, housing, childcare, food)",
+       "value": 649.9909,
+       "share": 0.52759,
+       "color": "586B22",
+       "label": [
+        "Non-Cash Programs for Aid to",
+        "the Disadvantaged (includes",
+        "Medicaid, housing, childcare,",
+        "food) 650"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Economy and Infrastructure",
+       "value": 221.2302,
+       "share": 0.17957,
+       "color": "7C9930",
+       "label": [
+        "Economy and Infrastructure",
+        "221"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Cash Programs for Aid to the Disadvantaged",
+       "value": 160.7514,
+       "share": 0.13048,
+       "color": "A9CF41",
+       "label": [
+        "Cash Programs for Aid to the",
+        "Disadvantaged 161"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Health (excludes Medicare/Medicaid)",
+       "value": 149.2568,
+       "share": 0.12115,
+       "color": "C4EB5E",
+       "label": [
+        "Health (excludes",
+        "Medicare/Medicaid) 149"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Other",
+       "value": 50.783,
+       "share": 0.04122,
+       "color": "DBD9D6",
+       "label": [
+        "Other 51"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Provide for the Common Defense"
+     ],
+     "total": [
+      "and border security) 60 813"
+     ],
+     "width": 812.9919,
+     "width_kind": "value",
+     "total_label_value": 813.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "National Defense",
+       "value": 603.4249,
+       "share": 0.74222,
+       "color": "3B4254",
+       "label": [
+        "National Defense",
+        "604"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Support for Veterans",
+       "value": 149.4782,
+       "share": 0.18386,
+       "color": "4E5870",
+       "label": [
+        "Support for Veterans",
+        "150"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Other",
+       "value": 60.0888,
+       "share": 0.07391,
+       "color": "DBD9D6",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Establish Justice and"
+     ],
+     "total": [
+      "396"
+     ],
+     "width": 395.9961,
+     "width_kind": "value",
+     "total_label_value": 396.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Corrections w Enforcement and",
+       "value": 195.7982,
+       "share": 0.49444,
+       "color": "8695BD",
+       "label": [
+        "Corrections 196",
+        "Law Enforcement and"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Justice System",
+       "value": 57.8002,
+       "share": 0.14596,
+       "color": "844210",
+       "label": [
+        "Justice",
+        "System",
+        "58"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Fire Protection",
+       "value": 44.0986,
+       "share": 0.11136,
+       "color": "B7703B",
+       "label": [
+        "Fire",
+        "Protection",
+        "44"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Other",
+       "value": 98.2991,
+       "share": 0.24823,
+       "color": "DBD9D6",
+       "label": [
+        "Other 98"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Other"
+     ],
+     "total": [
+      "155"
+     ],
+     "width": 155.0,
+     "width_kind": "value",
+     "total_label_value": 155.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Other",
+       "value": 155.0,
+       "share": 1.0,
+       "color": "DBD9D6",
+       "label": [
+        "Other 155"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Secure the Blessings of Liberty to Ourselves and Our Posterity"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Promote the General Welfare"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Provide for the",
+       "Common Defense"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Establish",
+       "Justice",
+       "and"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Ensure",
+       "Domestic",
+       "Tranquility"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "Education 786"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Other (includes energy, environment, and agriculture) 109"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Social Security 851"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Medicare (net of premiums) 512"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Interest on Debt (net of interest on investments) 218"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Employee Retirement and Disability Benefits (net offsets) 314"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Economy and Infrastructure",
+       "221"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Health (excludes",
+       "Medicare/Medicaid) 149"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Cash Programs for Aid to the",
+       "Disadvantaged 161"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Non-Cash Programs for Aid to",
+       "the Disadvantaged (includes",
+       "Medicaid, housing, childcare,",
+       "food) 650"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Other 51"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "National Defense",
+       "604"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Support for Veterans",
+       "150"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Corrections 196",
+       "Law Enforcement and"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Justice",
+       "System",
+       "58"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Fire",
+       "Protection",
+       "44"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "Other 98"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Other 155"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "2,789"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "1,232"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "and border security) 60",
+       "813"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "396"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "155"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Federal, State and Local Government Spending by Mission in 2014 ($ billions)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Other (includes foreign aid, immigration"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total ="
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "5,386"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 76
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.42,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.42,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "1 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "1 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

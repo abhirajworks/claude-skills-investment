@@ -1,0 +1,2119 @@
+{
+ "slide": 19,
+ "chart_type": "marimekko",
+ "variant": "legend_table",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Airplane Demand 2015-2035"
+     }
+    ]
+   }
+  ],
+  "text": "Airplane Demand 2015-2035",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Asia will absorb for 40% of new planes, more than Europe and North America combined. $3B of single aisle jets will be delivered, over half of total demand."
+     }
+    ]
+   }
+  ],
+  "text": "Asia will absorb for 40% of new planes, more than Europe and North America combined. $3B of single aisle jets will be delivered, over half of total demand.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://www.boeing.com/resources/boeingdotcom/commercial/about-our-market/assets/downloads/cmo_print_2016_final_updated.pdf",
+      "text": "Boeing Current Market Outlook 2016-2035"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": " "
+     }
+    ]
+   }
+  ],
+  "text": "Source: Boeing Current Market Outlook 2016-2035 ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   510266,
+   6436441,
+   3688872,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    597978,
+    1597660,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "legend_table",
+   "features": [
+    "bold_text",
+    "col_totals",
+    "data_rows",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "legend_inline",
+    "pct_of_total_row",
+    "rotated_text",
+    "seg_labels_value_pct",
+    "side_column",
+    "side_total_value",
+    "table_columns_right",
+    "underlined_text",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "table_columns_right",
+    "col_totals",
+    "pct_of_total_row",
+    "seg_labels_value_pct"
+   ],
+   "options": {
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 5,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 22,
+     "share": 0.28
+    },
+    "labels_above": {
+     "stacks": 8,
+     "labelled": 6
+    },
+    "rotated_text": {
+     "n": 4,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "bold_text": {
+     "n": 2,
+     "examples": [
+      "$5,930B",
+      "100%"
+     ]
+    },
+    "underlined_text": {
+     "n": 2,
+     "examples": [
+      "Total",
+      "%"
+     ]
+    },
+    "white_text": {
+     "n": 3
+    },
+    "col_totals": {
+     "stacks": 7,
+     "labelled": 6
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "pct_of_total_row": {},
+    "side_column": {
+     "n": 2,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "$220B",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "$1,250B",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "$1,350B",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "$3,000B",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "$110B",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": {
+        "text": "$5,930B",
+        "rule": true,
+        "caption": null
+       }
+      },
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "4%",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "21%",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "23%",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "51%",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "2%",
+         "anchor": {
+          "stack": "s6",
+          "segment": "s6_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "legend_inline": {
+     "side": "right",
+     "names": [
+      {
+       "text": "Large widebody",
+       "anchor": {
+        "stack": "s6",
+        "segment": "s6_4"
+       },
+       "multiline": true
+      },
+      {
+       "text": "Medium widebody",
+       "anchor": {
+        "stack": "s6",
+        "segment": "s6_2"
+       },
+       "multiline": true
+      },
+      {
+       "text": "Small widebody",
+       "anchor": {
+        "stack": "s6",
+        "segment": "s6_1"
+       },
+       "multiline": true
+      },
+      {
+       "text": "Single aisle",
+       "anchor": {
+        "stack": "s6",
+        "segment": "s6_1"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Regional jets",
+       "anchor": {
+        "stack": "s6",
+        "segment": "s6_0"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": true,
+     "derived": true
+    },
+    "side_total_value": {
+     "count": 1,
+     "totals": [
+      {
+       "text": "$5,930B",
+       "rule": true,
+       "caption": null
+      }
+     ],
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 7,
+     "derived": true
+    },
+    "negatives": {
+     "labels": [
+      "(21%)",
+      "(19%)",
+      "(42%)",
+      "(18%)"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "table_columns_right": {
+     "cells": 13,
+     "columns": 3,
+     "derived": true
+    },
+    "seg_labels_value_pct": {
+     "derived": true,
+     "content": [
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 3,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 32.41,
+     "T": 38.42,
+     "R": 478.5,
+     "B": 315.19,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.1
+   },
+   "series": [
+    {
+     "name": "Regional jets",
+     "color": "164145"
+    },
+    {
+     "name": "Single aisle",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Small",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Medium",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Large",
+     "color": "7C9930"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Asia"
+     ],
+     "total": [
+      "$2,350B"
+     ],
+     "width": 2350.0016,
+     "width_kind": "relative",
+     "total_label_value": 2350.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Regional jets",
+       "value": 9.9875,
+       "share": 0.00425,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Single aisle",
+       "value": 1209.9915,
+       "share": 0.51489,
+       "color": "3AA6B3",
+       "label": [
+        "$1,210B (51%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Small",
+       "value": 560.005,
+       "share": 0.2383,
+       "color": "69EAFA",
+       "label": [
+        "$560B (24%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Medium",
+       "value": 520.008,
+       "share": 0.22128,
+       "color": "C4EB5E",
+       "label": [
+        "$520B (22%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Large",
+       "value": 50.008,
+       "share": 0.02128,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Europe"
+     ],
+     "total": [
+      "$1,120B"
+     ],
+     "width": 1120.0,
+     "width_kind": "relative",
+     "total_label_value": 1120.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Regional jets",
+       "value": 10.0016,
+       "share": 0.00893,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Single aisle",
+       "value": 640.0016,
+       "share": 0.57143,
+       "color": "3AA6B3",
+       "label": [
+        "$640B (57%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Small",
+       "value": 259.9968,
+       "share": 0.23214,
+       "color": "69EAFA",
+       "label": [
+        "$260B (23%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Medium",
+       "value": 199.9984,
+       "share": 0.17857,
+       "color": "C4EB5E",
+       "label": [
+        "$200B (18%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Large",
+       "value": 10.0016,
+       "share": 0.00893,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "North America"
+     ],
+     "total": [
+      "$1,030B"
+     ],
+     "width": 1029.9825,
+     "width_kind": "relative",
+     "total_label_value": 1030.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Regional jets",
+       "value": 69.9988,
+       "share": 0.06796,
+       "color": "164145",
+       "label": [
+        "$70B (7%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Single aisle",
+       "value": 570.002,
+       "share": 0.5534,
+       "color": "3AA6B3",
+       "label": [
+        "$570B (55%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Small",
+       "value": 219.9977,
+       "share": 0.21359,
+       "color": "69EAFA",
+       "label": [
+        "$220B (21%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Medium",
+       "value": 160.0002,
+       "share": 0.15534,
+       "color": "C4EB5E",
+       "label": [
+        "$160B (16%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Large",
+       "value": 10.0013,
+       "share": 0.00971,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Middle East"
+     ],
+     "total": [
+      "$770B"
+     ],
+     "width": 770.0111,
+     "width_kind": "relative",
+     "total_label_value": 770.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Single aisle",
+       "value": 159.9983,
+       "share": 0.20779,
+       "color": "3AA6B3",
+       "label": [
+        "$160B",
+        "(21%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Small",
+       "value": 150.0037,
+       "share": 0.19481,
+       "color": "69EAFA",
+       "label": [
+        "$150B",
+        "(19%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Medium",
+       "value": 320.0043,
+       "share": 0.41559,
+       "color": "C4EB5E",
+       "label": [
+        "$320B",
+        "(42%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Large",
+       "value": 140.0014,
+       "share": 0.18182,
+       "color": "7C9930",
+       "label": [
+        "$140B",
+        "(18%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Latin America"
+     ],
+     "total": [
+      "$350B"
+     ],
+     "width": 349.9889,
+     "width_kind": "relative",
+     "total_label_value": 350.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Regional jets",
+       "value": 9.9995,
+       "share": 0.02857,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Single aisle",
+       "value": 270.0005,
+       "share": 0.77143,
+       "color": "3AA6B3",
+       "label": [
+        "$270B",
+        "(77%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Small",
+       "value": 60.0005,
+       "share": 0.17143,
+       "color": "69EAFA",
+       "label": [
+        "$60B",
+        "(17%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Medium",
+       "value": 9.9995,
+       "share": 0.02857,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Africa"
+     ],
+     "total": [
+      "$170B"
+     ],
+     "width": 170.0132,
+     "width_kind": "relative",
+     "total_label_value": 170.0,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Single aisle",
+       "value": 80.0003,
+       "share": 0.47059,
+       "color": "3AA6B3",
+       "label": [
+        "$80B (47%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Small",
+       "value": 69.9992,
+       "share": 0.41176,
+       "color": "69EAFA",
+       "label": [
+        "$70B (41%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Medium",
+       "value": 20.0005,
+       "share": 0.11765,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "C.I.S."
+     ],
+     "total": null,
+     "width": 140.0074,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Regional jets",
+       "value": 7.1429,
+       "share": 0.07143,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Single aisle",
+       "value": 50.0,
+       "share": 0.5,
+       "color": "3AA6B3",
+       "label": [
+        "$70B (50%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Small",
+       "value": 21.4287,
+       "share": 0.21429,
+       "color": "69EAFA",
+       "label": [
+        "$30B (21%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "Medium",
+       "value": 14.2858,
+       "share": 0.14286,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_4",
+       "series": "Large",
+       "value": 7.1429,
+       "share": 0.07143,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Asia"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Europe"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "North America"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Middle East"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Africa"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Latin",
+       "America"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "C.I.S."
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "$1,210B (51%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "$560B (24%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "$520B (22%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "$640B (57%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "$260B (23%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "$200B (18%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "$70B (7%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "$570B (55%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "$220B (21%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "$160B (16%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "$160B",
+       "(21%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "$150B",
+       "(19%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "$320B",
+       "(42%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "$140B",
+       "(18%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "$270B",
+       "(77%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "$60B",
+       "(17%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "$80B (47%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "$70B (41%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "$70B (50%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s6_2",
+      "lines": [
+       "$30B (21%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$2,350B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$1,120B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$1,030B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$770B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$170B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$350B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "$220B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$1,250B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "21%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$1,350B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "23%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$3,000B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "51%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$110B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$5,930B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s6"
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "40%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "19%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s6"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "% of",
+       "Total"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "$140B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Total"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Large"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "7C9930"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Medium"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "C4EB5E"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Small"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "69EAFA"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Single aisle"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "3AA6B3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Regional jets"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "164145"
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "widebody"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "widebody"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "widebody"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.1,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 124
+    },
+    {
+     "role": "rule",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "1 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "1 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

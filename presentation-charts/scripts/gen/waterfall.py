@@ -1,7 +1,7 @@
 """src/gen/waterfall.py - Generate builder for the waterfall family (types waterfall, waterfall_horizontal).
 
 Input: one gen_data chart record (job.chart). Everything is drawn with src/gen/common.py primitives (native shapes,
-ADR-0001). Geometry is computed from the data only; the measured the reference tool constants are in waterfall_layout.py.
+ADR-0001). Geometry is computed from the data only; the measured gallery constants are in waterfall_layout.py.
 
 Model (B0 for waterfalls, blueprint "waterfall: steps"):
   steps   one per stack, kind from options.steps.seq (S start, + up, - down, T subtotal, E end); a step's value is the
@@ -41,7 +41,7 @@ def put(job, s, lx, ly, st, key='lbl'):
 
 
 def put_c(job, s, cx, ly, st, key='lbl'):
-    """the reference tool centres the advance of a string on cx: layout origin = cx - advance / 2 (the ink lands 1/6 em right)."""
+    """gallery centres the advance of a string on cx: layout origin = cx - advance / 2 (the ink lands 1/6 em right)."""
     return put(job, s, cx - C.text_width(s, st) / 2.0, ly, st, key)
 
 
@@ -316,7 +316,7 @@ def _trail_num(t):
 
 
 def recover_leader_labels(ch, steps, rest):
-    """segment labels that the reference tool drew outside a thin segment (stacked above the bar, elbow leader) come out of the
+    """segment labels that gallery drew outside a thin segment (stacked above the bar, elbow leader) come out of the
     extraction merged into the stack's value label ('Nordic combined 2' over '42') or as untargeted annotations near
     the stack ('Bobsleigh 1', 'Luge 1'). Give them back to the unlabelled segments of that stack: first by the value
     after the name, else top-down in order. They are drawn by waterfall_layout.leader_stack."""
@@ -378,7 +378,7 @@ def run_levels(steps, floor=0.0):
 
 
 def break_offset(steps, lv, opts):
-    """values derived from printed labels on a broken axis: The reference tool draws the broken total bars shortened by a constant;
+    """values derived from printed labels on a broken axis: gallery draws the broken total bars shortened by a constant;
     use the offset that leaves the lowest floating level at 40 % of the tallest bar."""
     ab = opts.get('axis_break')
     if ab is None or not (any(s['derived'] for s in steps) or (isinstance(ab, dict) and ab.get('true_values'))):
@@ -459,7 +459,7 @@ GDI_DASH = {'dash': [3.0, 1.0], 'dot': [1.0, 1.0], 'dashdot': [3.0, 1.0, 1.0, 1.
 
 def pens(ch):
     """pens by role; a dashed pen gets the GDI+ dash pattern (Dash = 3 on, 1 off, in pen widths) so the dashes fall
-    where the reference tool's do (PowerPoint's preset 'dash' is 4 on, 3 off)."""
+    where gallery's do (PowerPoint's preset 'dash' is 4 on, 3 off)."""
     P = {}
     for p in ch.get('pens') or []:
         q = dict(p)
@@ -542,7 +542,7 @@ def build_v(job):
             else:
                 C.rect(job, g['rect'], g['color'], g['id'])
         rects += segrects
-    # separators: every edge of every segment (the reference tool draws the white pen round each rectangle); a chart with a
+    # separators: every edge of every segment (gallery draws the white pen round each rectangle); a chart with a
     # shape_outline pen and no separator pen outlines its bars instead (slide 219: black 0.56 pt outlines)
     edge_pen, edge_key = white, 'sep'
     if P.get('shape_outline') and not P.get('separator'):
@@ -725,7 +725,7 @@ def main(argv):
                                 os.path.join(C.W, 'scripts', 'render_pptx.ps1'), '-Pptx', deck, '-OutDir', out],
                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=100)
         if r.returncode:
-            print('render failed or blocked (exit %d): close the reference tool Welcome dialog by hand' % r.returncode)
+            print('render failed or blocked (exit %d): close the the original charting tool Welcome dialog by hand' % r.returncode)
             sys.exit(4)
         print('rendered ->', out)
 

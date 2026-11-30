@@ -1,0 +1,1483 @@
+{
+ "slide": 33,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "High Cost of US Weddings"
+     }
+    ]
+   }
+  ],
+  "text": "High Cost of US Weddings",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Venue and food are the two biggest cost categories, but they only make up about half of the average wedding cost. "
+     }
+    ]
+   }
+  ],
+  "text": "Venue and food are the two biggest cost categories, but they only make up about half of the average wedding cost. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Notes: Total of average costs from "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "file:///C:\\Users\\David\\Downloads\\weddingwire-2018-newlywed-report.pdf",
+      "text": "WeddingWire"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": " 2017 survey"
+     }
+    ]
+   }
+  ],
+  "text": "Notes: Total of average costs from WeddingWire 2017 survey",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   455930,
+   6489709,
+   6407932,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457200,
+    1799248,
+    8229600,
+    4882896
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "col_totals",
+    "fill_repeats_in_stack",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "one_hue_per_column",
+    "seg_labels_name_value",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total",
+    "seg_labels_name_value"
+   ],
+   "options": {
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 42,
+     "share": 0.66
+    },
+    "labels_above": {
+     "stacks": 6,
+     "labelled": 6
+    },
+    "white_text": {
+     "n": 4
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "3AA6B3",
+      "6E7A9C",
+      "7C9930",
+      "BDBBBB",
+      "D98545",
+      "FF664D"
+     ]
+    },
+    "grand_total": {
+     "texts": [
+      "Total of "
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 6,
+     "labelled": 6
+    },
+    "one_hue_per_column": {
+     "stacks": 5,
+     "hues": 4
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 4,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 32.4,
+     "T": 38.09,
+     "R": 602.64,
+     "B": 346.03,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Venue",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Event Rentals and Photobooths",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Flowers",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Lighting and Décor",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Catering",
+     "color": "7C9930"
+    },
+    {
+     "name": "Rehearsal Dinner and Additional Meals",
+     "color": "7C9930"
+    },
+    {
+     "name": "Cake/Desserts",
+     "color": "7C9930"
+    },
+    {
+     "name": "Wedding Rings",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Dress",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Wedding Party Attire",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Hair and Makeup",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Beauty and Health",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Jewelry",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Groom's Attire",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Band",
+     "color": "D98545"
+    },
+    {
+     "name": "DJ",
+     "color": "D98545"
+    },
+    {
+     "name": "Ceremony Music/Musician",
+     "color": "D98545"
+    },
+    {
+     "name": "Photography",
+     "color": "FF664D"
+    },
+    {
+     "name": "Videography",
+     "color": "FF664D"
+    },
+    {
+     "name": "Wedding Planner",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "Transportation",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "Guest Accomodations",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "Wedding Party Gifts",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "Invitations/ Stationery",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "Favors and Gifts",
+     "color": "BDBBBB"
+    },
+    {
+     "name": "Officiant",
+     "color": "BDBBBB"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Venue"
+     ],
+     "total": [
+      "$13,700"
+     ],
+     "width": 13700.0,
+     "width_kind": "value",
+     "total_label_value": 13700.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Venue",
+       "value": 8999.941,
+       "share": 0.65693,
+       "color": "3AA6B3",
+       "label": [
+        "Venue $9,000"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Event Rentals and Photobooths",
+       "value": 1700.033,
+       "share": 0.12409,
+       "color": "3AA6B3",
+       "label": [
+        "Event Rentals and Photobooths $1,700"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Flowers",
+       "value": 1700.033,
+       "share": 0.12409,
+       "color": "3AA6B3",
+       "label": [
+        "Flowers $1,700"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Lighting and Décor",
+       "value": 1299.993,
+       "share": 0.09489,
+       "color": "3AA6B3",
+       "label": [
+        "Lighting and Décor $1,300"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Food"
+     ],
+     "total": [
+      "$9,150"
+     ],
+     "width": 9150.0,
+     "width_kind": "value",
+     "total_label_value": 9150.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Catering",
+       "value": 6599.9865,
+       "share": 0.72131,
+       "color": "7C9930",
+       "label": [
+        "Catering $6,600"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Rehearsal Dinner and Additional Meals",
+       "value": 2000.007,
+       "share": 0.21858,
+       "color": "7C9930",
+       "label": [
+        "Rehearsal Dinner and",
+        "Additional Meals $2,000"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Cake/Desserts",
+       "value": 550.0065,
+       "share": 0.06011,
+       "color": "7C9930",
+       "label": [
+        "Cake/Desserts $550"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Clothes/Jewelry/Makeup"
+     ],
+     "total": [
+      "$6,000"
+     ],
+     "width": 5999.9400000000005,
+     "width_kind": "value",
+     "total_label_value": 6000.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Wedding Rings",
+       "value": 1800.0,
+       "share": 0.3,
+       "color": "6E7A9C",
+       "label": [
+        "Wedding Rings",
+        "$1,800"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Dress",
+       "value": 1699.98,
+       "share": 0.28333,
+       "color": "6E7A9C",
+       "label": [
+        "Dress $1,700"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Wedding Party Attire",
+       "value": 750.0,
+       "share": 0.125,
+       "color": "6E7A9C",
+       "label": [
+        "Wedding Party",
+        "Attire $750"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Hair and Makeup",
+       "value": 550.02,
+       "share": 0.09167,
+       "color": "6E7A9C",
+       "label": [
+        "Hair and Makeup",
+        "$550"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Beauty and Health",
+       "value": 499.98,
+       "share": 0.08333,
+       "color": "6E7A9C",
+       "label": [
+        "Beauty and Health",
+        "$500"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Jewelry",
+       "value": 349.98,
+       "share": 0.05833,
+       "color": "6E7A9C",
+       "label": [
+        "Jewelry $350"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "Groom's Attire",
+       "value": 349.98,
+       "share": 0.05833,
+       "color": "6E7A9C",
+       "label": [
+        "Groom's Attire $350"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Music"
+     ],
+     "total": [
+      "$5,600"
+     ],
+     "width": 5600.0,
+     "width_kind": "value",
+     "total_label_value": 5600.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Band",
+       "value": 3799.992,
+       "share": 0.67857,
+       "color": "D98545",
+       "label": [
+        "Band $3,800"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "DJ",
+       "value": 1200.024,
+       "share": 0.21429,
+       "color": "D98545",
+       "label": [
+        "DJ $1,200"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Ceremony Music/Musician",
+       "value": 599.984,
+       "share": 0.10714,
+       "color": "D98545",
+       "label": [
+        "Ceremony",
+        "Music/Musician",
+        "$600"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Memories"
+     ],
+     "total": [
+      "$4,200"
+     ],
+     "width": 4200.0,
+     "width_kind": "value",
+     "total_label_value": 4200.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Photography",
+       "value": 2400.006,
+       "share": 0.57143,
+       "color": "FF664D",
+       "label": [
+        "Photography",
+        "$2,400"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Videography",
+       "value": 1799.994,
+       "share": 0.42857,
+       "color": "FF664D",
+       "label": [
+        "Videography",
+        "$1,800"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Other"
+     ],
+     "total": [
+      "$5,410"
+     ],
+     "width": 5410.0,
+     "width_kind": "value",
+     "total_label_value": 5410.0,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Wedding Planner",
+       "value": 1699.9843,
+       "share": 0.31423,
+       "color": "BDBBBB",
+       "label": [
+        "Wedding",
+        "Planner $1,700"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Transportation",
+       "value": 999.9844,
+       "share": 0.18484,
+       "color": "BDBBBB",
+       "label": [
+        "Transportation",
+        "$1,000"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Guest Accomodations",
+       "value": 800.0308,
+       "share": 0.14788,
+       "color": "BDBBBB",
+       "label": [
+        "Guest",
+        "Accomodations",
+        "$800"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Wedding Party Gifts",
+       "value": 600.0231,
+       "share": 0.11091,
+       "color": "BDBBBB",
+       "label": [
+        "Wedding Party",
+        "Gifts $600"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "Invitations/ Stationery",
+       "value": 559.9891,
+       "share": 0.10351,
+       "color": "BDBBBB",
+       "label": [
+        "Invitations/",
+        "Stationery $560"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_5",
+       "series": "Favors and Gifts",
+       "value": 450.0038,
+       "share": 0.08318,
+       "color": "BDBBBB",
+       "label": [
+        "Favors and Gifts",
+        "$450"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_6",
+       "series": "Officiant",
+       "value": 299.9845,
+       "share": 0.05545,
+       "color": "BDBBBB",
+       "label": [
+        "Officiant $300"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Venue $9,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Event Rentals and Photobooths $1,700"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Flowers $1,700"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Lighting and Décor $1,300"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Catering $6,600"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Rehearsal Dinner and",
+       "Additional Meals $2,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Cake/Desserts $550"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Wedding Rings",
+       "$1,800"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Dress $1,700"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Wedding Party",
+       "Attire $750"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Hair and Makeup",
+       "$550"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Beauty and Health",
+       "$500"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_6",
+      "lines": [
+       "Groom's Attire $350"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Jewelry $350"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Band $3,800"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "DJ $1,200"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Ceremony",
+       "Music/Musician",
+       "$600"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Photography",
+       "$2,400"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Videography",
+       "$1,800"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Wedding",
+       "Planner $1,700"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "Transportation",
+       "$1,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Guest",
+       "Accomodations",
+       "$800"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "Wedding Party",
+       "Gifts $600"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_4",
+      "lines": [
+       "Invitations/",
+       "Stationery $560"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_5",
+      "lines": [
+       "Favors and Gifts",
+       "$450"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_6",
+      "lines": [
+       "Officiant $300"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Venue"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Food"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Clothes/Jewelry/Makeup"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Music"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Memories"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$13,700"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$9,150"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$6,000"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$5,600"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$4,200"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$5,410"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total of "
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "average",
+       "costs =",
+       "$44,060"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s5"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 113
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

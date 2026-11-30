@@ -1,0 +1,890 @@
+{
+ "slide": 26,
+ "chart_type": "stacked_column_100",
+ "variant": "grouped",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Who Uses Uber and Lyft?"
+     }
+    ]
+   }
+  ],
+  "text": "Who Uses Uber and Lyft?",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Ride-hailing services are more widely used by younger, better educated and higher income Americans."
+     }
+    ]
+   }
+  ],
+  "text": "Ride-hailing services are more widely used by younger, better educated and higher income Americans.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://pewrsr.ch/2GHxXnx",
+      "text": "Pew Research Center "
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: Pew Research Center ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1651938,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "grouped",
+   "features": [
+    "bold_text",
+    "gap_columns",
+    "group_labels",
+    "labels_inside",
+    "legend",
+    "seg_labels_pct"
+   ],
+   "semantic": [
+    "group_labels",
+    "gap_groups",
+    "seg_labels_pct",
+    "bold_first_category"
+   ],
+   "options": {
+    "legend": {
+     "n": 2,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 10,
+     "share": 0.3
+    },
+    "bold_text": {
+     "n": 5,
+     "examples": [
+      "All U.S.",
+      "Adults",
+      "Age",
+      "Education"
+     ],
+     "aliases": [
+      "bold_first_category"
+     ],
+     "params": {
+      "target": "first_category"
+     }
+    },
+    "gap_columns": {
+     "aliases": [
+      "gap_groups"
+     ],
+     "params": {
+      "between": "groups"
+     },
+     "at": [
+      0,
+      3,
+      6
+     ],
+     "median_pt": 3.93,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 11.67,
+     "T": 41.49,
+     "R": 526.99,
+     "B": 282.77,
+     "unit": "pt"
+    },
+    "bar_gap": 0.1101,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.5
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Never used  Have used",
+     "color": "D2D0CD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "All U.S. Adults"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": 36.0,
+       "share": 0.36,
+       "color": "43C2D1",
+       "label": [
+        "36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Never used  Have used",
+       "value": 64.0,
+       "share": 0.64,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "18-29"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#43C2D1",
+       "value": 51.0001,
+       "share": 0.51,
+       "color": "43C2D1",
+       "label": [
+        "51%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Never used  Have used",
+       "value": 48.9999,
+       "share": 0.49,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "30-49 Age"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#43C2D1",
+       "value": 42.9998,
+       "share": 0.43,
+       "color": "43C2D1",
+       "label": [
+        "43%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Never used  Have used",
+       "value": 56.9998,
+       "share": 0.57,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "50+"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#43C2D1",
+       "value": 24.0001,
+       "share": 0.24,
+       "color": "43C2D1",
+       "label": [
+        "24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Never used  Have used",
+       "value": 75.9999,
+       "share": 0.76,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "HS or less"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#43C2D1",
+       "value": 20.0002,
+       "share": 0.2,
+       "color": "43C2D1",
+       "label": [
+        "20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Never used  Have used",
+       "value": 79.9998,
+       "share": 0.8,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Some College"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#43C2D1",
+       "value": 36.0,
+       "share": 0.36,
+       "color": "43C2D1",
+       "label": [
+        "36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Never used  Have used",
+       "value": 64.0,
+       "share": 0.64,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "College Grad+"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#43C2D1",
+       "value": 55.0,
+       "share": 0.55,
+       "color": "43C2D1",
+       "label": [
+        "55%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Never used  Have used",
+       "value": 45.0,
+       "share": 0.45,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Less than $30k"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#43C2D1",
+       "value": 24.0001,
+       "share": 0.24,
+       "color": "43C2D1",
+       "label": [
+        "24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Never used  Have used",
+       "value": 75.9999,
+       "share": 0.76,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "$30k- $74,999"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#43C2D1",
+       "value": 34.9999,
+       "share": 0.35,
+       "color": "43C2D1",
+       "label": [
+        "35%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Never used  Have used",
+       "value": 64.9997,
+       "share": 0.65,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "$75K or more"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#43C2D1",
+       "value": 52.9999,
+       "share": 0.53,
+       "color": "43C2D1",
+       "label": [
+        "53%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "Never used  Have used",
+       "value": 46.9997,
+       "share": 0.47,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "All U.S.",
+       "Adults"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "18-29"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "30-49",
+       "Age"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "50+"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "HS or",
+       "less"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Some",
+       "College"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "College",
+       "Grad+"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Less",
+       "than",
+       "$30k"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "$30k-",
+       "$74,999"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "$75K or",
+       "more"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Education"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Income"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "51%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "43%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "55%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_0",
+      "lines": [
+       "53%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Never used ",
+       "Have used"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "D2D0CD"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 80
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,2093 @@
+{
+ "slide": 284,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Market Map Example"
+     }
+    ]
+   }
+  ],
+  "text": "Market Map Example",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Use a detailed market map to show revenue by category and competitor."
+     }
+    ]
+   }
+  ],
+  "text": "Use a detailed market map to show revenue by category and competitor.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>",
+  "xfrm_emu": [
+   457200,
+   1198649,
+   8229600,
+   685800
+  ]
+ },
+ "source": null,
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    422027,
+    1752569,
+    8074860,
+    4599284
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "fill_repeats_in_stack",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name_value",
+    "segment_order_varies",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total",
+    "seg_labels_name_value"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0%",
+       "20%",
+       "40%",
+       "60%",
+       "80%",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 63,
+     "share": 0.74
+    },
+    "labels_above": {
+     "stacks": 6,
+     "labelled": 6
+    },
+    "white_text": {
+     "n": 27
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "43C2D1"
+     ]
+    },
+    "segment_order_varies": {
+     "stacks": 6,
+     "key_sources": {
+      "name": 48
+     },
+     "n_conflicts": 2,
+     "conflicts": [
+      [
+       "Abbott",
+       "J&J"
+      ],
+      [
+       "Medtronic",
+       "J&J"
+      ]
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.5,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total = $375B"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 6,
+     "labelled": 6
+    },
+    "negatives": {
+     "labels": [
+      "(7%)"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 27,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 30.52,
+     "T": 32.31,
+     "R": 613.56,
+     "B": 338.05,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Roche",
+     "color": "27717A"
+    },
+    {
+     "name": "Siemens",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Danaher",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Abbott",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Thermo Fisher",
+     "color": "405019"
+    },
+    {
+     "name": "Becton Dickson",
+     "color": "7C9930"
+    },
+    {
+     "name": "Alere",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Sysmex",
+     "color": "586B22"
+    },
+    {
+     "name": "bioMerieux",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Other",
+     "color": "D2D0CD"
+    },
+    {
+     "name": "Medtronic",
+     "color": "2B303D"
+    },
+    {
+     "name": "St. Jude",
+     "color": "3B4254"
+    },
+    {
+     "name": "Boston Scientific",
+     "color": "4E5870"
+    },
+    {
+     "name": "Edwards",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "J&J",
+     "color": "8695BD"
+    },
+    {
+     "name": "Getinge",
+     "color": "844210"
+    },
+    {
+     "name": "Teruma",
+     "color": "B7703B"
+    },
+    {
+     "name": "Gore",
+     "color": "D98545"
+    },
+    {
+     "name": "Stryker",
+     "color": "FFB885"
+    },
+    {
+     "name": "Zimmer",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Smith&Nephew",
+     "color": "5E1F15"
+    },
+    {
+     "name": "Arthrex",
+     "color": "9E3423"
+    },
+    {
+     "name": "GE",
+     "color": "EA4D34"
+    },
+    {
+     "name": "Phillips",
+     "color": "FF664D"
+    },
+    {
+     "name": "Toshiba",
+     "color": "FF8673"
+    },
+    {
+     "name": "Carestream",
+     "color": "164145"
+    },
+    {
+     "name": "Hitachi",
+     "color": "27717A"
+    },
+    {
+     "name": "Novartis",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Essilor",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "HOYA",
+     "color": "405019"
+    },
+    {
+     "name": "Valeant",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Zeiss",
+     "color": "7C9930"
+    },
+    {
+     "name": "Cooper",
+     "color": "586B22"
+    },
+    {
+     "name": "Braun",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Baxter",
+     "color": "A9CF41"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "In Vitro Diagnostics"
+     ],
+     "total": [
+      "$50B (13%)"
+     ],
+     "width": 50.0,
+     "width_kind": "value",
+     "total_label_value": 50.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Roche",
+       "value": 9.175,
+       "share": 0.1835,
+       "color": "27717A",
+       "label": [
+        "Roche $9B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Siemens",
+       "value": 5.211,
+       "share": 0.10422,
+       "color": "69EAFA",
+       "label": [
+        "Siemens $5B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Danaher",
+       "value": 5.132,
+       "share": 0.10264,
+       "color": "3AA6B3",
+       "label": [
+        "Danaher $5B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Abbott",
+       "value": 4.7295,
+       "share": 0.09459,
+       "color": "43C2D1",
+       "label": [
+        "Abbott $5B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Thermo Fisher",
+       "value": 3.1155,
+       "share": 0.06231,
+       "color": "405019",
+       "label": [
+        "Thermo Fisher",
+        "$3B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Becton Dickson",
+       "value": 2.718,
+       "share": 0.05436,
+       "color": "7C9930",
+       "label": [
+        "Becton Dickson",
+        "$3B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Alere",
+       "value": 2.235,
+       "share": 0.0447,
+       "color": "A9CF41",
+       "label": [
+        "Alere $2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Sysmex",
+       "value": 1.8405,
+       "share": 0.03681,
+       "color": "586B22",
+       "label": [
+        "Sysmex $2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "bioMerieux",
+       "value": 1.799,
+       "share": 0.03598,
+       "color": "C4EB5E",
+       "label": [
+        "bioMerieux $2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Other",
+       "value": 14.0445,
+       "share": 0.28089,
+       "color": "D2D0CD",
+       "label": [
+        "Other $14B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Cardiology"
+     ],
+     "total": [
+      "$42B (11%)"
+     ],
+     "width": 42.0,
+     "width_kind": "value",
+     "total_label_value": 42.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Medtronic",
+       "value": 9.3941,
+       "share": 0.22367,
+       "color": "2B303D",
+       "label": [
+        "Medtronic $9B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "St. Jude",
+       "value": 5.2034,
+       "share": 0.12389,
+       "color": "3B4254",
+       "label": [
+        "St. Jude $5B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Boston Scientific",
+       "value": 5.0639,
+       "share": 0.12057,
+       "color": "4E5870",
+       "label": [
+        "Boston",
+        "Scientific $5B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Abbott",
+       "value": 2.8539,
+       "share": 0.06795,
+       "color": "43C2D1",
+       "label": [
+        "Abbott $3B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Edwards",
+       "value": 2.297,
+       "share": 0.05469,
+       "color": "6E7A9C",
+       "label": [
+        "Edwards $2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "J&J",
+       "value": 2.2159,
+       "share": 0.05276,
+       "color": "8695BD",
+       "label": [
+        "J&J $2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Getinge",
+       "value": 2.0685,
+       "share": 0.04925,
+       "color": "844210",
+       "label": [
+        "Getinge $2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "Teruma",
+       "value": 1.7842,
+       "share": 0.04248,
+       "color": "B7703B",
+       "label": [
+        "Teruma $2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_8",
+       "series": "Gore",
+       "value": 1.5645,
+       "share": 0.03725,
+       "color": "D98545",
+       "label": [
+        "Gore $2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_9",
+       "series": "Other",
+       "value": 9.5546,
+       "share": 0.22749,
+       "color": "D2D0CD",
+       "label": [
+        "Other $10B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Orthopedics"
+     ],
+     "total": [
+      "$35B (9%)"
+     ],
+     "width": 35.0,
+     "width_kind": "value",
+     "total_label_value": 35.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "J&J",
+       "value": 9.1497,
+       "share": 0.26142,
+       "color": "8695BD",
+       "label": [
+        "J&J $9B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Stryker",
+       "value": 5.5181,
+       "share": 0.15766,
+       "color": "FFB885",
+       "label": [
+        "Stryker $5B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Zimmer",
+       "value": 4.4538,
+       "share": 0.12725,
+       "color": "FF9C52",
+       "label": [
+        "Zimmer",
+        "$4B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Medtronic",
+       "value": 2.9862,
+       "share": 0.08532,
+       "color": "2B303D",
+       "label": [
+        "Medtronic",
+        "$3B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Smith&Nephew",
+       "value": 2.0436,
+       "share": 0.05839,
+       "color": "5E1F15",
+       "label": [
+        "Smith&Nephew",
+        "$2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Arthrex",
+       "value": 1.6082,
+       "share": 0.04595,
+       "color": "9E3423",
+       "label": [
+        "Arthrex $2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "Other",
+       "value": 9.2404,
+       "share": 0.26401,
+       "color": "D2D0CD",
+       "label": [
+        "Other $9B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Diagnostic Imaging"
+     ],
+     "total": [
+      "$36B (9%)"
+     ],
+     "width": 36.0,
+     "width_kind": "value",
+     "total_label_value": 36.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Siemens",
+       "value": 10.8421,
+       "share": 0.30117,
+       "color": "69EAFA",
+       "label": [
+        "Siemens",
+        "$11B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "GE",
+       "value": 8.5061,
+       "share": 0.23628,
+       "color": "EA4D34",
+       "label": [
+        "GE $8B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Phillips",
+       "value": 4.3171,
+       "share": 0.11992,
+       "color": "FF664D",
+       "label": [
+        "Phillips $4B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Toshiba",
+       "value": 3.9834,
+       "share": 0.11065,
+       "color": "FF8673",
+       "label": [
+        "Toshiba",
+        "$4B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_4",
+       "series": "Carestream",
+       "value": 1.5415,
+       "share": 0.04282,
+       "color": "164145",
+       "label": [
+        "Carestream",
+        "$2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_5",
+       "series": "Hitachi",
+       "value": 1.1178,
+       "share": 0.03105,
+       "color": "27717A",
+       "label": [
+        "Hitachi $1B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_6",
+       "series": "Other",
+       "value": 5.692,
+       "share": 0.15811,
+       "color": "D2D0CD",
+       "label": [
+        "Other $6B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Opthalmics"
+     ],
+     "total": [
+      "$26B (7%)"
+     ],
+     "width": 26.0008,
+     "width_kind": "value",
+     "total_label_value": 26.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Novartis",
+       "value": 6.715,
+       "share": 0.25827,
+       "color": "43C2D1",
+       "label": [
+        "Novartis",
+        "$7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Essilor",
+       "value": 6.7018,
+       "share": 0.25776,
+       "color": "3AA6B3",
+       "label": [
+        "Essilor",
+        "$7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "J&J",
+       "value": 2.8603,
+       "share": 0.11001,
+       "color": "8695BD",
+       "label": [
+        "J&J $3B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "HOYA",
+       "value": 2.2269,
+       "share": 0.08565,
+       "color": "405019",
+       "label": [
+        "HOYA",
+        "$2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_4",
+       "series": "Valeant",
+       "value": 1.964,
+       "share": 0.07554,
+       "color": "69EAFA",
+       "label": [
+        "Valeant",
+        "$2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_5",
+       "series": "Zeiss",
+       "value": 1.7631,
+       "share": 0.06781,
+       "color": "7C9930",
+       "label": [
+        "Zeiss",
+        "$2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_6",
+       "series": "Cooper",
+       "value": 1.4139,
+       "share": 0.05438,
+       "color": "586B22",
+       "label": [
+        "Cooper",
+        "$1B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_7",
+       "series": "Abbott",
+       "value": 1.2342,
+       "share": 0.04747,
+       "color": "43C2D1",
+       "label": [
+        "Abbott $1B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_8",
+       "series": "Other",
+       "value": 1.1216,
+       "share": 0.04314,
+       "color": "D2D0CD",
+       "label": [
+        "Other $1B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Other"
+     ],
+     "total": [
+      "$187B (50%)"
+     ],
+     "width": 186.9999,
+     "width_kind": "value",
+     "total_label_value": 187.0,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "J&J",
+       "value": 13.3443,
+       "share": 0.07136,
+       "color": "8695BD",
+       "label": [
+        "J&J $13B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Medtronic",
+       "value": 7.9512,
+       "share": 0.04252,
+       "color": "2B303D",
+       "label": [
+        "Medtronic $8B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Braun",
+       "value": 7.1845,
+       "share": 0.03842,
+       "color": "C4EB5E",
+       "label": [
+        "Braun $7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Baxter",
+       "value": 6.9863,
+       "share": 0.03736,
+       "color": "A9CF41",
+       "label": [
+        "Baxter $7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "Other",
+       "value": 151.5336,
+       "share": 0.81034,
+       "color": "D2D0CD",
+       "label": [
+        "Other $152B"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0%",
+      "value": 0.0
+     },
+     {
+      "text": "20%",
+      "value": 20.0
+     },
+     {
+      "text": "40%",
+      "value": 40.0
+     },
+     {
+      "text": "60%",
+      "value": 60.0
+     },
+     {
+      "text": "80%",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "In Vitro",
+       "Diagnostics"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Cardiology"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Orthopedics"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Diagnostic",
+       "Imaging"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Opthalmics"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_9",
+      "lines": [
+       "Other $14B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Roche $9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Danaher $5B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Abbott $5B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Siemens $5B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Thermo Fisher",
+       "$3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Sysmex $2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Becton Dickson",
+       "$3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Alere $2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "bioMerieux $2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_9",
+      "lines": [
+       "Other $10B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Abbott $3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Medtronic $9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "St. Jude $5B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Boston",
+       "Scientific $5B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Edwards $2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "J&J $2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Getinge $2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "Teruma $2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_8",
+      "lines": [
+       "Gore $2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_6",
+      "lines": [
+       "Other $9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Medtronic",
+       "$3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "J&J $9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Zimmer",
+       "$4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Stryker $5B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Smith&Nephew",
+       "$2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Arthrex $2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_6",
+      "lines": [
+       "Other $6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Siemens",
+       "$11B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "GE $8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Phillips $4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "Toshiba",
+       "$4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_4",
+      "lines": [
+       "Carestream",
+       "$2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_5",
+      "lines": [
+       "Hitachi $1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_8",
+      "lines": [
+       "Other $1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "J&J $3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Essilor",
+       "$7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Novartis",
+       "$7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_4",
+      "lines": [
+       "Valeant",
+       "$2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "HOYA",
+       "$2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_6",
+      "lines": [
+       "Cooper",
+       "$1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_5",
+      "lines": [
+       "Zeiss",
+       "$2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_4",
+      "lines": [
+       "Other $152B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "Medtronic $8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "J&J $13B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "Baxter $7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Braun $7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_7",
+      "lines": [
+       "Abbott $1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$50B (13%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$42B (11%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$35B (9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$36B (9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$26B",
+       "(7%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$187B (50%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": "s5",
+      "lines": [
+       "Total = $375B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 192
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

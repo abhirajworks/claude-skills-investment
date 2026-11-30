@@ -1,0 +1,1693 @@
+{
+ "slide": 143,
+ "chart_type": "stacked_column_breakout",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Spending on Dad versus Mom "
+     }
+    ]
+   }
+  ],
+  "text": "Spending on Dad versus Mom ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Americans spend 50% more on Mother’s Day than on Father’s Day. Dads get proportionately more clothing and electronics and Moms more jewelry and flowers."
+     }
+    ]
+   }
+  ],
+  "text": "Americans spend 50% more on Mother’s Day than on Father’s Day. Dads get proportionately more clothing and electronics and Moms more jewelry and flowers.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://nrf.com/resources/consumer-data/fathers-day",
+      "text": "National Retail Foundation"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: National Retail Foundation",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   454552,
+   6518702,
+   3500967,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    2745740,
+    4879340
+   ],
+   "chart_type": "column",
+   "variant": "sub_chart",
+   "features": [
+    "arrows",
+    "axis_title",
+    "chart_titles",
+    "col_totals",
+    "diff_annotation",
+    "labels_above"
+   ],
+   "semantic": [
+    "col_totals",
+    "chart_titles"
+   ],
+   "options": {
+    "arrows": {
+     "count": 1,
+     "kinds": {
+      "vertical": 1
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Estimated 2016 Spending"
+     ]
+    },
+    "diff_annotation": {
+     "guides": {
+      "count": 2,
+      "width_pt": [
+       0.85
+      ],
+      "dash": [
+       "custom"
+      ],
+      "color": [
+       "000000"
+      ],
+      "geometry": {
+       "h": 2
+      }
+     },
+     "pen_class": "diff_guide"
+    },
+    "value_labels_top": {
+     "bars": 2,
+     "labelled": 2,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 22.02,
+     "T": 133.06,
+     "R": 195.51,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "#7C9930",
+     "color": "7C9930"
+    },
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Mother's Day"
+     ],
+     "total": [
+      "$21.4B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#7C9930",
+       "value": 21.4,
+       "share": null,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Father's Day"
+     ],
+     "total": [
+      "$14.3B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#43C2D1",
+       "value": 14.3,
+       "share": null,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Mother's Day"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Father's Day"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$21.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$14.3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Estimated 2016 Spending"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "+50%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 1
+    },
+    {
+     "role": "ref_line",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 1
+    },
+    {
+     "role": "arrow_shaft",
+     "color": "000000",
+     "width_pt": 1.35,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    3199130,
+    1598930,
+    2745740,
+    4879340
+   ],
+   "chart_type": "stacked_column_breakout",
+   "variant": "sub_chart",
+   "features": [
+    "axis_title",
+    "breakout_lines",
+    "chart_titles",
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name_value",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_value",
+    "chart_titles"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 20,
+     "share": 0.8
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "white_text": {
+     "n": 11
+    },
+    "col_totals": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Mother's Day Spending"
+     ]
+    },
+    "breakout_lines": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 1
+     },
+     "pen_class": "breakout_line"
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 11,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 22.69,
+     "T": 61.47,
+     "R": 194.84,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Physical Goods",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Experiences",
+     "color": "7C9930"
+    },
+    {
+     "name": "Gift Cards",
+     "color": "4E5870"
+    },
+    {
+     "name": "Greeting Cards",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Jewelry",
+     "color": "B7703B"
+    },
+    {
+     "name": "Flowers",
+     "color": "3B4254"
+    },
+    {
+     "name": "Electronics",
+     "color": "248458"
+    },
+    {
+     "name": "Clothing",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Housewares",
+     "color": "FF664D"
+    },
+    {
+     "name": "Books or CDs",
+     "color": "164145"
+    },
+    {
+     "name": "Other",
+     "color": "DBD9D6"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Total Spend"
+     ],
+     "total": [
+      "$21.4B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Physical Goods",
+       "value": 7.44,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "Physical",
+        "Goods",
+        "$12.6B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Experiences",
+       "value": 3.3827,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Experiences",
+        "$5.7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Gift Cards",
+       "value": 1.3263,
+       "share": null,
+       "color": "4E5870",
+       "label": [
+        "Gift Cards",
+        "$2.2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Greeting Cards",
+       "value": 0.467,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Greeting Cards $0.8B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Physical Goods"
+     ],
+     "total": [
+      "$12.6B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Jewelry",
+       "value": 4.199,
+       "share": null,
+       "color": "B7703B",
+       "label": [
+        "Jewelry",
+        "$4.2B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Flowers",
+       "value": 2.375,
+       "share": null,
+       "color": "3B4254",
+       "label": [
+        "Flowers",
+        "$2.4B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Electronics",
+       "value": 1.922,
+       "share": null,
+       "color": "248458",
+       "label": [
+        "Electronics",
+        "$1.9B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Clothing",
+       "value": 1.891,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "Clothing",
+        "$1.9B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Housewares",
+       "value": 0.897,
+       "share": null,
+       "color": "FF664D",
+       "label": [
+        "Housewares",
+        "$0.9B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Books or CDs",
+       "value": 0.486,
+       "share": null,
+       "color": "164145",
+       "label": [
+        "Books or CDs $0.5B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Other",
+       "value": 0.846,
+       "share": null,
+       "color": "DBD9D6",
+       "label": [
+        "Other $0.8B"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Total Spend"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Physical Goods"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Physical",
+       "Goods",
+       "$12.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Greeting Cards $0.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 5.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Gift Cards",
+       "$2.2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Experiences",
+       "$5.7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Clothing",
+       "$1.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Jewelry",
+       "$4.2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Flowers",
+       "$2.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Books or CDs $0.5B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 6.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Electronics",
+       "$1.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Housewares",
+       "$0.9B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Other $0.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$21.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$12.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Mother's Day Spending"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 44
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  },
+  {
+   "placement_emu": [
+    5944870,
+    1598930,
+    2745740,
+    4879340
+   ],
+   "chart_type": "stacked_column_breakout",
+   "variant": "sub_chart",
+   "features": [
+    "axis_title",
+    "breakout_lines",
+    "chart_titles",
+    "col_totals",
+    "fill_repeats_in_stack",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name_value",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_value",
+    "chart_titles"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 27,
+     "share": 0.84
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "white_text": {
+     "n": 14
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "164145"
+     ]
+    },
+    "col_totals": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Father's Day Spending"
+     ]
+    },
+    "breakout_lines": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "sloped": 1,
+      "h": 1
+     },
+     "pen_class": "breakout_line"
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 14,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 22.69,
+     "T": 61.47,
+     "R": 194.84,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Physical Goods",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Experiences",
+     "color": "7C9930"
+    },
+    {
+     "name": "Gift Cards",
+     "color": "4E5870"
+    },
+    {
+     "name": "Greeting Cards",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Clothing",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Electronics",
+     "color": "248458"
+    },
+    {
+     "name": "Home Improvement",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Tools",
+     "color": "5E1F15"
+    },
+    {
+     "name": "Personal Care",
+     "color": "8695BD"
+    },
+    {
+     "name": "Sporting Goods",
+     "color": "164145"
+    },
+    {
+     "name": "Automotive Accesories",
+     "color": "B7703B"
+    },
+    {
+     "name": "Books or CDs",
+     "color": "164145"
+    },
+    {
+     "name": "Other",
+     "color": "DBD9D6"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Total Spend"
+     ],
+     "total": [
+      "$14.3B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Physical Goods",
+       "value": null,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "Physical",
+        "Goods",
+        "$8.4B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Experiences",
+       "value": null,
+       "share": null,
+       "color": "7C9930",
+       "label": [
+        "Experiences",
+        "$3.1B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Gift Cards",
+       "value": null,
+       "share": null,
+       "color": "4E5870",
+       "label": [
+        "Gift Cards",
+        "$2.0B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Greeting Cards",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "Greeting Cards",
+        "$0.8B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Physical Goods"
+     ],
+     "total": [
+      "$8.4B"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Clothing",
+       "value": null,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "Clothing",
+        "$2.0B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Electronics",
+       "value": null,
+       "share": null,
+       "color": "248458",
+       "label": [
+        "Electronics",
+        "$1.7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Home Improvement",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Home",
+        "Improvement",
+        "$0.8B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Tools",
+       "value": null,
+       "share": null,
+       "color": "5E1F15",
+       "label": [
+        "Tools $0.8B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Personal Care",
+       "value": null,
+       "share": null,
+       "color": "8695BD",
+       "label": [
+        "Personal",
+        "Care $0.7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Sporting Goods",
+       "value": null,
+       "share": null,
+       "color": "164145",
+       "label": [
+        "Sporting",
+        "Goods $0.7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Automotive Accesories",
+       "value": null,
+       "share": null,
+       "color": "B7703B",
+       "label": [
+        "Automotive",
+        "Accesories",
+        "$0.7B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "Books or CDs",
+       "value": null,
+       "share": null,
+       "color": "164145",
+       "label": [
+        "Books or CDs",
+        "$0.6B"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_8",
+       "series": "Other",
+       "value": null,
+       "share": null,
+       "color": "DBD9D6",
+       "label": [
+        "Other $0.4B"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Total Spend"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Physical Goods"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Physical",
+       "Goods",
+       "$8.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Greeting Cards",
+       "$0.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Gift Cards",
+       "$2.0B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Experiences",
+       "$3.1B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Clothing",
+       "$2.0B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "Books or CDs",
+       "$0.6B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Electronics",
+       "$1.7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Home",
+       "Improvement",
+       "$0.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_8",
+      "lines": [
+       "Other $0.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Sporting",
+       "Goods $0.7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Tools $0.8B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Automotive",
+       "Accesories",
+       "$0.7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Personal",
+       "Care $0.7B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$14.3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$8.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Father's Day Spending"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 52
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s0_1 has no value",
+     "segment s0_2 has no value",
+     "segment s0_3 has no value",
+     "segment s1_0 has no value",
+     "segment s1_1 has no value",
+     "segment s1_2 has no value",
+     "segment s1_3 has no value",
+     "segment s1_4 has no value",
+     "segment s1_5 has no value",
+     "segment s1_6 has no value",
+     "segment s1_7 has no value"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False",
+   "segment s0_0 has no value",
+   "segment s0_1 has no value",
+   "segment s0_2 has no value",
+   "segment s0_3 has no value",
+   "segment s1_0 has no value",
+   "segment s1_1 has no value",
+   "segment s1_2 has no value",
+   "segment s1_3 has no value",
+   "segment s1_4 has no value",
+   "segment s1_5 has no value",
+   "segment s1_6 has no value",
+   "segment s1_7 has no value"
+  ]
+ }
+}

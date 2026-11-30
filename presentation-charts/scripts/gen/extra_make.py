@@ -1,11 +1,13 @@
-r"""scripts/gen/extra_make.py - the added chart kinds and the 72 chart forms copied from consulting and bank decks.
+r"""src/gen/extra_make.py - the added chart kinds and the 72 chart forms copied from consulting and bank decks.
 
-    python scripts/gen/extra_make.py --list                                   every form: number, kind, title
-    python scripts/gen/extra_make.py --form 17 --out <temp>\form17.json       writes form 17's sample spec to edit
-    python scripts/gen/extra_make.py spec.json --out <temp>\chart.pptx --render    makes the slide(s) from your data
-    python scripts/gen/extra_make.py --forms [17 32 ...] --out <temp>\forms.pptx --render    sample slides of those forms
-    python scripts/gen/extra_make.py --example <kind> --out <temp>\kind.json  a sample spec of a kind (valuation kinds too)
-    python scripts/gen/extra_make.py --examples [kinds] --out <temp>\kinds.pptx    one sample slide per kind
+    python src/gen/extra_make.py --list                                   every form: number, kind, title
+    python src/gen/extra_make.py --form 17 --out <temp>\form17.json       writes form 17's sample spec to edit
+    python src/gen/extra_make.py spec.json --out <temp>\chart.pptx --render    makes the slide(s) from your data
+    python src/gen/extra_make.py --forms [17 32 ...] --out <temp>\forms.pptx --render    sample slides of those forms
+    python src/gen/extra_make.py --example <kind> --out <temp>\kind.json  a sample spec of a kind (valuation kinds too)
+    python src/gen/extra_make.py --examples [kinds] --out <temp>\kinds.pptx    one sample slide per kind
+    python src/gen/extra_make.py --kinds <temp>\my_chart.py spec.json --out <temp>\chart.pptx --render
+                                                    a NEW chart kind written for this job (types/custom_charts.md)
 
 spec.json = {"type": <kind>, "title", "subtitle", "source", ...data} or {"slides": [spec, ...]}.
 Slides are 16:9 (13.33 x 7.5 in); add --narrow for the 4:3 gallery page.
@@ -149,13 +151,33 @@ def render_any(deck, png_dir, wide=True):
         os.remove(f)
     with RenderLock(owner='extra_make', timeout=300):
         subprocess.run(['powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File',
-                        os.path.join(C.W, 'src', 'render_pptx.ps1'), '-Pptx', deck, '-OutDir', png_dir,
+                        os.path.join(C.W, 'scripts', 'render_pptx.ps1'), '-Pptx', deck, '-OutDir', png_dir,
                         '-Width', '1600', '-Height', '900'],
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=300)
     return sorted(glob.glob(os.path.join(png_dir, 'slide*.png')))
 
 
+def load_kinds(path):
+    """a new chart kind written for one job (types/custom_charts.md): a .py file with DRAW = {kind: draw_fn} and,
+    optionally, EXAMPLES = {kind: sample spec}. Its kinds join the library's for this run."""
+    import importlib.util
+    name = 'custom_' + os.path.splitext(os.path.basename(path))[0]
+    sp = importlib.util.spec_from_file_location(name, os.path.abspath(path))
+    m = importlib.util.module_from_spec(sp)
+    sys.modules[name] = m
+    sp.loader.exec_module(m)
+    if not getattr(m, 'DRAW', None):
+        raise SystemExit('error: %s has no DRAW = {kind: draw_function}' % path)
+    K.DRAW.update(m.DRAW)
+    EXAMPLES.update(getattr(m, 'EXAMPLES', {}))
+    return sorted(m.DRAW)
+
+
 def main(argv):
+    while '--kinds' in argv:                     # --kinds my_chart.py [--kinds other.py]: load new kinds first
+        i = argv.index('--kinds')
+        print('kinds loaded:', ', '.join(load_kinds(argv[i + 1])))
+        argv = argv[:i] + argv[i + 2:]
     out = argv[argv.index('--out') + 1] if '--out' in argv else os.path.join(C.GEN_PROTO, 'extra_new.pptx')
     if '--example' in argv:
         t = argv[argv.index('--example') + 1]

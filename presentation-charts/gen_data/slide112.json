@@ -1,0 +1,930 @@
+{
+ "slide": 112,
+ "chart_type": "marimekko",
+ "variant": "numeric_x_axis",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Jobs in Energy Generation"
+     }
+    ]
+   }
+  ],
+  "text": "US Jobs in Energy Generation",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "While fossil fuels still account for 1.1M of the 1.9M US energy generation jobs, renewables now account for "
+     },
+     {
+      "rPr": {},
+      "text": "almost 700,000"
+     },
+     {
+      "rPr": {},
+      "text": ".  "
+     }
+    ]
+   }
+  ],
+  "text": "While fossil fuels still account for 1.1M of the 1.9M US energy generation jobs, renewables now account for almost 700,000.  ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.energy.gov/sites/prod/files/2017/01/f34/2017%20US%20Energy%20and%20Jobs%20Report_0.pdf",
+      "text": "US Department of Energy"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: US Department of Energy\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   490570,
+   6518702,
+   3500967,
+   392415
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    608330,
+    1828800,
+    7697470,
+    4562431
+   ],
+   "chart_type": "marimekko",
+   "variant": "numeric_x_axis",
+   "features": [
+    "col_totals",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "one_hue_per_column",
+    "value_axis_x",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "x_numeric_axis",
+    "col_totals",
+    "grand_total"
+   ],
+   "options": {
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "bottom",
+      "reversed": false,
+      "meaning": "column_width",
+      "aliases": [
+       "x_numeric_axis"
+      ],
+      "params": {
+       "meaning": "column_width"
+      }
+     }
+    ],
+    "labels_inside": {
+     "n": 11,
+     "share": 0.33
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "white_text": {
+     "n": 7
+    },
+    "leader_lines": {
+     "count": 2,
+     "styles": {
+      "elbow": 2
+     }
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "1,943,618"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "one_hue_per_column": {
+     "stacks": 3,
+     "hues": 3
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 7,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 34.63,
+     "T": 45.76,
+     "R": 550.93,
+     "B": 316.75,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Oil/Petroleum",
+     "color": "164145"
+    },
+    {
+     "name": "Natural Gas",
+     "color": "27717A"
+    },
+    {
+     "name": "Coal",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Solar",
+     "color": "405019"
+    },
+    {
+     "name": "Bioenergy/CHP",
+     "color": "586B22"
+    },
+    {
+     "name": "Wind",
+     "color": "7C9930"
+    },
+    {
+     "name": "Traditional Hydropower",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Nuclear",
+     "color": "844210"
+    },
+    {
+     "name": "Other",
+     "color": "BDBBBB"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Fossil Fuels"
+     ],
+     "total": [
+      "Other 36,117 1,073,872"
+     ],
+     "width": 1073861.2613,
+     "width_kind": "value",
+     "total_label_value": 1073872.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Oil/Petroleum",
+       "value": 515512.2536,
+       "share": 0.48005,
+       "color": "164145",
+       "label": [
+        "Oil/Petroleum  515,518"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Natural Gas",
+       "value": 362120.3771,
+       "share": 0.33721,
+       "color": "27717A",
+       "label": [
+        "Natural Gas  362,118"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Coal",
+       "value": 160114.3152,
+       "share": 0.1491,
+       "color": "3AA6B3",
+       "label": [
+        "Coal  160,119"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Other",
+       "value": 36114.3154,
+       "share": 0.03363,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Renewables"
+     ],
+     "total": [
+      "Other 15,063 677,544"
+     ],
+     "width": 677543.9999,
+     "width_kind": "value",
+     "total_label_value": 677544.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Solar",
+       "value": 373807.8002,
+       "share": 0.55171,
+       "color": "405019",
+       "label": [
+        "Solar  373,807"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Bioenergy/CHP",
+       "value": 130677.9113,
+       "share": 0.19287,
+       "color": "586B22",
+       "label": [
+        "Bioenergy/CHP  130,677"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Wind",
+       "value": 101740.007,
+       "share": 0.15016,
+       "color": "7C9930",
+       "label": [
+        "Wind  101,738"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Traditional Hydropower",
+       "value": 56256.4783,
+       "share": 0.08303,
+       "color": "A9CF41",
+       "label": [
+        "Traditional Hydropower  56,259"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Other",
+       "value": 15061.8031,
+       "share": 0.02223,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Other"
+     ],
+     "total": [
+      "192,202"
+     ],
+     "width": 192202.0,
+     "width_kind": "value",
+     "total_label_value": 192202.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Nuclear",
+       "value": 76771.2449,
+       "share": 0.39943,
+       "color": "844210",
+       "label": [
+        "Nuclear",
+        "76,771"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Other",
+       "value": 115430.7551,
+       "share": 0.60057,
+       "color": "BDBBBB",
+       "label": [
+        "Other",
+        "115,431"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_2",
+      "lines": [
+       "Coal  160,119"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Natural Gas  362,118"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Oil/Petroleum  515,518"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Solar  373,807"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Wind  101,738"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Bioenergy/CHP  130,677"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Traditional Hydropower  56,259"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Nuclear",
+       "76,771"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Other",
+       "115,431"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Other 36,117",
+       "1,073,872"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Other 15,063",
+       "677,544"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "192,202"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Fossil Fuels"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Renewables"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0",
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "1,943,618"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 44
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.79,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

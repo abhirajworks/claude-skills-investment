@@ -1,0 +1,1332 @@
+{
+ "slide": 56,
+ "chart_type": "bubble",
+ "variant": "quadrant",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Mobile’s Place in the Top Ad Markets"
+     }
+    ]
+   }
+  ],
+  "text": "Mobile’s Place in the Top Ad Markets",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "The US and UK are leading markets for mobile advertising while some larger ad markets, specifically Japan and Germany, are adopting mobile advertising more slowly.  "
+     }
+    ]
+   }
+  ],
+  "text": "The US and UK are leading markets for mobile advertising while some larger ad markets, specifically Japan and Germany, are adopting mobile advertising more slowly.  ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://www.emarketer.com/adspendtool",
+      "text": "eMarketer"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: eMarketer",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6498452,
+   2697932,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    581184,
+    2007607,
+    7620000,
+    4190706
+   ],
+   "chart_type": "bubble",
+   "variant": "quadrant",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "bubble_size_key",
+    "curves",
+    "labels_inside",
+    "leader_lines",
+    "plot_lines",
+    "point_labels",
+    "value_axis_x",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "bubble_size_key",
+    "point_labels"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 4,
+     "width_pt": [
+      1.09
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 9,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "2",
+       "4",
+       "6",
+       "8",
+       "10",
+       "12",
+       "14",
+       "16%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 7,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0",
+       "100",
+       "200",
+       "300",
+       "400",
+       "500",
+       "$600"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 5,
+     "share": 0.13
+    },
+    "white_text": {
+     "n": 2
+    },
+    "curves": {
+     "n": 34
+    },
+    "leader_lines": {
+     "count": 1,
+     "styles": {
+      "straight": 1
+     }
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Percent spend on mobile"
+     ]
+    },
+    "plot_lines": {
+     "aliases": [
+      "crosshair_lines"
+     ],
+     "lines": [
+      {
+       "orient": "h",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.09,
+       "color": "000000",
+       "value": 6.0
+      },
+      {
+       "orient": "v",
+       "kind": "threshold_line",
+       "dash": "solid",
+       "dash_pattern": null,
+       "width_pt": 1.09,
+       "color": "000000",
+       "value": 250.005
+      }
+     ]
+    },
+    "bubble_size_key": {
+     "captions": [
+      "$50B",
+      "Total",
+      "ad",
+      "spend"
+     ],
+     "derived": true
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 43.57,
+     "T": 40.26,
+     "R": 539.93,
+     "B": 296.37,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.09
+   },
+   "series": [
+    {
+     "name": "#B7DDB5",
+     "color": "B7DDB5"
+    },
+    {
+     "name": "China",
+     "color": "FFE4A4"
+    },
+    {
+     "name": "Brazil",
+     "color": "A1C6A3"
+    },
+    {
+     "name": "#8AAA8C",
+     "color": "8AAA8C"
+    },
+    {
+     "name": "#708E71",
+     "color": "708E71"
+    },
+    {
+     "name": "#F3C74C",
+     "color": "F3C74C"
+    },
+    {
+     "name": "#4D6B4D",
+     "color": "4D6B4D"
+    },
+    {
+     "name": "Japan",
+     "color": "D38884"
+    },
+    {
+     "name": "#CE675D",
+     "color": "CE675D"
+    },
+    {
+     "name": "#294347",
+     "color": "294347"
+    },
+    {
+     "name": "UK",
+     "color": "923520"
+    },
+    {
+     "name": "#AF3E2B",
+     "color": "AF3E2B"
+    },
+    {
+     "name": "US",
+     "color": "923520"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "0"
+     ],
+     "total": [
+      "India"
+     ],
+     "width": 0.03417,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#B7DDB5",
+       "value": 1.1416,
+       "share": null,
+       "color": "B7DDB5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.10964,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "China",
+       "value": 3.6628,
+       "share": null,
+       "color": "FFE4A4",
+       "label": [
+        "China"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "Indonesia"
+     ],
+     "width": 0.04332,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#B7DDB5",
+       "value": 1.4473,
+       "share": null,
+       "color": "B7DDB5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "Russia"
+     ],
+     "width": 0.04002,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#B7DDB5",
+       "value": 1.3369,
+       "share": null,
+       "color": "B7DDB5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.05994,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Brazil",
+       "value": 2.0025,
+       "share": null,
+       "color": "A1C6A3",
+       "label": [
+        "Brazil"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.03473,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#8AAA8C",
+       "value": 1.1601,
+       "share": null,
+       "color": "8AAA8C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "200"
+     ],
+     "total": [
+      "Italy"
+     ],
+     "width": 0.04668,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#708E71",
+       "value": 1.5593,
+       "share": null,
+       "color": "708E71",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": [
+      "South Korea"
+     ],
+     "width": 0.04394,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#F3C74C",
+       "value": 1.4678,
+       "share": null,
+       "color": "F3C74C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.05372,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#4D6B4D",
+       "value": 1.7946,
+       "share": null,
+       "color": "4D6B4D",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "300 Total ad spend per capita"
+     ],
+     "total": null,
+     "width": 0.08387,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Japan",
+       "value": 2.8016,
+       "share": null,
+       "color": "D38884",
+       "label": [
+        "Japan"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": [
+      "Netherlands"
+     ],
+     "width": 0.03198,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#CE675D",
+       "value": 1.0682,
+       "share": null,
+       "color": "CE675D",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": null,
+     "width": 0.04688,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#CE675D",
+       "value": 1.5662,
+       "share": null,
+       "color": "CE675D",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": null,
+     "total": null,
+     "width": 0.0721,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "#294347",
+       "value": 2.4086,
+       "share": null,
+       "color": "294347",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": [
+      "400"
+     ],
+     "total": null,
+     "width": 0.06954,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "UK",
+       "value": 2.323,
+       "share": null,
+       "color": "923520",
+       "label": [
+        "UK"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": null,
+     "total": [
+      "Australia"
+     ],
+     "width": 0.04501,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": "#AF3E2B",
+       "value": 1.5036,
+       "share": null,
+       "color": "AF3E2B",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "category": [
+      "500 $600"
+     ],
+     "total": null,
+     "width": 0.18445,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s15_0",
+       "series": "US",
+       "value": 6.1616,
+       "share": null,
+       "color": "923520",
+       "label": [
+        "US"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "2",
+      "value": 2.0
+     },
+     {
+      "text": "4",
+      "value": 4.0
+     },
+     {
+      "text": "6",
+      "value": 6.0
+     },
+     {
+      "text": "8",
+      "value": 8.0
+     },
+     {
+      "text": "10",
+      "value": 10.0
+     },
+     {
+      "text": "12",
+      "value": 12.0
+     },
+     {
+      "text": "14",
+      "value": 14.0
+     },
+     {
+      "text": "16%",
+      "value": 16.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "200"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "300",
+       "Total ad spend per capita"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13",
+      "lines": [
+       "400"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s15",
+      "lines": [
+       "500",
+       "$600"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_bottom": [
+     {
+      "target": "s4",
+      "lines": [
+       "100"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s15_0",
+      "lines": [
+       "US"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "China"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_0",
+      "lines": [
+       "Japan"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13_0",
+      "lines": [
+       "UK"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Brazil"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s6",
+      "lines": [
+       "Italy"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s14",
+      "lines": [
+       "Australia"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "South Korea"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Indonesia"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Russia"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "India"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Netherlands"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "14"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "12"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "8"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "4"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "size_key_caption": [
+     {
+      "target": null,
+      "lines": [
+       "$50B",
+       "Total",
+       "ad",
+       "spend"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Percent spend on mobile"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "point_label": [
+     {
+      "target": null,
+      "lines": [
+       "Canada"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s12"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Germany"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s12"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "France"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Spain"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s6"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.09,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.09,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.09,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.21,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "size_key",
+     "color": "000000",
+     "width_pt": 1.09,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.73,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "points": [
+    {
+     "fill": "923520",
+     "size": 177.99817862764772
+    },
+    {
+     "fill": "FFE4A4",
+     "size": 62.899355872189076
+    },
+    {
+     "fill": "D38884",
+     "size": 36.79962402872084
+    },
+    {
+     "fill": "294347",
+     "size": 27.1997161459007
+    },
+    {
+     "fill": "923520",
+     "size": 25.299755092152722
+    },
+    {
+     "fill": "A1C6A3",
+     "size": 18.79981572582963
+    },
+    {
+     "fill": "4D6B4D",
+     "size": 15.099839243933106
+    },
+    {
+     "fill": "CE675D",
+     "size": 11.499903741196473
+    },
+    {
+     "fill": "708E71",
+     "size": 11.39990146962321
+    },
+    {
+     "fill": "AF3E2B",
+     "size": 10.599880516208458
+    },
+    {
+     "fill": "F3C74C",
+     "size": 10.099890196608037
+    },
+    {
+     "fill": "B7DDB5",
+     "size": 9.819894683842184
+    },
+    {
+     "fill": "B7DDB5",
+     "size": 8.37992197907574
+    },
+    {
+     "fill": "8AAA8C",
+     "size": 6.309947458171043
+    },
+    {
+     "fill": "B7DDB5",
+     "size": 6.109937953357633
+    },
+    {
+     "fill": "CE675D",
+     "size": 5.349947897601416
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,770 @@
+{
+ "slide": 191,
+ "chart_type": "line",
+ "variant": "cagr",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Restaurant Chain Comparison"
+     }
+    ]
+   }
+  ],
+  "text": "US Restaurant Chain Comparison",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The top mid-tier restaurant chains have been unable to grow their average check size by more than 1-2% since the global financial crisis. "
+     }
+    ]
+   }
+  ],
+  "text": "The top mid-tier restaurant chains have been unable to grow their average check size by more than 1-2% since the global financial crisis. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Industry research"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Industry research",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   325606,
+   6477000,
+   1584088,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457200,
+    1902460,
+    8232140,
+    4879340
+   ],
+   "chart_type": "line",
+   "variant": "cagr",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "cagr_column",
+    "colored_lines",
+    "legend_inline",
+    "side_column",
+    "underlined_text",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "series_labels_right",
+    "side_column",
+    "cagr_column"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 4,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "10",
+       "15",
+       "20",
+       "$25"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "CAGR"
+     ]
+    },
+    "colored_lines": [
+     {
+      "color": "B6CC6F",
+      "width_pt": 2.53,
+      "role": "series_line",
+      "count": 1
+     },
+     {
+      "color": "AACF9F",
+      "width_pt": 2.54,
+      "role": "series_line",
+      "count": 1
+     },
+     {
+      "color": "80C6E4",
+      "width_pt": 2.54,
+      "role": "series_line",
+      "count": 1
+     },
+     {
+      "color": "71B1CF",
+      "width_pt": 2.54,
+      "role": "series_line",
+      "count": 1
+     },
+     {
+      "color": "39637E",
+      "width_pt": 2.54,
+      "role": "series_line",
+      "count": 1
+     }
+    ],
+    "cagr_column": {
+     "columns": [
+      {
+       "kind": "cagr",
+       "side": "right",
+       "header": "CAGR 2009-2013",
+       "cells": [
+        {
+         "text": "2%",
+         "anchor": {
+          "line_end": "right"
+         },
+         "bold": false
+        },
+        {
+         "text": "2%",
+         "anchor": {
+          "line_end": "right"
+         },
+         "bold": false
+        },
+        {
+         "text": "1%",
+         "anchor": {
+          "line_end": "right"
+         },
+         "bold": false
+        },
+        {
+         "text": "2%",
+         "anchor": {
+          "line_end": "right"
+         },
+         "bold": false
+        },
+        {
+         "text": "1%",
+         "anchor": {
+          "line_end": "right"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Average Check"
+     ]
+    },
+    "legend_inline": {
+     "aliases": [
+      "series_labels_right"
+     ],
+     "params": {
+      "side": "right"
+     },
+     "side": "right",
+     "names": [
+      {
+       "text": "Red Lobster",
+       "anchor": {
+        "line_end": "right"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Cheesecake Factory",
+       "anchor": {
+        "line_end": "right"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Olive Garden",
+       "anchor": {
+        "line_end": "right"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Texas Roadhouse",
+       "anchor": {
+        "line_end": "right"
+       },
+       "multiline": false
+      },
+      {
+       "text": "Chilis",
+       "anchor": {
+        "line_end": "right"
+       },
+       "multiline": false
+      }
+     ],
+     "swatches": false,
+     "derived": true
+    },
+    "group_labels": {
+     "texts": [
+      "2010",
+      "2011",
+      "2012"
+     ],
+     "derived": true
+    },
+    "axis_min_nonzero": {
+     "min": 10.0,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 61.26,
+     "R": 485.07,
+     "B": 310.99,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 10.0,
+    "separator_width_pt": null
+   },
+   "series": [],
+   "stacks": [],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "10",
+      "value": 10.0
+     },
+     {
+      "text": "15",
+      "value": 15.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "$25",
+      "value": 25.0
+     }
+    ]
+   },
+   "labels": {
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "$25"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "15"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Average Check"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "Red Lobster",
+       "Cheesecake Factory"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Olive Garden",
+       "Texas Roadhouse"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Chilis"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": null,
+      "lines": [
+       "2009"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2013"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "group_label": [
+     {
+      "target": null,
+      "lines": [
+       "2010"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2011"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2012"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": null
+      }
+     }
+    ],
+    "cagr_cell": [
+     {
+      "target": null,
+      "lines": [
+       "CAGR"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2009-2013"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "2%",
+       "2%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1%",
+       "2%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "cagr_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 9
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "series",
+     "color": "B6CC6F",
+     "width_pt": 2.53,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "series",
+     "color": "AACF9F",
+     "width_pt": 2.54,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "series",
+     "color": "80C6E4",
+     "width_pt": 2.54,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "series",
+     "color": "71B1CF",
+     "width_pt": 2.54,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "series",
+     "color": "39637E",
+     "width_pt": 2.54,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "lines_data": [
+    {
+     "color": "B6CC6F",
+     "y_values": [
+      14.640012360148965,
+      14.62998152828624,
+      14.89997308051945,
+      15.440016249847325,
+      15.799984964537789
+     ]
+    },
+    {
+     "color": "AACF9F",
+     "y_values": [
+      15.750010999808525,
+      16.00000095317774,
+      16.249990906546955,
+      16.249990906546955,
+      16.49998085991617
+     ]
+    },
+    {
+     "color": "80C6E4",
+     "y_values": [
+      13.269992935257463,
+      13.300025365984181,
+      13.519982888626679,
+      13.659994080674647,
+      13.989990429499843
+     ]
+    },
+    {
+     "color": "71B1CF",
+     "y_values": [
+      19.249990476700447,
+      19.499980430069662,
+      20.000020401669545,
+      20.500000308407976,
+      20.500000308407976
+     ]
+    },
+    {
+     "color": "39637E",
+     "y_values": [
+      17.999980644992917,
+      18.899992529011254,
+      19.100008517651204,
+      19.30002450629116,
+      19.699996418709613
+     ]
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

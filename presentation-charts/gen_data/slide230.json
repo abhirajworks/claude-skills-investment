@@ -1,0 +1,1876 @@
+{
+ "slide": 230,
+ "chart_type": "stacked_column_100",
+ "variant": "grouped",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Wireless Only Phone Users"
+     }
+    ]
+   }
+  ],
+  "text": "Wireless Only Phone Users",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Most American adults rely solely on wireless phones. The principal exception are those 65 and older."
+     }
+    ]
+   }
+  ],
+  "text": "Most American adults rely solely on wireless phones. The principal exception are those 65 and older.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1215795,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1100"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1100"
+      },
+      "hlink": "https://www.cdc.gov/nchs/data/nhis/earlyrelease/wireless202102-508.pdf",
+      "text": "CDC National Health Interview Survey, January-June 2020"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1100"
+    }
+   }
+  ],
+  "text": "Source: CDC National Health Interview Survey, January-June 2020",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   261610
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "grouped",
+   "features": [
+    "bold_text",
+    "gap_columns",
+    "group_labels",
+    "labels_inside",
+    "legend",
+    "seg_labels_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "group_labels",
+    "gap_groups",
+    "seg_labels_pct"
+   ],
+   "options": {
+    "legend": {
+     "n": 4,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 36,
+     "share": 0.51
+    },
+    "bold_text": {
+     "n": 5,
+     "examples": [
+      "All U.S.",
+      "Adults",
+      "Poverty Status",
+      "Age"
+     ]
+    },
+    "white_text": {
+     "n": 28
+    },
+    "gap_columns": {
+     "aliases": [
+      "gap_groups"
+     ],
+     "params": {
+      "between": "groups"
+     },
+     "at": [
+      0,
+      6,
+      10
+     ],
+     "median_pt": 5.33,
+     "derived": true
+    },
+    "highlight_series": {
+     "fill": "FF0000",
+     "grey": 3,
+     "derived": true
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 28,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 11.67,
+     "T": 41.49,
+     "R": 635.24,
+     "B": 282.77,
+     "unit": "pt"
+    },
+    "bar_gap": 0.17,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.5
+   },
+   "series": [
+    {
+     "name": "Wireless Only",
+     "color": "FF0000"
+    },
+    {
+     "name": "Wireless and Landline",
+     "color": "808080"
+    },
+    {
+     "name": "Landline Only",
+     "color": "B2B2B2"
+    },
+    {
+     "name": "Phoneless",
+     "color": "DDDDDD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "All U.S. Adults"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Wireless Only",
+       "value": 61.8181,
+       "share": 0.618,
+       "color": "FF0000",
+       "label": [
+        "62%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Wireless and Landline",
+       "value": 33.4098,
+       "share": 0.334,
+       "color": "808080",
+       "label": [
+        "33%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Landline Only",
+       "value": 3.601,
+       "share": 0.036,
+       "color": "B2B2B2",
+       "label": [
+        "4%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Phoneless",
+       "value": 1.2002,
+       "share": 0.012,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "18-24"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Wireless Only",
+       "value": 72.6213,
+       "share": 0.726,
+       "color": "FF0000",
+       "label": [
+        "73%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Wireless and Landline",
+       "value": 24.207,
+       "share": 0.242,
+       "color": "808080",
+       "label": [
+        "24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Landline Only",
+       "value": 1.4005,
+       "share": 0.014,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Phoneless",
+       "value": 1.8005,
+       "share": 0.018,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "25-29"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Wireless Only",
+       "value": 80.4233,
+       "share": 0.804,
+       "color": "FF0000",
+       "label": [
+        "80%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Wireless and Landline",
+       "value": 17.2051,
+       "share": 0.172,
+       "color": "808080",
+       "label": [
+        "17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Landline Only",
+       "value": 1.3005,
+       "share": 0.013,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Phoneless",
+       "value": 1.1003,
+       "share": 0.011,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "30-34"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Wireless Only",
+       "value": 83.024,
+       "share": 0.83,
+       "color": "FF0000",
+       "label": [
+        "83%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Wireless and Landline",
+       "value": 15.0045,
+       "share": 0.15,
+       "color": "808080",
+       "label": [
+        "15%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Landline Only",
+       "value": 0.9001,
+       "share": 0.009,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Phoneless",
+       "value": 1.1003,
+       "share": 0.011,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "35-44"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Wireless Only",
+       "value": 74.5217,
+       "share": 0.745,
+       "color": "FF0000",
+       "label": [
+        "75%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Wireless and Landline",
+       "value": 23.6071,
+       "share": 0.236,
+       "color": "808080",
+       "label": [
+        "24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Landline Only",
+       "value": 0.5,
+       "share": 0.005,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "Phoneless",
+       "value": 1.4005,
+       "share": 0.014,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "45-64"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Wireless Only",
+       "value": 58.5168,
+       "share": 0.585,
+       "color": "FF0000",
+       "label": [
+        "59%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Wireless and Landline",
+       "value": 37.7111,
+       "share": 0.377,
+       "color": "808080",
+       "label": [
+        "38%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Landline Only",
+       "value": 2.701,
+       "share": 0.027,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Phoneless",
+       "value": 1.1003,
+       "share": 0.011,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "65 and over"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Wireless Only",
+       "value": 35.0101,
+       "share": 0.35,
+       "color": "FF0000",
+       "label": [
+        "35%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Wireless and Landline",
+       "value": 53.5157,
+       "share": 0.535,
+       "color": "808080",
+       "label": [
+        "54%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Landline Only",
+       "value": 10.4031,
+       "share": 0.104,
+       "color": "B2B2B2",
+       "label": [
+        "10%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "Phoneless",
+       "value": 1.1003,
+       "share": 0.011,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Some HS or less"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Wireless Only",
+       "value": 63.4184,
+       "share": 0.634,
+       "color": "FF0000",
+       "label": [
+        "63%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Wireless and Landline",
+       "value": 25.4076,
+       "share": 0.254,
+       "color": "808080",
+       "label": [
+        "25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "Landline Only",
+       "value": 6.9019,
+       "share": 0.069,
+       "color": "B2B2B2",
+       "label": [
+        "7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_3",
+       "series": "Phoneless",
+       "value": 4.3013,
+       "share": 0.043,
+       "color": "DDDDDD",
+       "label": [
+        "4%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "HS Grad or GED"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Wireless Only",
+       "value": 58.4169,
+       "share": 0.584,
+       "color": "FF0000",
+       "label": [
+        "58%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Wireless and Landline",
+       "value": 35.8102,
+       "share": 0.358,
+       "color": "808080",
+       "label": [
+        "36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_2",
+       "series": "Landline Only",
+       "value": 4.7013,
+       "share": 0.047,
+       "color": "B2B2B2",
+       "label": [
+        "5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_3",
+       "series": "Phoneless",
+       "value": 1.1003,
+       "share": 0.011,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Some post- HS"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Wireless Only",
+       "value": 63.4184,
+       "share": 0.634,
+       "color": "FF0000",
+       "label": [
+        "63%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "Wireless and Landline",
+       "value": 32.9094,
+       "share": 0.329,
+       "color": "808080",
+       "label": [
+        "33%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s9_2",
+       "series": "Landline Only",
+       "value": 2.8009,
+       "share": 0.028,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_3",
+       "series": "Phoneless",
+       "value": 0.9001,
+       "share": 0.009,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "College degree or"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "Wireless Only",
+       "value": 62.6183,
+       "share": 0.626,
+       "color": "FF0000",
+       "label": [
+        "63%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s10_1",
+       "series": "Wireless and Landline",
+       "value": 35.0101,
+       "share": 0.35,
+       "color": "808080",
+       "label": [
+        "35%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s10_2",
+       "series": "Landline Only",
+       "value": 1.9004,
+       "share": 0.019,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_3",
+       "series": "Phoneless",
+       "value": 0.5,
+       "share": 0.005,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": [
+      "Poor"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "Wireless Only",
+       "value": 69.7205,
+       "share": 0.697,
+       "color": "FF0000",
+       "label": [
+        "70%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s11_1",
+       "series": "Wireless and Landline",
+       "value": 20.4061,
+       "share": 0.204,
+       "color": "808080",
+       "label": [
+        "20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s11_2",
+       "series": "Landline Only",
+       "value": 6.3016,
+       "share": 0.063,
+       "color": "B2B2B2",
+       "label": [
+        "6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s11_3",
+       "series": "Phoneless",
+       "value": 3.601,
+       "share": 0.036,
+       "color": "DDDDDD",
+       "label": [
+        "4%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": [
+      "Near poor"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": "Wireless Only",
+       "value": 66.8192,
+       "share": 0.668,
+       "color": "FF0000",
+       "label": [
+        "67%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s12_1",
+       "series": "Wireless and Landline",
+       "value": 26.2077,
+       "share": 0.262,
+       "color": "808080",
+       "label": [
+        "26%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s12_2",
+       "series": "Landline Only",
+       "value": 5.3017,
+       "share": 0.053,
+       "color": "B2B2B2",
+       "label": [
+        "5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s12_3",
+       "series": "Phoneless",
+       "value": 1.7006,
+       "share": 0.017,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": [
+      "Not poor"
+     ],
+     "total": null,
+     "width": 0.07143,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": "Wireless Only",
+       "value": 61.1179,
+       "share": 0.611,
+       "color": "FF0000",
+       "label": [
+        "61%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s13_1",
+       "series": "Wireless and Landline",
+       "value": 36.0105,
+       "share": 0.36,
+       "color": "808080",
+       "label": [
+        "36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s13_2",
+       "series": "Landline Only",
+       "value": 2.3005,
+       "share": 0.023,
+       "color": "B2B2B2",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_3",
+       "series": "Phoneless",
+       "value": 0.6003,
+       "share": 0.006,
+       "color": "DDDDDD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "All U.S.",
+       "Adults"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "18-24"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "25-29"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "30-34"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "35-44"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "45-64"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "65 and",
+       "over"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Some",
+       "HS",
+       "or less"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "HS",
+       "Grad",
+       "or GED"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "Some",
+       "post-",
+       "HS"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "College",
+       "degree",
+       "or"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11",
+      "lines": [
+       "Poor"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12",
+      "lines": [
+       "Near",
+       "poor"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13",
+      "lines": [
+       "Not",
+       "poor"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "higher"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Age"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Education"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Poverty Status"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "62%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "33%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "73%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "80%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "83%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "15%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "75%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "59%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "38%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "54%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_2",
+      "lines": [
+       "10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "63%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "25%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_2",
+      "lines": [
+       "7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_3",
+      "lines": [
+       "4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "58%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_1",
+      "lines": [
+       "36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_2",
+      "lines": [
+       "5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_0",
+      "lines": [
+       "63%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_1",
+      "lines": [
+       "33%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_0",
+      "lines": [
+       "63%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_1",
+      "lines": [
+       "35%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11_0",
+      "lines": [
+       "70%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11_1",
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11_2",
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s11_3",
+      "lines": [
+       "4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12_0",
+      "lines": [
+       "67%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12_1",
+      "lines": [
+       "26%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s12_2",
+      "lines": [
+       "5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13_0",
+      "lines": [
+       "61%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s13_1",
+      "lines": [
+       "36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Wireless Only"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FF0000"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Wireless and Landline"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "808080"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Landline Only"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "B2B2B2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Phoneless"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "DDDDDD"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 224
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

@@ -1,0 +1,1406 @@
+{
+ "slide": 256,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "WHO Contributions by Country"
+     }
+    ]
+   }
+  ],
+  "text": "WHO Contributions by Country",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Contributions to the World Health Organization are evenly split among the Americas, Europe and Asia. The US is the largest contributor."
+     }
+    ]
+   }
+  ],
+  "text": "Contributions to the World Health Organization are evenly split among the Americas, Europe and Asia. The US is the largest contributor.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.who.int/about/finances-accountability/funding/2020-21_AC_Summary.pdf?ua=1",
+      "text": "World Health Organization"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: World Health Organization",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    481312,
+    1621052,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "one_hue_per_column",
+    "rotated_text",
+    "seg_labels_name_value_pct",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total",
+    "seg_labels_name_value_pct"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 23,
+     "share": 0.45
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 3
+    },
+    "rotated_text": {
+     "n": 1,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 11
+    },
+    "leader_lines": {
+     "count": 3,
+     "styles": {
+      "elbow": 3
+     }
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.0,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "$489M"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 3
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Africa"
+     ]
+    },
+    "one_hue_per_column": {
+     "stacks": 5,
+     "hues": 3
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 5,
+     "derived": true
+    },
+    "seg_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 11,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 32.41,
+     "T": 38.42,
+     "R": 607.36,
+     "B": 345.94,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "United States of America",
+     "color": "164145"
+    },
+    {
+     "name": "Brazil",
+     "color": "27717A"
+    },
+    {
+     "name": "Canada",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Mexico",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Argentina",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Other",
+     "color": "D2D0CD"
+    },
+    {
+     "name": "Germany",
+     "color": "586B22"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Northern Ireland",
+     "color": "7C9930"
+    },
+    {
+     "name": "France",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Italy",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Russian Federation",
+     "color": "2B303D"
+    },
+    {
+     "name": "Spain",
+     "color": "3B4254"
+    },
+    {
+     "name": "Netherlands",
+     "color": "4E5870"
+    },
+    {
+     "name": "Switzerland",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Sweden",
+     "color": "8695BD"
+    },
+    {
+     "name": "China",
+     "color": "844210"
+    },
+    {
+     "name": "Japan",
+     "color": "B7703B"
+    },
+    {
+     "name": "Republic of Korea",
+     "color": "D98545"
+    },
+    {
+     "name": "Turkey",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Saudi Arabia",
+     "color": "FFB885"
+    },
+    {
+     "name": "Australia",
+     "color": "27717A"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Americas"
+     ],
+     "total": [
+      "$164M (34%)"
+     ],
+     "width": 224.8726,
+     "width_kind": "relative",
+     "total_label_value": 164.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "United States of America",
+       "value": 115.6922,
+       "share": 0.70544,
+       "color": "164145",
+       "label": [
+        "United States of America $116M (24%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Brazil",
+       "value": 14.0958,
+       "share": 0.08595,
+       "color": "27717A",
+       "label": [
+        "Brazil $14M (3%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Canada",
+       "value": 13.0724,
+       "share": 0.07971,
+       "color": "3AA6B3",
+       "label": [
+        "Canada $13M (3%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Mexico",
+       "value": 6.1779,
+       "share": 0.03767,
+       "color": "43C2D1",
+       "label": [
+        "Mexico $6M (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Argentina",
+       "value": 4.3755,
+       "share": 0.02668,
+       "color": "69EAFA",
+       "label": [
+        "Argentina $4M (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Other",
+       "value": 10.5862,
+       "share": 0.06455,
+       "color": "D2D0CD",
+       "label": [
+        "Other $11M (2%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Europe"
+     ],
+     "total": [
+      "$156M (32%)"
+     ],
+     "width": 214.3535,
+     "width_kind": "relative",
+     "total_label_value": 156.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Germany",
+       "value": 29.0581,
+       "share": 0.18627,
+       "color": "586B22",
+       "label": [
+        "Germany $29M (6%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "United Kingdom of Great Britain and Northern Ireland",
+       "value": 21.7916,
+       "share": 0.13969,
+       "color": "7C9930",
+       "label": [
+        "United Kingdom of Great Britain and",
+        "Northern Ireland $22M (4%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "France",
+       "value": 21.124,
+       "share": 0.13541,
+       "color": "A9CF41",
+       "label": [
+        "France $21M (4%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Italy",
+       "value": 15.7794,
+       "share": 0.10115,
+       "color": "C4EB5E",
+       "label": [
+        "Italy $16M (3%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Russian Federation",
+       "value": 11.4754,
+       "share": 0.07356,
+       "color": "2B303D",
+       "label": [
+        "Russian Federation $12M (2%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Spain",
+       "value": 10.2398,
+       "share": 0.06564,
+       "color": "3B4254",
+       "label": [
+        "Spain $10M (2%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Netherlands",
+       "value": 6.4709,
+       "share": 0.04148,
+       "color": "4E5870",
+       "label": [
+        "Netherlands $6M (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "Switzerland",
+       "value": 5.4928,
+       "share": 0.03521,
+       "color": "6E7A9C",
+       "label": [
+        "Switzerland $6M (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_8",
+       "series": "Sweden",
+       "value": 4.3228,
+       "share": 0.02771,
+       "color": "8695BD",
+       "label": [
+        "Sweden $4M (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_9",
+       "series": "Other",
+       "value": 30.2468,
+       "share": 0.19389,
+       "color": "D2D0CD",
+       "label": [
+        "Other $30M (6%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Asia Oceania"
+     ],
+     "total": [
+      "$150M (31%)"
+     ],
+     "width": 206.1594,
+     "width_kind": "relative",
+     "total_label_value": 150.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "China",
+       "value": 57.2685,
+       "share": 0.38179,
+       "color": "844210",
+       "label": [
+        "China $57M (12%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Japan",
+       "value": 40.854,
+       "share": 0.27236,
+       "color": "B7703B",
+       "label": [
+        "Japan $41M (8%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Republic of Korea",
+       "value": 10.815,
+       "share": 0.0721,
+       "color": "D98545",
+       "label": [
+        "Republic of Korea $11M (2%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Turkey",
+       "value": 6.54,
+       "share": 0.0436,
+       "color": "FF9C52",
+       "label": [
+        "Turkey $7M (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Saudi Arabia",
+       "value": 5.5905,
+       "share": 0.03727,
+       "color": "FFB885",
+       "label": [
+        "Saudi Arabia $6M (1%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Other",
+       "value": 28.932,
+       "share": 0.19288,
+       "color": "D2D0CD",
+       "label": [
+        "Other $29M (6%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 16.5691,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Australia",
+       "value": 87.4548,
+       "share": 0.87455,
+       "color": "27717A",
+       "label": [
+        "Australia $11M (2%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Mexico",
+       "value": 11.5155,
+       "share": 0.11515,
+       "color": "43C2D1",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Other",
+       "value": 1.0294,
+       "share": 0.01029,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 8.0467,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "United Kingdom of Great Britain and Northern Ireland",
+       "value": 22.1672,
+       "share": 0.22167,
+       "color": "7C9930",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Italy",
+       "value": 20.3745,
+       "share": 0.20374,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Other",
+       "value": 57.4584,
+       "share": 0.57458,
+       "color": "D2D0CD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Americas"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Europe"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Asia",
+       "Oceania"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_4",
+      "lines": [
+       "Argentina $4M (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Brazil $14M (3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Canada $13M (3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Mexico $6M (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "United States of America $116M (24%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Other $11M (2%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "France $21M (4%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Germany $29M (6%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Italy $16M (3%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Netherlands $6M (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Russian Federation $12M (2%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Spain $10M (2%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_8",
+      "lines": [
+       "Sweden $4M (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "Switzerland $6M (1%)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "United Kingdom of Great Britain and",
+       "Northern Ireland $22M (4%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_9",
+      "lines": [
+       "Other $30M (6%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "China $57M (12%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Japan $41M (8%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Republic of Korea $11M (2%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Saudi Arabia $6M (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Turkey $7M (1%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Other $29M (6%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Australia $11M (2%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$164M (34%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$156M (32%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$150M (31%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "New",
+       "Zealand",
+       "$1M",
+       "(0%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Nigeria",
+       "$1M",
+       "(0%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "South",
+       "Africa",
+       "$1M",
+       "(0%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Africa"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "$489M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 112
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

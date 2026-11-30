@@ -8,7 +8,7 @@ One geometry for all four types (ADR-0001: native shapes only, drawn through com
                  group, the frame hugs the outer bars and the axes sit half a cluster gap outside it.
   * value scale = the left value_axis ticks (min..max over the plot height); bars rise from max(min, 0); without an
                  axis the scale is 0..nice max.
-  * separators = a white pen (pens role separator) on the 4 edges of every bar, as the reference tool draws them.
+  * separators = a white pen (pens role separator) on the 4 edges of every bar, as gallery draws them.
 Furniture: axis lines, tick marks (length 0.008725 x box height), tick labels (end 0.00755 x H - 0.2 x (size-11) left
 of the axis), right axis (dual_axis), grid lines, axis titles (last baseline at 0.0947 x H), stack-top labels (ADR-0015
 gap via common.total_label), category labels (CAT_TOP_GAP), segment labels (B1), legends (right / bottom / top / inside),
@@ -357,7 +357,7 @@ def build(prs, job):
         used.add(id(r))
         s = lst(ch, r, st)
         rr = sg['rect']
-        # the reference tool centres an in-bar name in its bar when the block's HEIGHT fits, even when the text is a little wider
+        # gallery centres an in-bar name in its bar when the block's HEIGHT fits, even when the text is a little wider
         # than the bar (171: 'Operating' / 'Income' 8 pt in a 36.8 pt bar); only a block that would reach past the
         # neighbouring slot (wider than bar + gap) or is taller than the bar goes out on a leader.
         wd = max(C.text_width(l, s) for l in r['lines'])

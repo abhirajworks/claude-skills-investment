@@ -28,7 +28,7 @@ import common as C                    # noqa: E402
 
 def palette(k):
     """series colour k: the 7 gallery default colours first, then the dark (index 3), light (0) and darkest (4) shades of each
-    the reference tool ramp, so up to 28 series stay distinguishable."""
+    gallery ramp, so up to 28 series stay distinguishable."""
     base = list(C.DEFAULT_SERIES)
     order = ('lime', 'cyan', 'slate', 'orange', 'coral', 'mint', 'grey')
     for idx in (3, 0, 4):

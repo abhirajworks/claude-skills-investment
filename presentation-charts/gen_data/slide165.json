@@ -1,0 +1,638 @@
+{
+ "slide": 165,
+ "chart_type": "gantt",
+ "variant": "schedule",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Team Vacation Schedule"
+     }
+    ]
+   }
+  ],
+  "text": "Team Vacation Schedule",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "There is only one week during the summer when the entire team will be available for the launch event."
+     }
+    ]
+   }
+  ],
+  "text": "There is only one week during the summer when the entire team will be available for the launch event.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": null,
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    454660,
+    1988492,
+    8003540,
+    4743845
+   ],
+   "chart_type": "gantt",
+   "variant": "schedule",
+   "features": [
+    "axis_line",
+    "colored_lines",
+    "date_header",
+    "grey_lines",
+    "group_rows",
+    "labels_inside",
+    "shaded_period",
+    "white_text"
+   ],
+   "semantic": [
+    "shaded_period",
+    "group_rows",
+    "date_header"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 9,
+     "width_pt": [
+      1.0
+     ]
+    },
+    "labels_inside": {
+     "n": 40,
+     "share": 1.0
+    },
+    "white_text": {
+     "n": 16
+    },
+    "colored_lines": [
+     {
+      "color": "DDDDDD",
+      "width_pt": 1.0,
+      "role": "grey_line",
+      "count": 2
+     }
+    ],
+    "grey_lines": {
+     "count": 2
+    },
+    "white_text_on_dark": {
+     "strings": 16,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 6.3,
+     "T": 7.47,
+     "R": 623.9,
+     "B": 369.8,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 12.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": "#3B4254",
+     "color": "3B4254"
+    },
+    {
+     "name": "#3AA6B3",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "#FF9C52",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#C4EB5E",
+     "color": "C4EB5E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.08845,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#3B4254",
+       "value": null,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "#3B4254",
+       "value": null,
+       "share": null,
+       "color": "3B4254",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.76953,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#3AA6B3",
+       "value": null,
+       "share": null,
+       "color": "3AA6B3",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "#FF9C52",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.01578,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.01578,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.01578,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.01578,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.01578,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.01578,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.01578,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.01578,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": null,
+     "width": 0.01578,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_1",
+       "series": "#C4EB5E",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "gantt_cell": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "Jun",
+       "Jul",
+       "Aug",
+       "04",
+       "11",
+       "18",
+       "25",
+       "02",
+       "09",
+       "16",
+       "23",
+       "30",
+       "06",
+       "13",
+       "20",
+       "27"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Development",
+       "Mike",
+       "•",
+       "Ray",
+       "•",
+       "Doug",
+       "•",
+       "Rajesh",
+       "•",
+       "Professional Services",
+       "Marina",
+       "•",
+       "Amit",
+       "•",
+       "QA",
+       "Betsy",
+       "•",
+       "Josh",
+       "•",
+       "Product Marketing",
+       "Karen",
+       "•",
+       "Paul",
+       "•"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {},
+   "pens": [
+    {
+     "role": "grid",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 12
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 9
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "grid",
+     "color": "DDDDDD",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "items": [
+    {
+     "fill": "3B4254",
+     "start": 2.582,
+     "end": 4.155
+    },
+    {
+     "fill": "3B4254",
+     "start": 4.155,
+     "end": 8.667
+    },
+    {
+     "fill": "3AA6B3",
+     "start": 2.582,
+     "end": 4.155
+    },
+    {
+     "fill": "FF9C52",
+     "start": 5.929,
+     "end": 6.284
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 4.515,
+     "end": 4.86
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 7.354,
+     "end": 7.749
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 5.529,
+     "end": 5.924
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 6.34,
+     "end": 6.837
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 5.022,
+     "end": 5.57
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 7.404,
+     "end": 7.8
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 8.013,
+     "end": 8.611
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 6.948,
+     "end": 7.344
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 5.022,
+     "end": 5.671
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 7.81,
+     "end": 8.205
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 5.529,
+     "end": 5.924
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 4.515,
+     "end": 4.911
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 7.759,
+     "end": 8.155
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 6.897,
+     "end": 7.293
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 6.644,
+     "end": 7.445
+    },
+    {
+     "fill": "C4EB5E",
+     "start": 4.211,
+     "end": 4.606
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

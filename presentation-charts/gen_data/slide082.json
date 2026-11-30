@@ -1,0 +1,3125 @@
+{
+ "slide": 82,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "S&P 500 by Sector"
+     }
+    ]
+   }
+  ],
+  "text": "S&P 500 by Sector",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Do you know the top stocks in each sector of the S&P 500?"
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {}
+   }
+  ],
+  "text": "Do you know the top stocks in each sector of the S&P 500?\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: S&P 500"
+     }
+    ]
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "800"
+    }
+   }
+  ],
+  "text": "Source: S&P 500\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   152400,
+   6477000,
+   1075936,
+   353943
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    288672,
+    1513406,
+    8245728,
+    4887394
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "data_rows",
+    "fill_repeats_in_stack",
+    "labels_inside",
+    "seg_labels_name",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "data_rows:1",
+    "seg_labels_name"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.27
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 99,
+     "share": 0.76
+    },
+    "white_text": {
+     "n": 26
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "EACD6C"
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.27,
+     "edges": "top_right"
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 10,
+     "derived": true
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 26,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 59.73,
+     "T": 61.37,
+     "R": 630.61,
+     "B": 311.72,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Apple Inc.",
+     "color": "915649"
+    },
+    {
+     "name": "Google Inc A",
+     "color": "80403A"
+    },
+    {
+     "name": "Google Inc.",
+     "color": "702A2A"
+    },
+    {
+     "name": "Microsoft Corp.",
+     "color": "2B4D63"
+    },
+    {
+     "name": "IBM",
+     "color": "39637E"
+    },
+    {
+     "name": "Facebook",
+     "color": "477793"
+    },
+    {
+     "name": "Oracle",
+     "color": "558BA7"
+    },
+    {
+     "name": "Intel",
+     "color": "639DBB"
+    },
+    {
+     "name": "Visa",
+     "color": "71B1CF"
+    },
+    {
+     "name": "Cisco Systems",
+     "color": "80C6E4"
+    },
+    {
+     "name": "Wells Fargo",
+     "color": "915649"
+    },
+    {
+     "name": "JPMorgan Chase",
+     "color": "80403A"
+    },
+    {
+     "name": "Bank of America",
+     "color": "702A2A"
+    },
+    {
+     "name": "Berkshire Hathaway",
+     "color": "2B4D63"
+    },
+    {
+     "name": "Citigroup Inc.",
+     "color": "39637E"
+    },
+    {
+     "name": "American Express",
+     "color": "477793"
+    },
+    {
+     "name": "Goldman Sachs",
+     "color": "558BA7"
+    },
+    {
+     "name": "American Intl Group",
+     "color": "639DBB"
+    },
+    {
+     "name": "U.S. Bancorp",
+     "color": "71B1CF"
+    },
+    {
+     "name": "Morgan Stanley",
+     "color": "80C6E4"
+    },
+    {
+     "name": "Johnson & Johnson",
+     "color": "94CAC2"
+    },
+    {
+     "name": "Pfizer Inc.",
+     "color": "AACF9F"
+    },
+    {
+     "name": "Merck & Co.",
+     "color": "C0D67E"
+    },
+    {
+     "name": "Gilead Sciences",
+     "color": "B6CC6F"
+    },
+    {
+     "name": "Amgen Inc",
+     "color": "AEC45F"
+    },
+    {
+     "name": "AbbVie Inc.",
+     "color": "A5BC52"
+    },
+    {
+     "name": "United Health",
+     "color": "B1BF57"
+    },
+    {
+     "name": "Other",
+     "color": "EACD6C"
+    },
+    {
+     "name": "Walt Disney Co.",
+     "color": "2B4D63"
+    },
+    {
+     "name": "Amazon.com",
+     "color": "39637E"
+    },
+    {
+     "name": "Comcast Corp.",
+     "color": "477793"
+    },
+    {
+     "name": "Home Depot",
+     "color": "558BA7"
+    },
+    {
+     "name": "McDonald's Corp.",
+     "color": "639DBB"
+    },
+    {
+     "name": "Time Warner Inc.",
+     "color": "71B1CF"
+    },
+    {
+     "name": "Twenty-First Century Fox",
+     "color": "80C6E4"
+    },
+    {
+     "name": "Ford Motor",
+     "color": "94CAC2"
+    },
+    {
+     "name": "NIKE",
+     "color": "AACF9F"
+    },
+    {
+     "name": "Starbucks",
+     "color": "C0D67E"
+    },
+    {
+     "name": "General Electric",
+     "color": "C7C560"
+    },
+    {
+     "name": "United Technologies",
+     "color": "DECA68"
+    },
+    {
+     "name": "Co.",
+     "color": "EACD6C"
+    },
+    {
+     "name": "United Parcel Service",
+     "color": "DDBD79"
+    },
+    {
+     "name": "Union Pacific",
+     "color": "D2AE87"
+    },
+    {
+     "name": "Boeing Company",
+     "color": "C19777"
+    },
+    {
+     "name": "Honeywell",
+     "color": "B08167"
+    },
+    {
+     "name": "Caterpillar",
+     "color": "A16C59"
+    },
+    {
+     "name": "Exxon Mobil",
+     "color": "D2AE87"
+    },
+    {
+     "name": "Chevron Corp.",
+     "color": "C19777"
+    },
+    {
+     "name": "Schlumberger",
+     "color": "B08167"
+    },
+    {
+     "name": "ConocoPhillips",
+     "color": "A16C59"
+    },
+    {
+     "name": "Wal-Mart Stores",
+     "color": "B6CC6F"
+    },
+    {
+     "name": "Procter & Gamble",
+     "color": "AEC45F"
+    },
+    {
+     "name": "Coca Cola Co.",
+     "color": "A5BC52"
+    },
+    {
+     "name": "PepsiCo Inc.",
+     "color": "B1BF57"
+    },
+    {
+     "name": "Philip Morris",
+     "color": "C7C560"
+    },
+    {
+     "name": "CVS Caremark",
+     "color": "DECA68"
+    },
+    {
+     "name": "Altria Group Inc",
+     "color": "EACD6C"
+    },
+    {
+     "name": "Walgreen Co.",
+     "color": "DDBD79"
+    },
+    {
+     "name": "Dow Chemical",
+     "color": "94CAC2"
+    },
+    {
+     "name": "Monsanto Co.",
+     "color": "AACF9F"
+    },
+    {
+     "name": "Du Pont (E.I.)",
+     "color": "C0D67E"
+    },
+    {
+     "name": "Duke",
+     "color": "A5BC52"
+    },
+    {
+     "name": "NextEra",
+     "color": "B1BF57"
+    },
+    {
+     "name": "Dominion Rsc",
+     "color": "C7C560"
+    },
+    {
+     "name": "Southern",
+     "color": "DECA68"
+    },
+    {
+     "name": "AT&T",
+     "color": "AEC45F"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Information Technology"
+     ],
+     "total": [
+      "% of Top 10 Market Cap"
+     ],
+     "width": 21.6332,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Apple Inc.",
+       "value": 21.423,
+       "share": 0.21423,
+       "color": "915649",
+       "label": [
+        "Apple Inc."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Google Inc A",
+       "value": 14.6409,
+       "share": 0.14641,
+       "color": "80403A",
+       "label": [
+        "Google Inc A"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Google Inc.",
+       "value": 14.435,
+       "share": 0.14435,
+       "color": "702A2A",
+       "label": [
+        "Google Inc."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Microsoft Corp.",
+       "value": 13.0909,
+       "share": 0.13091,
+       "color": "2B4D63",
+       "label": [
+        "Microsoft Corp."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "IBM",
+       "value": 7.0604,
+       "share": 0.0706,
+       "color": "39637E",
+       "label": [
+        "IBM"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Facebook",
+       "value": 7.0384,
+       "share": 0.07038,
+       "color": "477793",
+       "label": [
+        "Facebook "
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Oracle",
+       "value": 6.5255,
+       "share": 0.06525,
+       "color": "558BA7",
+       "label": [
+        "Oracle"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Intel",
+       "value": 6.1245,
+       "share": 0.06124,
+       "color": "639DBB",
+       "label": [
+        "Intel"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "Visa",
+       "value": 4.8632,
+       "share": 0.04863,
+       "color": "71B1CF",
+       "label": [
+        "Visa"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Cisco Systems",
+       "value": 4.7985,
+       "share": 0.04798,
+       "color": "80C6E4",
+       "label": [
+        "Cisco Systems"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Financials"
+     ],
+     "total": null,
+     "width": 15.1372,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Wells Fargo",
+       "value": 19.9462,
+       "share": 0.19946,
+       "color": "915649",
+       "label": [
+        "Wells Fargo"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "JPMorgan Chase",
+       "value": 16.4782,
+       "share": 0.16478,
+       "color": "80403A",
+       "label": [
+        "JPMorgan",
+        "Chase"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Bank of America",
+       "value": 12.0016,
+       "share": 0.12002,
+       "color": "702A2A",
+       "label": [
+        "Bank of",
+        "America"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Berkshire Hathaway",
+       "value": 11.1768,
+       "share": 0.11177,
+       "color": "2B4D63",
+       "label": [
+        "Berkshire",
+        "Hathaway"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Citigroup Inc.",
+       "value": 11.0961,
+       "share": 0.11096,
+       "color": "39637E",
+       "label": [
+        "Citigroup Inc."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "American Express",
+       "value": 7.1695,
+       "share": 0.07169,
+       "color": "477793",
+       "label": [
+        "American Express"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Goldman Sachs",
+       "value": 5.931,
+       "share": 0.05931,
+       "color": "558BA7",
+       "label": [
+        "Goldman Sachs"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "American Intl Group",
+       "value": 5.7467,
+       "share": 0.05747,
+       "color": "639DBB",
+       "label": [
+        "American Intl Group"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_8",
+       "series": "U.S. Bancorp",
+       "value": 5.67,
+       "share": 0.0567,
+       "color": "71B1CF",
+       "label": [
+        "U.S. Bancorp"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_9",
+       "series": "Morgan Stanley",
+       "value": 4.7833,
+       "share": 0.04783,
+       "color": "80C6E4",
+       "label": [
+        "Morgan Stanley"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Health Care"
+     ],
+     "total": null,
+     "width": 12.4681,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Johnson & Johnson",
+       "value": 22.476,
+       "share": 0.22476,
+       "color": "94CAC2",
+       "label": [
+        "Johnson &",
+        "Johnson"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Pfizer Inc.",
+       "value": 14.9375,
+       "share": 0.14938,
+       "color": "AACF9F",
+       "label": [
+        "Pfizer Inc."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Merck & Co.",
+       "value": 13.1793,
+       "share": 0.13179,
+       "color": "C0D67E",
+       "label": [
+        "Merck & Co."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Gilead Sciences",
+       "value": 10.8606,
+       "share": 0.10861,
+       "color": "B6CC6F",
+       "label": [
+        "Gilead",
+        "Sciences"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Amgen Inc",
+       "value": 7.2235,
+       "share": 0.07223,
+       "color": "AEC45F",
+       "label": [
+        "Amgen Inc"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "AbbVie Inc.",
+       "value": 6.6478,
+       "share": 0.06648,
+       "color": "A5BC52",
+       "label": [
+        "AbbVie Inc."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "United Health",
+       "value": 6.611,
+       "share": 0.06611,
+       "color": "B1BF57",
+       "label": [
+        "United Health"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_7",
+       "series": "Other",
+       "value": 18.0637,
+       "share": 0.18064,
+       "color": "EACD6C",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Consumer Discretionary"
+     ],
+     "total": null,
+     "width": 11.6351,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Walt Disney Co.",
+       "value": 15.2369,
+       "share": 0.15237,
+       "color": "2B4D63",
+       "label": [
+        "Walt",
+        "Disney Co."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Amazon.com",
+       "value": 14.9443,
+       "share": 0.14944,
+       "color": "39637E",
+       "label": [
+        "Amazon.com"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Comcast Corp.",
+       "value": 14.2979,
+       "share": 0.14298,
+       "color": "477793",
+       "label": [
+        "Comcast",
+        "Corp."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Home Depot",
+       "value": 11.198,
+       "share": 0.11198,
+       "color": "558BA7",
+       "label": [
+        "Home",
+        "Depot"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_4",
+       "series": "McDonald's Corp.",
+       "value": 9.5594,
+       "share": 0.09559,
+       "color": "639DBB",
+       "label": [
+        "McDonald's",
+        "Corp."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_5",
+       "series": "Time Warner Inc.",
+       "value": 7.5925,
+       "share": 0.07592,
+       "color": "71B1CF",
+       "label": [
+        "Time Warner Inc."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_6",
+       "series": "Twenty-First Century Fox",
+       "value": 7.2974,
+       "share": 0.07297,
+       "color": "80C6E4",
+       "label": [
+        "Twenty-First",
+        "Century Fox"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_7",
+       "series": "Ford Motor",
+       "value": 7.0432,
+       "share": 0.07043,
+       "color": "94CAC2",
+       "label": [
+        "Ford Motor"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_8",
+       "series": "NIKE",
+       "value": 6.8737,
+       "share": 0.06874,
+       "color": "AACF9F",
+       "label": [
+        "NIKE"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_9",
+       "series": "Starbucks",
+       "value": 5.9562,
+       "share": 0.05956,
+       "color": "C0D67E",
+       "label": [
+        "Starbucks"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Industrials"
+     ],
+     "total": null,
+     "width": 10.4211,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "General Electric",
+       "value": 26.1187,
+       "share": 0.26119,
+       "color": "C7C560",
+       "label": [
+        "General",
+        "Electric"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "United Technologies",
+       "value": 10.1446,
+       "share": 0.10145,
+       "color": "DECA68",
+       "label": [
+        "United",
+        "Technologies"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "Co.",
+       "value": 9.6881,
+       "share": 0.09688,
+       "color": "EACD6C",
+       "label": [
+        "3M Co."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_3",
+       "series": "United Parcel Service",
+       "value": 9.5618,
+       "share": 0.09562,
+       "color": "DDBD79",
+       "label": [
+        "United Parcel",
+        "Service"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_4",
+       "series": "Union Pacific",
+       "value": 9.1896,
+       "share": 0.0919,
+       "color": "D2AE87",
+       "label": [
+        "Union Pacific"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_5",
+       "series": "Boeing Company",
+       "value": 9.0229,
+       "share": 0.09023,
+       "color": "C19777",
+       "label": [
+        "Boeing",
+        "Company"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_6",
+       "series": "Honeywell",
+       "value": 7.5777,
+       "share": 0.07578,
+       "color": "B08167",
+       "label": [
+        "Honeywell"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_7",
+       "series": "Caterpillar",
+       "value": 6.637,
+       "share": 0.06637,
+       "color": "A16C59",
+       "label": [
+        "Caterpillar"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_8",
+       "series": "Other",
+       "value": 12.0599,
+       "share": 0.1206,
+       "color": "EACD6C",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Energy"
+     ],
+     "total": null,
+     "width": 10.0021,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Exxon Mobil",
+       "value": 34.6227,
+       "share": 0.34623,
+       "color": "D2AE87",
+       "label": [
+        "Exxon",
+        "Mobil"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Chevron Corp.",
+       "value": 19.5901,
+       "share": 0.1959,
+       "color": "C19777",
+       "label": [
+        "Chevron",
+        "Corp."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Schlumberger",
+       "value": 11.2088,
+       "share": 0.11209,
+       "color": "B08167",
+       "label": [
+        "Schlumberger"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "ConocoPhillips",
+       "value": 8.0802,
+       "share": 0.0808,
+       "color": "A16C59",
+       "label": [
+        "ConocoPhillips"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "Other",
+       "value": 26.4981,
+       "share": 0.26498,
+       "color": "EACD6C",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Consumer Staples"
+     ],
+     "total": null,
+     "width": 9.9621,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Wal-Mart Stores",
+       "value": 19.1327,
+       "share": 0.19133,
+       "color": "B6CC6F",
+       "label": [
+        "Wal-Mart",
+        "Stores"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Procter & Gamble",
+       "value": 16.8124,
+       "share": 0.16812,
+       "color": "AEC45F",
+       "label": [
+        "Procter &",
+        "Gamble"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": "Coca Cola Co.",
+       "value": 13.9828,
+       "share": 0.13983,
+       "color": "A5BC52",
+       "label": [
+        "Coca",
+        "Cola Co."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_3",
+       "series": "PepsiCo Inc.",
+       "value": 10.7459,
+       "share": 0.10746,
+       "color": "B1BF57",
+       "label": [
+        "PepsiCo",
+        "Inc."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_4",
+       "series": "Philip Morris",
+       "value": 10.4009,
+       "share": 0.10401,
+       "color": "C7C560",
+       "label": [
+        "Philip Morris"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_5",
+       "series": "CVS Caremark",
+       "value": 7.2063,
+       "share": 0.07206,
+       "color": "DECA68",
+       "label": [
+        "CVS",
+        "Caremark"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_6",
+       "series": "Altria Group Inc",
+       "value": 6.4639,
+       "share": 0.06464,
+       "color": "EACD6C",
+       "label": [
+        "Altria Group",
+        "Inc"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_7",
+       "series": "Walgreen Co.",
+       "value": 5.357,
+       "share": 0.05357,
+       "color": "DDBD79",
+       "label": [
+        "Walgreen Co."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_8",
+       "series": "Other",
+       "value": 9.898,
+       "share": 0.09898,
+       "color": "EACD6C",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Materials"
+     ],
+     "total": null,
+     "width": 3.256,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Dow Chemical",
+       "value": 14.7244,
+       "share": 0.14724,
+       "color": "94CAC2",
+       "label": [
+        "Dow",
+        "Chemical"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Monsanto Co.",
+       "value": 14.0276,
+       "share": 0.14028,
+       "color": "AACF9F",
+       "label": [
+        "Monsanto",
+        "Co."
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": "Du Pont (E.I.)",
+       "value": 13.9049,
+       "share": 0.13905,
+       "color": "C0D67E",
+       "label": [
+        "Du",
+        "Pont",
+        "(E.I.)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_3",
+       "series": "Other",
+       "value": 57.3434,
+       "share": 0.57343,
+       "color": "EACD6C",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Utilities"
+     ],
+     "total": null,
+     "width": 3.048,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Duke",
+       "value": 16.4542,
+       "share": 0.16454,
+       "color": "A5BC52",
+       "label": [
+        "Duke"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "NextEra",
+       "value": 13.5827,
+       "share": 0.13583,
+       "color": "B1BF57",
+       "label": [
+        "NextEra"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_2",
+       "series": "Dominion Rsc",
+       "value": 12.8931,
+       "share": 0.12893,
+       "color": "C7C560",
+       "label": [
+        "Dominion",
+        "Rsc"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_3",
+       "series": "Southern",
+       "value": 12.6376,
+       "share": 0.12638,
+       "color": "DECA68",
+       "label": [
+        "Southern"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_4",
+       "series": "Other",
+       "value": 44.4323,
+       "share": 0.44432,
+       "color": "EACD6C",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Telecom"
+     ],
+     "total": null,
+     "width": 2.437,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Gilead Sciences",
+       "value": 46.7122,
+       "share": 0.46712,
+       "color": "B6CC6F",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "AT&T",
+       "value": 40.4418,
+       "share": 0.40442,
+       "color": "AEC45F",
+       "label": [
+        "AT&T"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s9_2",
+       "series": "Other",
+       "value": 12.8463,
+       "share": 0.12846,
+       "color": "EACD6C",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "% of Top 10 Market Cap"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Information Technology"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Financials"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Health Care"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Consumer",
+       "Discretionary"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Industrials"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Energy"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Consumer",
+       "Staples"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Materials"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Utilities"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "Telecom"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Apple Inc."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Google Inc A"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Google Inc."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Microsoft Corp."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "IBM"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Facebook "
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Oracle"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Intel"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "Visa"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_9",
+      "lines": [
+       "Cisco Systems"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Wells Fargo"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "JPMorgan",
+       "Chase"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Bank of",
+       "America"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Berkshire",
+       "Hathaway"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Citigroup Inc."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "American Express"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Goldman Sachs"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "American Intl Group"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_8",
+      "lines": [
+       "U.S. Bancorp"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_9",
+      "lines": [
+       "Morgan Stanley"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Johnson &",
+       "Johnson"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Pfizer Inc."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Merck & Co."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Gilead",
+       "Sciences"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Amgen Inc"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "AbbVie Inc."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_6",
+      "lines": [
+       "United Health"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_7",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Walt",
+       "Disney Co."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Amazon.com"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Comcast",
+       "Corp."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "Home",
+       "Depot"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_4",
+      "lines": [
+       "McDonald's",
+       "Corp."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_5",
+      "lines": [
+       "Time Warner Inc."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_6",
+      "lines": [
+       "Twenty-First",
+       "Century Fox"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_7",
+      "lines": [
+       "Ford Motor"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_8",
+      "lines": [
+       "NIKE"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_9",
+      "lines": [
+       "Starbucks"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "General",
+       "Electric"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "United",
+       "Technologies"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "3M Co."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_3",
+      "lines": [
+       "United Parcel",
+       "Service"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_4",
+      "lines": [
+       "Union Pacific"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_5",
+      "lines": [
+       "Boeing",
+       "Company"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_6",
+      "lines": [
+       "Honeywell"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_7",
+      "lines": [
+       "Caterpillar"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_8",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Exxon",
+       "Mobil"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "Chevron",
+       "Corp."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Schlumberger"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "ConocoPhillips"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_4",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "Wal-Mart",
+       "Stores"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_1",
+      "lines": [
+       "Procter &",
+       "Gamble"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_2",
+      "lines": [
+       "Coca",
+       "Cola Co."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_3",
+      "lines": [
+       "PepsiCo",
+       "Inc."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_4",
+      "lines": [
+       "Philip Morris"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_5",
+      "lines": [
+       "CVS",
+       "Caremark"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_6",
+      "lines": [
+       "Altria Group",
+       "Inc"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_7",
+      "lines": [
+       "Walgreen Co."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_8",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "Dow",
+       "Chemical"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_1",
+      "lines": [
+       "Monsanto",
+       "Co."
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_2",
+      "lines": [
+       "Du",
+       "Pont",
+       "(E.I.)"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_3",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "Duke"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_2",
+      "lines": [
+       "Dominion",
+       "Rsc"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_3",
+      "lines": [
+       "Southern"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_4",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_2",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_1",
+      "lines": [
+       "NextEra"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_1",
+      "lines": [
+       "AT&T"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": null,
+      "lines": [
+       "65"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "83"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "54"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "85"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "65"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "42"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "28"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s7"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "33"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s8"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "6"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s9"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "# of",
+       "Companies"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Verizon"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s9"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M Co.",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "% of Top ",
+     "sign": "",
+     "suffix": " Market Cap",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 292
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.85,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

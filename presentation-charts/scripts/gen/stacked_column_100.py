@@ -3,15 +3,15 @@
 Draws a 100% stacked column chart from one gen_data chart record (user data only) with common.py primitives.
 
 Layout model (measured on the 49 gallery sub-charts of this type, see gen_status/stacked_column_100.md):
-  * PLOT FRAME. The reference tool stores the plot rectangle as fractions of the chart box (0.001 steps). It is a chart setting,
+  * PLOT FRAME. gallery stores the plot rectangle as fractions of the chart box (0.001 steps). It is a chart setting,
     not something the data decides: 120/146/148/177/186 use (L, T, R, B) = (0.135, 0.16, 0.81, 0.81), the profile
     charts 38/48/266/277 use (0, 0.092, 0.996, 0.906), others were resized by hand. The builder takes
-    chart['options']['plot_area'] when given ("ref_default" | "compact" | "fill" | {L, T, R, B} insets) and
+    chart['options']['plot_area'] when given ("mekko_default" | "compact" | "fill" | {L, T, R, B} insets) and
     otherwise a class template chosen by the chart's furniture (see frame_insets).
   * BAR GAP. Stacks have equal width; bar = ratio x pitch, centred in its slot (pitch = plot width / n). The ratio is
-    a chart setting too: 2/3 (gap 50 % of the bar) is the reference-tool default (20 sub-charts), 0.9009 (gap 11 %) the profile
+    a chart setting too: 2/3 (gap 50 % of the bar) is the gallery default (20 sub-charts), 0.9009 (gap 11 %) the profile
     template. chart['options']['bar_gap'] (gap / bar width) overrides.
-  * TEXT. The reference tool centres a label's GDI+ layout box: the advance centre lands size/6 right of the anchor and the baseline
+  * TEXT. gallery centres a label's GDI+ layout box: the advance centre lands size/6 right of the anchor and the baseline
     at centre + (ascent - descent)/2 (Arial: 0.3465 x size). Multi-line blocks use the font line pitch. Category rows
     start CAT_TOP_GAP (2.5 pt) below the plot; a column total's last line ends 2.5 pt above the stack top (mirror rule).
   * PENS. White separators outline every segment (pen 'separator'); connectors join the top edge of the same series in
@@ -28,7 +28,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import stacked_column_gdi as C            # noqa: E402
 
 import layout as LY            # noqa: E402  (shared plot frame, ADR-0021)
-import mosaic_text as MT    # noqa: E402  new-data category row (Stacks helper)
+import marimekko_text as MT    # noqa: E402  new-data category row (Stacks helper)
 
 FAMILY = 'stacked_column_100'
 TYPES = {'stacked_column_100'}
@@ -103,7 +103,7 @@ def _pen(ch, role):
 def _penspec(p):
     d, pat = p.get('dash') or 'solid', p.get('dash_pattern')
     if d == 'dash' and not pat:
-        pat = GDI_DASH          # the reference tool's 'dash' pen is GDI+ DashStyleDash (3 on, 1 off, in pen widths), not PowerPoint's 4:3
+        pat = GDI_DASH          # gallery's 'dash' pen is GDI+ DashStyleDash (3 on, 1 off, in pen widths), not PowerPoint's 4:3
     return dict(color=p['color'], width_pt=p['width_pt'], dash=d, dash_pattern=pat)
 
 
@@ -113,7 +113,7 @@ def _base0(st, cy, n):
 
 
 def put_center(job, lines, cx, cy, st, key=None):
-    """block centred on (cx, cy) the way the reference tool centres a GDI+ layout box."""
+    """block centred on (cx, cy) the way gallery centres a GDI+ layout box."""
     lines = [l for l in lines if l is not None and l.strip()]
     if not lines:
         return
@@ -191,10 +191,10 @@ def _strings(recs):
 
 
 # ------------------------------------------------------------------------------------------------ settings + geometry
-# Family defaults per furniture class (the reference tool's own templates, measured over the family's gallery charts and applied by
+# Family defaults per furniture class (gallery's own templates, measured over the family's gallery charts and applied by
 # class, never by slide). The user's options always win: options.plot_area (a template name or L/T/R/B fractions) and
 # options.bar_gap.
-#   'axis'    a chart with a value axis: the reference tool's new-chart plot area ('ref_default'), bar gap 0.5   (120 148 177 186 ...)
+#   'axis'    a chart with a value axis: gallery's new-chart plot area ('mekko_default'), bar gap 0.5   (120 148 177 186 ...)
 #   'profile' profile columns without an axis: the profile template, bar gap 0.11                      (38 48 266 277)
 #   otherwise the shared layout's learned default for the type
 PROFILE_PLOT = {'L': 0.0, 'T': 0.092, 'R': 0.004, 'B': 0.094}
@@ -216,8 +216,8 @@ INSIDE_OVERLAP = 2.0     # an inside label may overlap a neighbour's layout box 
 INSIDE_MIN_RATIO_NEW = 0.8   # new data: the label ink must sit inside its segment (a 3 % label straddled the axis at 0.5)
 INSIDE_MIN_RATIO = 0.5   # a label whose block is up to twice the segment height still sits centred inside (277, 266, 276); thinner -> leader
 NEED_TOL = 5.0      # the furniture-room model is good to a few pt: the frame widens only when the need beats the template by more
-PLAIN_PLOT = {'L': 0.0, 'T': 0.1595, 'R': 0.0, 'B': 0.19}     # no value axis, not a profile: The reference tool default T / B, fill L / R
-PLAIN_RIGHT = 0.19                                               # ... R keeps the reference-tool default when furniture sits right
+PLAIN_PLOT = {'L': 0.0, 'T': 0.1595, 'R': 0.0, 'B': 0.19}     # no value axis, not a profile: gallery default T / B, fill L / R
+PLAIN_RIGHT = 0.19                                               # ... R keeps the gallery default when furniture sits right
 
 
 def with_defaults(ch):
@@ -226,7 +226,7 @@ def with_defaults(ch):
     cls = furniture_class(ch)
     if 'plot_area' not in o:
         if cls == 'axis':
-            o['plot_area'] = 'ref_default'
+            o['plot_area'] = 'mekko_default'
         elif cls == 'profile':
             o['plot_area'] = dict(PROFILE_PLOT)
         else:
@@ -422,7 +422,7 @@ def build(prs, job, override=None):
 
 
 def _new_cat_plan(job, ch, G):
-    """new data: the category row planned the gallery's way (mosaic_text.plan_cat_row): flat and wrapped at one size
+    """new data: the category row planned the gallery's way (marimekko_text.plan_cat_row): flat and wrapped at one size
     (>= 8 pt), else every name -45 deg; names that would touch are left out with a note (critic r3 F4)."""
     labels = ch.get('labels') or {}
     st0 = job.font()
@@ -1169,7 +1169,7 @@ def _legends(job, ch, G, st0, cat_rows):
                 rows += 1
             cst = _style((labels.get('category') or [None])[0], st0)
             y = pb + C.CAT_TOP_GAP + max(rows, 1) * C.line_pitch(cst) + LEGEND_ROW_GAP
-            # the reference tool's bottom legend stands at the foot of the chart box (swatch top 362.3 pt in a 384.2 pt box on 230, 232, 76,
+            # gallery's bottom legend stands at the foot of the chart box (swatch top 362.3 pt in a 384.2 pt box on 230, 232, 76,
             # 144, 246 of the gallery); it is lower than that only when the rows above need the room (round-3 pass 2)
             y = max(y, 362.3 * job.h_pt / 384.2)
             tx = C.LEG_SWATCH + C.LEG_TEXT_GAP

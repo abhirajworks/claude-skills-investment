@@ -1,0 +1,2449 @@
+{
+ "slide": 52,
+ "chart_type": "marimekko",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Star Wars Franchise "
+     }
+    ]
+   }
+  ],
+  "text": "Star Wars Franchise ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Star Wars has brought in over $36B and is the top movie franchise. The Last Jedi, with its strong opening weekend, will only improve the franchise’s numbers."
+     }
+    ]
+   }
+  ],
+  "text": "Star Wars has brought in over $36B and is the top movie franchise. The Last Jedi, with its strong opening weekend, will only improve the franchise’s numbers.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Left chart: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.statisticbrain.com/star-wars-total-franchise-revenue/",
+      "text": "Statistic Brain"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": " as of 9/2017, others "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.the-numbers.com/movies/franchises/",
+      "text": "The Numbers"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": " (inflation adjusted domestic box office for top 10)"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Left chart: Statistic Brain as of 9/2017, others The Numbers (inflation adjusted domestic box office for top 10)",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   376138,
+   6489709,
+   6840450,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    271384,
+    2057400,
+    4114800,
+    4660392
+   ],
+   "chart_type": "marimekko",
+   "variant": "sub_chart",
+   "features": [
+    "axis_title",
+    "bold_text",
+    "col_totals",
+    "fill_repeats_in_stack",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "one_hue_per_column",
+    "sorted_desc",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total",
+    "sorted_desc"
+   ],
+   "options": {
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 16,
+     "share": 0.48
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "Total Franchise Revenue"
+     ]
+    },
+    "white_text": {
+     "n": 8
+    },
+    "leader_lines": {
+     "count": 2,
+     "styles": {
+      "elbow": 2
+     }
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "164145",
+      "27717A",
+      "3AA6B3"
+     ]
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "$36.2B"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Total Franchise Revenue"
+     ]
+    },
+    "one_hue_per_column": {
+     "stacks": 3,
+     "hues": 3
+    },
+    "chart_titles": {
+     "texts": [
+      "Total Franchise Revenue"
+     ],
+     "bold": true,
+     "derived": true
+    },
+    "seg_labels_name": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 8,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 29.08,
+     "T": 38.61,
+     "R": 301.32,
+     "B": 315.5,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Force Awakens",
+     "color": "164145"
+    },
+    {
+     "name": "Rogue One",
+     "color": "27717A"
+    },
+    {
+     "name": "Phantom Menace",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Revenge Sith",
+     "color": "43C2D1"
+    },
+    {
+     "name": "New Hope",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Attack Clones",
+     "color": "164145"
+    },
+    {
+     "name": "Empire Strikes Back",
+     "color": "27717A"
+    },
+    {
+     "name": "Return Jedi",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "VHS Sales",
+     "color": "586B22"
+    },
+    {
+     "name": "DVD Sales",
+     "color": "7C9930"
+    },
+    {
+     "name": "Digital Sales",
+     "color": "A9CF41"
+    },
+    {
+     "name": "DVD Rentals",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Video Games",
+     "color": "3B4254"
+    },
+    {
+     "name": "Books",
+     "color": "4E5870"
+    },
+    {
+     "name": "Merchandise",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Licensing",
+     "color": "8695BD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Movies"
+     ],
+     "total": [
+      "Clone Wars $10.8B"
+     ],
+     "width": 10.799999999999999,
+     "width_kind": "value",
+     "total_label_value": 10.8,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Force Awakens",
+       "value": 4.069,
+       "share": 0.37676,
+       "color": "164145",
+       "label": [
+        "Force Awakens"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Rogue One",
+       "value": 2.4505,
+       "share": 0.2269,
+       "color": "27717A",
+       "label": [
+        "Rogue One"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Phantom Menace",
+       "value": 0.9245,
+       "share": 0.0856,
+       "color": "3AA6B3",
+       "label": [
+        "Phantom Menace"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Revenge Sith",
+       "value": 0.849,
+       "share": 0.07861,
+       "color": "43C2D1",
+       "label": [
+        "Revenge Sith"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "New Hope",
+       "value": 0.7755,
+       "share": 0.07181,
+       "color": "69EAFA",
+       "label": [
+        "New Hope"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Attack Clones",
+       "value": 0.6495,
+       "share": 0.06014,
+       "color": "164145",
+       "label": [
+        "Attack Clones"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Empire Strikes Back",
+       "value": 0.5385,
+       "share": 0.04986,
+       "color": "27717A",
+       "label": [
+        "Empire Strikes Back"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Return Jedi",
+       "value": 0.4752,
+       "share": 0.044,
+       "color": "3AA6B3",
+       "label": [
+        "Return Jedi"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "New Hope",
+       "value": 0.0683,
+       "share": 0.00632,
+       "color": "69EAFA",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "VHS / DVD / Digital Sales"
+     ],
+     "total": [
+      "$15.6B"
+     ],
+     "width": 15.6,
+     "width_kind": "value",
+     "total_label_value": 15.6,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "VHS Sales",
+       "value": 8.7171,
+       "share": 0.55879,
+       "color": "586B22",
+       "label": [
+        "VHS Sales"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "DVD Sales",
+       "value": 3.9691,
+       "share": 0.25443,
+       "color": "7C9930",
+       "label": [
+        "DVD Sales"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Digital Sales",
+       "value": 2.04,
+       "share": 0.13077,
+       "color": "A9CF41",
+       "label": [
+        "Digital Sales"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "DVD Rentals",
+       "value": 0.8738,
+       "share": 0.05601,
+       "color": "C4EB5E",
+       "label": [
+        "DVD Rentals"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Other"
+     ],
+     "total": [
+      "Television $9.8B"
+     ],
+     "width": 9.8,
+     "width_kind": "value",
+     "total_label_value": 9.8,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Video Games",
+       "value": 4.3909,
+       "share": 0.44805,
+       "color": "3B4254",
+       "label": [
+        "Video Games"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Books",
+       "value": 2.4288,
+       "share": 0.24784,
+       "color": "4E5870",
+       "label": [
+        "Books"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Merchandise",
+       "value": 1.8567,
+       "share": 0.18946,
+       "color": "6E7A9C",
+       "label": [
+        "Merchandise"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Licensing",
+       "value": 1.1191,
+       "share": 0.11419,
+       "color": "8695BD",
+       "label": [
+        "Licensing"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Licensing",
+       "value": 0.0045,
+       "share": 0.00046,
+       "color": "8695BD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Movies"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "VHS / DVD / Digital Sales"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_2",
+      "lines": [
+       "Phantom Menace"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Attack Clones"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Revenge Sith"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "New Hope"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Empire Strikes Back"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Return Jedi"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Force Awakens"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Rogue One"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Digital Sales"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "DVD Sales"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "DVD Rentals"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "VHS Sales"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Books"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Video Games"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Licensing"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Merchandise"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Clone Wars",
+       "$10.8B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$15.6B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Television",
+       "$9.8B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Total Franchise Revenue"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "$36.2B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 72
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.81,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    6537960,
+    2059173,
+    2148840,
+    4498848
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "bold_text",
+    "colored_lines",
+    "hairline_bar",
+    "highlight_bar",
+    "labels_inside",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "value_labels_end",
+    "highlight_bar"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 5,
+     "share": 0.19
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "Opening Weekend Box Office"
+     ]
+    },
+    "colored_lines": [
+     {
+      "color": "BDBBBB",
+      "width_pt": 1.0,
+      "role": "other",
+      "count": 2
+     }
+    ],
+    "hairline_bar": {
+     "count": 2,
+     "colors": [
+      "BDBBBB"
+     ]
+    },
+    "highlight_bar": {
+     "base": "BDBBBB",
+     "highlight": [
+      "A9CF41"
+     ],
+     "bars": 1,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Opening Weekend Box Office"
+     ],
+     "bold": true,
+     "derived": true
+    },
+    "table_columns_left": {
+     "cells": 15,
+     "columns": 3,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 60.81,
+     "T": 16.99,
+     "R": 149.8,
+     "B": 324.52,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 11.0,
+    "separator_width_pt": 0.99
+   },
+   "series": [
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#BDBBBB",
+     "color": "BDBBBB"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Last Jedi"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#A9CF41",
+       "value": 220.0183,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "$220M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Rogue One"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#BDBBBB",
+       "value": 155.0872,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$155M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      " Force Awakens"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#BDBBBB",
+       "value": 247.9768,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$248M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Clone Wars"
+     ],
+     "total": [
+      "$15M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#BDBBBB",
+       "value": 14.6118,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      " Revenge Sith"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#BDBBBB",
+       "value": 108.4404,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$108M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Attack Clones"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#BDBBBB",
+       "value": 80.0304,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$80M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Phantom Menace"
+     ],
+     "total": [
+      "$65M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#BDBBBB",
+       "value": 64.814,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Return Jedi"
+     ],
+     "total": [
+      "$23M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#BDBBBB",
+       "value": 23.0211,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Empire Strikes Back"
+     ],
+     "total": [
+      "$5M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#BDBBBB",
+       "value": 0.0,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": true
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "New Hope"
+     ],
+     "total": [
+      "$2M"
+     ],
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#BDBBBB",
+       "value": 0.0,
+       "share": null,
+       "color": "BDBBBB",
+       "label": null,
+       "hairline": true
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s9",
+      "lines": [
+       "New Hope"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Empire",
+       "Strikes Back"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Return Jedi"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Phantom",
+       "Menace"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Attack",
+       "Clones"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       " Revenge",
+       "Sith"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Clone Wars"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       " Force",
+       "Awakens"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Rogue One"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Last Jedi"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s5_0",
+      "lines": [
+       "$80M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "$108M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "$248M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "$155M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "$220M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_end": [
+     {
+      "target": "s9",
+      "lines": [
+       "$2M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "$5M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "$23M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$65M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$15M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "chart_title": [
+     {
+      "target": null,
+      "lines": [
+       "Opening Weekend Box Office"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_end": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.99,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    },
+    {
+     "role": "hairline_bar",
+     "color": "BDBBBB",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  },
+  {
+   "placement_emu": [
+    4386184,
+    2057400,
+    2151776,
+    4495800
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "bold_text",
+    "highlight_bar",
+    "labels_inside",
+    "sorted_desc",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "sorted_desc",
+    "value_labels_end",
+    "highlight_bar"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 10,
+     "share": 0.38
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "Top 10 Movie Franchises"
+     ]
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 10,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "BDBBBB",
+     "highlight": [
+      "43C2D1"
+     ],
+     "bars": 1,
+     "derived": true
+    },
+    "seg_labels_value": {
+     "derived": true,
+     "content": [
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 46.23,
+     "T": 19.48,
+     "R": 161.75,
+     "B": 324.12,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4998,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 11.0,
+    "separator_width_pt": 0.99
+   },
+   "series": [
+    {
+     "name": "#43C2D1",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#BDBBBB",
+     "color": "BDBBBB"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Star Wars"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#43C2D1",
+       "value": 6.7732,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "$6.8B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Marvel"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#BDBBBB",
+       "value": 5.6827,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$5.7B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "James Bond"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#BDBBBB",
+       "value": 5.6108,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$5.6B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Harry Potter"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#BDBBBB",
+       "value": 3.39,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$3.4B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Batman"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#BDBBBB",
+       "value": 3.2845,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$3.3B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Star Trek"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#BDBBBB",
+       "value": 2.5282,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$2.5B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Lord Rings"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#BDBBBB",
+       "value": 2.4558,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$2.5B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Spider- Man"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#BDBBBB",
+       "value": 2.4307,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$2.4B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "X-Men"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#BDBBBB",
+       "value": 2.4264,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$2.4B"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Fantasia"
+     ],
+     "total": null,
+     "width": 0.1,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#BDBBBB",
+       "value": 2.4178,
+       "share": null,
+       "color": "BDBBBB",
+       "label": [
+        "$2.4B"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s9",
+      "lines": [
+       "Fantasia"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "X-Men"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Spider-",
+       "Man"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Lord",
+       "Rings"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Star Trek"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Batman"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Harry",
+       "Potter"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "James",
+       "Bond"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Marvel"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Star",
+       "Wars"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s9_0",
+      "lines": [
+       "$2.4B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "$2.4B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "$2.4B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "$2.5B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "$2.5B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "$3.3B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "$3.4B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "$5.6B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "$5.7B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "$6.8B"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "chart_title": [
+     {
+      "target": null,
+      "lines": [
+       "Top 10 Movie Franchises"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.99,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False"
+  ]
+ }
+}

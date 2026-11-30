@@ -1,0 +1,1467 @@
+{
+ "slide": 190,
+ "chart_type": "stacked_column_100",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Las Vegas’ Revenue Engine "
+     }
+    ]
+   }
+  ],
+  "text": "Las Vegas’ Revenue Engine ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "While Baccarat accounts for just 11% of the tables on the Strip, it accounts for 47% of the table game revenue and $1.6B of the Strip’s total revenue of $17.3B"
+     }
+    ]
+   }
+  ],
+  "text": "While Baccarat accounts for just 11% of the tables on the Strip, it accounts for 47% of the table game revenue and $1.6B of the Strip’s total revenue of $17.3B",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://gaming.unlv.edu/reports.html",
+      "text": "UNLV Center for Gaming Research"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: UNLV Center for Gaming Research",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   6581865,
+   3933731,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    351684,
+    1752600,
+    4116070,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "sub_chart",
+   "features": [
+    "chart_titles",
+    "col_totals",
+    "connectors",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name_value_pct",
+    "side_column",
+    "white_text"
+   ],
+   "semantic": [
+    "side_column",
+    "col_totals",
+    "seg_labels_name_value_pct",
+    "chart_titles"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 20,
+     "share": 0.62
+    },
+    "labels_above": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "white_text": {
+     "n": 4
+    },
+    "col_totals": {
+     "stacks": 2,
+     "labelled": 2
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": "Revenue per Table ",
+       "cells": [
+        {
+         "text": "$735K",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "$1,346K",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "$1,178K",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "$621K",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "$5,583K",
+         "anchor": {
+          "stack": "s1",
+          "segment": "s1_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "connectors": {
+     "count": 5,
+     "width_pt": [
+      1.27
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 1,
+      "sloped": 4
+     },
+     "pen_class": "connector"
+    },
+    "table_columns_right": {
+     "cells": 7,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 4,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 9.64,
+     "T": 42.13,
+     "R": 237.01,
+     "B": 338.5,
+     "unit": "pt"
+    },
+    "bar_gap": 0.24,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Baccarat",
+     "color": "990033"
+    },
+    {
+     "name": "Twenty-One",
+     "color": "E0B343"
+    },
+    {
+     "name": "Roulette",
+     "color": "F3C74C"
+    },
+    {
+     "name": "Craps",
+     "color": "F6D479"
+    },
+    {
+     "name": "Others",
+     "color": "FFE4A4"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Number of Tables"
+     ],
+     "total": [
+      "2,639"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": 2639.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Baccarat",
+       "value": 285.012,
+       "share": 0.108,
+       "color": "990033",
+       "label": [
+        "Baccarat ",
+        "285 (11%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Twenty-One",
+       "value": 1346.9984,
+       "share": 0.51042,
+       "color": "E0B343",
+       "label": [
+        "Twenty-One ",
+        "1347 (51%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Roulette",
+       "value": 250.9953,
+       "share": 0.09511,
+       "color": "F3C74C",
+       "label": [
+        "Roulette ",
+        "251 (10%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Craps",
+       "value": 192.0136,
+       "share": 0.07276,
+       "color": "F6D479",
+       "label": [
+        "Craps ",
+        "192 (7%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Others",
+       "value": 564.0071,
+       "share": 0.21372,
+       "color": "FFE4A4",
+       "label": [
+        "Others ",
+        "564 (21%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Total Revenue in $M Table Games on the Las Vegas Strip 2013"
+     ],
+     "total": [
+      "$3,397M"
+     ],
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": 3397.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Baccarat",
+       "value": 1591.3926,
+       "share": 0.46847,
+       "color": "990033",
+       "label": [
+        "Baccarat",
+        "$1,591M (47%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Twenty-One",
+       "value": 836.5113,
+       "share": 0.24625,
+       "color": "E0B343",
+       "label": [
+        "Twenty-One",
+        "$836M (25%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Roulette",
+       "value": 295.8447,
+       "share": 0.08709,
+       "color": "F3C74C",
+       "label": [
+        "Roulette",
+        "$296M (9%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Craps",
+       "value": 258.4438,
+       "share": 0.07608,
+       "color": "F6D479",
+       "label": [
+        "Craps",
+        "$258M (8%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Others",
+       "value": 414.8416,
+       "share": 0.12212,
+       "color": "FFE4A4",
+       "label": [
+        "Others",
+        "$415M (12%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Number of Tables"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Total Revenue in $M",
+       "Table Games on the Las Vegas Strip 2013"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Baccarat ",
+       "285 (11%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Twenty-One ",
+       "1347 (51%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Roulette ",
+       "251 (10%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Craps ",
+       "192 (7%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Others ",
+       "564 (21%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Baccarat",
+       "$1,591M (47%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Twenty-One",
+       "$836M (25%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Roulette",
+       "$296M (9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Craps",
+       "$258M (8%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Others",
+       "$415M (12%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "2,639"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$3,397M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "Revenue",
+       "per Table "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$735K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$1,346K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$1,178K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$621K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$5,583K"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 5
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    4462723,
+    1753277,
+    4116070,
+    4879340
+   ],
+   "chart_type": "stacked_column_breakout",
+   "variant": "sub_chart",
+   "features": [
+    "breakout_lines",
+    "chart_titles",
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "seg_labels_name_value_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_value_pct",
+    "chart_titles"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 24,
+     "share": 0.77
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "white_text": {
+     "n": 6
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "breakout_lines": {
+     "count": 4,
+     "width_pt": [
+      1.27
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "sloped": 2,
+      "h": 2
+     },
+     "pen_class": "breakout_line"
+    },
+    "seg_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 6,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 9.64,
+     "T": 42.13,
+     "R": 314.34,
+     "B": 338.5,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Gaming",
+     "color": "685D48"
+    },
+    {
+     "name": "Rooms",
+     "color": "827258"
+    },
+    {
+     "name": "Food",
+     "color": "A08D70"
+    },
+    {
+     "name": "Beverage",
+     "color": "B7A285"
+    },
+    {
+     "name": "Other",
+     "color": "D3C0A9"
+    },
+    {
+     "name": "Table Games",
+     "color": "4D6B4D"
+    },
+    {
+     "name": "Slots",
+     "color": "A1C6A3"
+    },
+    {
+     "name": "Baccarat",
+     "color": "990033"
+    },
+    {
+     "name": "#E0B343",
+     "color": "E0B343"
+    },
+    {
+     "name": "Roulette",
+     "color": "F3C74C"
+    },
+    {
+     "name": "Craps",
+     "color": "F6D479"
+    },
+    {
+     "name": "Others",
+     "color": "FFE4A4"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Total Casino"
+     ],
+     "total": [
+      "$17.3B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Gaming",
+       "value": null,
+       "share": null,
+       "color": "685D48",
+       "label": [
+        "Gaming",
+        "$6.3B (36%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Rooms",
+       "value": null,
+       "share": null,
+       "color": "827258",
+       "label": [
+        "Rooms",
+        "$4.5B (26%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Food",
+       "value": null,
+       "share": null,
+       "color": "A08D70",
+       "label": [
+        "Food",
+        "$2.7B (16%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Beverage",
+       "value": null,
+       "share": null,
+       "color": "B7A285",
+       "label": [
+        "Beverage",
+        "$1.3B (8%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Other",
+       "value": null,
+       "share": null,
+       "color": "D3C0A9",
+       "label": [
+        "Other",
+        "$2.5B (14%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Gaming 2013 Las Vegas Strip Revenue Breakdown"
+     ],
+     "total": [
+      "$6.3B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Table Games",
+       "value": null,
+       "share": null,
+       "color": "4D6B4D",
+       "label": [
+        "Table Games",
+        "$3.4B (54%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Slots",
+       "value": null,
+       "share": null,
+       "color": "A1C6A3",
+       "label": [
+        "Slots",
+        "$2.9B (46%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Table Games"
+     ],
+     "total": [
+      "$3.4B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Baccarat",
+       "value": null,
+       "share": null,
+       "color": "990033",
+       "label": [
+        "Baccarat",
+        "$1.6B (47%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "#E0B343",
+       "value": null,
+       "share": null,
+       "color": "E0B343",
+       "label": [
+        "21",
+        "$0.8B (25%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Roulette",
+       "value": null,
+       "share": null,
+       "color": "F3C74C",
+       "label": [
+        "Roulette",
+        "$0.3B (9%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Craps",
+       "value": null,
+       "share": null,
+       "color": "F6D479",
+       "label": [
+        "Craps",
+        "$0.3B (8%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Others",
+       "value": null,
+       "share": null,
+       "color": "FFE4A4",
+       "label": [
+        "Others",
+        "$0.4B (12%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s1",
+      "lines": [
+       "Gaming",
+       "2013 Las Vegas Strip Revenue Breakdown"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Total Casino"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Table Games"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Gaming",
+       "$6.3B (36%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Rooms",
+       "$4.5B (26%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Food",
+       "$2.7B (16%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Beverage",
+       "$1.3B (8%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Other",
+       "$2.5B (14%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Table Games",
+       "$3.4B (54%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Slots",
+       "$2.9B (46%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Baccarat",
+       "$1.6B (47%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "21",
+       "$0.8B (25%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Roulette",
+       "$0.3B (9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Craps",
+       "$0.3B (8%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Others",
+       "$0.4B (12%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$17.3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$6.3B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$3.4B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.27,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s0_1 has no value",
+     "segment s0_2 has no value",
+     "segment s0_3 has no value",
+     "segment s0_4 has no value",
+     "segment s1_0 has no value",
+     "segment s1_1 has no value",
+     "segment s2_0 has no value",
+     "segment s2_1 has no value",
+     "segment s2_2 has no value",
+     "segment s2_3 has no value",
+     "segment s2_4 has no value"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s0_1 has no value",
+   "segment s0_2 has no value",
+   "segment s0_3 has no value",
+   "segment s0_4 has no value",
+   "segment s1_0 has no value",
+   "segment s1_1 has no value",
+   "segment s2_0 has no value",
+   "segment s2_1 has no value",
+   "segment s2_2 has no value",
+   "segment s2_3 has no value",
+   "segment s2_4 has no value"
+  ]
+ }
+}

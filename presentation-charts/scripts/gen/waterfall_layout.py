@@ -3,7 +3,7 @@
 Measured on the 37 waterfall charts of the gallery (PROTO/full/specs, offline; never read at build time):
   plot      vertical extent 0.16 h .. 0.81 h of the chart box on every chart with the default plot (19 of 31);
             horizontal extent 0.135 w .. 0.9206 w with a value axis, 0.027 w .. 0.981 w without one.
-            the reference tool keeps the plot box in its encrypted chart data (style-spec: REFXML is encrypted), so a chart whose
+            gallery keeps the plot box in its encrypted chart data (style-spec: MEKKOXML is encrypted), so a chart whose
             user dragged the plot cannot be recovered from gen_data: pass chart['layout'] (below) for that.
   bars      bar width = 2/3 of the category pitch (gap 1/3, half a gap at each plot edge) on 30 of 37 charts.
   scale     the top tick of the value axis = top of the plot; without an axis, the 'nice' ceiling (1, 2, 2.5, 5 x 10^k).
@@ -44,7 +44,7 @@ CAT_PUSH = 10.8          # categories under a hanging value label: + 10.8 + 0.6 
 
 
 def title_top(job, lines, ls):
-    """layout top of the first line of the value-axis title: the reference tool's title slot puts the BOTTOM of the last line at
+    """layout top of the first line of the value-axis title: gallery's title slot puts the BOTTOM of the last line at
     TITLE_SLOT x the box height, whatever the plot area (measured on 13 gallery waterfalls, box heights 182-384 pt,
     Arial / Century Gothic 9-12 pt: all within 0.3 pt)."""
     return max(0.0, TITLE_SLOT * job.h_pt - len(lines) * C.line_pitch(ls))
@@ -276,7 +276,7 @@ def categories(job, ch, steps, lay, st):
                 else:
                     blocks.setdefault(last, [ls, []])[1].append(ln)
     bottom = yb
-    # neighbouring category blocks whose lines on the same row touch: The reference tool moves the wider block away from its neighbour
+    # neighbouring category blocks whose lines on the same row touch: gallery moves the wider block away from its neighbour
     # until a gap of about one em is left (136: 'Def. / Commissions' moved 11.3 pt right of 'Change / in A/R')
     dx = {t: 0.0 for t in blocks}
     order = [s_['id'] for s_ in steps if s_['id'] in blocks]
@@ -468,7 +468,7 @@ def axis_titles(job, ch, lay, st, rows_bottom):
             # bracket arrow
             x, y = 0.0, title_top(job, lines, ls)     # the same title slot (29: exact; 219: 0.3 pt)
         elif i == 0:
-            # the reference tool's default title slot starts at the box left, with or without a value axis (gallery, no axis: 74, 236
+            # gallery's default title slot starts at the box left, with or without a value axis (gallery, no axis: 74, 236
             # at 0, 54 at 2; 98 and 49 were dragged to the plot / bar left by their authors)
             x = 0.0
             y = title_top(job, lines, ls)
@@ -565,7 +565,7 @@ def arrows(job, ch, steps, lv, rest, P, lay, st):
     for (a, b), r in chosen:
         ls = C.label_style(r, st)
         sx = a['cx'] + (a['bw'] / 6.0 if a['id'] in ends else 0.0)
-        # gap above a label and the shortest stem scale with the box height (the reference tool: 0.01039 H and 0.0416 H, i.e. 3.99 and
+        # gap above a label and the shortest stem scale with the box height (gallery: 0.01039 H and 0.0416 H, i.e. 3.99 and
         # 15.98 pt on a 384 pt box; measured on 72, 95, 236, 10, 152, 85 at box heights 352-384 pt, within 0.05 pt)
         gap_a, stem_a = ARR_GAP * job.h_pt, ARR_STEM * job.h_pt
         sy = a['label_top'] - gap_a
@@ -600,7 +600,7 @@ def legend(job, ch, steps, lay, st):
         nm = ' '.join(r.get('lines') or [])
         items.append((nm, cols.get(nm.strip()) or C.DEFAULT_SERIES[len(items) % 7], C.label_style(r, st)))
     ls = items[0][2]
-    # the reference tool scales the legend with the chart picture: swatch 9.585 pt x box height / 384.2 (90 gallery legends, 0.02 pt);
+    # gallery scales the legend with the chart picture: swatch 9.585 pt x box height / 384.2 (90 gallery legends, 0.02 pt);
     # entry pitch max(13.11 x the same scale, line pitch + 1.13) (see column_layout.leg_metrics)
     sw = 9.585 * job.h_pt / 384.2
     lp = max(13.11 * job.h_pt / 384.2, C.line_pitch(ls) + 1.13)
@@ -633,7 +633,7 @@ def legend(job, ch, steps, lay, st):
                 return False
         return True
     spot = None
-    # candidates: the plot left edge and LEG_MX right of every bar / label box (the reference tool keeps exactly that margin,
+    # candidates: the plot left edge and LEG_MX right of every bar / label box (gallery keeps exactly that margin,
     # slide 5: swatch 13.79 pt right of the bar before it); rows from the plot top + LEG_DY down in 1 pt steps
     xs = sorted({pl} | {bx + bw + LEG_MX for (bx, by, bw, bh) in boxes if pl <= bx + bw + LEG_MX <= pl + pw - wmax})
     for y in [ptop + LEG_DY + j for j in range(int(max(1, ph - hh)))]:
@@ -671,7 +671,7 @@ def group_labels(job, ch, steps, lay, st):
 # ------------------------------------------------------------------------------------------------ free annotations
 def free_annotations(job, ch, steps, rest, lay, st):
     """annotations that are neither down-bar values nor arrow labels: a non-numeric string with no axis title on the
-    chart is the axis title (the reference tool's default title slot); others go above their anchor stack's label."""
+    chart is the axis title (gallery's default title slot); others go above their anchor stack's label."""
     from waterfall import put, put_c
     has_title = bool((ch.get('labels') or {}).get('axis_title'))
     has_ticks = bool((ch.get('value_axis') or {}).get('ticks'))

@@ -1,0 +1,4449 @@
+{
+ "slide": 235,
+ "chart_type": "scatter",
+ "variant": "category_colors",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Football Transfer Spending"
+     }
+    ]
+   }
+  ],
+  "text": "Football Transfer Spending",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   314824,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Juventus and Barcelona were the most active when combining transfer spending and earnings. Manchester City was the biggest net spender and LOSC Lille the biggest net earner."
+     }
+    ]
+   }
+  ],
+  "text": "Juventus and Barcelona were the most active when combining transfer spending and earnings. Manchester City was the biggest net spender and LOSC Lille the biggest net earner.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit fontScale=\"92500\"/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Notes: Spending in last 10 transfer windows as of Feb. 2021 in top 5 European leagues with net earning in () from "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://football-observatory.com/IMG/sites/b5wp/2020/wp324/en/",
+      "text": "CIES Football Observatory"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   },
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": " "
+     }
+    ]
+   }
+  ],
+  "text": "Notes: Spending in last 10 transfer windows as of Feb. 2021 in top 5 European leagues with net earning in () from CIES Football Observatory\n ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   446920,
+   6490156,
+   7385355,
+   369332
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    541424,
+    1687710,
+    8232140,
+    4879340
+   ],
+   "chart_type": "scatter",
+   "variant": "category_colors",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "bold_text",
+    "color_by_category",
+    "legend",
+    "point_labels",
+    "value_axis_x",
+    "value_axis_y"
+   ],
+   "semantic": [
+    "color_by_category",
+    "point_labels"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 5,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0M€",
+       "250M€",
+       "500M€",
+       "750M€",
+       "1,000M€"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "value_axis_x": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": false,
+      "ticks": true,
+      "values": [
+       "0M€",
+       "250M€",
+       "500M€",
+       "750M€",
+       "1,000M€",
+       "1,250M€"
+      ],
+      "position": "bottom",
+      "reversed": false
+     }
+    ],
+    "legend": {
+     "n": 17,
+     "position": "inside",
+     "swatch": [
+      "square"
+     ]
+    },
+    "bold_text": {
+     "n": 2,
+     "examples": [
+      " LOSC Lille (+191M€)",
+      " Manchester City (-631M€)"
+     ]
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Transfer Earnings"
+     ]
+    },
+    "point_labels": {
+     "derived": true,
+     "content": [
+      "name"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 87.51,
+     "T": 18.06,
+     "R": 506.89,
+     "B": 356.15,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 8.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": " Bundesliga (Germany)",
+     "color": "954F72"
+    },
+    {
+     "name": " Sevilla FC (-92M€)",
+     "color": "ED7D31"
+    },
+    {
+     "name": " Internazionale (-386M€)",
+     "color": "FFC000"
+    },
+    {
+     "name": " Ligue 1 (France)",
+     "color": "A5A5A5"
+    },
+    {
+     "name": " Liverpool FC (-129M€)",
+     "color": "4472C4"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s6_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s7_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s8_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s9_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_3",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_4",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s10_5",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s11_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s11_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s12",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s12_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s12_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s12_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s13",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s13_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_3",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_4",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_5",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_6",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_7",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s13_8",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s14",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s14_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s14_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s14_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s14_3",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s14_4",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s14_5",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s15",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s15_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s15_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s15_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s16",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s16_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s16_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s16_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s17",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s17_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s17_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s17_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s18",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s18_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s18_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s18_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s19",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s19_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s19_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s19_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s19_3",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s19_4",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s19_5",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s20",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s20_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s20_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s20_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s21",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s21_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s21_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s21_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s22",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s22_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s22_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s22_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s22_3",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s22_4",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s22_5",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s23",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s23_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s23_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s23_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s24",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s24_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s24_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s24_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s25",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s25_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s25_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s25_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s26",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s26_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s26_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s26_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s27",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s27_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s27_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s27_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s28",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s28_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s28_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s28_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s29",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s29_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s29_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s29_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s30",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s30_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s30_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s30_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s31",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s31_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s31_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s31_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s32",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s32_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s32_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s32_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s33",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s33_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s33_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s33_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s34",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s34_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s34_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s34_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s35",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s35_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s35_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s35_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s36",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s36_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s36_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s36_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s37",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s37_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s37_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s37_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s38",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s38_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s38_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s38_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s39",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s39_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s39_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s39_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s40",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s40_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s40_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s40_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s41",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s41_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s41_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s41_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s41_3",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s41_4",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s41_5",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s42",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s42_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s42_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s42_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s43",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s43_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s43_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s43_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s43_3",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s43_4",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s43_5",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s44",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s44_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s44_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s44_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s45",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s45_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s45_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s45_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s46",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s46_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s46_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s46_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s47",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s47_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s47_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s47_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s47_3",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s47_4",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s47_5",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s48",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s48_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s48_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s48_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s49",
+     "category": [
+      "250M€"
+     ],
+     "total": [
+      " Atalanta BC (+133M€)"
+     ],
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s49_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s49_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s49_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s50",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s50_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s50_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s50_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s50_3",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s50_4",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s50_5",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s51",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s51_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s51_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s51_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s52",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s52_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s52_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s52_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s53",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s53_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s53_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s53_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s54",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s54_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s54_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s54_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s55",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s55_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s55_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s55_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s56",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s56_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s56_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s56_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s57",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s57_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s57_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s57_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s58",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s58_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s58_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s58_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s59",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s59_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s59_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s59_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s60",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s60_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s60_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s60_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s61",
+     "category": null,
+     "total": [
+      " Olympique Lyonnais (+151M€)"
+     ],
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s61_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s61_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s61_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s62",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s62_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s62_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s62_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s63",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s63_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s63_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s63_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s64",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s64_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s64_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s64_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s65",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s65_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s65_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s65_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s66",
+     "category": [
+      "500M€"
+     ],
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s66_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s66_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s66_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s67",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s67_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s67_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s67_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s68",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s68_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s68_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s68_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s69",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s69_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s69_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s69_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s70",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s70_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s70_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s70_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s71",
+     "category": null,
+     "total": [
+      " Borussia Dortmund (+77M€)"
+     ],
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s71_0",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s71_1",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s71_2",
+       "series": " Bundesliga (Germany)",
+       "value": 18.338,
+       "share": null,
+       "color": "954F72",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s72",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s72_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s72_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s72_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s73",
+     "category": [
+      "Transfer Spending"
+     ],
+     "total": [
+      " AS Monaco (+132M€)"
+     ],
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s73_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s73_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s73_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s74",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s74_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s74_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s74_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s75",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s75_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s75_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s75_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s76",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s76_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s76_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s76_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s77",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s77_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s77_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s77_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s78",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s78_0",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s78_1",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s78_2",
+       "series": " Ligue 1 (France)",
+       "value": 18.338,
+       "share": null,
+       "color": "A5A5A5",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s79",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s79_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s79_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s79_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s80",
+     "category": [
+      "1,000M€"
+     ],
+     "total": [
+      " Juventus FC (-249M€)"
+     ],
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s80_0",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s80_1",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s80_2",
+       "series": " Internazionale (-386M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "FFC000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s81",
+     "category": null,
+     "total": [
+      " Paris St-Germain (-455M€)"
+     ],
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s81_0",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s81_1",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s81_2",
+       "series": " Liverpool FC (-129M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "4472C4",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s82",
+     "category": null,
+     "total": null,
+     "width": 0.01205,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s82_0",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s82_1",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s82_2",
+       "series": " Sevilla FC (-92M€)",
+       "value": 18.338,
+       "share": null,
+       "color": "ED7D31",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": false,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0M€",
+      "value": 0.0
+     },
+     {
+      "text": "250M€",
+      "value": 250.0
+     },
+     {
+      "text": "500M€",
+      "value": 500.0
+     },
+     {
+      "text": "750M€",
+      "value": 750.0
+     },
+     {
+      "text": "1,000M€",
+      "value": 1000.0
+     }
+    ]
+   },
+   "labels": {
+    "stack_bottom": [
+     {
+      "target": "s0",
+      "lines": [
+       "0M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s49",
+      "lines": [
+       "250M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s66",
+      "lines": [
+       "500M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s80",
+      "lines": [
+       "1,000M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s73",
+      "lines": [
+       "Transfer Spending"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s73",
+      "lines": [
+       " AS Monaco (+132M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s71",
+      "lines": [
+       " Borussia Dortmund (+77M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s80",
+      "lines": [
+       " Juventus FC (-249M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s61",
+      "lines": [
+       " Olympique Lyonnais (+151M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s49",
+      "lines": [
+       " Atalanta BC (+133M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s81",
+      "lines": [
+       " Paris St-Germain (-455M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "1,000M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "750M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "500M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "250M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "750M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "1,250M€"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Transfer Earnings"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       " FC Barcelona (-471M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s81"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Chelsea FC (-308M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s79"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " AS Roma (+34M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s67"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Atlético Madrid (-104M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s78"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Real Madrid (-91M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s77"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " LOSC Lille (+191M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s52"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Manchester City (-631M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s81"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Everton FC (-346M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s77"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Bayern München (-171M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s66"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Sampdoria UC (+76M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s32"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Manchester United (-586M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s80"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Milan AC (-311M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s74"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " RB Leipzig (-176M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s66"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Wolverhampton FC (-249M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s69"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Fulham FC (-190M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s62"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Brighton & Hove (-259M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s64"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       " Liverpool FC (-129M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "4472C4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Sevilla FC (-92M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "ED7D31"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Internazionale (-386M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FFC000"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Premier League (England)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "4472C4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " La Liga (Spain)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "ED7D31"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Ligue 1 (France)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A5A5A5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Serie A (Italy)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "FFC000"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Aston Villa (-339M€)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "4472C4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       " Bundesliga (Germany)"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "954F72"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "AS Monaco (",
+     "sign": "+",
+     "suffix": "M€",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M€",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 11
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "plot_frame",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False"
+  ]
+ }
+}

@@ -33,7 +33,7 @@ def warn(rec, msg):
 
 
 # ------------------------------------------------------------------------------------------------ measured rules
-# Text (measured over the 6 gallery gantts and 4 pies in round 1; the reference tool centres strings at the cell centre + size/6, the
+# Text (measured over the 6 gallery gantts and 4 pies in round 1; gallery centres strings at the cell centre + size/6, the
 # GDI+ pad): baseline of a vertically centred line = centre + GK x size.
 GK = {'ARIAL': 0.3465, 'CENTURY GOTHIC': 0.376, 'VERDANA': 0.411, 'CALIBRI': 0.36}
 CELL_PAD = 2.48            # left text: pen = cell left + CELL_PAD + size/6
@@ -65,7 +65,7 @@ BAR_INSET = 0.5            # bars are inset 0.5 pt from their time span
 EDGE_CELL_MIN = 0.6        # a cut-off first or last header cell still prints its text when it is at least this share of the text width (gallery 187 '29', 253 'Aug')
 TIER_SQUEEZE = 2.2         # a header tier may be this much shorter than its text pitch (gallery 199: three 12 pt tiers share a 10% header)
 ROW_MAX_PITCH = 6.0        # a gantt row is at most 6 text-line pitches high (few rows: the table ends after the last row)
-ROW_TEXT_SLACK = 3.0       # a cell of n text lines may be this much taller than its row before the row grows (the reference tool lets 2 lines overflow a row by a few pt)
+ROW_TEXT_SLACK = 3.0       # a cell of n text lines may be this much taller than its row before the row grows (gallery lets 2 lines overflow a row by a few pt)
 COL_SLACK = 6.0            # a label column is its widest text + indent + this (gallery slack 0.5 to 8 pt, one 37 pt: the author drags it; 6 scores best)
 LABEL_COL_MAX = 0.40       # one label column is capped at 40% of the table width (wrapped to 2 lines beyond that)
 LABEL_AREA_MAX = 0.60      # all label columns together at most 60%
@@ -265,7 +265,7 @@ def normalize_gantt(u):
 
     def T(v, what, mid=0.0):
         """a date -> days from time.start; mid = 0.5 puts a point mark (milestone, note) at the middle of its day, as
-        the reference tool draws it (gallery 135, 187, 199, 253: every diamond sits at day + 0.49 .. 0.51)."""
+        gallery draws it (gallery 135, 187, 199, 253: every diamond sits at day + 0.49 .. 0.51)."""
         if isinstance(v, str):
             if d0 is None:
                 raise ValueError('gantt: %s is a date (%r) but time.start is not an ISO date' % (what, v))

@@ -1,0 +1,1197 @@
+{
+ "slide": 240,
+ "chart_type": "marimekko",
+ "variant": "data_rows",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Pandas on Loan Around the World"
+     }
+    ]
+   }
+  ],
+  "text": "Pandas on Loan Around the World",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "China has lent out 60 giant pandas to 22 zoos. Twenty-eight of the 60 are in 10 zoos in Europe."
+     }
+    ]
+   }
+  ],
+  "text": "China has lent out 60 giant pandas to 22 zoos. Twenty-eight of the 60 are in 10 zoos in Europe.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   1307346,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "color": "002B54",
+      "latin": "Arial",
+      "hlink": "https://public.tableau.com/en-us/gallery/giant-pandas-overseas",
+      "text": "Tableau Viz of the Day"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1000"
+    }
+   }
+  ],
+  "text": "Source: Tableau Viz of the Day",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   363913,
+   6489709,
+   5740602,
+   246221
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "marimekko",
+   "variant": "data_rows",
+   "features": [
+    "bold_text",
+    "col_totals",
+    "data_rows",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "one_hue_per_column",
+    "seg_labels_name",
+    "side_column",
+    "side_total_value",
+    "white_text"
+   ],
+   "semantic": [
+    "data_rows:1",
+    "col_totals",
+    "grand_total",
+    "seg_labels_name"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 24,
+     "share": 0.65
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "bold_text": {
+     "n": 3,
+     "examples": [
+      "Total =",
+      "60",
+      "22"
+     ]
+    },
+    "white_text": {
+     "n": 8
+    },
+    "grand_total": {
+     "texts": [
+      "Total ="
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "60",
+         "anchor": {},
+         "bold": true
+        },
+        {
+         "text": "22",
+         "anchor": {},
+         "bold": true
+        }
+       ],
+       "total": null
+      }
+     ]
+    },
+    "one_hue_per_column": {
+     "stacks": 3,
+     "hues": 3
+    },
+    "side_total_value": {
+     "count": 1,
+     "totals": [
+      {
+       "text": "22",
+       "rule": false,
+       "caption": null,
+       "row_y": 364
+      }
+     ],
+     "derived": true
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 8,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 0.0,
+     "T": 61.47,
+     "R": 613.85,
+     "B": 335.41,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Pairi Daiza Belgium",
+     "color": "164145"
+    },
+    {
+     "name": "Zoo Berlin Germany",
+     "color": "27717A"
+    },
+    {
+     "name": "Ouwehands Dierenpark Netherlands",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "ZooParc de Beauval France",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Zoo Madrid Spain",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Edinburgh Zoo UK",
+     "color": "86EEFA"
+    },
+    {
+     "name": "Moscow Zoo Russia",
+     "color": "A6F2FB"
+    },
+    {
+     "name": "Ähtäri Zoo Finland",
+     "color": "BDF5FC"
+    },
+    {
+     "name": "Zoo Køben havn Denmark",
+     "color": "D4F8FD"
+    },
+    {
+     "name": "Tiergarten Schönbrunn Austria",
+     "color": "EFFCFE"
+    },
+    {
+     "name": "Adventure World Japan",
+     "color": "405019"
+    },
+    {
+     "name": "Everland Resort South Korea",
+     "color": "586B22"
+    },
+    {
+     "name": "Zoo Negara Malaysia",
+     "color": "7C9930"
+    },
+    {
+     "name": "Wildlife Reserves Singapore",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Taman Safari Indonesia",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Adelaide Zoo Australia",
+     "color": "CDEE77"
+    },
+    {
+     "name": "Ueno Zoo Japan",
+     "color": "DAF29B"
+    },
+    {
+     "name": "Chiang Mai Zoo Thailand",
+     "color": "E6F6BB"
+    },
+    {
+     "name": "Zoo Altanta USA",
+     "color": "844210"
+    },
+    {
+     "name": "Smithsonian National Zoo USA",
+     "color": "B7703B"
+    },
+    {
+     "name": "Chapultepec Zoo Mexico",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Memphis Zoo USA",
+     "color": "FFB885"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Europe"
+     ],
+     "total": [
+      "28"
+     ],
+     "width": 27.9998,
+     "width_kind": "value",
+     "total_label_value": 28.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Pairi Daiza Belgium",
+       "value": 5.0,
+       "share": 0.17857,
+       "color": "164145",
+       "label": [
+        "Pairi Daiza Belgium 5"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Zoo Berlin Germany",
+       "value": 4.0001,
+       "share": 0.14286,
+       "color": "27717A",
+       "label": [
+        "Zoo Berlin Germany 4"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Ouwehands Dierenpark Netherlands",
+       "value": 2.9999,
+       "share": 0.10714,
+       "color": "3AA6B3",
+       "label": [
+        "Ouwehands Dierenpark Netherlands 3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "ZooParc de Beauval France",
+       "value": 2.9999,
+       "share": 0.10714,
+       "color": "43C2D1",
+       "label": [
+        "ZooParc de Beauval France 3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Zoo Madrid Spain",
+       "value": 2.9999,
+       "share": 0.10714,
+       "color": "69EAFA",
+       "label": [
+        "Zoo Madrid Spain 3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Edinburgh Zoo UK",
+       "value": 2.0,
+       "share": 0.07143,
+       "color": "86EEFA",
+       "label": [
+        "Edinburgh Zoo UK 2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Moscow Zoo Russia",
+       "value": 2.0,
+       "share": 0.07143,
+       "color": "A6F2FB",
+       "label": [
+        "Moscow Zoo Russia 2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Ähtäri Zoo Finland",
+       "value": 2.0,
+       "share": 0.07143,
+       "color": "BDF5FC",
+       "label": [
+        "Ähtäri Zoo Finland 2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "Zoo Køben havn Denmark",
+       "value": 2.0,
+       "share": 0.07143,
+       "color": "D4F8FD",
+       "label": [
+        "Zoo Køben havn Denmark 2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Tiergarten Schönbrunn Austria",
+       "value": 2.0,
+       "share": 0.07143,
+       "color": "EFFCFE",
+       "label": [
+        "Tiergarten Schönbrunn Austria 2"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Asia-Pacific"
+     ],
+     "total": [
+      "21"
+     ],
+     "width": 21.0001,
+     "width_kind": "value",
+     "total_label_value": 21.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Adventure World Japan",
+       "value": 5.9999,
+       "share": 0.28571,
+       "color": "405019",
+       "label": [
+        "Adventure World Japan 6"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Everland Resort South Korea",
+       "value": 3.0001,
+       "share": 0.14286,
+       "color": "586B22",
+       "label": [
+        "Everland Resort South Korea 3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Zoo Negara Malaysia",
+       "value": 3.0001,
+       "share": 0.14286,
+       "color": "7C9930",
+       "label": [
+        "Zoo Negara Malaysia 3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Wildlife Reserves Singapore",
+       "value": 2.0,
+       "share": 0.09524,
+       "color": "A9CF41",
+       "label": [
+        "Wildlife Reserves Singapore 2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Taman Safari Indonesia",
+       "value": 2.0,
+       "share": 0.09524,
+       "color": "C4EB5E",
+       "label": [
+        "Taman Safari Indonesia 2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Adelaide Zoo Australia",
+       "value": 2.0,
+       "share": 0.09524,
+       "color": "CDEE77",
+       "label": [
+        "Adelaide Zoo Australia 2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Ueno Zoo Japan",
+       "value": 2.0,
+       "share": 0.09524,
+       "color": "DAF29B",
+       "label": [
+        "Ueno Zoo Japan 2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_7",
+       "series": "Chiang Mai Zoo Thailand",
+       "value": 1.0,
+       "share": 0.04762,
+       "color": "E6F6BB",
+       "label": [
+        "Chiang Mai Zoo Thailand 1"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Americas"
+     ],
+     "total": [
+      "11"
+     ],
+     "width": 11.0,
+     "width_kind": "value",
+     "total_label_value": 11.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Zoo Altanta USA",
+       "value": 4.0,
+       "share": 0.36364,
+       "color": "844210",
+       "label": [
+        "Zoo Altanta USA 4"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Smithsonian National Zoo USA",
+       "value": 3.0,
+       "share": 0.27273,
+       "color": "B7703B",
+       "label": [
+        "Smithsonian National",
+        "Zoo USA 3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Chapultepec Zoo Mexico",
+       "value": 2.0,
+       "share": 0.18182,
+       "color": "FF9C52",
+       "label": [
+        "Chapultepec Zoo Mexico",
+        "2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Memphis Zoo USA",
+       "value": 2.0,
+       "share": 0.18182,
+       "color": "FFB885",
+       "label": [
+        "Memphis Zoo USA 2"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Europe"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Asia-Pacific"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Americas"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_4",
+      "lines": [
+       "Zoo Madrid Spain 3"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Edinburgh Zoo UK 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "ZooParc de Beauval France 3"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Pairi Daiza Belgium 5"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Ouwehands Dierenpark Netherlands 3"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Ähtäri Zoo Finland 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "Zoo Køben havn Denmark 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Zoo Berlin Germany 4"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_9",
+      "lines": [
+       "Tiergarten Schönbrunn Austria 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Moscow Zoo Russia 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_7",
+      "lines": [
+       "Chiang Mai Zoo Thailand 1"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Zoo Negara Malaysia 3"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Wildlife Reserves Singapore 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Taman Safari Indonesia 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Everland Resort South Korea 3"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Adventure World Japan 6"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Ueno Zoo Japan 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Adelaide Zoo Australia 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Chapultepec Zoo Mexico",
+       "2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Memphis Zoo USA 2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Zoo Altanta USA 4"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Smithsonian National",
+       "Zoo USA 3"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "28"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "21"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "11"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": "s0",
+      "lines": [
+       "10"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "8"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "4"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": "s0",
+      "lines": [
+       "# of Zoos"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total ="
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "22"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s2"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Zoo Madrid Spain ",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 89
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

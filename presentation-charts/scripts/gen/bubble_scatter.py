@@ -5,7 +5,7 @@ Input: one `xy` record per chart (schema and a real example: gen_status/bubble_s
   * bubble_scatter_data.DATA[slide][chart]: the gallery's own user-level inputs (bubble_scatter_extract.clean): values in
     data units (x_value / y_value / size), strings, styles, pens by role, a label SIDE per point (inside, above, below,
     left, right, leader). No EMF position, size, draw order or per-label offset (picture_test guard, ADR-0020).
-Layout: every position comes from the measured the reference tool rules in bubble_scatter_layout (plot area margins, tick, title,
+Layout: every position comes from the measured gallery rules in bubble_scatter_layout (plot area margins, tick, title,
 size key, legend, break glyph) and the data. There is no given / trace mode.
 
 Rules for data the gallery never shows (new data):
@@ -30,12 +30,12 @@ import bubble_scatter_furniture as FU   # noqa: E402
 
 FAMILY = 'bubble_scatter'
 TYPES = {'bubble', 'scatter'}
-SCATTER_DRAWS = 3          # the reference tool draws every scatter marker 3 times (all 9 gallery scatter charts)
+SCATTER_DRAWS = 3          # gallery draws every scatter marker 3 times (all 9 gallery scatter charts)
 BREAK_DRAWS = 2            # and every axis break glyph twice (all 8 charts with a break)
 MAX_BUBBLE_H = 0.35        # largest bubble diameter / chart height allowed when the scale comes from a size key value
 DEFAULT_BUBBLE_H = 0.20    # largest bubble diameter / chart height when nothing sets the scale (gallery: 0.12 .. 0.22)
 LABEL_WRAP_PT = 110.0
-INSIDE_GIVEN_K = 1.2       # a label the user put `inside` may reach 1.2 x the radius (the reference tool centres it even when it touches the edge)
+INSIDE_GIVEN_K = 1.2       # a label the user put `inside` may reach 1.2 x the radius (gallery centres it even when it touches the edge)
 
 
 class InputError(ValueError):
@@ -131,7 +131,7 @@ class Ctx:
     def __init__(self, job, xy):
         self.job, self.xy = job, xy
         self.warnings = []
-        self.inside_els = {}      # point index -> the label shapes drawn inside it (moved behind the next bubble, as the reference tool)
+        self.inside_els = {}      # point index -> the label shapes drawn inside it (moved behind the next bubble, as gallery)
         self.anchor = {}          # point index -> the last shape of its bubble
         self.W, self.H = job.w_pt, job.h_pt
         s = xy.get('style') or {}
@@ -194,7 +194,7 @@ class Ctx:
                 if (lo is not None and lo <= 0) or any(v <= 0 for v in vals):
                     raise InputError('axis %s: a log scale needs min > 0 and positive values' % a)
 
-    # ---- plot area: the reference-tool default margins, widened only when new data would not fit the chart box
+    # ---- plot area: the gallery default margins, widened only when new data would not fit the chart box
     def plot_box(self):
         W, H = self.W, self.H
         lay = LY.compute(self.job.chart, page=self.job.page)   # ADR-0022: the user's plot_area, read only through layout.py
@@ -499,7 +499,7 @@ def build(prs, job):
     if fr.get('bottom_pen', True):
         C.line(job, [(px0, py1), (px1, py1)], _pen(fr.get('bottom_pen')), 'axis')
     _ticks(c, 'x')
-    # 4b. tick labels and axis titles are drawn before the points, as in the reference tool: a big bubble covers a tick label
+    # 4b. tick labels and axis titles are drawn before the points, as in gallery: a big bubble covers a tick label
     obstacles = _axis_text(c)
     # 5. axis breaks
     for _ in range(BREAK_DRAWS):
@@ -509,7 +509,7 @@ def build(prs, job):
                 brs = [dict(frac=m) for m in (c.sx if a == 'x' else c.sy).gap_mids]
             for br in brs:
                 _axis_break(c, a, br)
-    # 6. points: bubbles largest first (the reference tool), scatter markers 3x in data order
+    # 6. points: bubbles largest first (gallery), scatter markers 3x in data order
     outline = xy.get('bubble_outline')
     if outline is None and not xy['_gallery'] and xy['kind'] == 'bubble':
         outline = dict(color='FFFFFF', width_pt=1.27)       # every gallery bubble has the white ring; new data gets it too ('bubble_outline': false = none)
@@ -582,7 +582,7 @@ def build(prs, job):
         obstacles.append(key_box)
     obstacles += _legend(c, key_box)
     _labels(c, geo, obstacles, soft)
-    for j, els in c.inside_els.items():          # the reference tool draws a bubble's own label right after the bubble: a later bubble covers it
+    for j, els in c.inside_els.items():          # gallery draws a bubble's own label right after the bubble: a later bubble covers it
         a = c.anchor.get(j)
         if a is None:
             continue
@@ -717,7 +717,7 @@ def _legend_height(c):
 
 
 def _legend(c, key_box):
-    """legend in the reference tool's cell layout right of the plot; lines too wide for the space wrap. Returns the item boxes."""
+    """legend in gallery's cell layout right of the plot; lines too wide for the space wrap. Returns the item boxes."""
     job, xy = c.job, c.xy
     items = xy.get('legend') or []
     if not items:
@@ -919,7 +919,7 @@ def _auto_label(c, lab, geo, obstacles, placed, lead_pen):
         return (x0, top, x0 + bw, top + bh)
 
     def free(b, inside=False, level=0):
-        # level 0: clear of every label, obstacle and other point, inside the plot; 1: may cover other points (the reference tool
+        # level 0: clear of every label, obstacle and other point, inside the plot; 1: may cover other points (gallery
         # does, on crowded scatter charts); 2: may also touch other labels and the plot frame, but never leaves the chart
         if b[0] < 1 or b[1] < 1 or b[2] > W - 1 or b[3] > H - 1:
             return False
@@ -935,7 +935,7 @@ def _auto_label(c, lab, geo, obstacles, placed, lead_pen):
 
     want = lab.get('side') or lab.get('pos') or 'auto'
     if want == 'auto' and xy['kind'] == 'scatter':
-        want = 'above'                                   # the reference tool's default scatter label position
+        want = 'above'                                   # gallery's default scatter label position
     gap = BL.LABEL_GAP[xy['kind']]
     pad = C.metrics(st)[0]
     cands = []
@@ -958,11 +958,11 @@ def _auto_label(c, lab, geo, obstacles, placed, lead_pen):
         cands += [(s, sides[s], None) for s in ('below', 'above', 'right', 'left')]
     chosen = None
     if want == 'inside' and cands and cands[0][0] == 'inside' and xy['kind'] == 'bubble' and xy['_gallery']:
-        chosen = ('inside', cands[0][1], None, 0)        # given `inside` and it fits the bubble: The reference tool puts it there, whatever else is near
+        chosen = ('inside', cands[0][1], None, 0)        # given `inside` and it fits the bubble: gallery puts it there, whatever else is near
     if (not chosen and xy['_gallery'] and want in sides and xy['kind'] == 'scatter'
             and not any(_rect_hits(sides[want], o, 1.0) for o in placed)
             and not any(_rect_circle(sides[want], ox, oy, orr + 0.5) for ox, oy, orr in others)):
-        chosen = (want, sides[want], None, 0)             # a given side is kept: The reference tool draws the label there whatever line it crosses
+        chosen = (want, sides[want], None, 0)             # a given side is kept: gallery draws the label there whatever line it crosses
     for level in (0, 1, 2):
         if chosen:
             break
@@ -979,7 +979,7 @@ def _auto_label(c, lab, geo, obstacles, placed, lead_pen):
         sts = [_st((lab.get('line_styles') or {}).get(str(k)), st) for k in range(len(lines))]
         if kind == 'inside' and not (lab.get('style') or {}).get('color'):
             sts = [q.but(color=C.text_color(xy['points'][j]['color'])) for q in sts]
-        # the reference tool centres the GDI+ layout box: a centred line's pen is one pad right of centre - advance / 2
+        # gallery centres the GDI+ layout box: a centred line's pen is one pad right of centre - advance / 2
         if kind == 'right':
             pos = [(b[0], b[1] + asc + k * p_) for k, s in enumerate(lines)]
         elif kind == 'left':
@@ -1053,12 +1053,12 @@ def _axis_break(c, a, br):
 
 
 # ------------------------------------------------------------------------------------------------ new data entry point
-def make_deck(charts, out_path):
+def make_deck(charts, out_path, template_slide=161):
     """Build a deck of new x-y charts. charts = [{title, subtitle?, source?, xy, box_emu?}]. The slide furniture is
-    the page template's (reference/page_template.json: layout, placeholders and source box) with the given text. Returns the warnings per
+    the gallery's (template_slide's layout, placeholders and source box) with the given text. Returns the warnings per
     chart. out_path must be outside the user's project folders (PROTO; see src/paths.py)."""
     import json
-    tpl = json.load(open(os.path.join(C.W, 'reference', 'page_template.json'), encoding='utf-8'))
+    tpl = json.load(open(os.path.join(C.GEN_DATA, 'slide%03d.json' % template_slide), encoding='utf-8'))
     prs = C.new_deck()
     report = []
     for k, item in enumerate(charts):

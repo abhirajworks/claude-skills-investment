@@ -1,0 +1,1304 @@
+{
+ "slide": 39,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Most Instagrammed Tourist Attractions"
+     }
+    ]
+   }
+  ],
+  "text": "Most Instagrammed Tourist Attractions",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Two Disney theme parks and the Eiffel Tower are the most popular. Miami’s South Beach, the Berlin Wall and the Las Vegas Strip are next."
+     }
+    ]
+   }
+  ],
+  "text": "Two Disney theme parks and the Eiffel Tower are the most popular. Miami’s South Beach, the Berlin Wall and the Las Vegas Strip are next.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://travelbird.nl/the-most-instagrammed-tourist-attractions/",
+      "text": "TravelBird"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: TravelBird",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   510266,
+   6436441,
+   3688872,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457200,
+    1910136,
+    8229600,
+    4526305
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "seg_labels_name_value",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_name_value"
+   ],
+   "options": {
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 34,
+     "share": 0.74
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "white_text": {
+     "n": 13
+    },
+    "leader_lines": {
+     "count": 4,
+     "styles": {
+      "elbow": 4
+     }
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 13,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 34.25,
+     "T": 35.25,
+     "R": 629.13,
+     "B": 320.76,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Disneyland",
+     "color": "164145"
+    },
+    {
+     "name": "Walt Disney World",
+     "color": "27717A"
+    },
+    {
+     "name": "South Beach",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Las Vegas Strip",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Times Square",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Mardi Gras",
+     "color": "405019"
+    },
+    {
+     "name": "Niagara Falls",
+     "color": "586B22"
+    },
+    {
+     "name": "Grand Canyon",
+     "color": "7C9930"
+    },
+    {
+     "name": "Waikiki",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Yosemite National Park",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Myrtle Beach",
+     "color": "2B303D"
+    },
+    {
+     "name": "Empire State Building",
+     "color": "3B4254"
+    },
+    {
+     "name": "#4E5870",
+     "color": "4E5870"
+    },
+    {
+     "name": "#6E7A9C",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "#8695BD",
+     "color": "8695BD"
+    },
+    {
+     "name": "#844210",
+     "color": "844210"
+    },
+    {
+     "name": "Rocky Mountains Riviera Maya Other Atlantic City Charleston",
+     "color": "CAC8C8"
+    },
+    {
+     "name": "Eiffel Tower",
+     "color": "D98545"
+    },
+    {
+     "name": "Berlin Wall",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Big Ben",
+     "color": "FFB885"
+    },
+    {
+     "name": "Notre Dame",
+     "color": "5E1F15"
+    },
+    {
+     "name": "Oktoberfest",
+     "color": "9E3423"
+    },
+    {
+     "name": "Colosseum",
+     "color": "EA4D34"
+    },
+    {
+     "name": "Other",
+     "color": "CAC8C8"
+    },
+    {
+     "name": "Valle Sagrado (Machu Picchu)",
+     "color": "FF664D"
+    },
+    {
+     "name": "Burj Khalifa",
+     "color": "FF8673"
+    },
+    {
+     "name": "Angkor Wat",
+     "color": "164145"
+    },
+    {
+     "name": "Taj Mahal",
+     "color": "27717A"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "North America"
+     ],
+     "total": [
+      "60.0M"
+     ],
+     "width": 60.0006,
+     "width_kind": "value",
+     "total_label_value": 60.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Disneyland",
+       "value": 14.6166,
+       "share": 0.24361,
+       "color": "164145",
+       "label": [
+        "Disneyland 14.6M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Walt Disney World",
+       "value": 5.4654,
+       "share": 0.09109,
+       "color": "27717A",
+       "label": [
+        "Walt Disney World 5.5M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "South Beach",
+       "value": 4.6896,
+       "share": 0.07816,
+       "color": "3AA6B3",
+       "label": [
+        "South Beach 4.7M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Las Vegas Strip",
+       "value": 3.654,
+       "share": 0.0609,
+       "color": "43C2D1",
+       "label": [
+        "Las Vegas Strip 3.7M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Times Square",
+       "value": 2.5602,
+       "share": 0.04267,
+       "color": "69EAFA",
+       "label": [
+        "Times Square 2.6M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Mardi Gras",
+       "value": 2.2026,
+       "share": 0.03671,
+       "color": "405019",
+       "label": [
+        "Mardi Gras 2.2M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Niagara Falls",
+       "value": 2.1984,
+       "share": 0.03664,
+       "color": "586B22",
+       "label": [
+        "Niagara Falls 2.2M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Grand Canyon",
+       "value": 1.9896,
+       "share": 0.03316,
+       "color": "7C9930",
+       "label": [
+        "Grand Canyon 2.0M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "Waikiki",
+       "value": 1.9398,
+       "share": 0.03233,
+       "color": "A9CF41",
+       "label": [
+        "Waikiki 1.9M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_9",
+       "series": "Yosemite National Park",
+       "value": 1.734,
+       "share": 0.0289,
+       "color": "C4EB5E",
+       "label": [
+        "Yosemite National Park 1.7M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_10",
+       "series": "Myrtle Beach",
+       "value": 1.6026,
+       "share": 0.02671,
+       "color": "2B303D",
+       "label": [
+        "Myrtle Beach 1.6M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_11",
+       "series": "Empire State Building",
+       "value": 1.536,
+       "share": 0.0256,
+       "color": "3B4254",
+       "label": [
+        "Empire State Building 1.5M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_12",
+       "series": "#4E5870",
+       "value": 1.4388,
+       "share": 0.02398,
+       "color": "4E5870",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_13",
+       "series": "#6E7A9C",
+       "value": 1.3014,
+       "share": 0.02169,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_14",
+       "series": "#8695BD",
+       "value": 1.2102,
+       "share": 0.02017,
+       "color": "8695BD",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_15",
+       "series": "#844210",
+       "value": 1.11,
+       "share": 0.0185,
+       "color": "844210",
+       "label": null,
+       "hairline": false
+      },
+      {
+       "id": "s0_16",
+       "series": "Rocky Mountains Riviera Maya Other Atlantic City Charleston",
+       "value": 10.7514,
+       "share": 0.17919,
+       "color": "CAC8C8",
+       "label": [
+        "Rocky Mountains 1.1M",
+        "Riviera Maya 1.2M",
+        "Other 10.8M",
+        "Atlantic City 1.3M",
+        "Charleston 1.4M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Europe"
+     ],
+     "total": [
+      "35.8M"
+     ],
+     "width": 35.8008,
+     "width_kind": "value",
+     "total_label_value": 35.8,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Eiffel Tower",
+       "value": 7.2538,
+       "share": 0.20262,
+       "color": "D98545",
+       "label": [
+        "Eiffel Tower 7.3M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Berlin Wall",
+       "value": 4.596,
+       "share": 0.12838,
+       "color": "FF9C52",
+       "label": [
+        "Berlin Wall 4.6M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Big Ben",
+       "value": 2.5618,
+       "share": 0.07156,
+       "color": "FFB885",
+       "label": [
+        "Big Ben 2.6M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Notre Dame",
+       "value": 2.5175,
+       "share": 0.07032,
+       "color": "5E1F15",
+       "label": [
+        "Notre Dame 2.5M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Oktoberfest",
+       "value": 2.2633,
+       "share": 0.06322,
+       "color": "9E3423",
+       "label": [
+        "Oktoberfest 2.3M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Colosseum",
+       "value": 1.7521,
+       "share": 0.04894,
+       "color": "EA4D34",
+       "label": [
+        "Colosseum 1.8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Other",
+       "value": 14.8563,
+       "share": 0.41498,
+       "color": "CAC8C8",
+       "label": [
+        "Other 14.9M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Rest of World"
+     ],
+     "total": [
+      "11.3M"
+     ],
+     "width": 11.299800000000001,
+     "width_kind": "value",
+     "total_label_value": 11.3,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Valle Sagrado (Machu Picchu)",
+       "value": 2.2,
+       "share": 0.19469,
+       "color": "FF664D",
+       "label": [
+        "Valle Sagrado",
+        "(Machu",
+        "Picchu) 2.2M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Burj Khalifa",
+       "value": 1.8122,
+       "share": 0.16037,
+       "color": "FF8673",
+       "label": [
+        "Burj Khalifa",
+        "1.8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Angkor Wat",
+       "value": 1.1606,
+       "share": 0.10271,
+       "color": "164145",
+       "label": [
+        "Angkor Wat",
+        "1.2M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Taj Mahal",
+       "value": 1.103,
+       "share": 0.09761,
+       "color": "27717A",
+       "label": [
+        "Taj Mahal",
+        "1.1M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Other",
+       "value": 5.024,
+       "share": 0.4446,
+       "color": "CAC8C8",
+       "label": [
+        "Other 5.0M"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "North America"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Europe"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Rest of World"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Disneyland 14.6M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_11",
+      "lines": [
+       "Empire State Building 1.5M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Grand Canyon 2.0M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Las Vegas Strip 3.7M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Mardi Gras 2.2M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_10",
+      "lines": [
+       "Myrtle Beach 1.6M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Niagara Falls 2.2M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "South Beach 4.7M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Times Square 2.6M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_8",
+      "lines": [
+       "Waikiki 1.9M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Walt Disney World 5.5M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_9",
+      "lines": [
+       "Yosemite National Park 1.7M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_16",
+      "lines": [
+       "Rocky Mountains 1.1M",
+       "Riviera Maya 1.2M",
+       "Other 10.8M",
+       "Atlantic City 1.3M",
+       "Charleston 1.4M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Berlin Wall 4.6M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Big Ben 2.6M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Colosseum 1.8M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Eiffel Tower 7.3M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Notre Dame 2.5M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Oktoberfest 2.3M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Other 14.9M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Angkor Wat",
+       "1.2M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Burj Khalifa",
+       "1.8M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Taj Mahal",
+       "1.1M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Valle Sagrado",
+       "(Machu",
+       "Picchu) 2.2M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Other 5.0M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "60.0M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "35.8M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "11.3M"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "Other ",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 116
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.78,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

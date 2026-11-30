@@ -1,6 +1,6 @@
 # Render every slide of a .pptx to PNG (1600x1200) with PowerPoint COM.
 # Usage: powershell -ExecutionPolicy Bypass -File render_pptx.ps1 -Pptx C:\path\in.pptx -OutDir C:\path\out [-Keep]
-# NOTE (round 2): the charting add-in shows a modal "Welcome" dialog on some Presentations.Open calls,
+# NOTE (round 2): the charting add-in shows a modal "Welcome to the original charting tool" dialog on some Presentations.Open calls,
 # which blocks COM until someone presses Cancel (licence prompt: a human decision, never auto-clicked). Render many slides per
 # open (rebuild.rebuild_deck) so it appears at most once per batch. CO_E_SERVER_EXEC_FAILURE right after a Quit is transient: retry.
 param([Parameter(Mandatory=$true)][string]$Pptx, [Parameter(Mandatory=$true)][string]$OutDir, [int]$Width=1600, [int]$Height=1200, [switch]$Keep)

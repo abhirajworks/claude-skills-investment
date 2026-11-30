@@ -1,4 +1,4 @@
-"""scripts/gen/extra_kinds3.py - the 21 kinds that cover the rest of the 72 chart forms.
+"""src/gen/extra_kinds3.py - the 21 kinds that cover the rest of the 72 chart forms.
 
 Charts: diverging_bar, sorted_bars_by_era, bump_chart, funnel_steps, check_table, histogram, rank_table, pyramid_table,
 route_map, icon_matrix, bubble_grid, dot_timeline, nested_circles, impact_chain.

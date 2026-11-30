@@ -1,0 +1,684 @@
+{
+ "slide": 277,
+ "chart_type": "stacked_column_100",
+ "variant": "profile",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Internet Advertising Revenue Profile"
+     }
+    ]
+   }
+  ],
+  "text": "Internet Advertising Revenue Profile",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Mobile accounted for 65% of internet ad revenue.  Spending is slightly higher in H2.  Top 10 companies control ¾ of spend.  Search is the most popular format."
+     }
+    ]
+   }
+  ],
+  "text": "Mobile accounted for 65% of internet ad revenue.  Spending is slightly higher in H2.  Top 10 companies control ¾ of spend.  Search is the most popular format.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1215795,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "hlink": "https://www.iab.com/wp-content/uploads/2019/05/Full-Year-2018-IAB-Internet-Advertising-Revenue-Report.pdf",
+      "text": "IAB Internet Advertising Revenue Report"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1000"
+    }
+   }
+  ],
+  "text": "Source: IAB Internet Advertising Revenue Report",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   448452,
+   6487572,
+   6664588,
+   246221
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    441654,
+    1828800,
+    7760418,
+    4599742
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "profile",
+   "features": [
+    "grand_total",
+    "labels_inside",
+    "one_hue_per_column",
+    "profile_columns",
+    "seg_labels_name_value_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "profile_columns",
+    "seg_labels_name_value_pct",
+    "grand_total"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 22,
+     "share": 0.81
+    },
+    "white_text": {
+     "n": 10
+    },
+    "grand_total": {
+     "texts": [
+      "FY 2018 Internet Advertising Revenue Mix (Total = $107.5B)"
+     ],
+     "placement": [
+      "top_left"
+     ]
+    },
+    "one_hue_per_column": {
+     "stacks": 3,
+     "hues": 3
+    },
+    "negatives": {
+     "labels": [
+      "(35%)",
+      "(65%)",
+      "(46%)",
+      "(54%)"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "seg_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 10,
+     "derived": true
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 33.32,
+     "R": 608.61,
+     "B": 328.14,
+     "unit": "pt"
+    },
+    "bar_gap": 0.11,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 0.5
+   },
+   "series": [
+    {
+     "name": "Mobile",
+     "color": "27717A"
+    },
+    {
+     "name": "Desktop",
+     "color": "69EAFA"
+    },
+    {
+     "name": "First nths",
+     "color": "586B22"
+    },
+    {
+     "name": "Second nths",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Top mpanies",
+     "color": "13442E"
+    },
+    {
+     "name": "Top",
+     "color": "35C483"
+    },
+    {
+     "name": "Remaining Companies",
+     "color": "45FFAA"
+    },
+    {
+     "name": "Search",
+     "color": "231F20"
+    },
+    {
+     "name": "Banner",
+     "color": "77777A"
+    },
+    {
+     "name": "Video",
+     "color": "B3B2B1"
+    },
+    {
+     "name": "Other",
+     "color": "DBD9D6"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Platform"
+     ],
+     "total": null,
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Mobile",
+       "value": null,
+       "share": 0.65023,
+       "color": "27717A",
+       "label": [
+        "Mobile $69.9B",
+        "(65%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Desktop",
+       "value": null,
+       "share": 0.34977,
+       "color": "69EAFA",
+       "label": [
+        "Desktop $37.6B",
+        "(35%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Time of Year"
+     ],
+     "total": null,
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "First nths",
+       "value": null,
+       "share": 0.46089,
+       "color": "586B22",
+       "label": [
+        "First 6 Months $49.5B",
+        "(46%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Second nths",
+       "value": null,
+       "share": 0.53911,
+       "color": "A9CF41",
+       "label": [
+        "Second 6 Months $57.9B",
+        "(54%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Market Concentration"
+     ],
+     "total": null,
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Top mpanies",
+       "value": null,
+       "share": 0.75,
+       "color": "13442E",
+       "label": [
+        "Top 10 Companies $80.6B",
+        "(75%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Top",
+       "value": null,
+       "share": 0.07,
+       "color": "35C483",
+       "label": [
+        "Top 11-25 $7.5B",
+        "(7%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Remaining Companies",
+       "value": null,
+       "share": 0.18,
+       "color": "45FFAA",
+       "label": [
+        "Remaining Companies $19.4B",
+        "(18%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Advertising Format"
+     ],
+     "total": null,
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Search",
+       "value": null,
+       "share": 0.45023,
+       "color": "231F20",
+       "label": [
+        "Search $48.4B",
+        "(45%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Banner",
+       "value": null,
+       "share": 0.31163,
+       "color": "77777A",
+       "label": [
+        "Banner $33.5B",
+        "(31%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Video",
+       "value": null,
+       "share": 0.15163,
+       "color": "B3B2B1",
+       "label": [
+        "Video $16.3B",
+        "(15%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Other",
+       "value": null,
+       "share": 0.08651,
+       "color": "DBD9D6",
+       "label": [
+        "Other $9.3B",
+        "(9%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Platform"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Time of Year"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Market Concentration"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Advertising Format"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "Desktop $37.6B",
+       "(35%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Mobile $69.9B",
+       "(65%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "First 6 Months $49.5B",
+       "(46%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Second 6 Months $57.9B",
+       "(54%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Top 10 Companies $80.6B",
+       "(75%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Top 11-25 $7.5B",
+       "(7%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Remaining Companies $19.4B",
+       "(18%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Search $48.4B",
+       "(45%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Banner $33.5B",
+       "(31%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Video $16.3B",
+       "(15%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "Other $9.3B",
+       "(9%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": "s0",
+      "lines": [
+       "FY 2018 Internet Advertising Revenue Mix (Total = $107.5B)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": "(...)"
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 44
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

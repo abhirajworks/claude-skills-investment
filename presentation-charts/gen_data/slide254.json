@@ -1,0 +1,698 @@
+{
+ "slide": 254,
+ "chart_type": "stacked_column_100",
+ "variant": "connectors",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Covid-19 Deaths by Race"
+     }
+    ]
+   }
+  ],
+  "text": "US Covid-19 Deaths by Race",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Covid-19 has affected Black Americans more than other racial groups."
+     }
+    ]
+   }
+  ],
+  "text": "Covid-19 has affected Black Americans more than other racial groups.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   427705,
+   1110946,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: National Center for Health Statistics as reported in the "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.wsj.com/articles/covid-19s-exact-toll-is-murky-though-u-s-deaths-are-up-sharply-11589555652",
+      "text": "Wall Street Journal "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "on May 15, 2020"
+     }
+    ]
+   }
+  ],
+  "text": "Source: National Center for Health Statistics as reported in the Wall Street Journal on May 15, 2020",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   438234,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    257400,
+    1556726,
+    8013612,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "connectors",
+   "features": [
+    "connectors",
+    "fill_repeats_in_stack",
+    "labels_inside",
+    "seg_labels_name_pct"
+   ],
+   "semantic": [
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 15,
+     "share": 0.79
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "B2B2B2"
+     ]
+    },
+    "connectors": {
+     "count": 10,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 2,
+      "sloped": 8
+     },
+     "pen_class": "connector"
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": -0.0,
+     "T": 41.11,
+     "R": 630.36,
+     "B": 350.39,
+     "unit": "pt"
+    },
+    "bar_gap": 0.26,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "Black",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Non-Hispanic White",
+     "color": "B2B2B2"
+    },
+    {
+     "name": "Hispanic",
+     "color": "B2B2B2"
+    },
+    {
+     "name": "Asian",
+     "color": "B2B2B2"
+    },
+    {
+     "name": "Other/NA",
+     "color": "B2B2B2"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Share of population"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Black",
+       "value": null,
+       "share": 0.125,
+       "color": "69EAFA",
+       "label": [
+        "Black 12.5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Non-Hispanic White",
+       "value": null,
+       "share": 0.604,
+       "color": "B2B2B2",
+       "label": [
+        "Non-Hispanic White 60.4%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Hispanic",
+       "value": null,
+       "share": 0.183,
+       "color": "B2B2B2",
+       "label": [
+        "Hispanic 18.3%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Asian",
+       "value": null,
+       "share": 0.057,
+       "color": "B2B2B2",
+       "label": [
+        "Asian 5.7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Other/NA",
+       "value": null,
+       "share": 0.031,
+       "color": "B2B2B2",
+       "label": [
+        "Other/NA 3.1%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Share of population in places where Covid-19 deaths are occurring"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Black",
+       "value": null,
+       "share": 0.182,
+       "color": "69EAFA",
+       "label": [
+        "Black 18.2%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Non-Hispanic White",
+       "value": null,
+       "share": 0.414,
+       "color": "B2B2B2",
+       "label": [
+        "Non-Hispanic White 41.4%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Hispanic",
+       "value": null,
+       "share": 0.268,
+       "color": "B2B2B2",
+       "label": [
+        "Hispanic 26.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Asian",
+       "value": null,
+       "share": 0.115,
+       "color": "B2B2B2",
+       "label": [
+        "Asian 11.5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Other/NA",
+       "value": null,
+       "share": 0.021,
+       "color": "B2B2B2",
+       "label": [
+        "Other/NA 2.1%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Share of COVID-19 deaths"
+     ],
+     "total": null,
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Black",
+       "value": null,
+       "share": 0.224,
+       "color": "69EAFA",
+       "label": [
+        "Black 22.4%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Non-Hispanic White",
+       "value": null,
+       "share": 0.523,
+       "color": "B2B2B2",
+       "label": [
+        "Non-Hispanic White 52.3%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Hispanic",
+       "value": null,
+       "share": 0.166,
+       "color": "B2B2B2",
+       "label": [
+        "Hispanic 16.6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Asian",
+       "value": null,
+       "share": 0.058,
+       "color": "B2B2B2",
+       "label": [
+        "Asian 5.8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Other/NA",
+       "value": null,
+       "share": 0.029,
+       "color": "B2B2B2",
+       "label": [
+        "Other/NA 2.9%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Share of population"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Share of population in places where Covid-19",
+       "deaths are occurring"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Share of COVID-19 deaths"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "Non-Hispanic White 60.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Black 12.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Hispanic 18.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Asian 5.7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Other/NA 3.1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Non-Hispanic White 41.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Black 18.2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Hispanic 26.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Asian 11.5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Other/NA 2.1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Non-Hispanic White 52.3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Black 22.4%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Hispanic 16.6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Asian 5.8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Other/NA 2.9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": true,
+     "prefix": "Black ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 60
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 10
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

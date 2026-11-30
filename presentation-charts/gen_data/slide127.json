@@ -1,0 +1,730 @@
+{
+ "slide": 127,
+ "chart_type": "pie",
+ "variant": "labels_inside",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Internet of Things Spend by Industry"
+     }
+    ]
+   }
+  ],
+  "text": "Internet of Things Spend by Industry",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "IoT spending is expected to reach $267B by 2020 and 3 industries (manufacturing, transportation and utilities) will account for nearly 50% of spending."
+     }
+    ]
+   }
+  ],
+  "text": "IoT spending is expected to reach $267B by 2020 and 3 industries (manufacturing, transportation and utilities) will account for nearly 50% of spending.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: BCG Internet of Things Study"
+     }
+    ]
+   }
+  ],
+  "text": "Source: BCG Internet of Things Study",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   381000,
+   6477000,
+   2121093,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457200,
+    1673860,
+    8232140,
+    4879340
+   ],
+   "chart_type": "pie",
+   "variant": "labels_inside",
+   "features": [
+    "curves",
+    "labels_inside",
+    "slice_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "slice_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 20,
+     "share": 1.0
+    },
+    "white_text": {
+     "n": 6
+    },
+    "curves": {
+     "n": 20
+    },
+    "slice_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 193.81,
+     "T": 61.47,
+     "R": 450.21,
+     "B": 312.89,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 8.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Energy",
+     "color": "8695BD"
+    },
+    {
+     "name": "Retail",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Process Health Care",
+     "color": "EA4D34"
+    },
+    {
+     "name": "Gov't",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "B",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Other",
+     "color": "B2B2B2"
+    },
+    {
+     "name": "#6E7A9C",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Utilities",
+     "color": "3B4254"
+    },
+    {
+     "name": "Transportation",
+     "color": "3B4254"
+    },
+    {
+     "name": "Manufacturing",
+     "color": "3B4254"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.1129,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Energy",
+       "value": null,
+       "share": null,
+       "color": "8695BD",
+       "label": [
+        "Energy"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.11217,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Retail",
+       "value": null,
+       "share": null,
+       "color": "C4EB5E",
+       "label": [
+        "Retail"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.1091,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Process Health Care",
+       "value": null,
+       "share": null,
+       "color": "EA4D34",
+       "label": [
+        "Process",
+        "Health Care"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.10478,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Gov't",
+       "value": null,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "Gov't"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.0911,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "B",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "B2C"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.08762,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Other",
+       "value": null,
+       "share": null,
+       "color": "B2B2B2",
+       "label": [
+        "Other"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.06849,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#6E7A9C",
+       "value": null,
+       "share": null,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": null,
+     "width": 0.10008,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Utilities",
+       "value": null,
+       "share": null,
+       "color": "3B4254",
+       "label": [
+        "Utilities"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": null,
+     "width": 0.11789,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Transportation",
+       "value": null,
+       "share": null,
+       "color": "3B4254",
+       "label": [
+        "Transportation"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": null,
+     "width": 0.09587,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Manufacturing",
+       "value": null,
+       "share": null,
+       "color": "3B4254",
+       "label": [
+        "Manufacturing"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "segment": [
+     {
+      "target": "s5_0",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Gov't"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Retail"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Energy"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Process",
+       "Health Care"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "B2C"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "Utilities"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "Transportation"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_0",
+      "lines": [
+       "Manufacturing"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "slice_label": [
+     {
+      "target": "s3_0",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "5%",
+       "5%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "5%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "6%",
+       "6%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "10%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "16%",
+       "16%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_0",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "B",
+     "sign": "",
+     "suffix": "C",
+     "thousands": "",
+     "wrap": ""
+    },
+    "slice_label": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 10
+    }
+   ],
+   "slices": [
+    {
+     "fill": "B2B2B2",
+     "a0": -141.2195641025788,
+     "a1": -90.00009802344698,
+     "sweep": 51.21946607913182,
+     "share": 14.227632342160758
+    },
+    {
+     "fill": "3AA6B3",
+     "a0": -158.78054725108012,
+     "a1": -141.219571217075,
+     "sweep": 17.560976034005108,
+     "share": 4.878049884302037
+    },
+    {
+     "fill": "C4EB5E",
+     "a0": -176.34152820697798,
+     "a1": -158.7805628392068,
+     "sweep": 17.56096536777119,
+     "share": 4.878046921458682
+    },
+    {
+     "fill": "8695BD",
+     "a0": 166.0974999594296,
+     "a1": 183.6584722397918,
+     "sweep": 17.560972280362193,
+     "share": 4.878048841623238
+    },
+    {
+     "fill": "EA4D34",
+     "a0": 144.14632117501787,
+     "a1": 166.09752714569743,
+     "sweep": 21.951205970679553,
+     "share": 6.097558446535969
+    },
+    {
+     "fill": "43C2D1",
+     "a0": 122.19511268259316,
+     "a1": 144.14631707401608,
+     "sweep": 21.95120439142292,
+     "share": 6.097558007853483
+    },
+    {
+     "fill": "6E7A9C",
+     "a0": 85.60974332946788,
+     "a1": 122.19510083241728,
+     "sweep": 36.58535750294941,
+     "share": 10.162601360472825
+    },
+    {
+     "fill": "3B4254",
+     "a0": 27.07315881291488,
+     "a1": 85.60974332946788,
+     "sweep": 58.53658451655299,
+     "share": 16.260165652266654
+    },
+    {
+     "fill": "3B4254",
+     "a0": -31.46352412663353,
+     "a1": 27.073083582680773,
+     "sweep": 58.5366077093143,
+     "share": 16.26017209470165
+    },
+    {
+     "fill": "3B4254",
+     "a0": -90.00007001674784,
+     "a1": -31.463482633306437,
+     "sweep": 58.5365873834414,
+     "share": 16.260166448624705
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

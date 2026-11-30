@@ -1,0 +1,1196 @@
+{
+ "slide": 35,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Renewable Energy Jobs"
+     }
+    ]
+   }
+  ],
+  "text": "Renewable Energy Jobs",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Solar and biofuel industries account for 80% of the 7.7 million renewable energy jobs. China and Brazil are the largest beneficiaries."
+     }
+    ]
+   }
+  ],
+  "text": "Solar and biofuel industries account for 80% of the 7.7 million renewable energy jobs. China and Brazil are the largest beneficiaries.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://www.irena.org/DocumentDownloads/Publications/IRENA_RE_Jobs_Annual_Review_2015.pdf",
+      "text": "International Renewable Energy Agency"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: International Renewable Energy Agency\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   490570,
+   6518702,
+   3500967,
+   392415
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    684530,
+    1914569,
+    7697470,
+    4562431
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "col_totals",
+    "grand_total",
+    "labels_inside",
+    "rotated_text",
+    "seg_labels_name_value",
+    "segment_order_varies",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total",
+    "seg_labels_name_value"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.19
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 17,
+     "share": 0.41
+    },
+    "rotated_text": {
+     "n": 7,
+     "angles": [
+      -90,
+      -45
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 10
+    },
+    "segment_order_varies": {
+     "stacks": 5,
+     "key_sources": {
+      "name": 16,
+      "fill": 4
+     },
+     "n_conflicts": 1,
+     "conflicts": [
+      [
+       "India",
+       "US"
+      ]
+     ]
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.09,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "7,662"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 4
+    },
+    "sorted_desc": {
+     "key": "width",
+     "n": 5,
+     "derived": true
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 10,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 36.8,
+     "T": 36.8,
+     "R": 561.91,
+     "B": 308.89,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "China",
+     "color": "27717A"
+    },
+    {
+     "name": "EU",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Japan",
+     "color": "B7703B"
+    },
+    {
+     "name": "India",
+     "color": "3B4254"
+    },
+    {
+     "name": "US",
+     "color": "248458"
+    },
+    {
+     "name": "Bangladesh",
+     "color": "EA4D34"
+    },
+    {
+     "name": "Rest of World",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Brazil",
+     "color": "586B22"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Solar"
+     ],
+     "total": [
+      "Jobs (thousands) 3,281"
+     ],
+     "width": 3280.9754,
+     "width_kind": "relative",
+     "total_label_value": 3281.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "China",
+       "value": 2240.9886,
+       "share": 0.68302,
+       "color": "27717A",
+       "label": [
+        "China 2,241"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "EU",
+       "value": 215.9882,
+       "share": 0.06583,
+       "color": "A9CF41",
+       "label": [
+        "EU 216"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Japan",
+       "value": 209.984,
+       "share": 0.064,
+       "color": "B7703B",
+       "label": [
+        "Japan 210"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "India",
+       "value": 200.0098,
+       "share": 0.06096,
+       "color": "3B4254",
+       "label": [
+        "India 200"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "US",
+       "value": 173.9914,
+       "share": 0.05303,
+       "color": "248458",
+       "label": [
+        "US 174"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Bangladesh",
+       "value": 114.999,
+       "share": 0.03505,
+       "color": "EA4D34",
+       "label": [
+        "Bangladesh 115"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Rest of World",
+       "value": 125.0061,
+       "share": 0.0381,
+       "color": "43C2D1",
+       "label": [
+        "Rest of World 125"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Biofuels"
+     ],
+     "total": [
+      "2,991"
+     ],
+     "width": 2990.9728,
+     "width_kind": "relative",
+     "total_label_value": 2991.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Brazil",
+       "value": 845.0173,
+       "share": 0.28252,
+       "color": "586B22",
+       "label": [
+        "Brazil 845"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "China",
+       "value": 521.0023,
+       "share": 0.17419,
+       "color": "27717A",
+       "label": [
+        "China 521"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "EU",
+       "value": 507.0044,
+       "share": 0.16951,
+       "color": "A9CF41",
+       "label": [
+        "EU 507"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "US",
+       "value": 433.9941,
+       "share": 0.1451,
+       "color": "248458",
+       "label": [
+        "US 434"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "India",
+       "value": 177.9944,
+       "share": 0.05951,
+       "color": "3B4254",
+       "label": [
+        "India 178"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Rest of World",
+       "value": 505.9875,
+       "share": 0.16917,
+       "color": "43C2D1",
+       "label": [
+        "Rest of World 506"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Wind Small"
+     ],
+     "total": [
+      "1,027 209"
+     ],
+     "width": 1027.0,
+     "width_kind": "relative",
+     "total_label_value": 1027.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "China",
+       "value": 501.9976,
+       "share": 0.4888,
+       "color": "27717A",
+       "label": [
+        "China 502"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "EU",
+       "value": 320.0029,
+       "share": 0.31159,
+       "color": "A9CF41",
+       "label": [
+        "EU 320"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Rest of World",
+       "value": 204.9995,
+       "share": 0.19961,
+       "color": "43C2D1",
+       "label": [
+        "Rest of World",
+        "205"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 209.0164,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "China",
+       "value": 60.2872,
+       "share": 0.60287,
+       "color": "27717A",
+       "label": [
+        "China 126"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Rest of World",
+       "value": 39.7129,
+       "share": 0.39713,
+       "color": "43C2D1",
+       "label": [
+        "Rest of World 83"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": [
+      "154"
+     ],
+     "width": 154.004,
+     "width_kind": "relative",
+     "total_label_value": 154.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "EU",
+       "value": 104.0008,
+       "share": 0.67533,
+       "color": "A9CF41",
+       "label": [
+        "EU 104"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Rest of World",
+       "value": 49.9992,
+       "share": 0.32467,
+       "color": "43C2D1",
+       "label": [
+        "Rest of World 50"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Jobs (thousands)",
+       "3,281"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "2,991"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "1,027",
+       "209"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "154"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Solar"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Biofuels"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Wind",
+       "Small"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Hydropower"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Geothermal"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -45.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "China 2,241"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "US 174"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "India 200"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Japan 210"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Bangladesh 115"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Rest of World 125"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "EU 216"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "China 521"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Brazil 845"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "US 434"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "India 178"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Rest of World 506"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "EU 507"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "China 502"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Rest of World",
+       "205"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "EU 320"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "China 126"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Rest of World 83"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Rest of World 50"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "EU 104"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "7,662"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Rest of World ",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 80
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.19,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.19,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.09,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False"
+  ]
+ }
+}

@@ -1,0 +1,1209 @@
+{
+ "slide": 44,
+ "chart_type": "marimekko",
+ "variant": "avg_line",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "US Doctoral Degrees by Gender"
+     }
+    ]
+   }
+  ],
+  "text": "US Doctoral Degrees by Gender",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "While more women than men earned doctoral degrees, the ratio varied by discipline.  Women earned less than 1/3 of the degrees in 3 of the STEM disciplines.  "
+     }
+    ]
+   }
+  ],
+  "text": "While more women than men earned doctoral degrees, the ratio varied by discipline.  Women earned less than 1/3 of the degrees in 3 of the STEM disciplines.  ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://cgsnet.org/ckfinder/userfiles/files/CGS_GED17_Report.pdf",
+      "text": "Council of Graduate Schools"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: Council of Graduate Schools",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6407932,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    408738,
+    1748733,
+    8229600,
+    4882896
+   ],
+   "chart_type": "marimekko",
+   "variant": "avg_line",
+   "features": [
+    "axis_title",
+    "col_totals",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "ref_line"
+   ],
+   "semantic": [
+    "col_totals"
+   ],
+   "options": {
+    "ref_line": {
+     "count": 1,
+     "orient": [
+      "h"
+     ],
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "custom[7.0, 4.0, 7.0, 4.0]"
+     ]
+    },
+    "legend": {
+     "n": 2,
+     "position": "bottom",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 11,
+     "share": 0.21
+    },
+    "labels_above": {
+     "stacks": 13,
+     "labelled": 11
+    },
+    "col_totals": {
+     "stacks": 11,
+     "labelled": 11
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Doctoral Degrees Granted by Gender and Broad Field 2016-2017"
+     ]
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 18.79,
+     "T": 38.45,
+     "R": 613.66,
+     "B": 298.36,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CALIBRI",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "Women",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Men",
+     "color": "A9CF41"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "1,293"
+     ],
+     "width": 1293.0,
+     "width_kind": "value",
+     "total_label_value": 1293.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Women",
+       "value": 977.9993,
+       "share": 0.75638,
+       "color": "43C2D1",
+       "label": [
+        "76%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Men",
+       "value": 315.0007,
+       "share": 0.24362,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Public Health Sciences Administration and Services"
+     ],
+     "total": [
+      "14,934"
+     ],
+     "width": 14934.0,
+     "width_kind": "value",
+     "total_label_value": 14934.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Women",
+       "value": 10502.0368,
+       "share": 0.70323,
+       "color": "43C2D1",
+       "label": [
+        "70%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Men",
+       "value": 4431.9632,
+       "share": 0.29677,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Education"
+     ],
+     "total": [
+      "9,214"
+     ],
+     "width": 9214.0,
+     "width_kind": "value",
+     "total_label_value": 9214.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Women",
+       "value": 6339.0477,
+       "share": 0.68798,
+       "color": "43C2D1",
+       "label": [
+        "69%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Men",
+       "value": 2874.9523,
+       "share": 0.31202,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Social and Behavioral Sciences"
+     ],
+     "total": [
+      "9,317"
+     ],
+     "width": 9317.0,
+     "width_kind": "value",
+     "total_label_value": 9317.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Women",
+       "value": 5692.9665,
+       "share": 0.61103,
+       "color": "43C2D1",
+       "label": [
+        "61%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Men",
+       "value": 3624.0335,
+       "share": 0.38897,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Arts and Humanities"
+     ],
+     "total": [
+      "5,453"
+     ],
+     "width": 5453.0,
+     "width_kind": "value",
+     "total_label_value": 5453.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Women",
+       "value": 2900.0145,
+       "share": 0.53182,
+       "color": "43C2D1",
+       "label": [
+        "53%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Men",
+       "value": 2552.9855,
+       "share": 0.46818,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Biological and Agricultural Sciences"
+     ],
+     "total": [
+      "8,383"
+     ],
+     "width": 8383.0,
+     "width_kind": "value",
+     "total_label_value": 8383.0,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Women",
+       "value": 4409.0388,
+       "share": 0.52595,
+       "color": "43C2D1",
+       "label": [
+        "53%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Men",
+       "value": 3973.9612,
+       "share": 0.47405,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Business"
+     ],
+     "total": [
+      "2,247"
+     ],
+     "width": 2247.0,
+     "width_kind": "value",
+     "total_label_value": 2247.0,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Women",
+       "value": 1099.0077,
+       "share": 0.4891,
+       "color": "43C2D1",
+       "label": [
+        "49%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s6_1",
+       "series": "Men",
+       "value": 1147.9923,
+       "share": 0.5109,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Physical and Earth"
+     ],
+     "total": [
+      "5,816"
+     ],
+     "width": 5816.0,
+     "width_kind": "value",
+     "total_label_value": 5816.0,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "Women",
+       "value": 1984.0121,
+       "share": 0.34113,
+       "color": "43C2D1",
+       "label": [
+        "34%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s7_1",
+       "series": "Men",
+       "value": 3831.9879,
+       "share": 0.65887,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Mathematics and Computer"
+     ],
+     "total": [
+      "3,324"
+     ],
+     "width": 3324.0,
+     "width_kind": "value",
+     "total_label_value": 3324.0,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "Women",
+       "value": 834.9888,
+       "share": 0.2512,
+       "color": "43C2D1",
+       "label": [
+        "25%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s8_1",
+       "series": "Men",
+       "value": 2489.0112,
+       "share": 0.7488,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Engineering"
+     ],
+     "total": [
+      "9,620"
+     ],
+     "width": 9620.0,
+     "width_kind": "value",
+     "total_label_value": 9620.0,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "Women",
+       "value": 2248.0016,
+       "share": 0.23368,
+       "color": "43C2D1",
+       "label": [
+        "23%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s9_1",
+       "series": "Men",
+       "value": 7371.9984,
+       "share": 0.76632,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "Other Fields"
+     ],
+     "total": [
+      "2,546"
+     ],
+     "width": 2546.0,
+     "width_kind": "value",
+     "total_label_value": 2546.0,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "Women",
+       "value": 1334.0022,
+       "share": 0.52396,
+       "color": "43C2D1",
+       "label": [
+        "52%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s10_1",
+       "series": "Men",
+       "value": 1211.9978,
+       "share": 0.47604,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "76%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "70%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "69%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "61%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "53%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "53%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "49%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7_0",
+      "lines": [
+       "34%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8_0",
+      "lines": [
+       "25%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9_0",
+      "lines": [
+       "23%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10_0",
+      "lines": [
+       "52%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "1,293"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "14,934"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "9,214"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "9,317"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "5,453"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "8,383"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "2,247"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "5,816"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "3,324"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "9,620"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "2,546"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "category": [
+     {
+      "target": "s1",
+      "lines": [
+       "Public",
+       "Health Sciences",
+       "Administration",
+       "and Services"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Education"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Social and",
+       "Behavioral Sciences"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Arts and",
+       "Humanities"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Biological and",
+       "Agricultural",
+       "Sciences"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Business"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Physical",
+       "and",
+       "Earth"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "Engineering"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Other",
+       "Fields"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Mathematics",
+       "and",
+       "Computer"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Sciences"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Sciences"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "Overall",
+       "Average",
+       "53%"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s10"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Doctoral Degrees Granted by Gender and Broad Field 2016-2017"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Women"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Men"
+      ],
+      "style": {
+       "font": "CALIBRI",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "A9CF41"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 89
+    },
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "ref_line",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "custom",
+     "dash_pattern": [
+      7.0,
+      4.0,
+      7.0,
+      4.0
+     ],
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

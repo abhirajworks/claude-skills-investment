@@ -1,0 +1,1292 @@
+{
+ "slide": 219,
+ "chart_type": "waterfall",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Renewable Capacity Additions"
+     }
+    ]
+   }
+  ],
+  "text": "Renewable Capacity Additions",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   137719,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Renewable capacity additions in 2020 expanded by more than 45% from 2019, with growth in both wind and solar. China accounted for 72GW of the 86GW of incremental added capacity."
+     }
+    ]
+   }
+  ],
+  "text": "Renewable capacity additions in 2020 expanded by more than 45% from 2019, with growth in both wind and solar. China accounted for 72GW of the 86GW of incremental added capacity.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit fontScale=\"92500\"/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1050"
+      },
+      "hlink": "https://www.iea.org/reports/renewable-energy-market-update-2021",
+      "text": "Renewable Energy Market Update 2021"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: Renewable Energy Market Update 2021",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   446920,
+   6490156,
+   3089307,
+   253916
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    532701,
+    1963919,
+    8238523,
+    2153198
+   ],
+   "chart_type": "waterfall",
+   "variant": "sub_chart",
+   "features": [
+    "arrows",
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "colored_lines",
+    "connectors",
+    "grey_lines",
+    "highlight_bar",
+    "labels_above",
+    "total_bar",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "value_labels_top",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 3,
+     "width_pt": [
+      0.56
+     ]
+    },
+    "axis_break": {
+     "count": 2,
+     "style": "parallelogram",
+     "on": [
+      {
+       "step": 0
+      },
+      {
+       "step": 5
+      }
+     ]
+    },
+    "arrows": {
+     "count": 1,
+     "kinds": {
+      "bracket": 1
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "colored_lines": [
+     {
+      "color": "C9C9C9",
+      "width_pt": 1.0,
+      "role": "grey_line",
+      "count": 1
+     }
+    ],
+    "grey_lines": {
+     "count": 1
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "All Others"
+     ]
+    },
+    "chart_titles": {
+     "n": 1,
+     "texts": [
+      "Renewable capacity addition changes from 2019 to 2020 by technology"
+     ],
+     "source": "axis_title role on a dashboard"
+    },
+    "connectors": {
+     "count": 5,
+     "width_pt": [
+      0.56
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 5
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 6,
+     "kinds": {
+      "start": 1,
+      "delta": 4,
+      "end": 1
+     },
+     "seq": "S++++E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "C9C9C9",
+     "highlight": [
+      "FF0000"
+     ],
+     "steps": [
+      1,
+      2
+     ],
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 5,
+     "labelled": 5,
+     "derived": true
+    },
+    "gap_columns": {
+     "at": [
+      3
+     ],
+     "median_pt": 31.01,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 40.02,
+     "T": 67.11,
+     "R": 598.16,
+     "B": 152.76,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4998,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 12.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": "#C9C9C9",
+     "color": "C9C9C9"
+    },
+    {
+     "name": "#FF0000",
+     "color": "FF0000"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2019"
+     ],
+     "total": [
+      "191.8GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#C9C9C9",
+       "value": 60.5758,
+       "share": null,
+       "color": "C9C9C9",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Wind"
+     ],
+     "total": [
+      "54.1GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#FF0000",
+       "value": 54.1001,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Solar PV"
+     ],
+     "total": [
+      "25.4GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#FF0000",
+       "value": 25.3998,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Hydro"
+     ],
+     "total": [
+      "6.4GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#C9C9C9",
+       "value": 6.4002,
+       "share": null,
+       "color": "C9C9C9",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "2020"
+     ],
+     "total": [
+      "278.3GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#C9C9C9",
+       "value": 147.0768,
+       "share": null,
+       "color": "C9C9C9",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2019"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Wind"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Solar PV"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Hydro"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "2020"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "191.8GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "54.1GW"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "25.4GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "6.4GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "278.3GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Renewable capacity addition changes from 2019 to 2020 by technology"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "All Others"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "+86.5GW (+45%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.7GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "GW",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "shape_outline",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 4
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "rule",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "grid",
+     "color": "C9C9C9",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "bracket_arrow",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    523778,
+    4251341,
+    8238523,
+    2153198
+   ],
+   "chart_type": "waterfall",
+   "variant": "sub_chart",
+   "features": [
+    "arrows",
+    "axis_break",
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "colored_lines",
+    "connectors",
+    "grey_lines",
+    "highlight_bar",
+    "labels_above",
+    "total_bar",
+    "value_labels_top"
+   ],
+   "semantic": [
+    "value_labels_top",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 3,
+     "width_pt": [
+      0.56
+     ]
+    },
+    "axis_break": {
+     "count": 2,
+     "style": "parallelogram",
+     "on": [
+      {
+       "step": 0
+      },
+      {
+       "step": 5
+      }
+     ]
+    },
+    "arrows": {
+     "count": 1,
+     "kinds": {
+      "bracket": 1
+     },
+     "colors": [
+      "000000"
+     ]
+    },
+    "labels_above": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "colored_lines": [
+     {
+      "color": "C9C9C9",
+      "width_pt": 1.0,
+      "role": "grey_line",
+      "count": 1
+     }
+    ],
+    "grey_lines": {
+     "count": 1
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Europe"
+     ]
+    },
+    "chart_titles": {
+     "n": 1,
+     "texts": [
+      "Renewable capacity addition changes from 2019 to 2020 by region"
+     ],
+     "source": "axis_title role on a dashboard"
+    },
+    "connectors": {
+     "count": 5,
+     "width_pt": [
+      0.56
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 5
+     },
+     "pen_class": "connector"
+    },
+    "steps": {
+     "n": 6,
+     "kinds": {
+      "start": 1,
+      "delta": 4,
+      "end": 1
+     },
+     "seq": "S++++E",
+     "derived": true
+    },
+    "total_bar": {
+     "at": [
+      "start",
+      "end"
+     ],
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "C9C9C9",
+     "highlight": [
+      "FF0000"
+     ],
+     "steps": [
+      1
+     ],
+     "derived": true
+    },
+    "value_labels_top": {
+     "bars": 5,
+     "labelled": 5,
+     "derived": true
+    },
+    "gap_columns": {
+     "at": [
+      2
+     ],
+     "median_pt": 31.01,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 40.02,
+     "T": 66.99,
+     "R": 598.16,
+     "B": 144.11,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 12.0,
+    "separator_width_pt": null
+   },
+   "series": [
+    {
+     "name": "#C9C9C9",
+     "color": "C9C9C9"
+    },
+    {
+     "name": "#FF0000",
+     "color": "FF0000"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "2019"
+     ],
+     "total": [
+      "191.8GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#C9C9C9",
+       "value": 65.1916,
+       "share": null,
+       "color": "C9C9C9",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "China"
+     ],
+     "total": [
+      "71.8GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#FF0000",
+       "value": 71.8,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "United States"
+     ],
+     "total": [
+      "8.3GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#C9C9C9",
+       "value": 8.2999,
+       "share": null,
+       "color": "C9C9C9",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Rest of World"
+     ],
+     "total": [
+      "5.8GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#C9C9C9",
+       "value": 5.8001,
+       "share": null,
+       "color": "C9C9C9",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "2020"
+     ],
+     "total": [
+      "278.3GW"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#C9C9C9",
+       "value": 151.6914,
+       "share": null,
+       "color": "C9C9C9",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "2019"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "China"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "United States"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Rest of World"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "2020"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "191.8GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "71.8GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "8.3GW"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "5.8GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "278.3GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Renewable capacity addition changes from 2019 to 2020 by region"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Europe"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     }
+    ],
+    "annotation": [
+     {
+      "target": null,
+      "lines": [
+       "+86.5GW (+45%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0.6GW"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s3"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "GW",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "shape_outline",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 14
+    },
+    {
+     "role": "break_mark",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 8
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 3
+    },
+    {
+     "role": "dashed_mark",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "rule",
+     "color": "000000",
+     "width_pt": 0.56,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "grid",
+     "color": "C9C9C9",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "bracket_arrow",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

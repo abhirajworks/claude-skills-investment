@@ -1,0 +1,1557 @@
+{
+ "slide": 17,
+ "chart_type": "stacked_column_100",
+ "variant": "profile",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Tech Giant Revenue Mix"
+     }
+    ]
+   }
+  ],
+  "text": "Tech Giant Revenue Mix",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Alphabet and Facebook get almost all of their revenue from ads. Apple, Microsoft and Amazon have more diverse sources of revenue."
+     }
+    ]
+   }
+  ],
+  "text": "Alphabet and Facebook get almost all of their revenue from ads. Apple, Microsoft and Amazon have more diverse sources of revenue.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Company Information"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company Information",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   351660,
+   6542717,
+   5234384,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "profile",
+   "features": [
+    "data_rows",
+    "fill_repeats_in_stack",
+    "gap_columns",
+    "labels_inside",
+    "leader_lines",
+    "profile_columns",
+    "seg_labels_name_pct"
+   ],
+   "semantic": [
+    "profile_columns",
+    "data_rows:3",
+    "seg_labels_name_pct",
+    "gap_columns"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 36,
+     "share": 0.55
+    },
+    "leader_lines": {
+     "count": 2,
+     "styles": {
+      "elbow": 2
+     }
+    },
+    "fill_repeats_in_stack": {
+     "fills": [
+      "3AA6B3",
+      "A9CF41",
+      "DBD9D6",
+      "FF9C52"
+     ]
+    },
+    "data_rows": {
+     "n": 3
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 25.93,
+     "T": 26.13,
+     "R": 632.64,
+     "B": 318.12,
+     "unit": "pt"
+    },
+    "bar_gap": 0.28,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "iPhone",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "iPad",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Mac",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Services",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "Other Products",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "Advertising (AdWords, YouTube)",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Other (GooglePlay, Pixel, Android)",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "Office",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Windows Server, Azure",
+     "color": "3DE097"
+    },
+    {
+     "name": "XBOX",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Windows",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Advertising",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Surface",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Other",
+     "color": "DBD9D6"
+    },
+    {
+     "name": "Products",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Media",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Web Services",
+     "color": "3DE097"
+    },
+    {
+     "name": "Advertising (Facebook Ads)",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Hardware",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Online Retail",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Software",
+     "color": "FF9C52"
+    },
+    {
+     "name": "Cloud/Server",
+     "color": "3DE097"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Apple"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "iPhone",
+       "value": 63.0002,
+       "share": 0.63,
+       "color": "3AA6B3",
+       "label": [
+        "iPhone 63%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "iPad",
+       "value": 10.0,
+       "share": 0.1,
+       "color": "3AA6B3",
+       "label": [
+        "iPad 10%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Mac",
+       "value": 11.0,
+       "share": 0.11,
+       "color": "3AA6B3",
+       "label": [
+        "Mac 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Services",
+       "value": 11.0,
+       "share": 0.11,
+       "color": "DBD9D6",
+       "label": [
+        "Services 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Other Products",
+       "value": 5.0002,
+       "share": 0.05,
+       "color": "DBD9D6",
+       "label": [
+        "Other Products 5%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Alphabet"
+     ],
+     "total": [
+      "Other Bets 1%"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Advertising (AdWords, YouTube)",
+       "value": 88.0003,
+       "share": 0.88,
+       "color": "6E7A9C",
+       "label": [
+        "Advertising",
+        "(AdWords,",
+        "YouTube) 88%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Other (GooglePlay, Pixel, Android)",
+       "value": 11.0,
+       "share": 0.11,
+       "color": "DBD9D6",
+       "label": [
+        "Other (GooglePlay,",
+        "Pixel, Android)",
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Other",
+       "value": 1.0,
+       "share": 0.01,
+       "color": "DBD9D6",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Microsoft"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Office",
+       "value": 28.0002,
+       "share": 0.28,
+       "color": "FF9C52",
+       "label": [
+        "Office 28%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Windows Server, Azure",
+       "value": 22.0,
+       "share": 0.22,
+       "color": "3DE097",
+       "label": [
+        "Windows",
+        "Server, Azure",
+        "22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "XBOX",
+       "value": 11.0,
+       "share": 0.11,
+       "color": "3AA6B3",
+       "label": [
+        "XBOX 11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Windows",
+       "value": 8.9999,
+       "share": 0.09,
+       "color": "FF9C52",
+       "label": [
+        "Windows 9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "Advertising",
+       "value": 6.9999,
+       "share": 0.07,
+       "color": "6E7A9C",
+       "label": [
+        "Advertising 7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Surface",
+       "value": 5.0002,
+       "share": 0.05,
+       "color": "3AA6B3",
+       "label": [
+        "Surface 5%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_6",
+       "series": "Other",
+       "value": 18.0002,
+       "share": 0.18,
+       "color": "DBD9D6",
+       "label": [
+        "Other 18%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Amazon"
+     ],
+     "total": [
+      "Other 1%"
+     ],
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Products",
+       "value": 72.0001,
+       "share": 0.72,
+       "color": "A9CF41",
+       "label": [
+        "Products 72%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Media",
+       "value": 18.0002,
+       "share": 0.18,
+       "color": "A9CF41",
+       "label": [
+        "Media 18%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "Web Services",
+       "value": 8.9999,
+       "share": 0.09,
+       "color": "3DE097",
+       "label": [
+        "Web Services",
+        "9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "Other",
+       "value": 1.0,
+       "share": 0.01,
+       "color": "DBD9D6",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Facebook"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Advertising (Facebook Ads)",
+       "value": 97.0002,
+       "share": 0.97,
+       "color": "6E7A9C",
+       "label": [
+        "Advertising",
+        "(Facebook Ads)",
+        "97%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Other",
+       "value": 3.0001,
+       "share": 0.03,
+       "color": "DBD9D6",
+       "label": [
+        "Other 3%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Combined"
+     ],
+     "total": null,
+     "width": 0.16667,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Hardware",
+       "value": 36.0001,
+       "share": 0.36,
+       "color": "3AA6B3",
+       "label": [
+        "Hardware 36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_1",
+       "series": "Online Retail",
+       "value": 22.0,
+       "share": 0.22,
+       "color": "A9CF41",
+       "label": [
+        "Online Retail",
+        "22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_2",
+       "series": "Advertising",
+       "value": 19.9999,
+       "share": 0.2,
+       "color": "6E7A9C",
+       "label": [
+        "Advertising",
+        "20%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_3",
+       "series": "Software",
+       "value": 6.0002,
+       "share": 0.06,
+       "color": "FF9C52",
+       "label": [
+        "Software 6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_4",
+       "series": "Cloud/Server",
+       "value": 6.0002,
+       "share": 0.06,
+       "color": "3DE097",
+       "label": [
+        "Cloud/Server 6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s5_5",
+       "series": "Other",
+       "value": 10.0,
+       "share": 0.1,
+       "color": "DBD9D6",
+       "label": [
+        "Other 10%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Apple"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Alphabet"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Microsoft"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Amazon"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Facebook"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Combined"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "iPhone 63%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "iPad 10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Mac 11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Services 11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Other Products 5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Advertising",
+       "(AdWords,",
+       "YouTube) 88%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Other (GooglePlay,",
+       "Pixel, Android)",
+       "11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Office 28%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Windows",
+       "Server, Azure",
+       "22%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "XBOX 11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Windows 9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "Advertising 7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_5",
+      "lines": [
+       "Surface 5%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_6",
+      "lines": [
+       "Other 18%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Products 72%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "Media 18%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "Web Services",
+       "9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "Advertising",
+       "(Facebook Ads)",
+       "97%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "Other 3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Hardware 36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_1",
+      "lines": [
+       "Online Retail",
+       "22%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_2",
+      "lines": [
+       "Advertising",
+       "20%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_3",
+      "lines": [
+       "Software 6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_4",
+      "lines": [
+       "Cloud/Server 6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_5",
+      "lines": [
+       "Other 10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": "s0",
+      "lines": [
+       "$891B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$819B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$719B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$661B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$547B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$3,637B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$216B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$90B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$85B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$136B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$28B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$555B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s5"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$46B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$19B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$17B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s2"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$2B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s3"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$10B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "$94B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s5"
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s1",
+      "lines": [
+       "Other Bets 1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Other 1%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 8.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": null,
+      "lines": [
+       "Market Cap"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Revenue"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": null
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Earnings"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "Other Bets ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 108
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

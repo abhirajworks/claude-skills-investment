@@ -1,0 +1,1222 @@
+{
+ "slide": 20,
+ "chart_type": "stacked_column_100",
+ "variant": "connectors",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Worldwide Ski Market"
+     }
+    ]
+   }
+  ],
+  "text": "Worldwide Ski Market",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "The Alps dominate the ski market. While only 15% of skiers are from Alpine countries, 40% of the ski lifts and 80% of the largest ski resorts are in this region."
+     }
+    ]
+   }
+  ],
+  "text": "The Alps dominate the ski market. While only 15% of skiers are from Alpine countries, 40% of the ski lifts and 80% of the largest ski resorts are in this region.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://vanat.ch/RM-world-report-2018.pdf",
+      "text": "2018 International Report on Snow & Mountain Tourism"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: 2018 International Report on Snow & Mountain Tourism",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6407932,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "connectors",
+   "features": [
+    "col_totals",
+    "connectors",
+    "gap_columns",
+    "labels_above",
+    "labels_inside",
+    "legend",
+    "profile_columns",
+    "seg_labels_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "seg_labels_pct",
+    "profile_columns",
+    "gap_columns"
+   ],
+   "options": {
+    "legend": {
+     "n": 6,
+     "position": "right",
+     "swatch": [
+      "square"
+     ]
+    },
+    "labels_inside": {
+     "n": 23,
+     "share": 0.51
+    },
+    "labels_above": {
+     "stacks": 6,
+     "labelled": 5
+    },
+    "white_text": {
+     "n": 13
+    },
+    "col_totals": {
+     "stacks": 5,
+     "labelled": 5
+    },
+    "connectors": {
+     "count": 24,
+     "width_pt": [
+      1.0
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "h": 6,
+      "sloped": 18
+     },
+     "pen_class": "connector"
+    },
+    "seg_labels_pct": {
+     "derived": true,
+     "content": [
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 13,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 29.82,
+     "T": 61.47,
+     "R": 484.85,
+     "B": 329.26,
+     "unit": "pt"
+    },
+    "bar_gap": 0.3201,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.0
+   },
+   "series": [
+    {
+     "name": "Alpine Countries (France,",
+     "color": "27717A"
+    },
+    {
+     "name": "Western Europe (excluding",
+     "color": "43C2D1"
+    },
+    {
+     "name": "#586B22",
+     "color": "586B22"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "#3B4254",
+     "color": "3B4254"
+    },
+    {
+     "name": "Other Asia & Pacific America Eastern Europe & Central",
+     "color": "6E7A9C"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Skiers per Region of Origin"
+     ],
+     "total": [
+      "130M"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": 130.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Alpine Countries (France,",
+       "value": 19.5,
+       "share": 0.15,
+       "color": "27717A",
+       "label": [
+        "15%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Western Europe (excluding",
+       "value": 31.2,
+       "share": 0.24,
+       "color": "43C2D1",
+       "label": [
+        "24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "#586B22",
+       "value": 16.9,
+       "share": 0.13,
+       "color": "586B22",
+       "label": [
+        "13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "#A9CF41",
+       "value": 31.2,
+       "share": 0.24,
+       "color": "A9CF41",
+       "label": [
+        "24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "#3B4254",
+       "value": 28.6,
+       "share": 0.22,
+       "color": "3B4254",
+       "label": [
+        "22%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Other Asia & Pacific America Eastern Europe & Central",
+       "value": 2.6,
+       "share": 0.02,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Skier Visits"
+     ],
+     "total": [
+      "400M"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": 400.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Alpine Countries (France,",
+       "value": 172.0,
+       "share": 0.43,
+       "color": "27717A",
+       "label": [
+        "43%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Western Europe (excluding",
+       "value": 44.0,
+       "share": 0.11,
+       "color": "43C2D1",
+       "label": [
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "#586B22",
+       "value": 36.0,
+       "share": 0.09,
+       "color": "586B22",
+       "label": [
+        "9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "#A9CF41",
+       "value": 84.0,
+       "share": 0.21,
+       "color": "A9CF41",
+       "label": [
+        "21%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "#3B4254",
+       "value": 60.0,
+       "share": 0.15,
+       "color": "3B4254",
+       "label": [
+        "15%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Other Asia & Pacific America Eastern Europe & Central",
+       "value": 4.0,
+       "share": 0.01,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Ski Resorts"
+     ],
+     "total": [
+      "2,113"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": 2113.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Alpine Countries (France,",
+       "value": 760.68,
+       "share": 0.36,
+       "color": "27717A",
+       "label": [
+        "36%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Western Europe (excluding",
+       "value": 253.56,
+       "share": 0.12,
+       "color": "43C2D1",
+       "label": [
+        "12%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "#586B22",
+       "value": 232.43,
+       "share": 0.11,
+       "color": "586B22",
+       "label": [
+        "11%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "#A9CF41",
+       "value": 443.73,
+       "share": 0.21,
+       "color": "A9CF41",
+       "label": [
+        "21%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_4",
+       "series": "#3B4254",
+       "value": 401.47,
+       "share": 0.19,
+       "color": "3B4254",
+       "label": [
+        "19%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_5",
+       "series": "Other Asia & Pacific America Eastern Europe & Central",
+       "value": 21.13,
+       "share": 0.01,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Ski Lifts"
+     ],
+     "total": [
+      "26,344"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": 26344.0,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Alpine Countries (France,",
+       "value": 10274.16,
+       "share": 0.39,
+       "color": "27717A",
+       "label": [
+        "39%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_1",
+       "series": "Western Europe (excluding",
+       "value": 4478.48,
+       "share": 0.17,
+       "color": "43C2D1",
+       "label": [
+        "17%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_2",
+       "series": "#586B22",
+       "value": 3688.16,
+       "share": 0.14,
+       "color": "586B22",
+       "label": [
+        "14%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_3",
+       "series": "#A9CF41",
+       "value": 4215.04,
+       "share": 0.16,
+       "color": "A9CF41",
+       "label": [
+        "16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_4",
+       "series": "#3B4254",
+       "value": 3424.72,
+       "share": 0.13,
+       "color": "3B4254",
+       "label": [
+        "13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s3_5",
+       "series": "Other Asia & Pacific America Eastern Europe & Central",
+       "value": 263.44,
+       "share": 0.01,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Major Resorts (over 1M visits per year)"
+     ],
+     "total": [
+      "51"
+     ],
+     "width": 0.2,
+     "width_kind": "relative",
+     "total_label_value": 51.0,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "Alpine Countries (France,",
+       "value": 40.8,
+       "share": 0.8,
+       "color": "27717A",
+       "label": [
+        "80%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_1",
+       "series": "Western Europe (excluding",
+       "value": 3.06,
+       "share": 0.06,
+       "color": "43C2D1",
+       "label": [
+        "6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s4_2",
+       "series": "#A9CF41",
+       "value": 7.14,
+       "share": 0.14,
+       "color": "A9CF41",
+       "label": [
+        "14%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Skiers per Region",
+       "of Origin"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Skier Visits"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Ski Resorts"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Ski Lifts"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Major Resorts (over",
+       "1M visits per year)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "15%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "22%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "43%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "21%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "15%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "36%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "12%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "21%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_4",
+      "lines": [
+       "19%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "39%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_1",
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_2",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_3",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_4",
+      "lines": [
+       "13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_0",
+      "lines": [
+       "80%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_1",
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4_2",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "130M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "400M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "2,113"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "26,344"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "51"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "legend": [
+     {
+      "target": null,
+      "lines": [
+       "Other",
+       "Asia & Pacific",
+       "America",
+       "Eastern Europe & Central"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "6E7A9C"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Western Europe (excluding"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "43C2D1"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Alpine Countries (France,"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "swatch_color": "27717A"
+      }
+     }
+    ],
+    "series_end_label": [
+     {
+      "target": null,
+      "lines": [
+       "Asia"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Alpine countries)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "Austria, Italy, Switzerland,",
+       "Liechtenstein, Slovenia)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s4"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.0,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 108
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.0,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 24
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

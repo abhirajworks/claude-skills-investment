@@ -1,0 +1,2050 @@
+{
+ "slide": 154,
+ "chart_type": "bar_horizontal",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "2800"
+      },
+      "text": "What Do We Spend on Father’s Day?"
+     }
+    ]
+   }
+  ],
+  "text": "What Do We Spend on Father’s Day?",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Americans spent $2.6B on outings or meals out, the largest amount of any category.  The most popular gift was a greeting card, given by 62% of buyers, and the highest average spend was $75 for electronics.  "
+     }
+    ]
+   }
+  ],
+  "text": "Americans spent $2.6B on outings or meals out, the largest amount of any category.  The most popular gift was a greeting card, given by 62% of buyers, and the highest average spend was $75 for electronics.  ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit fontScale=\"92500\" lnSpcReduction=\"20000\"/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://nrf.com/media/press-releases/cupid-shower-americans-jewelry-candy-this-valentines-day",
+      "text": "National Retail Foundation"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: National Retail Foundation",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   488220,
+   6427112,
+   8737600,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    552268,
+    1720131,
+    3349728,
+    4707727
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "highlight_bar",
+    "labels_at_end",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "value_labels_end",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.22
+     ]
+    },
+    "labels_at_end": {
+     "rows": 12,
+     "labelled": 12
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Estimated Father’s Day"
+     ]
+    },
+    "chart_titles": {
+     "texts": [
+      "Estimated Father’s Day",
+      "Spend by Gift Type"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "value_labels_end": {
+     "bars": 12,
+     "labelled": 12,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 12,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "C0C0C0",
+     "highlight": [
+      "FF0000",
+      "FFFF66"
+     ],
+     "bars": 2,
+     "derived": true
+    },
+    "table_columns_left": {
+     "cells": 16,
+     "columns": 3,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.35,
+     "T": 38.5,
+     "R": 225.15,
+     "B": 352.24,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4997,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.22
+   },
+   "series": [
+    {
+     "name": "#FF0000",
+     "color": "FF0000"
+    },
+    {
+     "name": "#C0C0C0",
+     "color": "C0C0C0"
+    },
+    {
+     "name": "#FFFF66",
+     "color": "FFFF66"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Outing or Meal Out"
+     ],
+     "total": [
+      "$2.6B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#FF0000",
+       "value": 2.599,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Gift Cards"
+     ],
+     "total": [
+      "$1.8B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#C0C0C0",
+       "value": 1.8158,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Clothing"
+     ],
+     "total": [
+      "$1.7B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#C0C0C0",
+       "value": 1.7416,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Electronics"
+     ],
+     "total": [
+      "$1.6B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#C0C0C0",
+       "value": 1.6165,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": [
+      "Greeting Cards"
+     ],
+     "total": [
+      "$0.8B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#C0C0C0",
+       "value": 0.7789,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": [
+      "Home Improvement"
+     ],
+     "total": [
+      "$0.7B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#C0C0C0",
+       "value": 0.7111,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": [
+      "Personal Care"
+     ],
+     "total": [
+      "$0.7B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#C0C0C0",
+       "value": 0.685,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": [
+      "Tools"
+     ],
+     "total": [
+      "$0.7B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#C0C0C0",
+       "value": 0.669,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": [
+      "Sporting Goods"
+     ],
+     "total": [
+      "$0.7B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#C0C0C0",
+       "value": 0.666,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": [
+      "Books or CDs"
+     ],
+     "total": [
+      "$0.5B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#C0C0C0",
+       "value": 0.5388,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": [
+      "Automotive"
+     ],
+     "total": [
+      "$0.5B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#FFFF66",
+       "value": 0.5188,
+       "share": null,
+       "color": "FFFF66",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": [
+      "Other"
+     ],
+     "total": [
+      "$0.4B"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#C0C0C0",
+       "value": 0.3596,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s11",
+      "lines": [
+       "Other"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "Automotive"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "Books or CDs"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "Sporting",
+       "Goods"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "Tools"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "Personal Care"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "Home",
+       "Improvement"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "Greeting",
+       "Cards"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "Electronics"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Clothing"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Gift Cards"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Outing or Meal",
+       "Out"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_end": [
+     {
+      "target": "s11",
+      "lines": [
+       "$0.4B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "$0.5B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "$0.5B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "$0.7B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "$0.7B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$0.7B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$0.7B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$0.8B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$1.6B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$1.7B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$1.8B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "$2.6B"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Estimated Father’s Day",
+       "Spend by Gift Type"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    3078126,
+    1720131,
+    3373256,
+    4709160
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "highlight_bar",
+    "labels_at_end",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "value_labels_end",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.22
+     ]
+    },
+    "labels_at_end": {
+     "rows": 12,
+     "labelled": 12
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Percent Buying"
+     ]
+    },
+    "value_labels_end": {
+     "bars": 12,
+     "labelled": 12,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "C0C0C0",
+     "highlight": [
+      "FF0000",
+      "FFFF66"
+     ],
+     "bars": 2,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Percent Buying"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 89.69,
+     "T": 37.37,
+     "R": 224.17,
+     "B": 350.68,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4997,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.22
+   },
+   "series": [
+    {
+     "name": "#C0C0C0",
+     "color": "C0C0C0"
+    },
+    {
+     "name": "#FF0000",
+     "color": "FF0000"
+    },
+    {
+     "name": "#FFFF66",
+     "color": "FFFF66"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "43%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#C0C0C0",
+       "value": 43.3826,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "39%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#C0C0C0",
+       "value": 39.0744,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "40%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#C0C0C0",
+       "value": 39.776,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "20%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#C0C0C0",
+       "value": 19.7374,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": [
+      "62%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#FF0000",
+       "value": 62.3187,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": [
+      "14%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#C0C0C0",
+       "value": 14.2271,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": [
+      "17%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#C0C0C0",
+       "value": 17.2327,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": [
+      "14%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#C0C0C0",
+       "value": 14.0265,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": [
+      "15%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#C0C0C0",
+       "value": 14.5279,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": [
+      "22%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#C0C0C0",
+       "value": 21.5409,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": [
+      "13%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#FFFF66",
+       "value": 13.1252,
+       "share": null,
+       "color": "FFFF66",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": [
+      "16%"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#C0C0C0",
+       "value": 16.0307,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_end": [
+     {
+      "target": "s11",
+      "lines": [
+       "16%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "13%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "22%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "15%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "17%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "14%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "62%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "40%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "39%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "43%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Percent Buying"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    5346105,
+    1720131,
+    3373257,
+    4709160
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "highlight_bar",
+    "labels_at_end",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "value_labels_end",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.22
+     ]
+    },
+    "labels_at_end": {
+     "rows": 12,
+     "labelled": 12
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Average Spend"
+     ]
+    },
+    "value_labels_end": {
+     "bars": 12,
+     "labelled": 12,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "C0C0C0",
+     "highlight": [
+      "FF0000",
+      "FFFF66"
+     ],
+     "bars": 2,
+     "derived": true
+    },
+    "chart_titles": {
+     "texts": [
+      "Average Spend"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 80.28,
+     "T": 37.37,
+     "R": 241.22,
+     "B": 350.68,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4997,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.22
+   },
+   "series": [
+    {
+     "name": "#C0C0C0",
+     "color": "C0C0C0"
+    },
+    {
+     "name": "#FF0000",
+     "color": "FF0000"
+    },
+    {
+     "name": "#FFFF66",
+     "color": "FFFF66"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "$55"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#C0C0C0",
+       "value": 54.5746,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "$42"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#C0C0C0",
+       "value": 42.3435,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "$40"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#C0C0C0",
+       "value": 39.9034,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "$75"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#FF0000",
+       "value": 74.5765,
+       "share": null,
+       "color": "FF0000",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": [
+      "$11"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#FFFF66",
+       "value": 11.3909,
+       "share": null,
+       "color": "FFFF66",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": [
+      "$45"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "#C0C0C0",
+       "value": 45.4538,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": [
+      "$36"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "#C0C0C0",
+       "value": 36.213,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s7",
+     "category": null,
+     "total": [
+      "$44"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s7_0",
+       "series": "#C0C0C0",
+       "value": 43.6438,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s8",
+     "category": null,
+     "total": [
+      "$42"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s8_0",
+       "series": "#C0C0C0",
+       "value": 41.8037,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s9",
+     "category": null,
+     "total": [
+      "$23"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s9_0",
+       "series": "#C0C0C0",
+       "value": 22.7721,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "category": null,
+     "total": [
+      "$36"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s10_0",
+       "series": "#C0C0C0",
+       "value": 35.9229,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s11",
+     "category": null,
+     "total": [
+      "$20"
+     ],
+     "width": 0.08333,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s11_0",
+       "series": "#C0C0C0",
+       "value": 20.4019,
+       "share": null,
+       "color": "C0C0C0",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_end": [
+     {
+      "target": "s11",
+      "lines": [
+       "$20"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s10",
+      "lines": [
+       "$36"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s9",
+      "lines": [
+       "$23"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s8",
+      "lines": [
+       "$42"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s7",
+      "lines": [
+       "$44"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6",
+      "lines": [
+       "$36"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5",
+      "lines": [
+       "$45"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s4",
+      "lines": [
+       "$11"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3",
+      "lines": [
+       "$75"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$40"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$42"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "$55"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Average Spend"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 48
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

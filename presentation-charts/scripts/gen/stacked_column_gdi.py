@@ -1,4 +1,4 @@
-"""GDI+ dash patterns for the Stacks group (mosaic, bar_mosaic, stacked_column, stacked_column_100).
+"""GDI+ dash patterns for the Stacks group (marimekko, bar_mekko, stacked_column, stacked_column_100).
 
 The gallery was drawn by GDI+: its 'dash' pen is 3 on : 1 off (in pen widths), 'dashdot' 3:1:1:1, 'dashdotdot'
 3:1:1:1:1:1, 'dot' 1:1. rebuild._ln maps a named dash without a pattern to PowerPoint presets ('dash' = 4:3), which the

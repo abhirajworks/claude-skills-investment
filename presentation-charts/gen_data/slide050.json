@@ -1,0 +1,1131 @@
+{
+ "slide": 50,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "NFL Team Spending by Position"
+     }
+    ]
+   }
+  ],
+  "text": "NFL Team Spending by Position",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "On average teams spend slightly more on offensive than defensive players. The largest outlays are for quarterbacks and the smallest for long snappers."
+     }
+    ]
+   }
+  ],
+  "text": "On average teams spend slightly more on offensive than defensive players. The largest outlays are for quarterbacks and the smallest for long snappers.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "http://www.spotrac.com/nfl/positional/long-snapper/full-cash/",
+      "text": "Sportrac"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   },
+   {
+    "pPr": {},
+    "runs": [],
+    "end_rPr": {
+     "sz": "1050"
+    }
+   }
+  ],
+  "text": "Source: Sportrac\n",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   490570,
+   6389385,
+   3500967,
+   392415
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    684530,
+    1914569,
+    7697470,
+    4562431
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "col_totals",
+    "grand_total",
+    "labels_above",
+    "labels_inside",
+    "leader_lines",
+    "rotated_text",
+    "silhouette_outline",
+    "value_axis_y",
+    "white_text"
+   ],
+   "semantic": [
+    "col_totals",
+    "grand_total"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 2,
+     "width_pt": [
+      1.5
+     ]
+    },
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": true,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 15,
+     "share": 0.43
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "rotated_text": {
+     "n": 4,
+     "angles": [
+      -90
+     ],
+     "glyph_runs": 0
+    },
+    "white_text": {
+     "n": 10
+    },
+    "leader_lines": {
+     "count": 1,
+     "styles": {
+      "elbow": 1
+     }
+    },
+    "silhouette_outline": {
+     "color": "000000",
+     "width_pt": 1.5,
+     "edges": "top_right"
+    },
+    "grand_total": {
+     "texts": [
+      "Total =",
+      "$146.8M"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 10,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 30.3,
+     "T": 35.92,
+     "R": 563.67,
+     "B": 323.47,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 9.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Quarterback",
+     "color": "164145"
+    },
+    {
+     "name": "Wide Receiver",
+     "color": "27717A"
+    },
+    {
+     "name": "Guard",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Tight End",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Left Tackle",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Running Back",
+     "color": "405019"
+    },
+    {
+     "name": "Center",
+     "color": "586B22"
+    },
+    {
+     "name": "Right Tackle",
+     "color": "7C9930"
+    },
+    {
+     "name": "#A9CF41",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Cornerback",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Defensive End",
+     "color": "2B303D"
+    },
+    {
+     "name": "Outside Linebacker",
+     "color": "3B4254"
+    },
+    {
+     "name": "Defensive Tackle",
+     "color": "4E5870"
+    },
+    {
+     "name": "Inside Linebacker",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Free Safety",
+     "color": "8695BD"
+    },
+    {
+     "name": "Strong Safety",
+     "color": "844210"
+    },
+    {
+     "name": "Kicker",
+     "color": "B7703B"
+    },
+    {
+     "name": "Punter",
+     "color": "D98545"
+    },
+    {
+     "name": "Long Snapper",
+     "color": "FF9C52"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Offense"
+     ],
+     "total": [
+      "Fullback $1.0M $73.1M"
+     ],
+     "width": 73.1,
+     "width_kind": "value",
+     "total_label_value": 73.1,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Quarterback",
+       "value": 17.5089,
+       "share": 0.23952,
+       "color": "164145",
+       "label": [
+        "Quarterback $17.5M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Wide Receiver",
+       "value": 15.2143,
+       "share": 0.20813,
+       "color": "27717A",
+       "label": [
+        "Wide Receiver $15.2M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Guard",
+       "value": 8.1448,
+       "share": 0.11142,
+       "color": "3AA6B3",
+       "label": [
+        "Guard $8.2M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Tight End",
+       "value": 8.0205,
+       "share": 0.10972,
+       "color": "43C2D1",
+       "label": [
+        "Tight End $8.0M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Left Tackle",
+       "value": 7.8188,
+       "share": 0.10696,
+       "color": "69EAFA",
+       "label": [
+        "Left Tackle $7.8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Running Back",
+       "value": 6.598,
+       "share": 0.09026,
+       "color": "405019",
+       "label": [
+        "Running Back $6.6M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Center",
+       "value": 4.5417,
+       "share": 0.06213,
+       "color": "586B22",
+       "label": [
+        "Center $4.5M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_7",
+       "series": "Right Tackle",
+       "value": 4.2632,
+       "share": 0.05832,
+       "color": "7C9930",
+       "label": [
+        "Right Tackle $4.3M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_8",
+       "series": "#A9CF41",
+       "value": 0.9898,
+       "share": 0.01354,
+       "color": "A9CF41",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Defense"
+     ],
+     "total": [
+      "$69.1M"
+     ],
+     "width": 69.09989999999999,
+     "width_kind": "value",
+     "total_label_value": 69.1,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Cornerback",
+       "value": 16.2337,
+       "share": 0.23493,
+       "color": "C4EB5E",
+       "label": [
+        "Cornerback $16.2M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Defensive End",
+       "value": 12.4221,
+       "share": 0.17977,
+       "color": "2B303D",
+       "label": [
+        "Defensive End $12.4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Outside Linebacker",
+       "value": 12.3578,
+       "share": 0.17884,
+       "color": "3B4254",
+       "label": [
+        "Outside Linebacker $12.4M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Defensive Tackle",
+       "value": 10.7554,
+       "share": 0.15565,
+       "color": "4E5870",
+       "label": [
+        "Defensive Tackle $10.7M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Inside Linebacker",
+       "value": 7.129,
+       "share": 0.10317,
+       "color": "6E7A9C",
+       "label": [
+        "Inside Linebacker $7.1M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Free Safety",
+       "value": 6.512,
+       "share": 0.09424,
+       "color": "8695BD",
+       "label": [
+        "Free Safety $6.5M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_6",
+       "series": "Strong Safety",
+       "value": 3.6899,
+       "share": 0.0534,
+       "color": "844210",
+       "label": [
+        "Strong Safety $3.7M"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Special Teams"
+     ],
+     "total": [
+      "$4.6M"
+     ],
+     "width": 4.6,
+     "width_kind": "value",
+     "total_label_value": 4.6,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Kicker",
+       "value": 1.8871,
+       "share": 0.41023,
+       "color": "B7703B",
+       "label": [
+        "Kicker $1.9M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Punter",
+       "value": 1.8193,
+       "share": 0.3955,
+       "color": "D98545",
+       "label": [
+        "Punter $1.8M"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Long Snapper",
+       "value": 0.8936,
+       "share": 0.19427,
+       "color": "FF9C52",
+       "label": [
+        " $0.9M",
+        "Long Snapper"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Offense"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Defense"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Special",
+       "Teams"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Quarterback $17.5M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Running Back $6.6M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Wide Receiver $15.2M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Tight End $8.0M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Left Tackle $7.8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_7",
+      "lines": [
+       "Right Tackle $4.3M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Guard $8.2M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Center $4.5M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Defensive End $12.4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Defensive Tackle $10.7M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Outside Linebacker $12.4M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Inside Linebacker $7.1M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Cornerback $16.2M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Free Safety $6.5M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_6",
+      "lines": [
+       "Strong Safety $3.7M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Kicker $1.9M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Punter $1.8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       " $0.9M",
+       "Long Snapper"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 7.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": -90.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "Fullback $1.0M",
+       "$73.1M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$69.1M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$4.6M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total =",
+       "$146.8M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 9.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "Quarterback $",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 76
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    },
+    {
+     "role": "silhouette_outline",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "leader",
+     "color": "000000",
+     "width_pt": 0.79,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    },
+    {
+     "role": "tick",
+     "color": "000000",
+     "width_pt": 0.79,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

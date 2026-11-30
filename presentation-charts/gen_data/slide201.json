@@ -1,0 +1,497 @@
+{
+ "slide": 201,
+ "chart_type": "pie",
+ "variant": "exploded",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Desktop Operating System Share"
+     }
+    ]
+   }
+  ],
+  "text": "Desktop Operating System Share",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Windows is on 90% of desktops, but more than half of Windows users have not migrated to newer versions."
+     }
+    ]
+   }
+  ],
+  "text": "Windows is on 90% of desktops, but more than half of Windows users have not migrated to newer versions.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1000"
+      },
+      "text": "Source: Net Market Share"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Net Market Share",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   397971,
+   6477000,
+   1659429,
+   246221
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457183,
+    1750060,
+    8232140,
+    4879340
+   ],
+   "chart_type": "pie",
+   "variant": "exploded",
+   "features": [
+    "curves",
+    "labels_inside",
+    "slice_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "exploded_slices",
+    "slice_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 15,
+     "share": 1.0
+    },
+    "white_text": {
+     "n": 7
+    },
+    "curves": {
+     "n": 12
+    },
+    "slice_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 194.29,
+     "T": 30.84,
+     "R": 444.1,
+     "B": 313.45,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "CENTURY GOTHIC",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.27
+   },
+   "series": [
+    {
+     "name": "Windows",
+     "color": "71B1CF"
+    },
+    {
+     "name": "XP Windows",
+     "color": "558BA7"
+    },
+    {
+     "name": "Other Mac",
+     "color": "915649"
+    },
+    {
+     "name": "#B4D28E",
+     "color": "B4D28E"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.21507,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Windows",
+       "value": null,
+       "share": null,
+       "color": "71B1CF",
+       "label": [
+        "Windows"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.2073,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "XP Windows",
+       "value": null,
+       "share": null,
+       "color": "558BA7",
+       "label": [
+        " XP",
+        "Windows"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.1714,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Windows",
+       "value": null,
+       "share": null,
+       "color": "8BC8D3",
+       "label": [
+        "Windows"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.11968,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Other Mac",
+       "value": null,
+       "share": null,
+       "color": "915649",
+       "label": [
+        "Other",
+        "Mac "
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.07861,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#B4D28E",
+       "value": null,
+       "share": null,
+       "color": "B4D28E",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.20794,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Windows",
+       "value": null,
+       "share": null,
+       "color": "39637E",
+       "label": [
+        "Windows 7"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "segment": [
+     {
+      "target": "s1_0",
+      "lines": [
+       " XP",
+       "Windows"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Windows"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "Other",
+       "Mac "
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Windows"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Windows 7"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "slice_label": [
+     {
+      "target": "s1_0",
+      "lines": [
+       "6%",
+       "8",
+       "8%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "10",
+       "27%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "6%",
+       "4%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "49%"
+      ],
+      "style": {
+       "font": "CENTURY GOTHIC",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "Windows ",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "slice_label": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.27,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 6
+    }
+   ],
+   "slices": [
+    {
+     "fill": "B4D28E",
+     "a0": -112.2143106287803,
+     "a1": -90.00009802343351,
+     "sweep": 22.214212605346788,
+     "share": 100.0
+    },
+    {
+     "fill": "915649",
+     "a0": -125.1395587562621,
+     "a1": -112.21426842795798,
+     "sweep": 12.92529032830413,
+     "share": 100.0
+    },
+    {
+     "fill": "8BC8D3",
+     "a0": -145.51758261917453,
+     "a1": -125.13955101564846,
+     "sweep": 20.37803160352607,
+     "share": 6.272856195097873
+    },
+    {
+     "fill": "558BA7",
+     "a0": -175.50858949179704,
+     "a1": -145.51758658319497,
+     "sweep": 29.99100290860207,
+     "share": 9.231963717235097
+    },
+    {
+     "fill": "71B1CF",
+     "a0": 88.07377039669827,
+     "a1": 184.49137560734485,
+     "sweep": 96.41760521064658,
+     "share": 29.67969546467151
+    },
+    {
+     "fill": "39637E",
+     "a0": -90.00011202679654,
+     "a1": 88.07374193512605,
+     "sweep": 178.0738539619226,
+     "share": 54.81548462299552
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "spec generate_ok is False"
+  ]
+ }
+}

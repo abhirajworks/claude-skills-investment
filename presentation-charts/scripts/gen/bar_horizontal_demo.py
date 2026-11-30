@@ -37,7 +37,7 @@ def add_extras(ch, axis_title=None, ref_line=None, side_columns=None, label_pt=N
                   appended to the label unless the label already shows it); the value scale covers the value
     side_columns  [{header, values}]: text columns right of the bars, one value per row (numbers centred, words left)"""
     pt = float(label_pt) if label_pt else None
-    if options:              # the user's the reference tool settings (ADR-0022): plot_area {L, T, R, B, unit 'pt'}, bar_gap, cluster_gap
+    if options:              # the user's gallery settings (ADR-0022): plot_area {L, T, R, B, unit 'pt'}, bar_gap, cluster_gap
         ch.setdefault('options', {}).update(options)
     labels = ch.setdefault('labels', {})
     pens = ch.setdefault('pens', [])
@@ -187,7 +187,7 @@ def write_deck(pages, fid='bar_horizontal_demo', out=None):
 
 def render_deck(deck, out_dir=None, lock_timeout=90.0):
     """render any deck of ours to slideNNN.png (1600x1200) with PowerPoint, one render at a time (render lock).
-    Returns the PNG folder. Exit code 3 = lock busy, 4 = render blocked (the reference tool Welcome dialog: a person closes it)."""
+    Returns the PNG folder. Exit code 3 = lock busy, 4 = render blocked (the the original charting tool Welcome dialog: a person closes it)."""
     import glob, subprocess
     from render_lock import RenderLock, LockBusy
     out_dir = out_dir or os.path.splitext(os.path.abspath(deck))[0]      # the PNG folder sits next to the deck
@@ -205,7 +205,7 @@ def render_deck(deck, out_dir=None, lock_timeout=90.0):
         print('RENDER BUSY:', ex, '-> run the command again'); sys.exit(3)
     n = len(glob.glob(os.path.join(out_dir, 'slide*.png')))
     if not n:
-        print('RENDER FAILED (PowerPoint may show the reference tool Welcome dialog; a person closes it, never a script)'); sys.exit(4)
+        print('RENDER FAILED (PowerPoint may show the the original charting tool Welcome dialog; a person closes it, never a script)'); sys.exit(4)
     print('rendered %d slides -> %s' % (n, out_dir))
     return out_dir
 

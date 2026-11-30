@@ -1,0 +1,1005 @@
+{
+ "slide": 198,
+ "chart_type": "bar_horizontal",
+ "variant": "dashboard",
+ "is_dashboard": true,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Technology Use by Generation"
+     }
+    ]
+   }
+  ],
+  "text": "Technology Use by Generation",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Millennials, the first generation of digital natives, are heavier users of technology than the generations that preceded them."
+     }
+    ]
+   }
+  ],
+  "text": "Millennials, the first generation of digital natives, are heavier users of technology than the generations that preceded them.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"/>"
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "latin": "Century Gothic",
+      "text": "Source: Pew Research Center"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Pew Research Center",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   381000,
+   6550968,
+   1858201,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    477649,
+    2060714,
+    3349728,
+    4707727
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "highlight_bar",
+    "labels_at_end",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "value_labels_end",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.22
+     ]
+    },
+    "labels_at_end": {
+     "rows": 4,
+     "labelled": 4
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Networking Site"
+     ]
+    },
+    "chart_titles": {
+     "texts": [
+      "Have a Profile on Social",
+      "Networking Site"
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "value_labels_end": {
+     "bars": 4,
+     "labelled": 4,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 4,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "A9ABAD",
+     "highlight": [
+      "287589"
+     ],
+     "bars": 1,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.35,
+     "T": 38.5,
+     "R": 236.69,
+     "B": 352.24,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.22
+   },
+   "series": [
+    {
+     "name": "#287589",
+     "color": "287589"
+    },
+    {
+     "name": "#A9ABAD",
+     "color": "A9ABAD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Millennials"
+     ],
+     "total": [
+      "75%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#287589",
+       "value": 75.0003,
+       "share": null,
+       "color": "287589",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Gen X"
+     ],
+     "total": [
+      "50%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#A9ABAD",
+       "value": 49.9999,
+       "share": null,
+       "color": "A9ABAD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Baby Boomer"
+     ],
+     "total": [
+      "30%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#A9ABAD",
+       "value": 29.9999,
+       "share": null,
+       "color": "A9ABAD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": [
+      "Silent"
+     ],
+     "total": [
+      "6%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#A9ABAD",
+       "value": 5.9999,
+       "share": null,
+       "color": "A9ABAD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s3",
+      "lines": [
+       "Silent"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Baby Boomer"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Gen X"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "Millennials"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_end": [
+     {
+      "target": "s3",
+      "lines": [
+       "6%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "30%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "50%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "75%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Have a Profile on Social",
+       "Networking Site"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    2819400,
+    2057400,
+    3349728,
+    4707727
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "axis_line",
+    "axis_title",
+    "chart_titles",
+    "highlight_bar",
+    "labels_at_end",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "value_labels_end",
+    "chart_titles"
+   ],
+   "options": {
+    "axis_line": {
+     "count": 1,
+     "width_pt": [
+      1.22
+     ]
+    },
+    "labels_at_end": {
+     "rows": 4,
+     "labelled": 4
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "from Home "
+     ]
+    },
+    "chart_titles": {
+     "texts": [
+      "Use Wireless Internet Away",
+      "from Home "
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "value_labels_end": {
+     "bars": 4,
+     "labelled": 4,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 4,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "A9ABAD",
+     "highlight": [
+      "1E6477"
+     ],
+     "bars": 1,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.35,
+     "T": 38.5,
+     "R": 210.81,
+     "B": 352.24,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.22
+   },
+   "series": [
+    {
+     "name": "#1E6477",
+     "color": "1E6477"
+    },
+    {
+     "name": "#A9ABAD",
+     "color": "A9ABAD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "62%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#1E6477",
+       "value": 62.0001,
+       "share": null,
+       "color": "1E6477",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "48%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#A9ABAD",
+       "value": 48.0001,
+       "share": null,
+       "color": "A9ABAD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "35%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#A9ABAD",
+       "value": 34.9999,
+       "share": null,
+       "color": "A9ABAD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "11%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#A9ABAD",
+       "value": 10.9999,
+       "share": null,
+       "color": "A9ABAD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_end": [
+     {
+      "target": "s3",
+      "lines": [
+       "11%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "35%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "48%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "62%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Use Wireless Internet Away",
+       "from Home "
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    },
+    {
+     "role": "axis",
+     "color": "000000",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 1
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  },
+  {
+   "placement_emu": [
+    4953000,
+    2057400,
+    3349728,
+    4707727
+   ],
+   "chart_type": "bar_horizontal",
+   "variant": "sub_chart",
+   "features": [
+    "chart_titles",
+    "highlight_bar",
+    "labels_at_end",
+    "value_labels_end"
+   ],
+   "semantic": [
+    "highlight_bar",
+    "value_labels_end",
+    "chart_titles"
+   ],
+   "options": {
+    "labels_at_end": {
+     "rows": 4,
+     "labelled": 4
+    },
+    "chart_titles": {
+     "texts": [
+      "Sleep with a Cell Phone "
+     ],
+     "bold": false,
+     "derived": true
+    },
+    "value_labels_end": {
+     "bars": 4,
+     "labelled": 4,
+     "derived": true
+    },
+    "sorted_desc": {
+     "key": "length",
+     "n": 4,
+     "derived": true
+    },
+    "highlight_bar": {
+     "base": "A9ABAD",
+     "highlight": [
+      "1E6477"
+     ],
+     "bars": 1,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 87.35,
+     "T": 38.5,
+     "R": 224.35,
+     "B": 352.24,
+     "unit": "pt"
+    },
+    "bar_gap": 0.4999,
+    "settings_source": "measured"
+   },
+   "orientation": "h",
+   "style": {
+    "font": "VERDANA",
+    "label_pt": 11.0,
+    "separator_width_pt": 1.22
+   },
+   "series": [
+    {
+     "name": "#1E6477",
+     "color": "1E6477"
+    },
+    {
+     "name": "#A9ABAD",
+     "color": "A9ABAD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": [
+      "86%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "#1E6477",
+       "value": 86.0,
+       "share": null,
+       "color": "1E6477",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": [
+      "68%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#A9ABAD",
+       "value": 68.0003,
+       "share": null,
+       "color": "A9ABAD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": [
+      "50%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "#A9ABAD",
+       "value": 49.9999,
+       "share": null,
+       "color": "A9ABAD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": [
+      "20%"
+     ],
+     "width": 0.25,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "#A9ABAD",
+       "value": 19.9998,
+       "share": null,
+       "color": "A9ABAD",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "stack_end": [
+     {
+      "target": "s3",
+      "lines": [
+       "20%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "50%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "68%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0",
+      "lines": [
+       "86%"
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Sleep with a Cell Phone "
+      ],
+      "style": {
+       "font": "VERDANA",
+       "size_pt": 11.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_end": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.22,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 16
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

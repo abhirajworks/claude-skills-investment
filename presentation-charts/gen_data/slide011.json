@@ -1,0 +1,779 @@
+{
+ "slide": 11,
+ "chart_type": "stacked_column_100",
+ "variant": "profile",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Apple Revenue and Expense Profile"
+     }
+    ]
+   }
+  ],
+  "text": "Apple Revenue and Expense Profile",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "The iPhone contributes 62% of Apple’s sales. Services account for 13%, which is higher than Macs, iPads or other products."
+     }
+    ]
+   }
+  ],
+  "text": "The iPhone contributes 62% of Apple’s sales. Services account for 13%, which is higher than Macs, iPads or other products.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1143000,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: Company information"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Company information",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"none\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   437326,
+   6586330,
+   1710725,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    509023,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "profile",
+   "features": [
+    "axis_title",
+    "col_totals",
+    "gap_columns",
+    "labels_above",
+    "labels_inside",
+    "one_hue_per_column",
+    "profile_columns",
+    "seg_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "profile_columns",
+    "col_totals",
+    "seg_labels_name_pct",
+    "gap_columns"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 16,
+     "share": 0.7
+    },
+    "labels_above": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "white_text": {
+     "n": 8
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "axis_title": {
+     "n": 1,
+     "texts": [
+      "Results for 3 Months Ended December 29, 2018"
+     ]
+    },
+    "one_hue_per_column": {
+     "stacks": 2,
+     "hues": 2
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 8,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 16.2,
+     "T": 49.18,
+     "R": 635.24,
+     "B": 355.77,
+     "unit": "pt"
+    },
+    "bar_gap": 0.2001,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "iPhone",
+     "color": "164145"
+    },
+    {
+     "name": "Services",
+     "color": "27717A"
+    },
+    {
+     "name": "Mac",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Wearables, Home and Accessories",
+     "color": "43C2D1"
+    },
+    {
+     "name": "iPad",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Americas",
+     "color": "405019"
+    },
+    {
+     "name": "Europe",
+     "color": "586B22"
+    },
+    {
+     "name": "Greater China",
+     "color": "7C9930"
+    },
+    {
+     "name": "Rest of Asia Pacific",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Japan",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Cost of Product Sales",
+     "color": "55565A"
+    },
+    {
+     "name": "Selling, General and Administrative",
+     "color": "77777A"
+    },
+    {
+     "name": "Cost of Services Sales",
+     "color": "B3B2B1"
+    },
+    {
+     "name": "Research and Development",
+     "color": "DBD9D6"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Net Sales by Category"
+     ],
+     "total": [
+      "$84B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": 84.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "iPhone",
+       "value": 51.791,
+       "share": 0.61656,
+       "color": "164145",
+       "label": [
+        "iPhone 62%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Services",
+       "value": 10.8352,
+       "share": 0.12899,
+       "color": "27717A",
+       "label": [
+        "Services 13%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Mac",
+       "value": 7.3886,
+       "share": 0.08796,
+       "color": "3AA6B3",
+       "label": [
+        "Mac 9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Wearables, Home and Accessories",
+       "value": 7.2811,
+       "share": 0.08668,
+       "color": "43C2D1",
+       "label": [
+        "Wearables, Home and Accessories",
+        "9%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "iPad",
+       "value": 6.704,
+       "share": 0.07981,
+       "color": "69EAFA",
+       "label": [
+        "iPad 8%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Net Sales by Geography"
+     ],
+     "total": [
+      "$84B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": 84.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Americas",
+       "value": 36.8046,
+       "share": 0.43815,
+       "color": "405019",
+       "label": [
+        "Americas 44%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Europe",
+       "value": 20.2885,
+       "share": 0.24153,
+       "color": "586B22",
+       "label": [
+        "Europe 24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Greater China",
+       "value": 13.1208,
+       "share": 0.1562,
+       "color": "7C9930",
+       "label": [
+        "Greater China 16%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Rest of Asia Pacific",
+       "value": 6.9023,
+       "share": 0.08217,
+       "color": "A9CF41",
+       "label": [
+        "Rest of Asia Pacific 8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Japan",
+       "value": 6.8846,
+       "share": 0.08196,
+       "color": "C4EB5E",
+       "label": [
+        "Japan 8%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Expenses"
+     ],
+     "total": [
+      "$61B"
+     ],
+     "width": 0.33333,
+     "width_kind": "relative",
+     "total_label_value": 61.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Cost of Product Sales",
+       "value": 48.2669,
+       "share": 0.79126,
+       "color": "55565A",
+       "label": [
+        "Cost of Product Sales 79%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Selling, General and Administrative",
+       "value": 4.7861,
+       "share": 0.07846,
+       "color": "77777A",
+       "label": [
+        "Selling, General and Administrative",
+        "8%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_2",
+       "series": "Cost of Services Sales",
+       "value": 4.0431,
+       "share": 0.06628,
+       "color": "B3B2B1",
+       "label": [
+        "Cost of Services Sales 7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_3",
+       "series": "Research and Development",
+       "value": 3.904,
+       "share": 0.064,
+       "color": "DBD9D6",
+       "label": [
+        "Research and Development 6%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Net Sales by Category"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Net Sales by Geography"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Expenses"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "iPhone 62%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Mac 9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "iPad 8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Wearables, Home and Accessories",
+       "9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Services 13%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Americas 44%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Europe 24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Greater China 16%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Japan 8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Rest of Asia Pacific 8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Cost of Product Sales 79%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_2",
+      "lines": [
+       "Cost of Services Sales 7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_3",
+      "lines": [
+       "Research and Development 6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Selling, General and Administrative",
+       "8%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "$84B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "$84B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "$61B"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "Results for 3 Months Ended December 29, 2018"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s0"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "$",
+     "sign": "",
+     "suffix": "B",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 56
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

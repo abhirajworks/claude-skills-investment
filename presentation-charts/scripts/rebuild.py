@@ -23,8 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fonts import PPT_NAME, advance
 
 W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-import unpack_data as _UD  # noqa: E402
-SRC = _UD.template_path(W)  # upload version: rebuilt from reference/template_parts.json
+SRC = os.path.join(W, 'reference', 'template.pptx')  # team copy: gallery master, layouts and theme, no slides
 A = 'http://schemas.openxmlformats.org/drawingml/2006/main'
 R = 'http://schemas.openxmlformats.org/officeDocument/2006/relationships'
 FIT = {}
@@ -225,7 +224,7 @@ def add_label(slide, ox, oy, L, name):
     r.font.color.rgb = RGBColor.from_string(L['color'] or '000000')
     if abs(fspc) >= 0.01:
         r._r.get_or_add_rPr().set('spc', str(int(round(fspc * 100))))
-    # grill-3 Q3: The reference tool draws some strings 2-3 times at one origin (strike_count). One text box is drawn, and the darker
+    # grill-3 Q3: gallery draws some strings 2-3 times at one origin (strike_count). One text box is drawn, and the darker
     # overdrawn ink is emulated by a thin same-colour glyph outline: STRIKE_PT per extra strike (src/overdraw_ink.py)
     sc = L.get('strike_count', 1)
     if sc > 1 and STRIKE_PT > 0:
@@ -315,7 +314,7 @@ def keep_many(prs, ns):
 
 
 def rebuild_deck(ns, out):
-    """One deck holding every slide in ns (original order). One PowerPoint open renders them all (the reference-tool add-in's welcome
+    """One deck holding every slide in ns (original order). One PowerPoint open renders them all (the charting add-in's welcome
     dialog appears once per Presentations.Open, so batching removes N-1 blocking dialogs)."""
     ns = sorted(ns)
     prs = Presentation(SRC)

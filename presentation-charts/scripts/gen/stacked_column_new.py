@@ -58,11 +58,11 @@ def _series_list(series, colors):
 
 
 def _plot_area(pa):
-    """the user's the reference tool plot-area setting (ADR-0022): {L, T, R, B} edge positions in pt from the chart box's top-left
-    (unit 'pt' is added), or a template name 'ref_default' | 'compact' | 'fill'. layout.compute uses it exactly."""
+    """the user's gallery plot-area setting (ADR-0022): {L, T, R, B} edge positions in pt from the chart box's top-left
+    (unit 'pt' is added), or a template name 'mekko_default' | 'compact' | 'fill'. layout.compute uses it exactly."""
     if isinstance(pa, str):
-        if pa not in ('ref_default', 'compact', 'fill'):
-            raise ValueError('plot_area must be {L, T, R, B} in pt or ref_default | compact | fill, not %r' % pa)
+        if pa not in ('mekko_default', 'compact', 'fill'):
+            raise ValueError('plot_area must be {L, T, R, B} in pt or mekko_default | compact | fill, not %r' % pa)
         return pa
     if not isinstance(pa, dict) or not all(isinstance(pa.get(e), (int, float)) for e in ('L', 'T', 'R', 'B')):
         raise ValueError('plot_area must be {"L", "T", "R", "B"} numbers in pt')
@@ -80,7 +80,7 @@ def make_record(categories, series, values=None, fmt=None, *, colors=None, total
     series      list of names (or {name, color}), or the {name: [values]} dict itself (then omit values); the first series is at the bottom of each stack (negatives go below 0)
     values      {series name: [one value per category]}  or  [[...per category] per series]   (None / 0 = no segment)
     fmt         '$#,##0.0B' | {prefix, suffix, decimals, thousands} | None  - used for labels, totals and axis
-    colors      series colours (hex) when series are plain names; default = the reference tool ramp
+    colors      series colours (hex) when series are plain names; default = gallery ramp
     totals      label above each stack (mixed-sign stacks: positive sum above, negative sum below the stack)
     seg_labels  value label inside each segment that fits (tiny segments are suppressed, B1)
     legend      'auto' (when more than one series), 'right', 'bottom', None
@@ -296,7 +296,7 @@ def make_breakout(stacks, breakout_from, fmt='0', *, label='name_pct', colors=No
     breakout_from   name of the segment of stack 0 that stack 1 breaks out (a list of names for a chain)
     fmt             number format of values and totals ('0', '$#,##0M', ...)
     label           'name_pct' (Cable 38%) | 'name_value' | 'name' | 'value' | 'pct' | None - one line, centred in the segment
-    colors          colours of stack 0's segments (default: the reference-tool ramp); the broken-out column uses shades of the hue of the
+    colors          colours of stack 0's segments (default: the gallery ramp); the broken-out column uses shades of the hue of the
                     segment it breaks out
     totals          True: the stack sum above each column in fmt; or a list of strings (one per stack)
     axis            True: value axis 0..100 % of each stack
@@ -411,8 +411,8 @@ def render_new(chart, title='', subtitle='', source='', name='stacked_column_new
     import stacked_column as SC
     prs = C.new_deck()
     pg = make_page(chart, title, subtitle, source)
-    if title:                       # one-line title like the gallery: a long title is set smaller (mosaic_furniture)
-        import mosaic_furniture as MF
+    if title:                       # one-line title like the gallery: a long title is set smaller (marimekko_furniture)
+        import marimekko_furniture as MF
         sz = MF.title_size(title)
         if sz < MF.TITLE_PT:
             for para in pg['title'].get('paras') or []:

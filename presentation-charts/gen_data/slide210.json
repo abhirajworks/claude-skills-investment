@@ -1,0 +1,545 @@
+{
+ "slide": 210,
+ "chart_type": "pie",
+ "variant": "donut",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Coffee Production by Country"
+     }
+    ]
+   }
+  ],
+  "text": "Coffee Production by Country",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   228600,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Five countries produced almost ¾ of the world’s coffee. Brazil’s 63.4M bags alone accounted for 37% of 2020 output."
+     }
+    ]
+   }
+  ],
+  "text": "Five countries produced almost ¾ of the world’s coffee. Brazil’s 63.4M bags alone accounted for 37% of 2020 output.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1001621,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: International Coffee Organization as reported in "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.visualcapitalist.com/worlds-top-coffee-producing-countries/",
+      "text": "Visual Capitalist"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: International Coffee Organization as reported in Visual Capitalist",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   533400,
+   6518702,
+   4114800,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    457200,
+    1524000,
+    8229600,
+    4882896
+   ],
+   "chart_type": "pie",
+   "variant": "donut",
+   "features": [
+    "axis_title",
+    "curves",
+    "grand_total",
+    "labels_above",
+    "labels_inside"
+   ],
+   "semantic": [
+    "grand_total",
+    "slice_labels_outside"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 19,
+     "share": 0.86
+    },
+    "curves": {
+     "n": 14
+    },
+    "grand_total": {
+     "texts": [
+      "Total 2020 Coffee",
+      "Production =",
+      "169.6M 60-kg Bags "
+     ],
+     "placement": [
+      "ring_centre"
+     ]
+    },
+    "axis_title": {
+     "n": 2,
+     "texts": [
+      "7.3M",
+      "(4%)"
+     ]
+    },
+    "labels_above": {
+     "aliases": [
+      "slice_labels_outside"
+     ],
+     "params": {
+      "side": "outside_ring"
+     }
+    },
+    "negatives": {
+     "labels": [
+      "(26%)",
+      "(17%)",
+      "(37%)",
+      "(7%)"
+     ],
+     "both_sides_of_zero": false,
+     "derived": true
+    },
+    "slice_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "plot_area": {
+     "L": 142.43,
+     "T": 14.23,
+     "R": 504.6,
+     "B": 383.38,
+     "unit": "pt"
+    },
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 12.0,
+    "separator_width_pt": 0.75
+   },
+   "series": [
+    {
+     "name": "Rest of World",
+     "color": "B2B2B2"
+    },
+    {
+     "name": "#164145",
+     "color": "164145"
+    },
+    {
+     "name": "Indonesia",
+     "color": "FF664D"
+    },
+    {
+     "name": "Colombia",
+     "color": "FF9C52"
+    },
+    {
+     "name": "#6E7A9C",
+     "color": "6E7A9C"
+    },
+    {
+     "name": "Vietnam",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Brazil",
+     "color": "43C2D1"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": null,
+     "total": null,
+     "width": 0.1839,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Rest of World",
+       "value": null,
+       "share": null,
+       "color": "B2B2B2",
+       "label": [
+        "Rest of",
+        "World",
+        "43.6M",
+        "(26%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": null,
+     "total": null,
+     "width": 0.11129,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "#164145",
+       "value": null,
+       "share": null,
+       "color": "164145",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": null,
+     "total": null,
+     "width": 0.11458,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "Indonesia",
+       "value": null,
+       "share": null,
+       "color": "FF664D",
+       "label": [
+        "Indonesia"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "category": null,
+     "total": null,
+     "width": 0.12132,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s3_0",
+       "series": "Colombia",
+       "value": null,
+       "share": null,
+       "color": "FF9C52",
+       "label": [
+        "12.0M",
+        "(7%)",
+        "Colombia",
+        "14.3M",
+        "(8%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "category": null,
+     "total": null,
+     "width": 0.11133,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s4_0",
+       "series": "#6E7A9C",
+       "value": null,
+       "share": null,
+       "color": "6E7A9C",
+       "label": null,
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "category": null,
+     "total": null,
+     "width": 0.17791,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s5_0",
+       "series": "Vietnam",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Vietnam",
+        "29.0M",
+        "(17%)"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "category": null,
+     "total": null,
+     "width": 0.17967,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s6_0",
+       "series": "Brazil",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "Brazil",
+        "63.4M",
+        "(37%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Rest of",
+       "World",
+       "43.6M",
+       "(26%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s5_0",
+      "lines": [
+       "Vietnam",
+       "29.0M",
+       "(17%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s6_0",
+      "lines": [
+       "Brazil",
+       "63.4M",
+       "(37%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "Indonesia"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s3_0",
+      "lines": [
+       "12.0M",
+       "(7%)",
+       "Colombia",
+       "14.3M",
+       "(8%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": "s6_0",
+      "lines": [
+       "Total 2020 Coffee",
+       "Production =",
+       "169.6M 60-kg Bags "
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "free": [
+     {
+      "target": null,
+      "lines": [
+       "Ethiopia"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ],
+    "axis_title": [
+     {
+      "target": null,
+      "lines": [
+       "7.3M",
+       "(4%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "near_stack": "s1"
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 1,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 7
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "1 free strings (no role)",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "1 free strings (no role)",
+   "spec generate_ok is False"
+  ]
+ }
+}

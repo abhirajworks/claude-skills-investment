@@ -1,0 +1,679 @@
+{
+ "slide": 221,
+ "chart_type": "stacked_column_100",
+ "variant": "single_column",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Unconnected from the Internet"
+     }
+    ]
+   }
+  ],
+  "text": "Unconnected from the Internet",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   305307,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Most of the 3+ billion internet unconnected are in Asia and Africa. Regional adoption rates vary widely, from 71% in Eastern Asia to 24% in Eastern Africa. "
+     }
+    ]
+   }
+  ],
+  "text": "Most of the 3+ billion internet unconnected are in Asia and Africa. Regional adoption rates vary widely, from 71% in Eastern Asia to 24% in Eastern Africa. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1215795,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1200"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "1200"
+      },
+      "hlink": "https://datareportal.com/reports/digital-2021-global-overview-report",
+      "text": "Digital 2021: Global Overview Report"
+     }
+    ],
+    "end_rPr": {
+     "sz": "1200"
+    }
+   }
+  ],
+  "text": "Source: Digital 2021: Global Overview Report",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   482480,
+   6489709,
+   6094489,
+   276999
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_100",
+   "variant": "single_column",
+   "features": [
+    "bold_text",
+    "col_totals",
+    "labels_inside",
+    "seg_labels_name_value_pct",
+    "side_column",
+    "side_total_value",
+    "underlined_text",
+    "white_text"
+   ],
+   "semantic": [
+    "single_column",
+    "side_column",
+    "col_totals",
+    "seg_labels_name_value_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 7,
+     "share": 0.41
+    },
+    "bold_text": {
+     "n": 1,
+     "examples": [
+      "64%"
+     ]
+    },
+    "underlined_text": {
+     "n": 1,
+     "examples": [
+      "Adoption Rate"
+     ]
+    },
+    "white_text": {
+     "n": 2
+    },
+    "side_column": {
+     "n": 1,
+     "columns": [
+      {
+       "kind": "values",
+       "side": "right",
+       "header": null,
+       "cells": [
+        {
+         "text": "26%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_5"
+         },
+         "bold": false
+        },
+        {
+         "text": "69%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_4"
+         },
+         "bold": false
+        },
+        {
+         "text": "41%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_3"
+         },
+         "bold": false
+        },
+        {
+         "text": "24%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_2"
+         },
+         "bold": false
+        },
+        {
+         "text": "71%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_1"
+         },
+         "bold": false
+        },
+        {
+         "text": "42%",
+         "anchor": {
+          "stack": "s0",
+          "segment": "s0_0"
+         },
+         "bold": false
+        }
+       ],
+       "total": {
+        "text": "64%",
+        "rule": true,
+        "caption": null
+       }
+      }
+     ]
+    },
+    "side_total_value": {
+     "count": 1,
+     "totals": [
+      {
+       "text": "64%",
+       "rule": true,
+       "caption": null
+      }
+     ],
+     "derived": true
+    },
+    "table_columns_right": {
+     "cells": 8,
+     "columns": 2,
+     "derived": true
+    },
+    "seg_labels_name_value_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "value",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 2,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 11.02,
+     "T": 61.47,
+     "R": 525.04,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 12.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "Southern Asia",
+     "color": "27717A"
+    },
+    {
+     "name": "Eastern Asia",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Eastern Africa",
+     "color": "7C9930"
+    },
+    {
+     "name": "Western Africa",
+     "color": "A9CF41"
+    },
+    {
+     "name": "South-Eastern Asia",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Middle Africa",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Other Regions",
+     "color": "DDDDDD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Number of People (in Millions) in Each Region Not Connected to the Internet"
+     ],
+     "total": [
+      "3,112M"
+     ],
+     "width": 1.0,
+     "width_kind": "relative",
+     "total_label_value": 3112.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Southern Asia",
+       "value": 1126.015,
+       "share": 0.36183,
+       "color": "27717A",
+       "label": [
+        "Southern Asia 1,126M (36%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Eastern Asia",
+       "value": 493.003,
+       "share": 0.15842,
+       "color": "3AA6B3",
+       "label": [
+        "Eastern Asia 493M (16%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Eastern Africa",
+       "value": 339.986,
+       "share": 0.10925,
+       "color": "7C9930",
+       "label": [
+        "Eastern Africa 340M (11%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Western Africa",
+       "value": 239.0016,
+       "share": 0.0768,
+       "color": "A9CF41",
+       "label": [
+        "Western Africa 239M (8%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "South-Eastern Asia",
+       "value": 207.0102,
+       "share": 0.06652,
+       "color": "69EAFA",
+       "label": [
+        "South-Eastern Asia 207M (7%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Middle Africa",
+       "value": 134.0027,
+       "share": 0.04306,
+       "color": "C4EB5E",
+       "label": [
+        "Middle Africa 134M (4%)"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_6",
+       "series": "Other Regions",
+       "value": 573.0126,
+       "share": 0.18413,
+       "color": "DDDDDD",
+       "label": [
+        "Other Regions 573M (18%)"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Number of People (in Millions) in Each Region Not Connected to the Internet"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "Southern Asia 1,126M (36%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "Eastern Asia 493M (16%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Eastern Africa 340M (11%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Western Africa 239M (8%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Middle Africa 134M (4%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "South-Eastern Asia 207M (7%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_6",
+      "lines": [
+       "Other Regions 573M (18%)"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "3,112M"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "side_column_cell": [
+     {
+      "target": null,
+      "lines": [
+       "26%",
+       "69%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "41%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 1,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 2,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "71%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 3,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "42%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 4,
+       "stack": "s0"
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "64%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": true,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 5,
+       "stack": "s0"
+      }
+     }
+    ],
+    "side_column_header": [
+     {
+      "target": null,
+      "lines": [
+       "Adoption Rate"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": true,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "M",
+     "thousands": ",",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 28
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}

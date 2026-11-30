@@ -1,0 +1,603 @@
+{
+ "slide": 211,
+ "chart_type": "stacked_column_breakout",
+ "variant": "plain",
+ "is_dashboard": false,
+ "layout": "slideLayout12.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "TV and Streaming Snapshot"
+     }
+    ]
+   }
+  ],
+  "text": "TV and Streaming Snapshot",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   228600,
+   8229600,
+   990600
+  ]
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {},
+      "text": "Streaming made up 28% of total television watching, placing it between cable and broadcast. Netflix was the most watched streaming service."
+     }
+    ]
+   }
+  ],
+  "text": "Streaming made up 28% of total television watching, placing it between cable and broadcast. Netflix was the most watched streaming service.",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1001621,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.nielsen.com/us/en/insights/article/2021/back-to-school-presses-pause-on-streamings-gains-according-to-the-gauge/?utm_campaign=Corporate_Marketing&utm_medium=Email&utm_source=SFMC&utm_content=Newswire_Newsletter&utm_id=09_22_2021",
+      "text": "Nielsen"
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": ", US data for August 2021"
+     }
+    ]
+   }
+  ],
+  "text": "Source: Nielsen, US data for August 2021",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" lIns=\"0\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   533400,
+   6518702,
+   3182697,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    455930,
+    1598930,
+    8232140,
+    4879340
+   ],
+   "chart_type": "stacked_column_breakout",
+   "variant": "plain",
+   "features": [
+    "breakout_lines",
+    "labels_inside",
+    "seg_labels_name_pct",
+    "white_text"
+   ],
+   "semantic": [
+    "seg_labels_name_pct"
+   ],
+   "options": {
+    "labels_inside": {
+     "n": 10,
+     "share": 0.71
+    },
+    "white_text": {
+     "n": 2
+    },
+    "breakout_lines": {
+     "count": 2,
+     "width_pt": [
+      0.5
+     ],
+     "dash": [
+      "dash"
+     ],
+     "color": [
+      "000000"
+     ],
+     "geometry": {
+      "sloped": 2
+     },
+     "pen_class": "breakout_line"
+    },
+    "seg_labels_name_pct": {
+     "derived": true,
+     "content": [
+      "name",
+      "pct"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 2,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 5.19,
+     "T": 61.47,
+     "R": 639.77,
+     "B": 311.2,
+     "unit": "pt"
+    },
+    "bar_gap": 0.5,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 12.0,
+    "separator_width_pt": 0.75
+   },
+   "series": [
+    {
+     "name": "Cable",
+     "color": "A9CF41"
+    },
+    {
+     "name": "Streaming",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Broadcast",
+     "color": "FF664D"
+    },
+    {
+     "name": "Other",
+     "color": "B2B2B2"
+    },
+    {
+     "name": "Netflix",
+     "color": "164145"
+    },
+    {
+     "name": "YouTube¹",
+     "color": "27717A"
+    },
+    {
+     "name": "hulu²",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "prime video",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Disney+",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Other Streaming",
+     "color": "DDDDDD"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Streaming and TV Watching"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "Cable",
+       "value": null,
+       "share": null,
+       "color": "A9CF41",
+       "label": [
+        "Cable 38%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "Streaming",
+       "value": null,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "Streaming 28%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Broadcast",
+       "value": null,
+       "share": null,
+       "color": "FF664D",
+       "label": [
+        "Broadcast 24%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Other",
+       "value": null,
+       "share": null,
+       "color": "B2B2B2",
+       "label": [
+        "Other 10%"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Streaming Breakdown ¹YouTube includes YouTubeTV"
+     ],
+     "total": null,
+     "width": 0.5,
+     "width_kind": "relative",
+     "total_label_value": null,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Netflix",
+       "value": null,
+       "share": null,
+       "color": "164145",
+       "label": [
+        "Netflix 7%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "YouTube¹",
+       "value": null,
+       "share": null,
+       "color": "27717A",
+       "label": [
+        "YouTube¹ 6%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "hulu²",
+       "value": null,
+       "share": null,
+       "color": "3AA6B3",
+       "label": [
+        "hulu² 3%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "prime video",
+       "value": null,
+       "share": null,
+       "color": "43C2D1",
+       "label": [
+        "prime video 2%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "Disney+",
+       "value": null,
+       "share": null,
+       "color": "69EAFA",
+       "label": [
+        "Disney+ 2%"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Other Streaming",
+       "value": null,
+       "share": null,
+       "color": "DDDDDD",
+       "label": [
+        "Other Streaming 9%"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": null,
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Streaming and TV Watching"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Streaming Breakdown",
+       "¹YouTube includes YouTubeTV"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "²hulu includes Hulu Live"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_1",
+      "lines": [
+       "Streaming 28%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Broadcast 24%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_0",
+      "lines": [
+       "Cable 38%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Other 10%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Netflix 7%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "YouTube¹ 6%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "hulu² 3%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "prime video 2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "Disney+ 2%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Other Streaming 9%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 12.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "Streaming ",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 0.75,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 40
+    },
+    {
+     "role": "connector",
+     "color": "000000",
+     "width_pt": 0.5,
+     "dash": "dash",
+     "dash_pattern": null,
+     "count": 2
+    }
+   ],
+   "extract": {
+    "status": "partial",
+    "problems": [
+     "segment s0_0 has no value",
+     "segment s0_1 has no value",
+     "segment s0_2 has no value",
+     "segment s0_3 has no value",
+     "segment s1_0 has no value",
+     "segment s1_1 has no value",
+     "segment s1_2 has no value",
+     "segment s1_3 has no value",
+     "segment s1_4 has no value",
+     "segment s1_5 has no value",
+     "values recovered for 0 of 10 items",
+     "spec generate_ok is False"
+    ]
+   }
+  }
+ ],
+ "extract": {
+  "status": "partial",
+  "problems": [
+   "segment s0_0 has no value",
+   "segment s0_1 has no value",
+   "segment s0_2 has no value",
+   "segment s0_3 has no value",
+   "segment s1_0 has no value",
+   "segment s1_1 has no value",
+   "segment s1_2 has no value",
+   "segment s1_3 has no value",
+   "segment s1_4 has no value",
+   "segment s1_5 has no value",
+   "values recovered for 0 of 10 items",
+   "spec generate_ok is False"
+  ]
+ }
+}

@@ -1,0 +1,1051 @@
+{
+ "slide": 13,
+ "chart_type": "marimekko",
+ "variant": "value_labels",
+ "is_dashboard": false,
+ "layout": "slideLayout11.xml",
+ "title": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "3600"
+      },
+      "text": "Economics Nobel Laureates"
+     }
+    ]
+   }
+  ],
+  "text": "Economics Nobel Laureates",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:noAutofit/></a:bodyPr>"
+ },
+ "subtitle": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "1600"
+      },
+      "text": "Just under half of the 83 Nobel laureates in economics came from 6 U.S. universities. "
+     }
+    ]
+   }
+  ],
+  "text": "Just under half of the 83 Nobel laureates in economics came from 6 U.S. universities. ",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\"><a:normAutofit/></a:bodyPr>",
+  "xfrm_emu": [
+   457200,
+   1143000,
+   8229600,
+   685800
+  ]
+ },
+ "source": {
+  "paras": [
+   {
+    "pPr": {},
+    "runs": [
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "Source: "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.nobelprize.org/",
+      "text": "The Nobel Prize "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "text": "as compiled by "
+     },
+     {
+      "rPr": {
+       "sz": "900"
+      },
+      "hlink": "https://www.kaggle.com/nobelfoundation/nobel-laureates/version/1",
+      "text": "Kaggle"
+     }
+    ],
+    "end_rPr": {
+     "sz": "900"
+    }
+   }
+  ],
+  "text": "Source: The Nobel Prize as compiled by Kaggle",
+  "bodyPr_xml": "<a:bodyPr xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" wrap=\"square\" rtlCol=\"0\"><a:spAutoFit/></a:bodyPr>",
+  "xfrm_emu": [
+   408738,
+   6489709,
+   6664588,
+   230832
+  ]
+ },
+ "extras": [],
+ "charts": [
+  {
+   "placement_emu": [
+    408738,
+    1593527,
+    8229600,
+    4882896
+   ],
+   "chart_type": "marimekko",
+   "variant": "value_labels",
+   "features": [
+    "col_totals",
+    "data_rows",
+    "grand_total",
+    "labels_inside",
+    "one_hue_per_column",
+    "pct_of_total_row",
+    "seg_labels_name_value",
+    "value_axis_y",
+    "white_text",
+    "white_text_on_dark"
+   ],
+   "semantic": [
+    "seg_labels_name_value",
+    "white_text_on_dark",
+    "col_totals",
+    "grand_total",
+    "pct_of_total_row"
+   ],
+   "options": {
+    "value_axis_y": [
+     {
+      "n": 6,
+      "scale": "linear",
+      "pct": true,
+      "ticks": false,
+      "values": [
+       "0",
+       "20",
+       "40",
+       "60",
+       "80",
+       "100%"
+      ],
+      "position": "left",
+      "reversed": false
+     }
+    ],
+    "labels_inside": {
+     "n": 28,
+     "share": 0.62
+    },
+    "white_text": {
+     "n": 10
+    },
+    "grand_total": {
+     "texts": [
+      "Total = 83"
+     ],
+     "placement": [
+      "top_right"
+     ]
+    },
+    "col_totals": {
+     "stacks": 3,
+     "labelled": 3
+    },
+    "data_rows": {
+     "n": 1
+    },
+    "pct_of_total_row": {},
+    "one_hue_per_column": {
+     "stacks": 3,
+     "hues": 3
+    },
+    "seg_labels_name_value": {
+     "derived": true,
+     "content": [
+      "name",
+      "value"
+     ],
+     "source": "r6_labels"
+    },
+    "white_text_on_dark": {
+     "strings": 10,
+     "derived": true
+    },
+    "plot_area": {
+     "L": 31.75,
+     "T": 23.84,
+     "R": 599.4,
+     "B": 336.97,
+     "unit": "pt"
+    },
+    "bar_gap": 0.0,
+    "settings_source": "measured"
+   },
+   "orientation": "v",
+   "style": {
+    "font": "ARIAL",
+    "label_pt": 10.0,
+    "separator_width_pt": 1.5
+   },
+   "series": [
+    {
+     "name": "University of Chicago",
+     "color": "164145"
+    },
+    {
+     "name": "University of California",
+     "color": "27717A"
+    },
+    {
+     "name": "Harvard University",
+     "color": "43C2D1"
+    },
+    {
+     "name": "Princeton University",
+     "color": "3AA6B3"
+    },
+    {
+     "name": "Massachusetts Institute of Technology (MIT)",
+     "color": "69EAFA"
+    },
+    {
+     "name": "Columbia University",
+     "color": "BCF5FC"
+    },
+    {
+     "name": "Yale University",
+     "color": "405019"
+    },
+    {
+     "name": "Arizona State University",
+     "color": "586B22"
+    },
+    {
+     "name": "Stanford University",
+     "color": "7C9930"
+    },
+    {
+     "name": "Carnegie Mellon University",
+     "color": "A9CF41"
+    },
+    {
+     "name": "New York University",
+     "color": "C4EB5E"
+    },
+    {
+     "name": "Other",
+     "color": "CAC8C8"
+    },
+    {
+     "name": "University of Cambridge",
+     "color": "D98545"
+    }
+   ],
+   "stacks": [
+    {
+     "id": "s0",
+     "category": [
+      "Top 6"
+     ],
+     "total": [
+      "41"
+     ],
+     "width": 40.9996,
+     "width_kind": "value",
+     "total_label_value": 41.0,
+     "segments": [
+      {
+       "id": "s0_0",
+       "series": "University of Chicago",
+       "value": 11.9999,
+       "share": 0.29268,
+       "color": "164145",
+       "label": [
+        "University of Chicago",
+        "12"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_1",
+       "series": "University of California",
+       "value": 7.9999,
+       "share": 0.19512,
+       "color": "27717A",
+       "label": [
+        "University of California",
+        "8"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_2",
+       "series": "Harvard University",
+       "value": 5.9999,
+       "share": 0.14634,
+       "color": "43C2D1",
+       "label": [
+        "Harvard University",
+        "6"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_3",
+       "series": "Princeton University",
+       "value": 5.9999,
+       "share": 0.14634,
+       "color": "3AA6B3",
+       "label": [
+        "Princeton University",
+        "6"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_4",
+       "series": "Massachusetts Institute of Technology (MIT)",
+       "value": 5.0,
+       "share": 0.12195,
+       "color": "69EAFA",
+       "label": [
+        "Massachusetts Institute of Technology (MIT)",
+        "5"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s0_5",
+       "series": "Columbia University",
+       "value": 4.0,
+       "share": 0.09756,
+       "color": "BCF5FC",
+       "label": [
+        "Columbia University",
+        "4"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "category": [
+      "Rest of U.S."
+     ],
+     "total": [
+      "24"
+     ],
+     "width": 23.9997,
+     "width_kind": "value",
+     "total_label_value": 24.0,
+     "segments": [
+      {
+       "id": "s1_0",
+       "series": "Yale University",
+       "value": 3.0,
+       "share": 0.125,
+       "color": "405019",
+       "label": [
+        "Yale University",
+        "3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_1",
+       "series": "Arizona State University",
+       "value": 1.9999,
+       "share": 0.08333,
+       "color": "586B22",
+       "label": [
+        "Arizona State University",
+        "2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_2",
+       "series": "Stanford University",
+       "value": 1.9999,
+       "share": 0.08333,
+       "color": "7C9930",
+       "label": [
+        "Stanford University",
+        "2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_3",
+       "series": "Carnegie Mellon University",
+       "value": 1.9999,
+       "share": 0.08333,
+       "color": "A9CF41",
+       "label": [
+        "Carnegie Mellon University",
+        "2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_4",
+       "series": "New York University",
+       "value": 1.9999,
+       "share": 0.08333,
+       "color": "C4EB5E",
+       "label": [
+        "New York University",
+        "2"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s1_5",
+       "series": "Other",
+       "value": 13.0001,
+       "share": 0.54167,
+       "color": "CAC8C8",
+       "label": [
+        "Other",
+        "13"
+       ],
+       "hairline": false
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "category": [
+      "Rest of World"
+     ],
+     "total": [
+      "18"
+     ],
+     "width": 18.0002,
+     "width_kind": "value",
+     "total_label_value": 18.0,
+     "segments": [
+      {
+       "id": "s2_0",
+       "series": "University of Cambridge",
+       "value": 3.0001,
+       "share": 0.16667,
+       "color": "D98545",
+       "label": [
+        "University of Cambridge",
+        "3"
+       ],
+       "hairline": false
+      },
+      {
+       "id": "s2_1",
+       "series": "Other",
+       "value": 15.0001,
+       "share": 0.83334,
+       "color": "CAC8C8",
+       "label": [
+        "Other",
+        "15"
+       ],
+       "hairline": false
+      }
+     ]
+    }
+   ],
+   "value_axis": {
+    "orient": "y",
+    "pct": true,
+    "scale": "linear",
+    "ticks": [
+     {
+      "text": "0",
+      "value": 0.0
+     },
+     {
+      "text": "20",
+      "value": 20.0
+     },
+     {
+      "text": "40",
+      "value": 40.0
+     },
+     {
+      "text": "60",
+      "value": 60.0
+     },
+     {
+      "text": "80",
+      "value": 80.0
+     },
+     {
+      "text": "100%",
+      "value": 100.0
+     }
+    ]
+   },
+   "labels": {
+    "category": [
+     {
+      "target": "s0",
+      "lines": [
+       "Top 6"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "Rest of U.S."
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "Rest of World"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "segment": [
+     {
+      "target": "s0_0",
+      "lines": [
+       "University of Chicago",
+       "12"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_1",
+      "lines": [
+       "University of California",
+       "8"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_2",
+      "lines": [
+       "Harvard University",
+       "6"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_3",
+      "lines": [
+       "Princeton University",
+       "6"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_4",
+      "lines": [
+       "Massachusetts Institute of Technology (MIT)",
+       "5"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s0_5",
+      "lines": [
+       "Columbia University",
+       "4"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_0",
+      "lines": [
+       "Yale University",
+       "3"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_1",
+      "lines": [
+       "Arizona State University",
+       "2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_2",
+      "lines": [
+       "Stanford University",
+       "2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "FFFFFF",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_3",
+      "lines": [
+       "Carnegie Mellon University",
+       "2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_4",
+      "lines": [
+       "New York University",
+       "2"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1_5",
+      "lines": [
+       "Other",
+       "13"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_0",
+      "lines": [
+       "University of Cambridge",
+       "3"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2_1",
+      "lines": [
+       "Other",
+       "15"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_cell": [
+     {
+      "target": "s0",
+      "lines": [
+       "49%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "29%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "22%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "stack_top": [
+     {
+      "target": "s0",
+      "lines": [
+       "41"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s1",
+      "lines": [
+       "24"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": "s2",
+      "lines": [
+       "18"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "grand_total": [
+     {
+      "target": null,
+      "lines": [
+       "Total = 83"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "axis_tick": [
+     {
+      "target": null,
+      "lines": [
+       "100%"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "80"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "60"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "40"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "20"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     },
+     {
+      "target": null,
+      "lines": [
+       "0"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      }
+     }
+    ],
+    "data_row_caption": [
+     {
+      "target": null,
+      "lines": [
+       "% of total"
+      ],
+      "style": {
+       "font": "ARIAL",
+       "size_pt": 10.0,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "000000",
+       "angle_deg": 0.0
+      },
+      "anchor": {
+       "row": 0,
+       "stack": null
+      }
+     }
+    ]
+   },
+   "formats": {
+    "segment": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "stack_top": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "axis_tick": {
+     "decimals": 0,
+     "pct": false,
+     "prefix": "",
+     "sign": "",
+     "suffix": "",
+     "thousands": "",
+     "wrap": ""
+    },
+    "data_row_cell": {
+     "decimals": 0,
+     "pct": true,
+     "prefix": "",
+     "sign": "",
+     "suffix": "%",
+     "thousands": "",
+     "wrap": ""
+    }
+   },
+   "pens": [
+    {
+     "role": "separator",
+     "color": "FFFFFF",
+     "width_pt": 1.5,
+     "dash": "solid",
+     "dash_pattern": null,
+     "count": 57
+    }
+   ],
+   "extract": {
+    "status": "full",
+    "problems": []
+   }
+  }
+ ],
+ "extract": {
+  "status": "full",
+  "problems": []
+ }
+}
