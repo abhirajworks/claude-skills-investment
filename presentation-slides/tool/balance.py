@@ -50,7 +50,8 @@ def measure(png):
     return dict(band=band / 130, corner=min(quads), dark=dark, hues=hues)
 
 
-def faults(png):
+def faults(png, hue_limit=None):
+    """hue_limit: a chart slide may carry an ordered colour scale (a heat map, traffic lights), so it allows five."""
     m = measure(png)
     out = []
     if m["band"] > LIMITS["band"]:
@@ -62,7 +63,7 @@ def faults(png):
     if m["dark"] > LIMITS["dark"]:
         out.append(f"CROWDED: text and lines cover {m['dark']:.0%} of the page. Cut words, give the form more air, or split "
                    f"the slide")
-    if m["hues"] > LIMITS["hues"]:
+    if m["hues"] > (hue_limit or LIMITS["hues"]):
         out.append(f"TOO MANY COLOURS: {m['hues']} strong hues on the page. Keep the brand colour and one accent; "
                    f"grey out the rest (library/color_theory.md)")
     return out, m

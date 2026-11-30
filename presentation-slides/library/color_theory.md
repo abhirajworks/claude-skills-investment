@@ -50,5 +50,7 @@ brand colour; a second colour appears only where it carries a meaning.
 - Count the colours on the slide, not counting white, grey and black: one brand colour plus one accent is normal;
   three is the most. `tool/balance.py` prints `TOO MANY COLOURS` at four or more strong hues: 116 of 120 real
   consulting and bank pages use three or fewer.
+- An ordered colour scale (a heat map from red to green, traffic lights, quartile shading) carries one meaning,
+  so a chart slide may show up to five hues; the check allows five there. A scale still needs its key on the page.
 - The colours on charts made by presentation-charts are reset to the brand on a chart slide: the lit category in
   the brand colour, the rest grey, named losses in the accent.

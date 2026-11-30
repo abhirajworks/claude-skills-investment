@@ -611,8 +611,12 @@ def chart_pages(plan, items, brand, out, base):
         ss = src.slides[it.get("slide", 1) - 1]
         SW, SH = src.slide_width, src.slide_height
         keep = []
+        has_head = any(_re.match(r"gen_text_(head|heading)", sh.name or "") for sh in ss.shapes)
         for sh in ss.shapes:
             nm = sh.name or ""
+            if nm.startswith("gen_subtitle") and not has_head and sh.has_text_frame and sh.text_frame.text.strip():
+                keep.append(sh)                              # the unit line: "Share price, $" is information
+                continue
             if sh.is_placeholder or _re.match(r"gen_(title|subtitle|source)\b", nm):
                 continue
             top = Emu(sh.top).inches
@@ -656,10 +660,21 @@ def chart_pages(plan, items, brand, out, base):
         y1 = 6.35 if it.get("so_what") else 6.78
         # width sets the scale; the height may stretch a little more, so a wide chart form also fills the band
         # (bars and lines stretch well; text keeps the width scale)
-        f = min(Inches(x1 - x0) / bw, Inches(y1 - y0) / bh, 1.15)
+        f = min(Inches(x1 - x0) / bw, Inches(y1 - y0) / bh / 0.85, 1.15)
+        subs = [sh for sh in body if (sh.name or "").startswith("gen_subtitle")]
+        if subs and f < 0.9:                                  # the unit line would make the chart shrink: leave it out
+            keep = [sh for sh in keep if sh not in subs]
+            body = [sh for sh in body if sh not in subs] or keep
+            bx = min(sh.left for sh in body)
+            bx1 = max(sh.left + sh.width for sh in body)
+            by = min(sh.top for sh in body)
+            by1 = max(sh.top + sh.height for sh in body)
+            bw, bh = bx1 - bx, by1 - by
+            f = min(Inches(x1 - x0) / bw, Inches(y1 - y0) / bh / 0.85, 1.15)
         fy = min(Inches(y1 - y0) / bh, f * 1.35)
         ox = Inches(x0) + (Inches(x1 - x0) - bw * f) / 2
-        oy = Inches(y0)
+        # a chart shorter than the band sits a little below the title, not against it, so the spare room is shared
+        oy = Inches(y0) + max(0, Inches(y1 - y0) - bh * fy) * 0.4
         if panel_l is not None:                              # the title and tracker stop before the panel
             for shp in s.shapes:
                 if shp.left < Inches(panel_l) and shp.left + shp.width > Inches(panel_l - 0.25) and shp.top < Inches(1.2):
@@ -707,7 +722,28 @@ def chart_pages(plan, items, brand, out, base):
                     _, nr = s.part.get_or_add_image_part(_io.BytesIO(ss.part.rels[rid]._target.blob))
                     blip.set(qn("r:embed"), nr)
             s.shapes._spTree.insert_element_before(el, "p:extLst")
-        if smallest < 8:
+        placed = []
+        for el in list(s.shapes._spTree.iterchildren())[len(tmpl):]:
+            o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
+            if o_ is None or e_ is None or int(e_.get("cy")) >= Inches(5):
+                continue
+            txt = "".join(t_.text or "" for t_ in el.iter(qn("a:t"))).strip()
+            placed.append((int(o_.get("y")), int(o_.get("y")) + int(e_.get("cy")), bool(txt), el, o_))
+        if placed:
+            placed.sort(key=lambda q: q[0])
+            reach, best = placed[0][1], None
+            for i, q in enumerate(placed[1:], 1):
+                gap = q[0] - reach
+                if gap > Inches(0.8) and all(r[2] or (r[1] - r[0]) < Inches(0.3) for r in placed[i:]):
+                    best = (gap, q[0])
+                    break
+                reach = max(reach, q[1])
+            if best:
+                shift = best[0] - Inches(0.25)
+                for q in placed:
+                    if q[0] >= best[1]:
+                        q[4].set("y", str(q[0] - int(shift)))
+        if smallest < 8 and f < 0.9:
             faults.append("SMALL LABELS: the chart had to shrink, so some labels were raised to 8 pt and may crowd. "
                           "Give the chart fewer categories")
         # ---- slim bars, strictly. Consulting chart pages use bars of at most 45% of their slot (0.2 to 0.75 in).
@@ -1087,7 +1123,7 @@ def main():
     from balance import faults as balance_faults     # too empty or too full reads as a pasted template
     for x in report:
         if x["kind"] in ("form", "chart") and x["slide"] <= len(pngs):
-            bad, m = balance_faults(pngs[x["slide"] - 1])
+            bad, m = balance_faults(pngs[x["slide"] - 1], hue_limit=5 if x["kind"] == "chart" else None)
             x["balance"] = {k: round(v, 2) for k, v in m.items()}
             if bad:
                 x.setdefault("faults", []).extend(bad)
