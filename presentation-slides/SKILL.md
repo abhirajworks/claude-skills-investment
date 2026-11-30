@@ -258,7 +258,11 @@ the full height of the page, like an insight panel, is trimmed to the band so it
 logo; a full-height insight panel at the right edge bleeds to the top, right and bottom edges, keeps its text as
 drawn, and the title stops before it (for a short panel, set `"insights": {"size": 14, "title_size": 20, "gap":
 28, "valign": "middle"}` in the form's spec so its text fills the panel). The chart's main bars take the brand
-colour, so title and chart share one blue. `"estimate": [3]` gives a plan or forecast bar a pale tint so it does
+colour, so title and chart share one blue. Chart slides are brought to the sizes of real consulting chart pages: bars at most 45% of their slot and 0.75 in
+wide (`"bar_max_in"` to change), waterfall connectors re-joined to the slimmer bars, the title at 26 pt
+(`"title_pt"`), the chart heading at 16 pt bold in one line, numbers at 13 to 14 pt and labels at 12 pt; notes
+keep their drawn size. Never ship fat bars or small headings: compare the slide with the reference page.
+`"estimate": [3]` gives a plan or forecast bar a pale tint so it does
 not read as a result; `"no_legend": true` drops the legend of a one-series chart. `highlight` and `accent`
 (category numbers from 0) recolour a plain gallery chart: the lit category in the brand colour, the rest grey,
 losses in the accent. `SMALL LABELS` means the chart had to shrink: give it fewer

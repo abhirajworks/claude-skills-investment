@@ -708,6 +708,96 @@ def chart_pages(plan, items, brand, out, base):
         if smallest < 8:
             faults.append("SMALL LABELS: the chart had to shrink, so some labels were raised to 8 pt and may crowd. "
                           "Give the chart fewer categories")
+        # slim bars, large type: consulting chart pages use bars of at most 45% of their slot (0.2 to 0.75 in), a 26 to
+        # 32 pt title, an 18 to 20 pt chart heading and 12 to 14 pt numbers. A copied form drawn for a busier page
+        # is brought to those sizes here.
+        cap_in = it.get("bar_max_in", 0.75)
+        cols = {}
+        for el in s.shapes._spTree.iterchildren():
+            cn = el.find(".//" + qn("p:cNvPr"))
+            nm = cn.get("name", "") if cn is not None else ""
+            if not _re.match(r"gen_(seg|fill)_(seg|s\d|bar|step|col|stack|tot|start|end|base|delta|neg|pos)", nm):
+                continue
+            off, ext = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
+            if off is None or ext is None or int(ext.get("cy")) < Inches(0.25) or panel_l is not None and \
+                    int(off.get("x")) >= Inches(panel_l):
+                continue
+            cx = int(off.get("x")) + int(ext.get("cx")) // 2
+            cols.setdefault((cx // 9144) * 9144, []).append((off, ext))
+        centres = sorted(cols)
+        if len(centres) >= 2:
+            pitch = min(b - a_ for a_, b in zip(centres, centres[1:]))
+            cap = min(int(Inches(cap_in)), int(pitch * 0.45))
+            for cxk, parts in cols.items():
+                for off, ext in parts:
+                    w_ = int(ext.get("cx"))
+                    if w_ > cap:
+                        off.set("x", str(int(off.get("x")) + (w_ - cap) // 2))
+                        ext.set("cx", str(cap))
+        bars_now = []
+        for el in s.shapes._spTree.iterchildren():
+            cn = el.find(".//" + qn("p:cNvPr"))
+            if cn is not None and _re.match(r"gen_(seg|fill)_(seg|bar|step)", cn.get("name", "")):
+                o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
+                if o_ is not None and int(e_.get("cy")) >= Inches(0.05):
+                    bars_now.append((int(o_.get("x")), int(o_.get("x")) + int(e_.get("cx"))))
+        for el in s.shapes._spTree.iterchildren():
+            cn = el.find(".//" + qn("p:cNvPr"))
+            if cn is None or not _re.match(r"gen_line_conn", cn.get("name", "")) or not bars_now:
+                continue
+            o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
+            lx, rx = int(o_.get("x")), int(o_.get("x")) + int(e_.get("cx"))
+            mid = (lx + rx) // 2
+            left = [b for b in bars_now if (b[0] + b[1]) // 2 < mid]
+            right = [b for b in bars_now if (b[0] + b[1]) // 2 > mid]
+            if left and right:
+                l_ = max(left, key=lambda b: b[1])[1]
+                r_ = min(right, key=lambda b: b[0])[0]
+                o_.set("x", str(l_))
+                e_.set("cx", str(max(0, r_ - l_)))
+        floors = {"head": 16, "tot": 13, "val": 13, "fval": 14, "badge": 14, "growth": 13, "cat": 12, "flab": 12,
+                  "axis": 11, "ytitle": 11, "phead": 20, "pbul": 14}
+        # a heading drawn in pieces on one line (bold words, then the unit) becomes one text box, so it can grow
+        heads = {}
+        for el in list(s.shapes._spTree.iterchildren()):
+            cn = el.find(".//" + qn("p:cNvPr"))
+            if cn is not None and _re.match(r"gen_text_head(_\d+)?$", cn.get("name", "")):
+                off = el.find(".//" + qn("a:off"))
+                heads.setdefault(int(off.get("y")) // 45720, []).append((int(off.get("x")), el))
+        for row in heads.values():
+            row.sort(key=lambda q: q[0])
+            first = row[0][1]
+            para = first.find(".//" + qn("a:p"))
+            for _, el in row[1:]:
+                runs = el.findall(".//" + qn("a:r"))
+                for k, r in enumerate(runs):
+                    if k == 0:
+                        tt = r.find(qn("a:t"))
+                        tt.text = " " + (tt.text or "").lstrip()
+                    end = para.find(qn("a:endParaRPr"))
+                    (end.addprevious(copy.deepcopy(r)) if end is not None else para.append(copy.deepcopy(r)))
+                el.getparent().remove(el)
+        for el in s.shapes._spTree.iterchildren():
+            cn = el.find(".//" + qn("p:cNvPr"))
+            m = _re.match(r"gen_text_([a-z]+)", cn.get("name", "") if cn is not None else "")
+            if not m or m.group(1) not in floors:
+                continue
+            for rpr in el.iter(qn("a:rPr"), qn("a:defRPr"), qn("a:endParaRPr")):
+                if rpr.get("sz") and int(rpr.get("sz")) < floors[m.group(1)] * 100:
+                    rpr.set("sz", str(floors[m.group(1)] * 100))
+            if m.group(1) == "head":
+                for rpr in el.iter(qn("a:rPr")):
+                    rpr.set("b", "1")
+            body = el.find(qn("p:txBody"))
+            if body is not None and body.find(qn("a:bodyPr")) is not None:
+                body.find(qn("a:bodyPr")).set("wrap", "none")     # a larger label grows sideways, it does not wrap
+        title_pt = it.get("title_pt", 26)
+        for shp in s.shapes:
+            if shp.is_placeholder and shp.placeholder_format.type == 1:
+                shp.top, shp.height = Inches(0.28), Inches(0.86)
+                for para in shp.text_frame.paragraphs:
+                    for r in para.runs:
+                        r.font.size = Pt(title_pt)
         # one blue on the page: the chart's main bars take the brand colour, as the title does (library/color_theory.md).
         # The chart's words keep the font they were measured in: its bold-and-plain lines are placed piece by piece.
         if it.get("brand_bars", True):
