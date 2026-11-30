@@ -1,6 +1,6 @@
 ---
 name: presentation-charts
-description: Make consulting-style PowerPoint charts from new data (mosaic / variable-width 100 % charts, bar mosaic, stacked column, stacked column 100 %, column, clustered column, floating column, combo column-line, horizontal bars, waterfall, bubble, scatter, line, area, gantt, pie, harvey-ball table, dashboards) as native, editable shapes. Use when the user asks for a mosaic or variable-width chart, a "consulting-style chart in PowerPoint", a waterfall / bridge chart, or gives data for one of these chart types.
+description: Make consulting-style PowerPoint charts from new data (mosaic / variable-width 100 % charts, bar mosaic, stacked column, stacked column 100 %, column, clustered column, floating column, combo column-line, horizontal bars, waterfall, bubble, scatter, line, area, gantt, pie, harvey-ball table, dashboards), plus 72 consulting and bank chart forms (heat grids, org charts, maps, cost curves, funnels, journeys) and 6 valuation charts (football field, premiums paid, peer multiples, sensitivity table), as native, editable shapes. Use when the user asks for a mosaic or variable-width chart, a "consulting-style chart in PowerPoint", a waterfall / bridge chart, or gives data for one of these chart types.
 ---
 
 # presentation-charts
@@ -44,6 +44,12 @@ not hold the numbers: when a number changes, change the JSON and run the script 
 | line_area | line, area_stacked, area_100 | `python scripts/gen/line_area_make.py spec.json --render` | `types/line_area.md` |
 | gantt_pie_harvey | gantt, pie (pie, exploded, donut), harvey_ball_table | `python scripts/gen/gantt_pie_harvey_make.py data.json --render` | `types/gantt_pie_harvey.md` |
 | dashboard | several charts on one slide | `python scripts/gen/dashboard.py spec.json --render` | `types/dashboard.md` |
+| chart forms | 72 consulting and bank chart forms (heat grids, org charts, maps, cost curves, funnels, journeys) and 6 valuation charts (football field, premiums paid, peer multiples, sensitivity table, share price with events, multiple over time) | `python scripts/gen/extra_make.py spec.json --out <temp>\chart.pptx --render` | `types/chart_forms.md`, pictures in `reference/chart-library.pdf` pages 47 to 126 |
+
+**Chart library.** `reference/chart-library.pdf` shows every chart type with its gallery examples (pages 3 to 46),
+then every chart form and valuation chart (pages 47 to 126). In the PDF, "Marimekko" is the `mosaic` family here and
+"Variable-width bars" is `bar_mosaic`. The gallery pages are examples to pick a look from: to make a chart like one,
+use its family with the user's numbers. The `gallery.py copy N` command named on the cover is not part of this version.
 
 Ready inputs: `python scripts/gen/bubble_scatter.py --example bubble_typical --out <temp>\x.json`,
 `python scripts/gen/line_area_make.py --example line --out <temp>\x.json`,

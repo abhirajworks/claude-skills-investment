@@ -1,0 +1,175 @@
+"""Family F1 kinds, part A2: share_braces_columns (like 17), total_breakout_column (like 44)."""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import common as C                                   # noqa: E402
+import like_f1_base as B                             # noqa: E402
+import like_f1_icons as IC                           # noqa: E402
+from like_f1_base import T, TL, W, tw, ln, rect      # noqa: E402
+
+INK_ = '000000'
+
+
+# ================================================================================================= like 17
+def draw_share_braces_columns(job, spec):
+    """heading, axis_title, categories, series [{name, values}] (bottom -> top), groups [{name, from, to, cagr}] (series
+    index ranges), total_cagr, since, format. Stacked columns with % of total inside, totals on top joined by dotted
+    lines, group shares braced on the first column and braced with CAGR rings on the last, a CAGR header and a legend."""
+    W_, H_ = job.w_pt, job.h_pt
+    cats, S = spec['categories'], spec['series']
+    groups = spec.get('groups', [])
+    sz = 9.0
+    cols = spec.get('colors', ['7A9EB1', 'AEC5D3', '5BAE7F', '8CC59A', 'C3E2C8', 'DDEFE0'])
+    n = len(cats)
+    tots = [sum(s['values'][i] for s in S) for i in range(n)]
+    f = spec.get('format', {'decimals': 0})
+    ticks = C.nice_ticks(0, max(tots) * 1.12, 5)
+    leg_h = 22
+    y_top = 52
+    y_base = H_ - leg_h - 2 * B.pitch(job, sz) - 10
+    sc = C.Scale(0, ticks[-1], y_base, y_top)
+    axw = max(tw(job, B.fmtv(t, f), sz) for t in ticks) + 8
+    x_ax = axw + 4
+    right_w = 112
+    x1 = W_ - right_w
+    if spec.get('heading'):
+        T(job, spec['heading'], (x_ax + W_) / 2 - 20, 4, sz + 1.5, True, INK_, valign='top', key='head')
+    if spec.get('axis_title'):
+        T(job, spec['axis_title'], 4, 22, sz + 1.5, False, INK_, align='l', valign='top', key='axt')
+    for t in ticks:
+        T(job, B.fmtv(t, f), x_ax - 6, sc(t), sz, False, INK_, align='r', key='axis')
+        ln(job, [(x_ax - 3.5, sc(t)), (x_ax, sc(t))], '7F7F7F', 0.75, key='tick')
+    ln(job, [(x_ax, sc(ticks[-1])), (x_ax, y_base)], '7F7F7F', 0.75, key='axis')
+    ln(job, [(x_ax, y_base), (x1, y_base)], '7F7F7F', 0.75, key='base')
+    xs, bw, pt = B.slots(x_ax + 6, x1 - x_ax - 6, n, 0.37)
+    segy = []
+    for i in range(n):
+        y = y_base
+        rows = []
+        for k, s in enumerate(S):
+            v = s['values'][i]
+            hh = y_base - sc(v)
+            rect(job, (xs[i], y - hh, bw, hh), cols[k % len(cols)], line='8C8C8C', lw=0.5)
+            rows.append((y - hh, hh))
+            y -= hh
+        segy.append(rows)
+        for k, s in enumerate(S):
+            yy, hh = rows[k]
+            if hh >= sz * 1.5:
+                share = s['values'][i] / tots[i] * 100
+                lx = xs[i] + bw / 2 - (bw * 0.16 if i == 0 and groups else 0)
+                T(job, '%.0f%%' % share, lx, yy + hh / 2, sz, False, INK_, key='val')
+        T(job, B.fmtv(tots[i], f), xs[i] + bw / 2, sc(tots[i]) - 3, sz, False, INK_, valign='baseline', key='tot')
+        TL(job, W(job, cats[i], pt - 4, sz), xs[i] + bw / 2, y_base + 6, sz, False, INK_, valign='top', key='cat')
+    bounds = [g['to'] for g in groups[:-1]] if groups else []
+    for i in range(n - 1):
+        ln(job, [(xs[i] + bw, sc(tots[i])), (xs[i + 1], sc(tots[i + 1]))], 'A6A6A6', 0.5, 'dot', key='link')
+        for b in bounds:
+            ln(job, [(xs[i] + bw, segy[i][b][0]), (xs[i + 1], segy[i + 1][b][0])], 'A6A6A6', 0.5, 'dot', key='link')
+    for g in groups:
+        rows = segy[0]
+        lab = [k for k in range(g['from'], g['to'] + 1) if rows[k][1] >= sz * 1.5]
+        if not lab:
+            continue
+        ya = rows[lab[-1]][0] + rows[lab[-1]][1] / 2 - 6
+        yb = rows[lab[0]][0] + rows[lab[0]][1] / 2 + 6
+        bx = xs[0] + bw - 8
+        B.brace(job, bx, ya, yb, 'right', 7, '404040', 1.0)
+        share = sum(S[k]['values'][0] for k in range(g['from'], g['to'] + 1)) / tots[0] * 100
+        T(job, '%.0f%%' % share, xs[0] + bw + 2, (ya + yb) / 2, sz + 2.5, False, INK_, align='l', key='gshare')
+    hx = x1 + right_w / 2 + 4
+    TL(job, ['CAGR', spec.get('since', 'since start')], hx, 20, sz + 1.5, True, INK_, valign='top', key='cagrh')
+    ln(job, [(hx - 38, 50), (hx + 38, 50)], '1A7A55', 2.0, key='cagrh')
+    if spec.get('total_cagr') is not None:
+        T(job, 'Total: %+.1f%%' % spec['total_cagr'], W_ - 4, sc(tots[-1]) - 3, sz, False, INK_, align='r', valign='baseline',
+          key='tcagr')
+    li = n - 1
+    xr = xs[li] + bw
+    for b in [len(S) - 1] + bounds:
+        yb_ = segy[li][b][0]
+        ln(job, [(xr + 2, yb_), (W_ - 4, yb_)], 'A6A6A6', 0.75, 'dash', key='guide')
+    for g in groups:
+        rows = segy[li]
+        ya = rows[g['to']][0] + 2
+        yb = rows[g['from']][0] + rows[g['from']][1] - 2
+        bx = xr + 8
+        B.brace(job, bx, ya, yb, 'right', 8, '595959', 1.0)
+        share = sum(S[k]['values'][li] for k in range(g['from'], g['to'] + 1)) / tots[li] * 100
+        ym = (ya + yb) / 2
+        t1 = '%.0f%%' % share
+        t2 = '%s: %+.1f%%' % (g['name'], g.get('cagr', 0))
+        w1, w2 = tw(job, t1, sz + 3.5), tw(job, t2, sz + 0.5)
+        tx = bx + 12
+        T(job, t1, tx, ym, sz + 3.5, False, INK_, align='l', key='gshare')
+        T(job, t2, tx + w1 + 4, ym + 1, sz + 0.5, False, INK_, align='l', key='gcagr')
+        ew = w1 + w2 + 24
+        C.oval(job, (tx - 11, ym - 15, min(ew, W_ - (tx - 11) - 1), 30), None, 'ring', pen=B.pen('22B14C', 2.0))
+    ly = H_ - 9
+    items = list(reversed(list(enumerate(S))))
+    tot_w = sum(9 + 4 + tw(job, s['name'], sz) + 14 for _, s in items)
+    lx = max(2, (W_ - tot_w) / 2)
+    for k, s in items:
+        rect(job, (lx, ly - 4.5, 9, 9), cols[k % len(cols)], line='8C8C8C', lw=0.5)
+        T(job, s['name'], lx + 13, ly, sz, False, INK_, align='l', key='leg')
+        lx += 9 + 4 + tw(job, s['name'], sz) + 14
+
+
+# ================================================================================================= like 44
+def draw_total_breakout_column(job, spec):
+    """total: {name, label}, rest: {name, value}, parts: [{name, value}] (bottom -> top), sum_label, breakout_label,
+    breakout_name, format. A big total column, a dashed link to a breakout column: the rest hatched on top, the parts
+    stacked in one ramp inside a dashed box, and the parts' share in large accent type to the right."""
+    W_, H_ = job.w_pt, job.h_pt
+    red = spec.get('accent', 'CC0000')
+    ramp = spec.get('colors', ['2B4559', '4A6378', '7A93AB', 'A6BCD2', 'DCE3EA', 'EEF2F6'])
+    sz = 10.5
+    hd = spec.get('heading')
+    top0 = 0.0
+    if hd:      # bold chart heading, a grey rule across the chart and a short accent bar under its start
+        T(job, hd, 2, 8, sz + 1.5, True, INK_, align='l', key='head')
+        ln(job, [(0, 22), (W_, 22)], 'BFBFBF', 0.75, key='rule')
+        rect(job, (0, 21, 46, 2.4), red, key='accent')
+        top0 = 30.0
+    bw = W_ * 0.27
+    colh = min(H_ - top0 - 46, bw * 1.75)
+    y_top = top0 + 22 + max(0.0, (H_ - top0 - 46 - colh) * 0.3)
+    y_base = y_top + colh
+    xa = W_ * 0.07
+    xb = xa + bw * 1.52
+    tot = spec['total']
+    rect(job, (xa, y_top, bw, colh), red)
+    T(job, tot.get('label', ''), xa + bw / 2, y_top - 4, sz + 0.5, False, INK_, valign='baseline', key='tot')
+    T(job, tot['name'], xa + bw / 2, y_base + 4, sz + 0.5, True, INK_, valign='top', key='cat')
+    ln(job, [(xa + bw, y_top), (xb, y_top)], '404040', 0.5, 'dash', key='link')
+    parts = spec['parts']
+    rest = spec.get('rest')
+    vals = [p['value'] for p in parts] + ([rest['value']] if rest else [])
+    Ssum = sum(vals) or 1
+    y = y_base
+    rows = []
+    fm = spec.get('format', {'suffix': '%'})
+    for k, p in enumerate(parts):
+        hh = colh * p['value'] / Ssum
+        fill = ramp[k % len(ramp)]
+        rect(job, (xb, y - hh, bw, hh), fill)
+        rows.append((y - hh, hh))
+        if k:
+            ln(job, [(xb, y), (xb + bw, y)], 'FFFFFF', 0.75, key='sep')
+        lab = '%s (%s)' % (p['name'], B.fmtv(p['value'], fm))
+        if hh >= sz * 1.3:
+            T(job, lab, xb + bw / 2, y - hh / 2, sz + 0.5, False, 'FFFFFF' if C._lum(fill) < 0.3 else INK_, key='val')
+        y -= hh
+    if rest:
+        hh = colh * rest['value'] / Ssum
+        IC.hatch_lines(job, (xb, y - hh, bw, hh), 'C8C8C8', 0.5, 6.5)
+        lab = '%s (%s)' % (rest['name'], B.fmtv(rest['value'], fm))
+        T(job, lab, xb + bw / 2, y - hh * 0.5, sz + 0.5, False, INK_, key='val')
+    T(job, spec.get('breakout_label', tot.get('label', '')), xb + bw / 2, y_top - 4, sz + 0.5, False, INK_,
+      valign='baseline', key='tot')
+    T(job, spec.get('breakout_name', 'By part'), xb + bw / 2, y_base + 4, sz + 0.5, True, INK_, valign='top', key='cat')
+    ytop_parts = rows[-1][0] if rows else y_base
+    rect(job, (xb - 6, ytop_parts - 1.5, bw + 12, y_base - ytop_parts + 2), None, line='4A6378', lw=0.75, dash='dash')
+    if spec.get('sum_label'):
+        T(job, spec['sum_label'], xb + bw + 6 + (W_ * 0.06), (ytop_parts + y_base) / 2, 30, True, red, align='l', key='sum')

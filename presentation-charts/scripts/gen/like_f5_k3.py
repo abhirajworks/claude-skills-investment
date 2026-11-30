@@ -1,0 +1,399 @@
+"""F5 kinds, part 3: impact_chain (like 16) and wheel (like 21)."""
+import math
+
+import common as C
+import like_f5_util as U
+
+WHITE, INK = 'FFFFFF', '000000'
+ORANGE, YELLOW, GREEN, GREEN_L, GREEN_D, BAR_GREY = 'DC6D00', 'FFE600', '5BAC82', 'C9E7CE', '1E7A50', 'A6A6A6'
+
+
+def _st(job, size, **kw):
+    return job.font().but(size=size, **kw)
+
+
+def _fmt(v, f):
+    d = f.get('decimals', 0)
+    return '%s%s%s' % (f.get('prefix', ''), '{:,.{d}f}'.format(v, d=d), f.get('suffix', ''))
+
+
+def _tag_circle(job, cx, cy, r, tag, s):
+    C.oval(job, (cx - r, cy - r, 2 * r, 2 * r), YELLOW, 'tagc')
+    C.text(job, tag, cx, cy, s, align='c', valign='middle', key='tagc')
+
+
+def _tag_box(job, cx, cy, tag, s, w=None):
+    w = w or max(12.0, C.text_width(tag, s) + 6)
+    C.rect(job, (cx - w / 2, cy - 6.5, w, 13), ORANGE, 'tagb', 'fill')
+    C.text(job, tag, cx, cy, s, align='c', valign='middle', key='tagb')
+
+
+# ============================================================================================= impact_chain (like 16)
+def draw_impact_chain(job, spec):
+    """Key assumptions panel (label/value rows and a tagged list) | grey wedge | three numbered chart panels (sorted
+    columns with a grey 'other', tagged columns with dashed drop lines, a green waterfall to a ringed total), and an
+    impact-logic equation row (term x term = ringed result) with a dashed arrow up to the total.
+    assumptions {title, rows [{label, value}], list_title, items [{tag, label}]},
+    panels [{tag, title, axis_label, kind: bars|tagged|waterfall, items [{name, value, grey?, tag?}], max, step,
+    format, note?, total?}], logic [{tag?, text, op?: arrow|x|=, color?, result?}]."""
+    job = U.frame(job, spec.get('aspect', 1.78), stretch=spec.get('stretch', 1.05))
+    W, H = job.w_pt, job.h_pt
+    s_hd = _st(job, 12, bold=True)
+    s_lab = _st(job, 9.5, bold=True)
+    s_val = _st(job, 9)
+    s_ax = _st(job, 8.5)
+    s_cat = _st(job, 8.5)
+    s_tag = _st(job, 8, bold=True, color=WHITE)
+    s_tc = _st(job, 10, bold=True)
+    logic_h = 50.0 if spec.get('logic') else 0.0
+    body_bot = H - logic_h - 8
+    rule_y = max(30.0, H * 0.097)
+    # ---------------------------------------------------------------- assumptions
+    A = spec.get('assumptions')
+    lw = W * 0.183 if A else 0.0
+    if A:
+        C.text(job, A.get('title', ''), lw / 2, rule_y - 6, s_hd, align='c', valign='baseline', key='ahd')
+        C.rect(job, (0, rule_y, lw, 2.0), GREEN_D, 'arule', 'fill')
+        y = rule_y + 6
+        for r in A.get('rows', []):
+            lines, ls = U.fit_lines(r['label'], s_lab, lw * 0.66, 7)
+            h = max(2, len(lines)) * C.line_pitch(ls) + 3
+            C.text_lines(job, lines, 2, y + h / 2, ls, align='l', valign='middle', key='arow')
+            C.text(job, r['value'], lw - 2, y + h / 2, s_val, align='r', valign='middle', key='arow')
+            y += h
+            U.line(job, [(0, y), (lw, y)], 'A6A6A6', 0.5, 'dot', key='adot')
+            y += 2
+        if A.get('list_title'):
+            y += 6
+            C.text(job, A['list_title'], 2, y, s_lab, align='l', valign='top', key='alt')
+            y += C.line_pitch(s_lab) + 6
+        items = A.get('items', [])
+        if items:
+            pitch = min(22.0, (body_bot - y) / len(items))
+            for it in items:
+                U.line(job, [(0, y), (lw, y)], 'A6A6A6', 0.5, 'dot', key='adot')
+                cy = y + pitch / 2
+                _tag_box(job, 16, cy, it['tag'], s_tag, w=15)
+                lines, ls = U.fit_lines(it['label'], s_val.but(size=9.5), lw - 32, 7, 1)
+                C.text(job, lines[0], lw - 2, cy, ls, align='r', valign='middle', key='aitem')
+                y += pitch
+            U.line(job, [(0, y), (lw, y)], 'A6A6A6', 0.5, 'dot', key='adot')
+        U.P(job, [(lw + 6, rule_y + 6), (lw + 18, (rule_y + body_bot) / 2), (lw + 6, body_bot)], fill='B4B4B4',
+            key='wedge')
+    # ---------------------------------------------------------------- panels
+    panels = spec['panels']
+    px0 = lw + (24 if A else 0)
+    pgap = 12.0
+    pw = (W - px0 - pgap * (len(panels) - 1)) / len(panels)
+    longest = max(C.text_width(n, s_cat) for p in panels for n in [i['name'] for i in p['items']] +
+                  ([p.get('total', 'Total')] if p.get('kind') == 'waterfall' else []))
+    plot_top, plot_bot = rule_y + 26, body_bot - longest - 6
+    total_xy = None
+    for pi, p in enumerate(panels):
+        x0 = px0 + pi * (pw + pgap)
+        lines = U.wrap_lines(p['title'], s_hd, pw - 24)
+        C.text_lines(job, lines, x0 + pw / 2 + 6, rule_y - 4, s_hd, align='c', valign='bottom', key='phd')
+        C.rect(job, (x0, rule_y, pw, 2.0), GREEN_D, 'prule', 'fill')
+        if p.get('tag'):
+            _tag_circle(job, x0 + 4, rule_y - 4 - len(lines) * C.line_pitch(s_hd) + 2, 8, p['tag'], s_tc)
+        if p.get('axis_label'):
+            C.text(job, p['axis_label'], x0, rule_y + 9, s_ax, align='l', valign='middle', key='axl')
+        f = p.get('format', {})
+        items = p['items']
+        tot = None
+        if p.get('kind') == 'waterfall':
+            tot = sum(i['value'] for i in items)
+        vmax = p.get('max') or (tot if tot else max(i['value'] for i in items)) * 1.1
+        step = p.get('step') or vmax / 4
+        ticks = [step * k for k in range(int(vmax / step + 1e-6) + 1)]
+        tick_w = max(C.text_width(_fmt(t, f), s_ax) for t in ticks)
+        ax = x0 + tick_w + 6
+        sc = lambda v: plot_bot - (plot_bot - plot_top) * v / vmax
+        U.line(job, [(ax, plot_top), (ax, plot_bot)], '595959', 0.75, key='yax')
+        for t in ticks:
+            U.line(job, [(ax - 3, sc(t)), (ax, sc(t))], '595959', 0.75, key='tick')
+            C.text(job, _fmt(t, f), ax - 4, sc(t), s_ax, align='r', valign='middle', key='tick')
+        names = [i['name'] for i in items] + ([p.get('total', 'Total')] if tot else [])
+        n = len(names)
+        slot = (x0 + pw - ax - 2) / n
+        bw = slot * (0.62 if p.get('kind') != 'tagged' else 0.55)
+        tag_y = plot_top + 10
+        s_v = s_val.but(size=max(6.5, min(s_val.size, slot * 0.72)))
+        run = 0.0
+        for k, it in enumerate(items):
+            cx = ax + slot * (k + 0.5)
+            v = it['value']
+            if p.get('kind') == 'waterfall':
+                y0, y1 = sc(run + v), sc(run)
+                C.rect(job, (cx - bw / 2, y0, bw, max(0.6, y1 - y0)), GREEN, 'wf', 'fill')
+                run += v
+                ly = y0
+            else:
+                fill = BAR_GREY if it.get('grey') else GREEN_L
+                y0 = sc(v)
+                U.rbox(job, (cx - bw / 2, y0, bw, plot_bot - y0), fill, '7FB08A' if not it.get('grey') else None, 0,
+                       0.5, key='bar')
+                ly = y0
+            C.text(job, _fmt(v, p.get('label_format', {})), cx, ly - 2, s_v, align='c', valign='baseline', key='bval')
+            if it.get('tag') and p.get('kind') in ('tagged', 'waterfall'):
+                _tag_box(job, cx, tag_y, it['tag'], s_tag, w=slot - 2)
+        if p.get('kind') == 'tagged':
+            # a dashed rule after each tagged column, from the tag row to the axis
+            for k, it in enumerate(items):
+                if it.get('tag'):
+                    xr = ax + slot * (k + 1)
+                    U.line(job, [(xr, tag_y + 6.5), (xr, plot_bot)], '7F7F7F', 0.6, 'dash', key='drop')
+                    xl = ax + slot * k
+                    U.line(job, [(xl, tag_y + 6.5), (xl, plot_bot)], '7F7F7F', 0.6, 'dash', key='drop')
+        if tot:
+            cx = ax + slot * (n - 0.5)
+            C.rect(job, (cx - bw / 2, sc(tot), bw, plot_bot - sc(tot)), GREEN, 'wf', 'fill')
+            C.text(job, _fmt(tot, f), cx + 3, sc(tot) - 2, s_val, align='c', valign='baseline', key='bval')
+            rx, ry = max(bw, C.text_width(_fmt(tot, f), s_val)) / 2 + 6, 7.0
+            C.oval(job, (cx - rx, sc(tot) - 6 - ry, 2 * rx, 2 * ry), None, 'ring',
+                   pen=dict(color='2DB84B', width_pt=1.5))
+            total_xy = (cx + rx, sc(tot) - 6)
+        U.line(job, [(ax, plot_bot), (x0 + pw, plot_bot)], '595959', 0.75, key='xax')
+        for k, nm in enumerate(names):
+            cx = ax + slot * (k + 0.5)
+            C.text(job, nm, cx + C.VK['ARIAL'] * s_cat.size, plot_bot + 4 + C.text_width(nm, s_cat), s_cat, align='l',
+                   valign='baseline', angle=-90, key='cat')
+        if p.get('note'):
+            lines = U.wrap_lines(p['note'], _st(job, 7.5, bold=True, italic=True, color='F09A28'), pw * 0.6)
+            C.text_lines(job, lines, ax + (x0 + pw - ax) * 0.6, plot_top - 4, _st(job, 7.5, bold=True, italic=True,
+                         color='F09A28'), align='c', valign='top', key='note')
+    # ---------------------------------------------------------------- impact logic
+    L = spec.get('logic')
+    if L:
+        y0 = H - logic_h + 6
+        cy = y0 + (logic_h - 6) / 2 + 2
+        s_lg = _st(job, 12.5, bold=True, color=WHITE)
+        bxw = lw if A else W * 0.17
+        C.rect(job, (0, y0 + 2, bxw, logic_h - 6), '5DAF83', 'logic', 'fill')
+        C.text(job, spec.get('logic_label', 'Impact logic:'), bxw / 2, cy, s_lg, align='c', valign='middle',
+               key='logic')
+        s_term = _st(job, 11.5, bold=True)
+        terms = [t for t in L]
+        avail = W - bxw - 10
+        widths = []
+        for t in terms:
+            if t.get('op'):
+                widths.append(22.0)
+            elif t.get('result'):
+                widths.append(avail * 0.24)
+            else:
+                widths.append(avail * 0.2)
+        k = avail / sum(widths)
+        x = bxw + 10
+        for t, w in zip(terms, widths):
+            w *= k
+            mx = x + w / 2
+            op = t.get('op')
+            if op == 'arrow':
+                U.P(job, [(x + 2, cy - 4), (x + w - 10, cy - 4), (x + w - 10, cy - 9), (x + w - 1, cy), (x + w - 10, cy + 9),
+                          (x + w - 10, cy + 4), (x + 2, cy + 4)], fill='E6E6E6', line='7F7F7F', lw=0.75, key='op')
+            elif op == 'x':
+                for sgn in (-1, 1):
+                    U.line(job, [(mx - 7, cy - 7 * sgn), (mx + 7, cy + 7 * sgn)], '8C8C8C', 4.0, key='op')
+            elif op == '=':
+                for dy in (-4, 4):
+                    U.rbox(job, (mx - 9, cy + dy - 2.2, 18, 4.4), 'D9D9D9', '7F7F7F', 0, 0.75, key='op')
+            else:
+                col = {'orange': ORANGE, 'green': '2DB84B'}.get(t.get('color'), t.get('color') or '000000')
+                if t.get('result'):
+                    C.oval(job, (x, y0, w, logic_h - 4), None, 'res', pen=dict(color='2DB84B', width_pt=2.0))
+                    ss = s_term.but(color='2DB84B', italic=True)
+                else:
+                    ss = s_term.but(color=col)
+                lines, ss = U.fit_lines(t['text'], ss, w - (14 if t.get('result') else 4), 7, 3)
+                C.text_lines(job, lines, mx, cy, ss, align='c', valign='middle', key='term')
+                if t.get('tag'):
+                    _tag_circle(job, x + 4, y0 - 2, 7.5, t['tag'], s_tc)
+                if t.get('result') and total_xy:
+                    tx, ty = total_xy
+                    bx_ = min(W - 3, tx + 22)
+                    sp = U.smooth_path([(x + w * 0.82, y0 + 3), (bx_, (ty + y0) * 0.55), (tx + 3, ty + 2)])
+                    C.path(job, [sp], None, dict(color='2DB84B', width_pt=1.75, dash='dash'), 'curve', kind='line')
+                    U.head(job, (tx + 1, ty + 1), (tx + 8, ty + 10), '2DB84B', 6, 3.5, key='curve')
+            x += w
+
+
+# ================================================================================================ wheel (like 21)
+def _hub(job, kind, cx, top, bot, color):
+    """one smooth grey silhouette for the hub, drawn as a single closed path (no loose parts)."""
+    h = bot - top
+    if kind == 'house':
+        w = h * 0.62
+        U.P(job, [(cx - w / 2, top + h * 0.42), (cx, top), (cx + w * 0.26, top + h * 0.17), (cx + w * 0.26, top + h * 0.05),
+                  (cx + w * 0.38, top + h * 0.05), (cx + w * 0.38, top + h * 0.25), (cx + w / 2, top + h * 0.42),
+                  (cx + w * 0.4, top + h * 0.42), (cx + w * 0.4, bot), (cx - w * 0.4, bot), (cx - w * 0.4, top + h * 0.42)],
+            fill=color, key='hub')
+        return
+    # drop: pointed top, round base, built from two cubic Beziers and one round bottom
+    r = h * 0.36
+    cy = bot - r
+    k = 0.5523 * r
+    pts = [(cx, top), (cx + r * 0.15, top + h * 0.2), (cx + r, cy - r * 0.75), (cx + r, cy),
+           (cx + r, cy + k), (cx + k, bot), (cx, bot),
+           (cx - k, bot), (cx - r, cy + k), (cx - r, cy),
+           (cx - r, cy - r * 0.75), (cx - r * 0.15, top + h * 0.2), (cx, top)]
+    C.path(job, [dict(pts=[list(p) for p in pts], types=[0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], closed=True)],
+           color, None, 'hub', kind='fill')
+    # a white shine stroke inside, as on a drawn drop
+    U.line(job, U.arc_pts(cx, cy, r * 0.62, 195, 245, 10), 'FFFFFF', max(1.5, r * 0.09), key='hub')
+
+
+def _logo(job, lg, cx, cy, s):
+    """a made-up partner mark: a coloured shape with initials (each partner gets its own shape and colour)."""
+    lg = lg if isinstance(lg, dict) else dict(text=str(lg))
+    col, shp, t = lg.get('color', '3C6D81'), lg.get('shape', 'circle'), lg.get('text', 'AB')
+    h = s / 2
+    if shp == 'square':
+        C.rect(job, (cx - h, cy - h * 0.8, s, s * 0.8), col, 'logo', 'fill')
+    elif shp == 'diamond':
+        U.P(job, [(cx - h, cy), (cx, cy - h), (cx + h, cy), (cx, cy + h)], fill=col, key='logo')
+    elif shp == 'hex':
+        U.P(job, [(cx + h * math.cos(math.radians(a)), cy + h * math.sin(math.radians(a))) for a in range(30, 390, 60)],
+            fill=col, key='logo')
+    elif shp == 'shield':
+        U.P(job, [(cx - h * 0.8, cy - h * 0.85), (cx + h * 0.8, cy - h * 0.85), (cx + h * 0.8, cy + h * 0.05),
+                  (cx, cy + h * 0.95), (cx - h * 0.8, cy + h * 0.05)], fill=col, key='logo')
+    elif shp == 'ring':
+        C.oval(job, (cx - h, cy - h, s, s), 'FFFFFF', 'logo', pen=dict(color=col, width_pt=2.2))
+    else:
+        C.oval(job, (cx - h, cy - h, s, s), col, 'logo')
+    tc = col if shp == 'ring' else 'FFFFFF'
+    st = C.TextStyle(size=max(5.0, s * 0.3), bold=True, color=tc)
+    C.text(job, t, cx, cy - (h * 0.08 if shp == 'shield' else 0), st, align='c', valign='middle', key='logo')
+    if lg.get('sub'):
+        C.text(job, lg['sub'], cx, cy + h + 4, C.TextStyle(size=max(4.5, s * 0.16), bold=True, color=col), align='c',
+               valign='middle', key='logo')
+
+
+def draw_wheel(job, spec):
+    """A split ring: the top half (one colour) and the bottom half (another) pulled apart, each cut into segments by
+    white gaps, with a large white line icon and a white label; one grey silhouette in the hub; a dark header bar and
+    an italic note for each half that run from the page edge to the ring edge; grey callout boxes, each with its own
+    partner mark, joined by dashed leaders to their segments.
+    halves [{name, note, segments [{name, icon}], color?, head?}], hub, callouts [{text, segment, slot, logo}]."""
+    job = U.frame(job, spec.get('aspect', 1.73), stretch=spec.get('stretch', 1.0))
+    W, H = job.w_pt, job.h_pt
+    top, bot = spec['halves'][0], spec['halves'][1]
+    c_top, c_bot = top.get('color', '8EC5A0'), bot.get('color', '79A1B3')
+    h_top, h_bot = top.get('head', '177A56'), bot.get('head', '3C6D81')
+    R = H * spec.get('r_out', 0.41)
+    r = R * spec.get('r_in', 0.5)
+    gap = H * 0.07
+    cx = W * spec.get('cx', 0.508)
+    cy_t = H * 0.51 - gap / 2
+    cy_b = cy_t + gap
+    s_seg = _st(job, 10, color=WHITE)
+    s_hd = _st(job, 11.5, bold=True, color=WHITE)
+    s_co = _st(job, 11)
+    seg_gap = spec.get('seg_gap', 2.6)
+
+    def ept(ccy, rad, ang):
+        a = math.radians(ang)
+        return cx + rad * math.cos(a), ccy + rad * math.sin(a)
+
+    def edge_x(ccy, y, side):
+        dy = abs(y - ccy)
+        dx = math.sqrt(max(0.0, R * R - dy * dy))
+        return cx - dx if side < 0 else cx + dx
+    # header bars: rectangle from the page edge whose inner end follows the ring's outer edge
+    bh = H * 0.07
+    ht0 = cy_t - R * 0.97
+    ys = [ht0 + bh * t / 12 for t in range(13)]
+    U.P(job, [(0, ht0)] + [(edge_x(cy_t, y, -1) + 0.5, y) for y in ys] + [(0, ht0 + bh)], fill=h_top, key='head')
+    C.text(job, top['name'], 9, ht0 + bh / 2, s_hd, align='l', valign='middle', key='head')
+    hb0 = cy_b - bh * 0.05
+    ys = [hb0 + bh * t / 12 for t in range(13)]
+    U.P(job, [(W, hb0)] + [(edge_x(cy_b, max(y, cy_b), 1) - 0.5, y) for y in ys] + [(W, hb0 + bh)], fill=h_bot, key='head')
+    C.text(job, bot['name'], W - 7, hb0 + bh / 2, s_hd, align='r', valign='middle', key='head')
+    s_nt = _st(job, 10.5, italic=True, color=h_top)
+    lines = U.wrap_lines(top.get('note', ''), s_nt, cx - R - 22)
+    C.text_lines(job, lines, 9, ht0 + bh + 6, s_nt, align='l', valign='top', key='note')
+    s_nb = s_nt.but(color=h_bot)
+    lines = U.wrap_lines(bot.get('note', ''), s_nb, W - cx - R * 0.98 - 2)
+    C.text_lines(job, lines, W - 3, hb0 + bh + 5, s_nb, align='r', valign='top', key='note')
+    segs = []
+    for half, ccy, a0, a1, col in ((top, cy_t, 180, 360, c_top), (bot, cy_b, 0, 180, c_bot)):
+        ss = half['segments']
+        n = len(ss)
+        span = (a1 - a0) / n
+        order = range(n) if a0 == 180 else range(n - 1, -1, -1)      # bottom half runs left to right too
+        for j, k in enumerate(order):
+            b0, b1 = a0 + span * k, a0 + span * (k + 1)
+            m = 40
+            pts = [ept(ccy, R, b0 + (b1 - b0) * t / m) for t in range(m + 1)] + \
+                  [ept(ccy, r, b1 - (b1 - b0) * t / m) for t in range(m + 1)]
+            U.P(job, pts, fill=col, key='seg')
+            segs.append((ss[j], ccy, b0, b1, col))
+    # white gaps between segments (drawn over the ring, so nothing behind shows through)
+    for sg, ccy, b0, b1, col in segs:
+        for a in (b0, b1):
+            if a % 180 == 0:
+                continue
+            U.line(job, [ept(ccy, r - 1, a), ept(ccy, R + 1, a)], WHITE, seg_gap, key='gap')
+    isz = spec.get('icon_pt', min(R * 0.31, (R - r) * 0.62))
+    for k, (sg, ccy, b0, b1, col) in enumerate(segs):
+        mid, span = (b0 + b1) / 2, b1 - b0
+        lines = U.wrap_lines(sg['name'], s_seg, (R - r) * 0.95)
+        lh = len(lines) * C.line_pitch(s_seg)
+        if ccy == cy_t and abs(mid - 270) < 25:
+            ix, iy = ept(ccy, r + (R - r) * 0.66, mid)
+            lx, ly = ept(ccy, r + (R - r) * 0.3, mid)
+            ly = max(ly, iy + isz * 0.55 + lh / 2 + 2)
+            al = 'c'
+        elif ccy == cy_t:
+            side = -1 if mid < 270 else 1
+            lx = cx + side * (r + (R - r) * 0.5)
+            ly = ccy - 5 - lh / 2
+            ix, iy = ept(ccy, r + (R - r) * 0.6, mid + side * span * 0.08)
+            iy = min(iy, ly - lh / 2 - isz * 0.62)
+            al = 'c'
+        elif len(bot['segments']) != 2:
+            lx, ly = ept(ccy, r + (R - r) * 0.26, mid)
+            ly = max(ly, ccy + 4 + lh / 2)
+            ix, iy = ept(ccy, r + (R - r) * 0.64, mid)
+            al = 'c'
+        else:
+            lean = 1 if mid < 90 else -1
+            ix, iy = ept(ccy, r + (R - r) * 0.6, mid - lean * span * 0.12)
+            ly = ccy + R * 0.66
+            if lean > 0:
+                lx, al = cx + seg_gap + 5, 'l'
+            else:
+                lx, al = cx - seg_gap - 5, 'r'
+            iy = min(iy, ly - lh / 2 - isz * 0.6)
+        U.icon2(job, sg.get('icon', 'plus'), ix, iy, isz, WHITE, col, key='sicon')
+        C.text_lines(job, lines, lx, ly, s_seg, align=al, valign='middle', key='slab')
+    _hub(job, spec.get('hub', 'drop'), cx + R * 0.02, cy_t - r * 0.62, cy_b + r * 0.72, 'B1B2B1')
+    # callouts
+    bw, bh2 = W * 0.238, H * 0.155
+    slots = {'tr': (cx + R * 0.57, cy_t - R * 1.2), 'r': (W - bw, cy_t - R * 0.6), 'l': (0, cy_t - bh2 * 0.15),
+             'bl': (cx - R * 1.82, H - bh2), 'br': (cx + R * 0.76, H - bh2), 'tl': (0, 0)}
+    for co in spec.get('callouts', []):
+        sx, sy = slots.get(co.get('slot', 'tr'))
+        sx, sy = max(0.0, min(W - bw, sx)), max(0.0, min(H - bh2, sy))
+        U.rbox(job, (sx, sy, bw, bh2), 'E3E3E3', None, 0, key='co')
+        ls = bh2 * 0.62
+        _logo(job, co.get('logo', {}), sx + 8 + ls / 2, sy + bh2 / 2, ls)
+        tx0 = sx + 14 + ls
+        lines, lst = U.fit_lines(co['text'], s_co, sx + bw - 5 - tx0, 8, 3)
+        C.text_lines(job, lines, (tx0 + sx + bw - 4) / 2, sy + bh2 / 2, lst, align='c', valign='middle', key='co')
+        sg, ccy, b0, b1, _c = segs[co['segment']]
+        px, py = ept(ccy, R + 3, (b0 + b1) / 2 + co.get('turn', 0))
+        if sx > px:
+            ex = sx
+        elif sx + bw < px:
+            ex = sx + bw
+        else:
+            ex = px
+        ey = min(max(py, sy + 6), sy + bh2 - 6)
+        if ex == px:
+            ey = sy + bh2 if sy + bh2 < py else sy
+        U.line(job, [(ex, ey), (px, py)], '7F7F7F', 0.75, 'dash', key='leader')
+
+
+DRAW = {'impact_chain': draw_impact_chain, 'wheel': draw_wheel}

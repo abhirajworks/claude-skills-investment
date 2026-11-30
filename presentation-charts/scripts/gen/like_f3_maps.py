@@ -1,0 +1,672 @@
+"""F3 map kinds: shaded_map, map_donut, callout_map, map_tables, bubble_map, route_map, bars_and_map.
+
+Each draw_<kind>(job, spec) copies the form of one liked page. Native shapes only.
+"""
+import math
+
+import common as C
+import like_f3_util as U
+from like_f3_util import tx, lines, para, tw, box, poly, polyline, circle, rrect, arrow, pen
+
+
+def _fmt(v, f=None):
+    f = f or {}
+    d = f.get('decimals', 0)
+    return '%s%s%s' % (f.get('prefix', ''), '{:,.{d}f}'.format(v, d=d), f.get('suffix', ''))
+
+
+# ================================================================================================ shaded_map (like 8)
+def draw_shaded_map(job, spec):
+    """values {country: n}; points {place: [lon, lat]} for places too small for the map (labelled, not shaded);
+    low, high colours of a continuous ramp; nodata; legend_title; note; list (True: a full height grey band at the right
+    edge with the ranked 'Name (value)' list); list_n; tag (small label at the top of the band); window [lon0, lon1,
+    lat0, lat1] (Pacific cropped by default). A wide shaded world map, value over name labels, a ramp legend."""
+    W, H = job.w_pt, job.h_pt
+    l_, t_, r_, b_ = U.edges(job)
+    vals = {U.canon(k): v for k, v in spec['values'].items()}
+    pts = spec.get('points', {})
+    f = spec.get('format', {})
+    lo_c, hi_c = spec.get('low', 'DCE05A'), spec.get('high', '3DBE8C')
+    allv = list(spec['values'].values())
+    vmin, vmax = min(allv), max(allv)
+    gam = spec.get('gamma', 0.35)
+    col = lambda v: U.lerp_hex(lo_c, hi_c, ((v - vmin) / ((vmax - vmin) or 1)) ** gam)
+    panel = spec.get('list', True)
+    px0 = (r_ - (r_ - l_) * spec.get('list_frac', 0.27)) if panel else W
+    mapw = px0 - 12
+    lo0, lo1, la0, la1 = spec.get('window', (-146, 207, -56, 80))
+    P = U.proj((0, 0, mapw, H - 66), lo0, lo1, la0, la1, ys=spec.get('ys', 1.22), valign='t', align='l')
+    clip = (0, 0, mapw, H - 60)
+    fills = {k: col(v) for k, v in vals.items()}
+    U.draw_countries(job, P, fills, default=spec.get('nodata', 'E3E3E3'), bw=0.35, clip=clip)
+    # the same countries again one turn to the east, so the map wraps over the date line
+    P2 = lambda lo, la: P(lo + 360, la)
+    U.draw_countries(job, P2, fills, default=spec.get('nodata', 'E3E3E3'), bw=0.35, clip=clip)
+    # labels: value over name, biggest first, skipped when they would overlap one already placed
+    names = sorted(list(vals) + list(pts), key=lambda k: -(vals.get(k) if k in vals else spec['values'].get(k, 0)))
+    placed = []
+    ls = spec.get('label_pt', 6)
+    short = spec.get('short', {})
+    for n in names:
+        if n in pts:
+            c = pts[n]
+            v = spec['values'].get(n, 0)
+        else:
+            c = U.centre(n)
+            v = vals[n]
+            if c and c[0] < lo0:
+                c = (c[0] + 360, c[1])
+        if not c:
+            continue
+        x, y = P(*c)
+        nm = short.get(n) or next((k for k, vv in spec['values'].items() if U.canon(k) == n), n)
+        w = max(tw(job, nm, ls), tw(job, _fmt(v, f), ls)) + 2
+        r = (x - w / 2, y - 7.5, x + w / 2, y + 7.5)
+        if any(not (r[2] < q[0] or r[0] > q[2] or r[3] < q[1] or r[1] > q[3]) for q in placed):
+            continue
+        if r[0] < 0 or r[2] > mapw or r[3] > clip[3]:
+            continue
+        placed.append(r)
+        tx(job, _fmt(v, f), x, y - 3.3, ls, '3A3A3A', align='c', key='lab')
+        tx(job, nm, x, y + 3.3, ls, '3A3A3A', align='c', key='lab')
+    # legend under the map, left: caption with a drop arrow, a ramp bar, min and max; the note beside and below
+    ly = min(P.box[1] + P.box[3] + 6, H - 52)
+    lw_ = 112
+    box(job, (0, ly, lw_, 13), 'FFFFFF', 'E6E6E6', 0.5, key='leg')
+    tx(job, spec.get('legend_title', ''), 3, ly + 6.5, 6.5, '7F7F7F', key='leg')
+    U.tri(job, lw_ - 7, ly + 8, 5, 3, 'A6A6A6', key='leg')
+    n = 24
+    for k in range(n):
+        C.rect(job, (k * lw_ / n, ly + 18, lw_ / n + 0.3, 7), U.lerp_hex(lo_c, hi_c, k / (n - 1)), 'ramp', kind='fill')
+    tx(job, _fmt(vmin, f), 1, ly + 31, 6.5, '595959', key='leg')
+    tx(job, _fmt(vmax, f), lw_, ly + 31, 6.5, '595959', align='r', key='leg')
+    if spec.get('note'):
+        nl = U.wrap(job, spec['note'], mapw - 4, 7)
+        lines(job, nl, 0, ly + 38, 7, INK, key='note')
+    if panel:
+        top = U.band_top(job, px0)
+        C.rect(job, (px0, top, r_ - px0, b_ - top), spec.get('panel_fill', 'DADADA'), 'panel', kind='fill')
+        Y = lambda fr: max(top + 12, t_ + fr * (b_ - t_))
+        if spec.get('tag'):
+            tx(job, spec['tag'], r_ - (r_ - px0) * 0.3, Y(0.045), 7, '404040', align='r', key='tag')
+        items = sorted(spec['values'].items(), key=lambda kv: -kv[1])[:spec.get('list_n', 27)]
+        y0, y1 = max(Y(0.17), (Y(0.045) + 12) if spec.get('tag') else 0), Y(0.88)
+        p = min(14.0, (y1 - y0) / max(1, len(items)))
+        size = min(9, p / 1.3)
+        for k, (nm, v) in enumerate(items):
+            tx(job, '%s (%s)' % (nm, _fmt(v, f).replace(',', '')), px0 + (r_ - px0) * 0.18, y0 + (k + 0.5) * p, size,
+               '404040', key='list')
+
+
+# ================================================================================================ map_donut (like 47)
+def draw_map_donut(job, spec):
+    """map: {values {country: v}, bins [edges], colors [hex per bin], labels [text per bin], nodata, nodata_label};
+    heading, subheading, legend_caption; donut: {series [name, colour, light colour] x 2, items [{name, a, b}],
+    centre [lines]}. A shaded world map on the left, a binned legend strip and a two-ring donut on the right."""
+    W, H = job.w_pt, job.h_pt
+    m = spec['map']
+    bins, cols = m['bins'], m['colors']
+    vals = {U.canon(k): v for k, v in m['values'].items()}
+    fill = lambda v: cols[sum(v >= b for b in bins)]
+    # left: section heading, rule, map
+    tx(job, spec.get('heading', ''), 0, 74, 11.5, INK, True, key='head')
+    tx(job, spec.get('subheading', ''), 0, 89, 11, '7F7F7F', key='head')
+    mw = 384
+    C.line(job, [(0, 100), (mw, 100)], pen('595959', 0.6), 'rule')
+    P = U.proj((0, 108, mw, H - 120), -168, 192, -56, 80, ys=1.08, valign='t')
+    U.draw_countries(job, P, {k: fill(v) for k, v in vals.items()}, default=m.get('nodata', 'DEDEDE'), bw=0.4)
+    # right top: caption, strip legend
+    rx = 404
+    para(job, spec.get('legend_caption', ''), rx - 6, 0, W - rx + 6, 9.5, INK, key='cap')
+    sw = 37
+    for k, c in enumerate(cols):
+        C.rect(job, (rx - 6 + k * sw, 34, sw, 10), c, 'strip', kind='fill')
+        tx(job, m['labels'][k], rx - 6 + k * sw + sw / 2, 56, 9.5, INK, align='c', key='strip')
+    nx = rx - 6 + len(cols) * sw + 9
+    C.rect(job, (nx, 34, W - nx, 10), m.get('nodata', 'DEDEDE'), 'strip', kind='fill')
+    tx(job, m.get('nodata_label', 'No data'), (nx + W) / 2, 56, 9.5, INK, align='c', key='strip')
+    d = spec['donut']
+    (n1, c1, l1), (n2, c2, l2) = d['series']
+    lx = W - max(tw(job, n1, 9.5), tw(job, n2, 9.5)) - 14
+    for k, (nm, c) in enumerate(((n1, c1), (n2, c2))):
+        C.rect(job, (lx, 72 + 16 * k, 9, 9), c, 'leg', kind='fill')
+        tx(job, nm, lx + 12, 76.5 + 16 * k, 9.5, INK, key='leg')
+    # donut: outer ring = series a, inner ring = series b; the last item in the light colours
+    R0 = d.get('r', 94)
+    cx, cy = d.get('cx', 532), P.box[1] + R0 + d.get('dy', 2)
+    r_out, r_mid, r_in = R0, R0 - 26, R0 - 55
+    items = d['items']
+    for ring, (key_, c, lc, ra, rb) in enumerate((('a', c1, l1, r_mid, r_out), ('b', c2, l2, r_in, r_mid))):
+        tot = sum(i[key_] for i in items)
+        a = 0.0
+        for k, it in enumerate(items):
+            span = 360.0 * it[key_] / tot
+            last = k == len(items) - 1
+            poly(job, U.sector(cx, cy, ra, rb, a, a + span), lc if last else c, 'FFFFFF', 1.0, key='ring')
+            a += span
+    # outer labels at the middle angle of each outer segment
+    tot = sum(i['a'] for i in items)
+    a = 0.0
+    for it in items:
+        span = 360.0 * it['a'] / tot
+        mid = math.radians(a + span / 2)
+        a += span
+        lx_, ly_ = cx + (r_out + 8) * math.sin(mid), cy - (r_out + 8) * math.cos(mid)
+        right = math.sin(mid) >= 0
+        ls = U.wrap(job, it['name'], 76, 11.5)
+        if right:
+            lx_ = min(lx_, W - max(tw(job, l, 11.5) for l in ls))
+        lines(job, ls, lx_, ly_, 11.5, INK, align='l' if right else 'r', valign='middle', key='seg')
+    ctr = d.get('centre', [])
+    cc = [INK, c1, c2]
+    pz = U.pitch(job, 12)
+    for k, t in enumerate(ctr):
+        tx(job, t, cx, cy + (k - (len(ctr) - 1) / 2) * pz, 12, cc[k % 3], True, align='c', key='ctr')
+
+
+INK = '000000'
+
+
+# ================================================================================================ callout_map (like 60)
+def _trend_icon(job, cx, cy, up, bg):
+    circle(job, cx, cy, 12, bg, 'C8CDD5', 0.75, key='trend')
+    if up:
+        arrow(job, (cx - 6, cy + 5), (cx + 6, cy - 6), 'E5546E', 2.4, 6.5, 'trend')
+    else:
+        arrow(job, (cx - 6, cy - 5), (cx + 6, cy + 6), '19A88A', 2.4, 6.5, 'trend')
+
+
+def draw_callout_map(job, spec):
+    """values {country: v}, bins [edges low->high], colors [hex per bin], bin_labels; nodata; bg;
+    regions [{name, rows [[label, value], ...], trend up|down, at [lon, lat], box [x, y] chart pt (top-left),
+    icon l|r}]. A dark page: a binned world map, a legend on the left, outlined callout boxes with a trend icon."""
+    W, H = job.w_pt, job.h_pt
+    l_, t_, r_, b_ = U.edges(job)
+    bg = spec.get('bg', '0B1A2C')
+    C.rect(job, (l_, 0, r_ - l_, H), bg, 'bg', kind='fill')       # the dark field runs to both slide edges
+    bins, cols = spec['bins'], spec['colors']
+    vals = {U.canon(k): v for k, v in spec['values'].items()}
+    fill = lambda v: cols[sum(v >= b for b in bins)]
+    mb = spec.get('map_box', (l_ + 40, 4, r_ - l_ - 44, H - 8))
+    P = U.proj(mb, -168, 190, -56, 83, ys=spec.get('ys', 1.1), align='r')
+    U.draw_countries(job, P, {k: fill(v) for k, v in vals.items()}, default=spec.get('nodata', '56606C'), border=bg, bw=0.4)
+    # legend (bottom left, over the ocean)
+    lx = l_ + 22
+    ly = H - 16 - 15.5 * len(cols)
+    arrow(job, (lx, ly + 5), (lx + 8, ly - 4), 'FFFFFF', 1.6, 4.5, 'leg')
+    tx(job, spec.get('trend_label', 'Trend'), lx + 16, ly, 8.5, 'FFFFFF', key='leg')
+    order = list(range(len(cols)))[::-1]
+    for k, i in enumerate(order):
+        y = ly + 16 + 15.5 * k
+        C.rect(job, (lx, y - 4.5, 9, 9), cols[i], 'leg', kind='fill')
+        tx(job, spec['bin_labels'][i], lx + 16, y, 8.5, 'FFFFFF', key='leg')
+    # callouts
+    bw_, bh_ = 110, 56
+    for rg in spec['regions']:
+        ax, ay = P(*rg['at'])
+        rw = rg.get('w', bw_)
+        if rg.get('off'):
+            bx, by = ax + rg['off'][0], ay + rg['off'][1]
+            bx = min(max(bx, l_ + 16), r_ - rw - 18)
+            by = min(max(by, 2), H - bh_ - 2)
+        elif rg.get('box'):
+            bx, by = rg['box']
+        else:                       # no position given: above the anchor (below it near the top), kept on the map side
+            bx = min(max(ax - rw * 0.35, 150), W - rw - 18)
+            by = ay - bh_ - 34 if ay - bh_ - 34 > 4 else ay + 34
+            by = min(by, H - bh_ - 2)
+        # leader first, so the box covers its end
+        if bx - 4 <= ax <= bx + rw + 4:
+            sx, sy = ax, (by + bh_ if ay > by else by)
+            polyline(job, [(sx, sy), (ax, ay)], 'B8BEC8', 0.6, key='lead')
+        elif ay > by + bh_ or ay < by:
+            sx = bx + rw * 0.35
+            sy = by + bh_ if ay > by else by
+            polyline(job, [(sx, sy), (sx, ay), (ax, ay)], 'B8BEC8', 0.6, key='lead')
+        else:
+            sx = bx + rw if ax > bx + rw else bx
+            polyline(job, [(sx, ay), (ax, ay)], 'B8BEC8', 0.6, key='lead')
+        C.rect(job, (bx, by, rw, bh_), bg, 'callout', kind='fill')
+        box(job, (bx, by, rw, bh_), None, 'C8CDD5', 0.6, key='callout')
+        tx(job, rg['name'], bx + 12, by + 12, 10.5, 'FFFFFF', True, key='callout')
+        for k, (lab, v) in enumerate(rg['rows']):
+            tx(job, lab, bx + 12, by + 31 + 13 * k, 8, 'FFFFFF', key='callout')
+            tx(job, v, bx + rw - 7, by + 31 + 13 * k, 9.5, 'FFFFFF', True, align='r', key='callout')
+        icx = bx + rw + 4 if rg.get('icon', 'l') == 'r' else bx - 4
+        _trend_icon(job, icx, by + bh_ * 0.52, rg.get('trend', 'up') == 'up', bg)
+    if spec.get('stamp'):
+        tx(job, spec['stamp'], r_ - 30, 10, 7, 'E0201B', align='r', key='stamp')
+
+
+# ================================================================================================ map_tables (like 53)
+def _person(job, cx, top, h, col, key='icon'):
+    hr = h * 0.17
+    circle(job, cx, top + hr, hr, col, key=key)
+    rrect(job, (cx - h * 0.2, top + 2 * hr + h * 0.04, h * 0.4, h * 0.42), col, key=key, adj=0.3)
+    C.rect(job, (cx - h * 0.15, top + 2 * hr + h * 0.4, h * 0.11, h * 0.26), col, key, kind='fill')
+    C.rect(job, (cx + h * 0.04, top + 2 * hr + h * 0.4, h * 0.11, h * 0.26), col, key, kind='fill')
+
+
+def icon(job, kind, x, y, s, col='2A6CB8'):
+    """small pictograms built from native shapes (x, y top-left, s size)."""
+    if kind == 'group':
+        _person(job, x + s * 0.2, y + s * 0.1, s * 0.75, col); _person(job, x + s * 0.8, y + s * 0.1, s * 0.75, col)
+        _person(job, x + s * 0.5, y, s * 0.85, col)
+    elif kind == 'elder':
+        _person(job, x + s * 0.45, y, s * 0.95, col)
+        polyline(job, [(x + s * 0.78, y + s * 0.45), (x + s * 0.82, y + s)], col, 1.5, key='icon')
+    elif kind == 'laptop':
+        _person(job, x + s * 0.35, y, s * 0.8, col)
+        poly(job, [(x + s * 0.45, y + s * 0.9), (x + s, y + s * 0.9), (x + s * 0.92, y + s * 0.55), (x + s * 0.55, y + s * 0.55)],
+             col, key='icon')
+    elif kind == 'family':
+        _person(job, x + s * 0.2, y, s * 0.8, col); _person(job, x + s * 0.55, y, s * 0.8, col)
+        _person(job, x + s * 0.12, y + s * 0.45, s * 0.5, col); _person(job, x + s * 0.85, y + s * 0.45, s * 0.5, col)
+    else:   # globe of people
+        circle(job, x + s / 2, y + s * 0.62, s * 0.38, None, col, 1.2, key='icon')
+        polyline(job, [(x + s * 0.12, y + s * 0.62), (x + s * 0.88, y + s * 0.62)], col, 1.0, key='icon')
+        for k in range(3):
+            _person(job, x + s * (0.25 + 0.25 * k), y, s * 0.45, col)
+
+
+REGION_COLORS = {'North America': '10B2EA', 'South America': '0A8FC4', 'Europe': '0B5DAF', 'Africa': 'A5E0F7',
+                 'Middle East': 'A5E0F7', 'Asia': 'A3CFF5', 'Oceania': '063D76'}
+
+
+def draw_map_tables(job, spec):
+    """items [{title, text, icon}] (left panel); key [label, col1, col2] (top right); tables [{name, rows [[label, a, b]],
+    at [lon, lat], x (chart pt), pos top|bottom}]; region_colors {region: hex}. A region-coloured world map with small
+    two-period tables around it, each tied to its region by a leader and a diamond."""
+    W, H = job.w_pt, job.h_pt
+    items = spec.get('items', [])
+    lw = spec.get('rail_w', 168) if items else 0
+    if items:
+        C.rect(job, (0, 0, lw, H), 'F6F6F6', 'panel', kind='fill')
+        ih = H / len(items)
+        for k, it in enumerate(items):
+            y0 = k * ih
+            if k:
+                C.line(job, [(8, y0), (lw - 8, y0)], pen('D9D9D9', 0.6), 'sep')
+            th_ = U.pitch(job, 8.5) + len(U.wrap(job, it['text'], lw - 46, 8)) * U.pitch(job, 8)
+            ty = y0 + (ih - th_) / 2
+            icon(job, it.get('icon', 'group'), 5, y0 + ih / 2 - 16, 30)
+            tx(job, it['title'], 42, ty + U.pitch(job, 8.5) / 2, 8.5, '1F6FC0', True, key='item')
+            para(job, it['text'], 42, ty + U.pitch(job, 8.5), lw - 46, 8, '262626', key='item')
+    # key, top right
+    kx = W
+    for k, t in enumerate(reversed(spec.get('key', []))):
+        wv = max(tw(job, t, 6.5) + 8, 18)
+        kx -= wv + 2
+        fillc = ['00B0F0', 'D9D9D9', 'F2F2F2'][min(k, 2)]
+        C.rect(job, (kx, 0, wv, 10), fillc, 'key', kind='fill')
+        tx(job, t, kx + wv / 2, 5, 6.5, 'FFFFFF' if k == 0 else '404040', align='c', key='key')
+    rc = dict(REGION_COLORS, **spec.get('region_colors', {}))
+    fills = {}
+    for n in U.countries():
+        r = U.region_of(n)
+        if r:
+            fills[n] = rc.get(r, 'DDDDDD')
+    mx0 = lw + 12
+    P = U.proj((mx0, 90, W - mx0, 214), -168, 192, -56, 78, ys=1.08)
+    U.draw_countries(job, P, fills, border='FFFFFF', bw=0.35)
+    # tables
+    rw, cw = 62, 30
+    tw_ = rw + 2 * cw + 4
+    groups = {}
+    for tb in spec['tables']:
+        groups.setdefault(tb.get('pos', 'top'), []).append(tb)
+    auto_x = {}
+    span = W - mx0 - tw_
+    for pos, tbs in groups.items():
+        for k, tb in enumerate(tbs):
+            auto_x[id(tb)] = mx0 + (span * k / (len(tbs) - 1) if len(tbs) > 1 else span / 2)
+    for tb in spec['tables']:
+        n = len(tb['rows'])
+        rh = min(11.6, 68.0 / max(n, 1))
+        th = 12 + n * rh
+        x0 = tb.get('x', auto_x[id(tb)])
+        y0 = 16 if tb.get('pos', 'top') == 'top' else H - th
+        ax, ay = P(*tb['at'])
+        lx = min(max(ax, x0 + 10), x0 + rw)
+        sy = y0 + th if y0 < ay else y0
+        if abs(lx - ax) < 0.5:
+            polyline(job, [(lx, sy), (ax, ay)], '1F3F66', 0.75, key='lead')
+        else:
+            polyline(job, [(lx, sy), (lx, ay), (ax, ay)], '1F3F66', 0.75, key='lead')
+        poly(job, [(ax, ay - 4.5), (ax + 4.5, ay), (ax, ay + 4.5), (ax - 4.5, ay)], '0B2B4F', 'FFFFFF', 0.75, key='dia')
+        tx(job, tb['name'], x0, y0 + 5, 8, '1F6FC0', True, key='tbl')
+        for k, row in enumerate(tb['rows']):
+            ry = y0 + 12 + k * rh
+            C.rect(job, (x0, ry, rw, rh - 1.2), 'F2F2F2', 'tbl', kind='fill')
+            tx(job, row[0], x0 + 2, ry + rh / 2 - 0.6, 7.5, INK, key='tbl')
+            C.rect(job, (x0 + rw + 2, ry, cw, rh - 1.2), 'D9D9D9', 'tbl', kind='fill')
+            tx(job, row[1], x0 + rw + 2 + cw / 2, ry + rh / 2 - 0.6, 7.5, INK, align='c', key='tbl')
+            C.rect(job, (x0 + rw + 4 + cw, ry, cw, rh - 1.2), '00B0F0', 'tbl', kind='fill')
+            tx(job, row[2], x0 + rw + 4 + cw * 1.5, ry + rh / 2 - 0.6, 7.5, 'FFFFFF', align='c', key='tbl')
+
+
+# ================================================================================================ bubble_map (like 36)
+def _glyph(job, kind, cx, cy, s, col='FFFFFF'):
+    if kind == 'up':
+        arrow(job, (cx, cy + s / 2), (cx, cy - s / 2), col, s * 0.15, s * 0.42, 'glyph', hw=0.8)
+    elif kind == 'down':
+        arrow(job, (cx, cy - s / 2), (cx, cy + s / 2), col, s * 0.15, s * 0.42, 'glyph', hw=0.8)
+    else:
+        rrect(job, (cx - s * 0.48, cy - s * 0.36, s * 0.96, s * 0.27), col, key='glyph', adj=0.5)
+        rrect(job, (cx - s * 0.48, cy + s * 0.09, s * 0.96, s * 0.27), col, key='glyph', adj=0.5)
+
+
+def _glyphs(job, ks, cx, cy, s, col='FFFFFF'):
+    gap = s * (1.15 if 'eq' in ks else 0.72)
+    w = gap * (len(ks) - 1)
+    for k, g in enumerate(ks):
+        _glyph(job, g, cx - w / 2 + k * gap, cy, s, col)
+
+
+def house(job, x, y, s):
+    poly(job, [(x, y + s * 0.42), (x + s * 0.5, y), (x + s, y + s * 0.42)], '7F7F7F', key='house')
+    C.rect(job, (x + s * 0.1, y + s * 0.42, s * 0.8, s * 0.5), 'A6A6A6', 'house', kind='fill')
+    for k in range(3):
+        C.rect(job, (x + s * (0.18 + 0.24 * k), y + s * 0.52, s * 0.14, s * 0.14), 'F2F2F2', 'house', kind='fill')
+    C.rect(job, (x + s * 0.43, y + s * 0.72, s * 0.14, s * 0.2), '595959', 'house', kind='fill')
+
+
+def suitcases(job, x, y, s):
+    hs = [0.2, 0.24, 0.26, 0.3]
+    cy = y + s
+    for k, h in enumerate(hs):
+        w = s * (0.78 - 0.08 * k)
+        cy -= s * h
+        rrect(job, (x + (s - w) / 2, cy, w, s * h - 0.9), ['3A3A3A', '4A4A4A', '333333', '505050'][k], '7F7F7F', 0.5,
+              key='case', adj=0.2)
+        C.rect(job, (x + (s - w) / 2 + w * 0.2, cy + s * h * 0.4, w * 0.08, s * h * 0.25), '9A9A9A', 'case', kind='fill')
+        C.rect(job, (x + (s - w) / 2 + w * 0.72, cy + s * h * 0.4, w * 0.08, s * h * 0.25), '9A9A9A', 'case', kind='fill')
+    C.rect(job, (x + s * 0.42, cy - s * 0.07, s * 0.16, s * 0.07), '3A3A3A', 'case', kind='fill')
+
+
+def draw_bubble_map(job, spec):
+    """bubbles [{name, sub?, x, y (0..1 of the box), r (pt), top [up|eq|down], bottom [up|eq|down]}], legend
+    [trend label, locals label, tourists label], corner {head [lines], rows [{big, color, bold, rest}]}.
+    A dot-grid world map with big red region bubbles carrying trend glyphs and two small icons each."""
+    W, H = job.w_pt, job.h_pt
+    l_, t_, r_, b_ = U.edges(job)
+    red = spec.get('color', 'CC0000')
+    step = spec.get('dot_step', 10.8)
+    rings = [r for n in U.countries() for r in U.rings(n) if len(r) > 3]
+    bbs = [(min(p[0] for p in r), max(p[0] for p in r), min(p[1] for p in r), max(p[1] for p in r)) for r in rings]
+    lon0, lon1, lat0, lat1 = spec.get('window', (-165, 178, -52, 80))
+    keep_out = [(0, 0, 118, 92)]                      # the legend corner stays clear of dots
+    cn = spec.get('corner')
+    R = spec.get('corner_r', 200)
+    ccx, ccy = l_ + 40, b_ + 30
+    yy = step / 2
+    while yy < H - 2:
+        xx = step / 2
+        while xx < W - 2:
+            lon = lon0 + xx / W * (lon1 - lon0)
+            lat = lat1 - yy / H * (lat1 - lat0)
+            free = not any(a <= xx <= c and b <= yy <= d for a, b, c, d in keep_out)
+            if cn and math.hypot(xx - ccx, yy - ccy) < R + 6:
+                free = False
+            if free and any(b[0] <= lon <= b[1] and b[2] <= lat <= b[3] and U.inside((lon, lat), r)
+                            for b, r in zip(bbs, rings)):
+                circle(job, xx, yy, step * 0.25, 'C9C9C9', key='dot')
+            xx += step
+        yy += step
+    if cn:
+        # a quarter disc that bleeds off the slide's bottom left corner, sent behind the page text
+        pts = [(ccx + R * math.cos(math.radians(a)), ccy - R * math.sin(math.radians(a))) for a in range(0, 181, 3)]
+        pts = U.K._clip(pts, (l_, t_, r_ - l_, b_ - t_))
+        poly(job, pts, 'E3E3E3', key='corner')
+        U.send_back(job, 1)
+        y = ccy - R * 0.90
+        cx0 = ccx + R * 0.32
+        for t in cn['head']:
+            tx(job, t, cx0, y, 8.5, INK, True, align='c', key='corner')
+            y += 10
+        for k_, row in enumerate(cn['rows']):
+            bx = cx0 - 46 + 14 * k_
+            num = row['big'][1:-1]
+            tx(job, row['big'][0], bx - 11, y + 15, 12, row['color'], True, key='corner')
+            tx(job, num, bx, y + 13, 26, row['color'], True, key='corner')
+            nx = bx + tw(job, num, 26, True)
+            tx(job, row['big'][-1], nx + 1, y + 19, 11, row['color'], True, key='corner')
+            tl = [row['bold']] + row['rest']
+            for k, t in enumerate(tl):
+                tx(job, t, nx + 14, y + 3 + k * 10.5, 9.5, row['color'], k == 0, key='corner')
+            y += max(10.5 * len(tl), 24) + 3
+    # legend top left
+    lg = spec.get('legend', ['Trend', 'Locals', 'Tourists'])
+    for k, g in enumerate(('up', 'eq', 'down')):
+        circle(job, 8 + 13 * k, 10, 7.5, red, key='leg')
+        _glyph(job, g, 8 + 13 * k, 10, 8.5)
+    tx(job, lg[0], 44, 10, 9, INK, key='leg')
+    house(job, 5, 28, 24)
+    tx(job, lg[1], 44, 41, 9, INK, key='leg')
+    suitcases(job, 6, 58, 24)
+    tx(job, lg[2], 44, 71, 9, INK, key='leg')
+    for b in spec['bubbles']:
+        cx, cy, r = b['x'] * W, b['y'] * H, b['r']
+        circle(job, cx, cy, r + 2.2, 'D9D9D9', key='bub')
+        circle(job, cx, cy, r, red, 'FFFFFF', 2.6, key='bub')
+        size = b.get('size', 19 if r > 56 else 17)
+        while tw(job, b['name'], size, True) > r * 1.75 and size > 9:
+            size -= 0.5
+        name_lines = [b['name']]
+        sub = U.wrap(job, b['sub'], r * 1.3, 8) if b.get('sub') else []
+        tx(job, b['name'], cx, cy - (r * 0.2 if sub else 0), size, 'FFFFFF', True, align='c', key='bub')
+        if sub:
+            lines(job, sub, cx, cy - r * 0.2 + size * 0.55, 8, 'FFFFFF', align='c', valign='top', key='bub')
+        gs = r * 0.4
+        ty = cy - r * 0.56 if not sub else cy - r * 0.64
+        by = cy + r * 0.5 if not sub else cy + r * 0.66
+        if b.get('top'):
+            _glyphs(job, b['top'], cx, ty, gs)
+        if b.get('bottom'):
+            _glyphs(job, b['bottom'], cx + r * 0.05, by, gs)
+        hs = r * 0.7
+        house(job, cx + r * 0.36, cy - r * 1.0, hs)
+        suitcases(job, cx - r * 1.0, cy + r * 0.3, r * 0.58)
+        del name_lines
+
+
+# ================================================================================================ archipelago maps
+import like_f3_geo as G
+from shapely.ops import unary_union as _union
+
+_GEO = {}
+
+
+def _geo(country, seed=3):
+    k = (country, seed)
+    if k not in _GEO:
+        lg = G.land(country, seed)
+        _GEO[k] = dict(land=lg, prov=G.provinces(lg) if country == 'Indonesia' else [lg])
+    return _GEO[k]
+
+
+def _arch(spec):
+    c = spec.get('country', 'Indonesia')
+    lo0, lo1, la0, la1 = spec.get('window', (94.8, 139.2, -11.0, 6.3))
+    return c, (lo0, lo1, la0, la1)
+
+
+def _neighbours(job, P, spec, clip, fill='C9C9C9'):
+    for n in spec.get('neighbours', []):
+        g = G.land(U.canon(n), 9, islets=False)
+        G.fill(job, g, P, clip, fill, 'FFFFFF', 0.4, key='nb')
+
+
+def _prov_lines(geo):
+    return _union([p.boundary for p in geo['prov'] if not p.is_empty])
+
+
+def _bands_map(job, P, geo, colors, clip):
+    lg = geo['land']
+    G.fill(job, lg, P, clip, colors[0], key='land')
+    bands = G.spine_bands(lg, [0.75, 0.4, 0.15])
+    for b, c in zip(bands, colors[1:]):
+        G.fill(job, b, P, clip, c, key='relief', min_area=0.1)
+
+
+def _network_map(job, P, geo, clip, seed=7):
+    fibre, sea, radio = G.cable_network(geo['land'], geo['prov'], seed)
+    G.lines(job, sea, P, clip, 'B0B0B0', 0.3, key='sea')
+    G.fill(job, geo['land'], P, clip, 'C8C8C8', key='land')
+    G.outline(job, _prov_lines(geo), P, clip, 'FFFFFF', 0.45, key='prov')
+    G.lines(job, fibre, P, clip, '2F7BF5', 0.75, key='fibre')
+    G.lines(job, radio, P, clip, '0B3A8C', 1.1, key='radio')
+
+
+def draw_route_map(job, spec):
+    """panels [{header, body, mode bands|network, legend {title, swatches [hex], ends [low, high], ring?} or
+    {title, lines [[label, hex], ...]}, marker {name, lon, lat}}]; country; neighbours; window [lon0, lon1, lat0, lat1].
+    Two framed panels, each a blue heading, a boxed text and one archipelago map (relief bands or a cable network)
+    with a dotted legend box tucked into the sea at the bottom left."""
+    W, H = job.w_pt, job.h_pt
+    c, (lo0, lo1, la0, la1) = _arch(spec)
+    geo = _geo(c, spec.get('seed', 3))
+    n = len(spec['panels'])
+    gap = 12
+    pw = (W - gap * (n - 1)) / n
+    hh = max(len(U.wrap(job, p['header'], pw, 12)) for p in spec['panels']) * U.pitch(job, 12) + 4
+    # one layout for both panels: text, then the map at its natural height, then the legend tucked into the sea
+    bt = max(len(U.wrap(job, p['body'], pw - 12, 11.5)) for p in spec['panels']) * U.pitch(job, 11.5)
+    ys = spec.get('ys', 1.4)
+    Pz = U.proj((0, 0, pw - 2, 1000), lo0, lo1, la0, la1, ys=ys, valign='t')
+    mh = Pz.box[3]
+    legend_h = 64
+    fb = min(H, hh + 8 + bt + 6 + mh - 22 + legend_h + 4)
+    for i, p in enumerate(spec['panels']):
+        x0 = i * (pw + gap)
+        para(job, p['header'], x0, 0, pw, 12, '2F7BF5', key='head')
+        by = hh
+        box(job, (x0, by, pw, fb - by), None, 'A6A6A6', 0.75, key='frame')
+        para(job, p['body'], x0 + 6, by + 4, pw - 12, 11.5, '262626', key='body')
+        my = by + 8 + bt
+        clip = (x0 + 1, my, pw - 2, fb - my - 1)
+        P = U.proj((x0 + 1, my + 4, pw - 2, mh), lo0, lo1, la0, la1, ys=ys, valign='t')
+        _neighbours(job, P, spec, clip)
+        if p.get('mode', 'bands') == 'bands':
+            _bands_map(job, P, geo, p.get('colors', ['C5DCF0', '8DB9F5', '2F7BF5', '0A3B8F']), clip)
+        else:
+            _network_map(job, P, geo, clip)
+        if p.get('marker'):
+            mk = p['marker']
+            mx, my_ = P(mk['lon'], mk['lat'])
+            circle(job, mx, my_, 2.2, '8DB9F5', '1F3F66', 0.6, key='mark')
+            tx(job, mk['name'], mx - 4, my_ - 7, 6.5, '404040', True, key='mark')
+        lg = p['legend']
+        lx, ly = x0 + 4, fb - legend_h - 2
+        if 'swatches' in lg:
+            lw = 4 + len(lg['swatches']) * 26 + 40
+        else:
+            lw = min(pw - 8, 214)
+        C.rect(job, (lx, ly, lw, legend_h - 2), 'FFFFFF', 'leg', kind='fill')
+        box(job, (lx, ly, lw, legend_h - 2), None, 'BFBFBF', 0.5, key='leg', dash='dot')
+        tx(job, lg['title'], lx + lw / 2, ly + 10, 10, '404040', align='c', key='leg')
+        polyline(job, [(lx + 4, ly + 19), (lx + lw - 4, ly + 19)], 'BFBFBF', 0.5, 'dot', key='leg')
+        if 'swatches' in lg:
+            for k, col in enumerate(lg['swatches']):
+                C.rect(job, (lx + 14 + k * 26, ly + 26, 15, 15), col, 'leg', kind='fill')
+                if k == 1 and lg.get('ring'):
+                    box(job, (lx + 14 + k * 26, ly + 26, 15, 15), None, lg['ring'], 0.75, key='leg')
+            e0, e1 = lg['ends']
+            tx(job, e0, lx + 2, ly + 52, 8.5, '404040', key='leg')
+            tx(job, e1, lx + lw - 2, ly + 52, 8.5, '404040', align='r', key='leg')
+        else:
+            for k, (lab, col) in enumerate(lg['lines']):
+                cx_ = lx + 12 + (k % 2) * (lw / 2)
+                cy_ = ly + 31 + (k // 2) * 17
+                polyline(job, [(cx_, cy_), (cx_ + 26, cy_)], col, 1.4, key='leg')
+                tx(job, lab, cx_ + 36, cy_, 8.5, '404040', key='leg')
+
+
+# ================================================================================================ bars_and_map (like 31)
+def _chev(job, cx, cy, col='2F7BF5'):
+    circle(job, cx, cy, 10, col, key='chev')
+    polyline(job, [(cx - 2.5, cy - 6), (cx + 3.5, cy), (cx - 2.5, cy + 6)], 'FFFFFF', 1.1, key='chev')
+
+
+def draw_bars_and_map(job, spec):
+    """bars [{header, unit, items [[name, value]]}] (one ranked bar column each); map {country, neighbours, title1,
+    legend1 [[label, hex]], regions [bin index per province cell, None = grey], title2, legend2_title,
+    legend2 [[label, hex]], grey (share of districts left grey), districts (count), seed}. Ranked bar columns split by
+    rules and chevrons, then a province map and a speckled district map of the same archipelago."""
+    W, H = job.w_pt, job.h_pt
+    bars = spec['bars']
+    mw = spec.get('map_w', 282)
+    bw_ = (W - mw - 12 * len(bars)) / len(bars)
+    blue = spec.get('color', '2F7BF5')
+    for i, b in enumerate(bars):
+        x0 = i * (bw_ + 12)
+        para(job, b['header'], x0, 0, bw_, 11, blue, key='head')
+        tx(job, b['unit'], x0, 40, 8, '262626', key='unit')
+        its = b['items']
+        f = b.get('format', {'decimals': 1})
+        nw = max(tw(job, n, 8) for n, v in its)
+        ax = x0 + nw + 6
+        vmax = max(v for n, v in its)
+        vw = max(tw(job, _fmt(v, f), 8) for n, v in its) + 4
+        span = x0 + bw_ - ax - vw - 2
+        top = 54
+        p_ = (H - top) / len(its)
+        bh = min(p_ * 0.6, 9)
+        polyline(job, [(ax, top), (ax, H)], 'BFBFBF', 0.6, key='axis')
+        for k, (n, v) in enumerate(its):
+            cy = top + p_ * (k + 0.5)
+            L = span * v / vmax
+            C.rect(job, (ax, cy - bh / 2, L, bh), blue, 'bar')
+            tx(job, n, ax - 4, cy, 8, '262626', align='r', key='name')
+            tx(job, _fmt(v, f), ax + L + 3, cy, 8, '262626', key='val')
+        sx = x0 + bw_ + 6
+        polyline(job, [(sx, 22), (sx, H)], 'BFBFBF', 0.75, key='sep')
+        if spec.get('chevrons', True):
+            _chev(job, sx, top + (H - top) * 0.34, blue)
+    m = spec['map']
+    mx = W - mw + 6
+    c, (lo0, lo1, la0, la1) = _arch(m)
+    geo = _geo(c, m.get('seed', 3))
+    para(job, m.get('header', ''), mx, 0, W - mx, 11, blue, key='head')
+    tx(job, m['title1'], mx, 40, 8, '7F7F7F', key='unit')
+    clip1 = (mx + 40, 48, W - mx - 40, 128)
+    P1 = U.proj(clip1, lo0, lo1, la0, la1, align='r', ys=1.12, valign='t')
+    _neighbours(job, P1, m, clip1, fill='FFFFFF')
+    regs = m.get('regions', [])
+    l1 = m['legend1']
+    for k, cell in enumerate(geo['prov']):
+        b = regs[k % len(regs)] if regs else None
+        G.fill(job, cell, P1, clip1, '9A9A9A' if b is None else l1[b][1], key='prov', min_area=0.05)
+    G.outline(job, _prov_lines(geo), P1, clip1, 'FFFFFF', 0.4, key='prov')
+    ly0 = P1.box[1] + P1.box[3] * 0.48
+    for k, (lab, col) in enumerate(l1):
+        y = ly0 + 13 * k
+        C.rect(job, (mx - 6, y - 4, 15, 8), col, 'leg', kind='fill')
+        tx(job, lab, mx + 12, y, 6, '595959', key='leg')
+    t2 = max(P1.box[1] + P1.box[3], ly0 + 14 * len(l1)) + 10
+    tx(job, m['title2'], mx, t2, 8, '7F7F7F', key='unit')
+    lines(job, U.wrap(job, m.get('legend2_title', ''), 56, 6.5), mx - 6, t2 + 12, 6.5, blue, key='leg')
+    l2 = m['legend2']
+    for k, (lab, col) in enumerate(l2):
+        y = t2 + 40 + 16 * k
+        C.rect(job, (mx - 6, y - 6, 16, 12), col, 'leg', kind='fill')
+        tx(job, lab, mx + 14, y, 6, '262626', key='leg')
+    clip2 = (mx + 40, t2 + 10, W - mx - 40, H - t2 - 10)
+    P2 = U.proj(clip2, lo0, lo1, la0, la1, align='r', ys=1.12, valign='c')
+    G.fill(job, geo['land'], P2, clip2, 'A6A6A6', key='land')
+    # district cells, coloured by a smooth west to east field with noise; some left grey (no schools)
+    g = U.rng(m.get('seed', 3) + 40)
+    cells = G.districts(geo['land'], m.get('districts', 520), m.get('seed', 3) + 41,
+                        lambda lon, lat: 1.0 if lon < 116 else 0.7)
+    groups = {}
+    grey = m.get('grey', 0.28)
+    nb = len(l2)
+    for cell, (lon, lat) in cells:
+        if g.random() < grey:
+            continue
+        t = (lon - lo0) / (lo1 - lo0)
+        base = t * (nb - 1) - (1.8 if (lat < -6 and lon < 115) else 0) + 0.3
+        k = max(0, min(nb - 1, int(round(base + g.gauss(0, 1.5)))))
+        groups.setdefault(k, []).append(cell)
+    for k in sorted(groups):
+        G.fill(job, _union(groups[k]), P2, clip2, l2[nb - 1 - k][1], key='dist', min_area=0.03)
