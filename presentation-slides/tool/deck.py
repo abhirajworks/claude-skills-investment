@@ -602,6 +602,8 @@ def chart_pages(plan, items, brand, out, base):
     allfaults = []
     for s, it in zip(pages, items):
         faults = []
+        tmpl = [el for el in s.shapes._spTree.iterchildren()
+                if el.tag in (qn("p:sp"), qn("p:pic"), qn("p:grpSp"), qn("p:graphicFrame"), qn("p:cxnSp"))]
         path = it["chart"] if os.path.isabs(it["chart"]) else os.path.join(base, it["chart"])
         if not os.path.isfile(path):
             die(f"no chart file {path}")
@@ -679,7 +681,7 @@ def chart_pages(plan, items, brand, out, base):
                 off.set("x", str(int(Inches(panel_l))))
                 off.set("y", "0")
                 ext.set("cx", str(int(Inches(PW - panel_l))))
-                ext.set("cy", str(int(prs.slide_height)))
+                ext.set("cy", str(int(prs.slide_height - Inches(0.5))))   # the footer strip stays free
             elif inside(sh):                                  # panel text and rules: same place and size in the panel
                 off.set("x", str(int(Inches(panel_l) + (sh.left - panel_x))))
                 off.set("y", str(int(sh.top * prs.slide_height / SH)))
@@ -708,75 +710,123 @@ def chart_pages(plan, items, brand, out, base):
         if smallest < 8:
             faults.append("SMALL LABELS: the chart had to shrink, so some labels were raised to 8 pt and may crowd. "
                           "Give the chart fewer categories")
-        # slim bars, large type: consulting chart pages use bars of at most 45% of their slot (0.2 to 0.75 in), a 26 to
-        # 32 pt title, an 18 to 20 pt chart heading and 12 to 14 pt numbers. A copied form drawn for a busier page
-        # is brought to those sizes here.
+        # ---- slim bars, strictly. Consulting chart pages use bars of at most 45% of their slot (0.2 to 0.75 in).
+        # Only an upright bar series is slimmed: plain rectangles with no text, three or more columns of one width
+        # (within 10%) with gaps between them. Bars that touch, differ in width, run sideways, form ranges or carry a
+        # label wider than the new width are left as drawn. Only the geometry changes; fills and lines stay.
         cap_in = it.get("bar_max_in", 0.75)
-        cols = {}
-        for el in s.shapes._spTree.iterchildren():
+        band_r = Inches((panel_l - 0.3) if panel_l is not None else 13.12)
+
+        def _rect_bar(el):
             cn = el.find(".//" + qn("p:cNvPr"))
             nm = cn.get("name", "") if cn is not None else ""
-            if not _re.match(r"gen_(seg|fill)_(seg|s\d|bar|step|col|stack|tot|start|end|base|delta|neg|pos)", nm):
-                continue
+            if el.tag != qn("p:sp") or not _re.match(r"gen_(seg|fill)_", nm) or \
+                    _re.search(r"panel|leg|bg|back|badge|icon|brk|funnel|tri|cross|note|box|card|tag|plate", nm):
+                return None
+            pg = el.find(".//" + qn("a:prstGeom"))
+            if pg is None or pg.get("prst") != "rect":
+                return None
+            if "".join(t_.text or "" for t_ in el.iter(qn("a:t"))).strip():
+                return None
             off, ext = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
-            if off is None or ext is None or int(ext.get("cy")) < Inches(0.25) or panel_l is not None and \
-                    int(off.get("x")) >= Inches(panel_l):
-                continue
-            cx = int(off.get("x")) + int(ext.get("cx")) // 2
-            cols.setdefault((cx // 9144) * 9144, []).append((off, ext))
-        centres = sorted(cols)
-        if len(centres) >= 2:
-            pitch = min(b - a_ for a_, b in zip(centres, centres[1:]))
-            cap = min(int(Inches(cap_in)), int(pitch * 0.45))
-            for cxk, parts in cols.items():
-                for off, ext in parts:
-                    w_ = int(ext.get("cx"))
-                    if w_ > cap:
-                        off.set("x", str(int(off.get("x")) + (w_ - cap) // 2))
-                        ext.set("cx", str(cap))
-        bars_now = []
+            if off is None or ext is None:
+                return None
+            x, y, w, h = int(off.get("x")), int(off.get("y")), int(ext.get("cx")), int(ext.get("cy"))
+            if w <= 0 or (panel_l is not None and x >= Inches(panel_l)):
+                return None
+            return dict(el=el, off=off, ext=ext, x=x, y=y, w=w, h=h)
+        rects = [r for r in (_rect_bar(e) for e in list(s.shapes._spTree.iterchildren())) if r]
+        columns = {}
+        for r in rects:
+            columns.setdefault((round(r["x"] / 9144), round(r["w"] / 9144)), []).append(r)
+        cols_ = sorted(((k[0] * 9144, k[1] * 9144, v) for k, v in columns.items()), key=lambda q: q[1])
+        clusters, cur = [], []
+        for c in cols_:                                       # columns of one width, within 10%
+            if cur and c[1] > cur[0][1] * 1.10:
+                clusters.append(cur)
+                cur = []
+            cur.append(c)
+        if cur:
+            clusters.append(cur)
+        texts = []
         for el in s.shapes._spTree.iterchildren():
-            cn = el.find(".//" + qn("p:cNvPr"))
-            if cn is not None and _re.match(r"gen_(seg|fill)_(seg|bar|step)", cn.get("name", "")):
+            if "".join(t_.text or "" for t_ in el.iter(qn("a:t"))).strip():
                 o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
-                if o_ is not None and int(e_.get("cy")) >= Inches(0.05):
-                    bars_now.append((int(o_.get("x")), int(o_.get("x")) + int(e_.get("cx"))))
-        for el in s.shapes._spTree.iterchildren():
-            cn = el.find(".//" + qn("p:cNvPr"))
-            if cn is None or not _re.match(r"gen_line_conn", cn.get("name", "")) or not bars_now:
+                if o_ is not None and e_ is not None:
+                    texts.append((int(o_.get("x")), int(o_.get("y")), int(e_.get("cx")), int(e_.get("cy"))))
+        slimmed = []
+        for cl in clusters:
+            cl.sort(key=lambda q: q[0])
+            if len(cl) < 3:
                 continue
-            o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
-            lx, rx = int(o_.get("x")), int(o_.get("x")) + int(e_.get("cx"))
-            mid = (lx + rx) // 2
-            left = [b for b in bars_now if (b[0] + b[1]) // 2 < mid]
-            right = [b for b in bars_now if (b[0] + b[1]) // 2 > mid]
-            if left and right:
-                l_ = max(left, key=lambda b: b[1])[1]
-                r_ = min(right, key=lambda b: b[0])[0]
-                o_.set("x", str(l_))
-                e_.set("cx", str(max(0, r_ - l_)))
-        floors = {"head": 16, "tot": 13, "val": 13, "fval": 14, "badge": 14, "growth": 13, "cat": 12, "flab": 12,
-                  "axis": 11, "ytitle": 11, "phead": 20, "pbul": 14}
-        # a heading drawn in pieces on one line (bold words, then the unit) becomes one text box, so it can grow
+            centres = [x + w / 2 for x, w, _ in cl]
+            pitches = sorted(b - a_ for a_, b in zip(centres, centres[1:]))
+            pitch = pitches[len(pitches) // 2]
+            if pitch <= 0:
+                continue
+            gaps = [cl[i + 1][0] - (cl[i][0] + cl[i][1]) for i in range(len(cl) - 1)]
+            if min(gaps) < 0.03 * pitch:                      # bars that touch: a cost curve, a mekko
+                continue
+            if max(abs(p - pitch) for p in pitches) > 0.25 * pitch:   # not an even series
+                continue
+            if max(sum(p["h"] for p in parts) for _, _, parts in cl) < cl[0][1]:   # not upright
+                continue
+            w0 = max(w for _, w, _ in cl)
+            if w0 <= pitch * 0.6:                             # already slim
+                continue
+            cap = int(min(Inches(cap_in), pitch * 0.45))
+            label_in = any(tx < x + w and tx + tw > x and ty < max(p["y"] + p["h"] for p in parts)
+                           and ty + th > min(p["y"] for p in parts) and tw > cap
+                           and tx >= x - Inches(0.02) and tx + tw <= x + w + Inches(0.02)
+                           for x, w, parts in cl for tx, ty, tw, th in texts)
+            if label_in:                                      # a label inside a bar would be clipped
+                continue
+            for x, w, parts in cl:
+                for p in parts:
+                    p["off"].set("x", str(int(p["x"] + (p["w"] - cap) / 2)))
+                    p["ext"].set("cx", str(cap))
+                slimmed.append((int(x + (w - cap) / 2), int(x + (w + cap) / 2), parts))
+        if slimmed:                                           # re-join waterfall connectors to the new bar edges
+            for el in s.shapes._spTree.iterchildren():
+                cn = el.find(".//" + qn("p:cNvPr"))
+                if cn is None or not _re.match(r"gen_line_conn", cn.get("name", "")):
+                    continue
+                o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
+                mid = int(o_.get("x")) + int(e_.get("cx")) // 2
+                left = [b for b in slimmed if (b[0] + b[1]) // 2 < mid]
+                right = [b for b in slimmed if (b[0] + b[1]) // 2 > mid]
+                if left and right:
+                    l_ = max(left, key=lambda b: b[1])[1]
+                    r_ = min(right, key=lambda b: b[0])[0]
+                    o_.set("x", str(l_))
+                    e_.set("cx", str(max(0, r_ - l_)))
+        # ---- type sizes. Raise the heading and the numbers only; category, axis and note labels keep their drawn
+        # size (raising them made them collide). A heading wraps to the band instead of running off the page.
         heads = {}
         for el in list(s.shapes._spTree.iterchildren()):
             cn = el.find(".//" + qn("p:cNvPr"))
             if cn is not None and _re.match(r"gen_text_head(_\d+)?$", cn.get("name", "")):
-                off = el.find(".//" + qn("a:off"))
-                heads.setdefault(int(off.get("y")) // 45720, []).append((int(off.get("x")), el))
-        for row in heads.values():
+                o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
+                heads.setdefault(int(o_.get("y")) // 45720, []).append((int(o_.get("x")), int(e_.get("cx")), el))
+        one_heading = len(heads) == 1
+        for row in heads.values():                            # pieces of one heading line (bold words, then the unit)
             row.sort(key=lambda q: q[0])
-            first = row[0][1]
-            para = first.find(".//" + qn("a:p"))
-            for _, el in row[1:]:
-                runs = el.findall(".//" + qn("a:r"))
-                for k, r in enumerate(runs):
+            keep_el = row[0]
+            for x_, w_, el in row[1:]:
+                if x_ - (keep_el[0] + keep_el[1]) > Inches(0.3):   # a separate column header: leave it alone
+                    keep_el = (x_, w_, el)
+                    continue
+                para = keep_el[2].find(".//" + qn("a:p"))
+                for k, r in enumerate(el.findall(".//" + qn("a:r"))):
                     if k == 0:
                         tt = r.find(qn("a:t"))
                         tt.text = " " + (tt.text or "").lstrip()
                     end = para.find(qn("a:endParaRPr"))
                     (end.addprevious(copy.deepcopy(r)) if end is not None else para.append(copy.deepcopy(r)))
                 el.getparent().remove(el)
+        floors = {"tot": 13, "val": 13, "fval": 14, "badge": 14, "growth": 13, "phead": 20, "pbul": 14}
+        if one_heading:
+            floors["head"] = 16
         for el in s.shapes._spTree.iterchildren():
             cn = el.find(".//" + qn("p:cNvPr"))
             m = _re.match(r"gen_text_([a-z]+)", cn.get("name", "") if cn is not None else "")
@@ -785,12 +835,17 @@ def chart_pages(plan, items, brand, out, base):
             for rpr in el.iter(qn("a:rPr"), qn("a:defRPr"), qn("a:endParaRPr")):
                 if rpr.get("sz") and int(rpr.get("sz")) < floors[m.group(1)] * 100:
                     rpr.set("sz", str(floors[m.group(1)] * 100))
+            body = el.find(qn("p:txBody"))
+            bp = body.find(qn("a:bodyPr")) if body is not None else None
             if m.group(1) == "head":
                 for rpr in el.iter(qn("a:rPr")):
                     rpr.set("b", "1")
-            body = el.find(qn("p:txBody"))
-            if body is not None and body.find(qn("a:bodyPr")) is not None:
-                body.find(qn("a:bodyPr")).set("wrap", "none")     # a larger label grows sideways, it does not wrap
+                o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
+                if bp is not None and o_ is not None:
+                    e_.set("cx", str(max(int(e_.get("cx")), int(band_r) - int(o_.get("x")))))
+                    bp.set("wrap", "square")
+            elif bp is not None and m.group(1) in ("tot", "val", "fval", "growth"):
+                bp.set("wrap", "none")                        # a value grows sideways around its centre
         title_pt = it.get("title_pt", 26)
         for shp in s.shapes:
             if shp.is_placeholder and shp.placeholder_format.type == 1:
@@ -798,15 +853,18 @@ def chart_pages(plan, items, brand, out, base):
                 for para in shp.text_frame.paragraphs:
                     for r in para.runs:
                         r.font.size = Pt(title_pt)
-        # one blue on the page: the chart's main bars take the brand colour, as the title does (library/color_theory.md).
-        # The chart's words keep the font they were measured in: its bold-and-plain lines are placed piece by piece.
-        if it.get("brand_bars", True):
-            for el in s.shapes._spTree.iterchildren():
-                cn = el.find(".//" + qn("p:cNvPr"))
-                if cn is not None and _re.match(r"gen_seg_seg(_\d+)?$", cn.get("name", "")):
-                    for c in el.iter(qn("a:srgbClr")):
-                        if c.getparent().tag == qn("a:solidFill") and c.getparent().getparent().tag == qn("p:spPr"):
-                            c.set("val", K.BLUE)
+        # one blue on the page: a one-colour bar series takes the brand colour, as the title does. A chart with more
+        # than one bar colour keeps its colours: its legend and its labels depend on them (library/color_theory.md).
+        if it.get("brand_bars", True) and slimmed:
+            fills = set()
+            for _, _, parts in slimmed:
+                for p in parts:
+                    sf = p["el"].find(".//" + qn("p:spPr") + "/" + qn("a:solidFill") + "/" + qn("a:srgbClr"))
+                    fills.add(sf.get("val") if sf is not None else None)
+            if len(fills) == 1 and None not in fills:
+                for _, _, parts in slimmed:
+                    for p in parts:
+                        p["el"].find(".//" + qn("p:spPr") + "/" + qn("a:solidFill") + "/" + qn("a:srgbClr")).set("val", K.BLUE)
         # a plan or forecast must not look like a result: the bars of the categories in "estimate" (counted from 0,
         # left to right) take a pale tint of their own colour
         est = set(it.get("estimate", []))
@@ -865,6 +923,8 @@ def chart_pages(plan, items, brand, out, base):
                         if x_ >= Inches(panel_l):
                             el.find(".//" + qn("a:off")).set("y", str(y_ + delta))
                 prules[1][2].find(".//" + qn("a:off")).set("y", str(prules[1][0] + delta))
+        for el in tmpl:                                       # title, tracker and source stay on top of the chart
+            s.shapes._spTree.insert_element_before(el, "p:extLst")
         if panel_l is not None and plan.get("keep_logo", KEEP_LOGO):
             # the panel covers the template's logo: put the logo back on top, on a white plate
             for sh in list(s.slide_layout.slide_master.shapes) + list(s.slide_layout.shapes):
