@@ -747,6 +747,23 @@ def chart_pages(plan, items, brand, out, base):
                 for c in el.iter(qn("a:srgbClr")):
                     if c.getparent().tag == qn("a:solidFill") and c.getparent().getparent().tag == qn("p:spPr"):
                         c.set("val", col)
+        if panel_l is not None and plan.get("keep_logo", KEEP_LOGO):
+            # the panel covers the template's logo: put the logo back on top, on a white plate
+            for sh in list(s.slide_layout.slide_master.shapes) + list(s.slide_layout.shapes):
+                if sh.shape_type == 13 and sh.height < Inches(1.0) and sh.width < Inches(4.0) \
+                        and sh.left + sh.width > Inches(panel_l):
+                    blob = sh.part.related_part(sh._element.blipFill.blip.rEmbed).blob
+                    pad = Inches(0.12)
+                    plate = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, sh.left - pad, sh.top - pad // 2,
+                                               sh.width + 2 * pad, sh.height + pad)
+                    plate.fill.solid()
+                    plate.fill.fore_color.rgb = K.rgb("FFFFFF")
+                    plate.line.fill.background()
+                    plate.shadow.inherit = False
+                    _, nr = s.part.get_or_add_image_part(_io.BytesIO(blob))
+                    el = copy.deepcopy(sh._element)
+                    el.blipFill.blip.set(qn("r:embed"), nr)
+                    s.shapes._spTree.append(el)
         if it.get("so_what"):
             K.shape(s, MSO_SHAPE.RECTANGLE, 0.29, 6.42, 12.83, 0.015, fill=K.LGREY)
             K.text(s, 0.29, 6.47, 12.83, 0.4, [("So what: " + it["so_what"], 1, False)], pt=13, color=K.NAVY, floor=11)
