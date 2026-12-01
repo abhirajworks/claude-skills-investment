@@ -661,8 +661,11 @@ def draw_stacked_cost_curve(job, spec):
         T(job, l, ax - 6, sc(t), s_ax, align='r', valign='middle', key='axis')
     ln(job, [(ax, yt), (ax, yb)], gp, 'axis')
     cum = 0.0
+    neg = []                                 # spans of columns below zero: the x numbers keep off them
     for w, b, e in items:
         xa, xb = sx(cum), sx(cum + w)
+        if min(b, e) < 0:
+            neg.append((xa, xb))
         order = ((e, blue), (b, grey)) if abs(e) >= abs(b) else ((b, grey), (e, blue))
         for v, col in order:
             ya, yb_ = sc(max(v, 0)), sc(min(v, 0))
@@ -677,7 +680,9 @@ def draw_stacked_cost_curve(job, spec):
     while k * 0.1 <= xmax + 1e-9:
         xv = k * 0.1
         lab = '0' if k == 0 else ('%.1f' % xv)
-        T(job, lab, sx(xv), y0 + 3, s_ax, align='c', valign='top', key='xtick')
+        hw_ = tw(lab, s_ax) / 2 + 1
+        if not any(a_ - 1 < sx(xv) + hw_ and sx(xv) - hw_ < b_ + 1 for a_, b_ in neg):
+            T(job, lab, sx(xv), y0 + 3, s_ax, align='c', valign='top', key='xtick')
         k += 1
     lines = spec.get('lines')
     if not lines:
@@ -689,16 +694,20 @@ def draw_stacked_cost_curve(job, spec):
             c += w
         lines = dict(base=mb, extra=me)
     yb_l, ye_l = sc(lines['base']), sc(lines['extra'])
-    ln(job, [(ax, yb_l), (xr + 18, yb_l)], pen('000000', 1.0), 'mline')
-    ln(job, [(ax, ye_l), (xr + 18, ye_l)], pen('000000', 1.6, 'dash'), 'mline')
+    ln(job, [(ax, yb_l), (xr + 18, yb_l)], pen('000000', 1.0), 'ref')     # marginal cost reference lines
+    ln(job, [(ax, ye_l), (xr + 18, ye_l)], pen('000000', 1.6, 'dash'), 'ref')
     T(job, fmt(lines['extra'], {'decimals': 0}), Wd - 2, ye_l, s_ax, align='r', valign='middle', key='mval')
     T(job, fmt(lines['base'], {'decimals': 0}), Wd - 2, yb_l, s_ax, align='r', valign='middle', key='mval')
     axx = xr + 6
-    arrow(job, (axx, yb_l - 2), (axx, ye_l + 1), '000000', 0.9, 4, 'rise')
     pct = '%+.0f%%' % (100.0 * (lines['extra'] - lines['base']) / lines['base'])
     sp = sty(job, 9.5, bold=True)
     pw = tw(pct, sp) + 10
     py = (yb_l + ye_l) / 2
+    # the rise arrow runs from the pill up to the dashed line, and a stub below the pill: never through the label
+    if py - 10 > ye_l + 6:
+        arrow(job, (axx, py - 10), (axx, ye_l + 1), '000000', 0.9, 4, 'rise')
+    if yb_l - 2 > py + 10:
+        ln(job, [(axx, yb_l - 2), (axx, py + 10)], pen('000000', 0.9), 'rise')
     pill(job, axx - pw / 2 - 2, py - 7.5, pw, 15, 'FFFFFF', pen('C8C8C8', 0.6), 'pct')
     T(job, pct, axx - 2, py, sp, align='c', valign='middle', key='pct')
     gap = tw('%.1f' % xmax, s_ax) / 2 + 9

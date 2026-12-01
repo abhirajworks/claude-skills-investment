@@ -255,11 +255,21 @@ def draw_trend_arrow_panels(job, spec):
             arrow(job, (ex, ey0), (ex, ey0 + 22), '8C8C8C', 0.75, 5, 'ev')
         for tr in p.get('trends', []):
             a, b = (sx(tr['i0']), sy(tr['v0'])), (sx(tr['i1']), sy(tr['v1']))
-            arrow(job, a, b, navy, 2.6, 8, 'trend', hw=0.55)
+            if not tr.get('label'):
+                arrow(job, a, b, navy, 2.6, 8, 'trend', hw=0.55)
             if tr.get('label'):
                 q = tr.get('at', 0.45)
                 mx, my = a[0] + (b[0] - a[0]) * q, a[1] + (b[1] - a[1]) * q
                 lw_ = tw(job, tr['label'], 9) + 16
+                # the arrow stops at the pill and goes on after it: the pill sits in the arrow, the label is never
+                # crossed
+                dt = ((lw_ - 16) / 2 + 3) / max(abs(b[0] - a[0]), 1.0)
+                p0 = (a[0] + (b[0] - a[0]) * max(q - dt, 0), a[1] + (b[1] - a[1]) * max(q - dt, 0))
+                p1 = (a[0] + (b[0] - a[0]) * min(q + dt, 1), a[1] + (b[1] - a[1]) * min(q + dt, 1))
+                if q - dt > 0.01:
+                    polyline(job, [a, p0], navy, 2.6, key='trend')
+                if q + dt < 0.95:
+                    arrow(job, p1, b, navy, 2.6, 8, 'trend', hw=0.55)
                 ellipse(job, (mx - lw_ / 2, my - 7.5, lw_, 15), 'D9D9D9', key='rate')
                 tx(job, tr['label'], mx, my, 9, blue, align='c', key='rate')
     C.line(job, [(x0, B0 + BH), (W, B0 + BH)], pen(blue, 0.75), 'rule')
@@ -388,7 +398,7 @@ def draw_peak_stacked_area(job, spec):
         k, i = pk['series'], pk['index']
         px, py = sx(i), sy(cum[k][i])
         topser = k == len(ser) - 1
-        C.line(job, [(px, py), (px, bot)], pen('FFFFFF', 0.9), 'drop')
+        C.line(job, [(px, py), (px, bot)], pen('FFFFFF', 0.9), 'ref')     # the peak year's reference line
         if topser:
             tri(job, px, py, 11, 9, ser[k]['color'], down=True, line='FFFFFF', lw=0.9, key='pk')
             lx0 = px - 10 + pk.get('dx', 0)
