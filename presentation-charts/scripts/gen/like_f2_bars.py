@@ -7,6 +7,12 @@ S = 'Source: sample data to show the form'
 
 
 # ============================================================================================ likert_panels (like 22)
+def _ink(fill):
+    """white or near black on a segment, whichever reads better on the colour the segment is drawn in (brand shade)."""
+    f = C.CS.colour(fill) if C.CS.ACTIVE.get('brand') else fill
+    return 'FFFFFF' if C.CS.contrast('FFFFFF', f) >= C.CS.contrast('1A1A1A', f) else '1A1A1A'
+
+
 def draw_likert_panels(job, spec):
     """panels [names], questions [text], answers [names, last may be N/A], values [panel][question][share per answer],
     rings [{panel, question, from, to}], axis_title. Side by side panels of 100% bars, one bar per question, italic
@@ -75,7 +81,7 @@ def draw_likert_panels(job, spec):
                 lab = '%g' % v
                 need = tw(lab, s) + 4
                 if w >= need or (kk < len(vals) - 1 and v > 0 and w >= tw(lab, s) * 0.8):
-                    T(job, lab, x + w / 2, cy, s.but(color=C.text_color(col)), align='c', valign='middle', key='val')
+                    T(job, lab, x + w / 2, cy, s.but(color=_ink(col)), align='c', valign='middle', key='val')
                 elif kk == len(vals) - 1:
                     # a sliver at the end (N/A): its value stands just past the 100 line, clear of the bar
                     T(job, lab, px + pw + 3, cy, s, align='l', valign='middle', key='val')
