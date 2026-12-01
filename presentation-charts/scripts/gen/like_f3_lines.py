@@ -59,8 +59,9 @@ def _panel(job, p, x0, pw, H, plot_bottom, green, y0=0):
         tx(job, _f(t, f), x - 5, sy(t), 9, INK, align='r', key='tick')
     if brk:
         tx(job, brk, x - 5, y + h, 9, INK, align='r', key='tick')
-        for dy in (-9, -6):
-            C.line(job, [(x - 4, y + h + dy + 2), (x + 4, y + h + dy - 1)], pen(gc, 0.6), 'brk')
+        ym = (y + h + sy(ticks[0])) / 2           # the break marks sit between the break label and the first tick,
+        for dy in (-1.5, 1.5):                      # right of the axis labels so they never touch them
+            C.line(job, [(x - 1, ym + dy + 1.5), (x + 6, ym + dy - 1.5)], pen(gc, 0.6), 'brk')
     zero = p.get('zero_line')
     base_y = sy(0) if zero else y + h
     C.line(job, [(x, base_y), (x + w, base_y)], pen(gc if not zero else '7F7F7F', 0.6), 'base')
@@ -96,6 +97,26 @@ def _panel(job, p, x0, pw, H, plot_bottom, green, y0=0):
         bwid = max(tw(job, l, 7.5) for l in ls) + 18
         bh = len(ls) * U.pitch(job, 7.5) + 10
         bx, by = x + w * co['box'][0] - bwid / 2, y + h * co['box'][1]
+        by = max(by, y0 + 44 + U.pitch(job, 9) / 2 + 4)      # the bubble stays under the panel's axis title
+
+        def _on_line(bx_):
+            # does any series run through the bubble (4 pt around it)?
+            for s_ in ser:
+                pts_ = [(sx(i), sy(v)) for i, v in enumerate(s_['values'])]
+                for (xa, ya), (xb, yb) in zip(pts_, pts_[1:]):
+                    for k in range(5):
+                        t = k / 4.0
+                        qx, qy = xa + (xb - xa) * t, ya + (yb - ya) * t
+                        if bx_ - 4 <= qx <= bx_ + bwid + 4 and by - 4 <= qy <= by + bh + 4:
+                            return True
+            return False
+        if _on_line(bx):                          # slide sideways to the nearest place clear of the lines
+            for k in range(1, 80):
+                cand = [c for c in (bx + 4 * k, bx - 4 * k) if x + 2 <= c <= x + w - bwid]
+                ok = [c for c in cand if not _on_line(c)]
+                if ok:
+                    bx = ok[0]
+                    break
         s = ser[co.get('series', 0)]
         px, py = sx(co['index']), sy(s['values'][co['index']]) - 6
         rrect(job, (bx, by, bwid, bh), 'D9D9D9', key='call', adj=0.15)
