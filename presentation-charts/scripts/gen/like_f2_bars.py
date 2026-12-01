@@ -466,10 +466,8 @@ def draw_cascade_panels(job, spec):
             v = r.get(side)
             col = acc if i == hl else navy
             x0 = ax + cum * k
-            if v is None:
-                ww = tw('NA', s_v) + 5
-                box(job, (x0 - ww / 2 + 1, cy - 7, ww, 14), col, None, 'tag')
-                T(job, 'NA', x0 + 1, cy, s_v, align='c', valign='middle', key='val')
+            if v is None:                           # no figure: 'NA' beside the axis, clear of the connector
+                T(job, 'NA', max(x0, prev_end[0] if prev_end else x0) + 7, cy, s_vo, align='l', valign='middle', key='val')
                 continue
             w = v * k
             box(job, (x0, cy - bh / 2, max(w, 1.2), bh), col, None, 'bar')
@@ -478,13 +476,10 @@ def draw_cascade_panels(job, spec):
             prev_end = (x0 + w, cy + bh / 2)
             lab = fmt(v, f)
             need = tw(lab, s_v) + 6
-            if i == 0 or (side == 'right' and w < need and i == 0):
+            if i > 0 and w >= need:
+                T(job, lab, x0 + w / 2, cy, s_v, align='c', valign='middle', key='val')
+            else:                                   # a step too short for its figure: the figure after the bar
                 T(job, lab, x0 + w + 4, cy, s_vo, align='l', valign='middle', key='val')
-            elif w >= need:
-                T(job, lab, x0 + w / 2, cy, s_v, align='c', valign='middle', key='val')
-            else:
-                box(job, (x0 + w / 2 - need / 2 + 1, cy - 7, need - 2, 14), col, None, 'tag')
-                T(job, lab, x0 + w / 2, cy, s_v, align='c', valign='middle', key='val')
             cum += v
         cy = yr + pitch * (n - 0.5)
         tot = totl if side == 'left' else totr

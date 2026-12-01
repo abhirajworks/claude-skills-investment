@@ -111,12 +111,14 @@ def draw_cost_curve(job, spec):
         rx = W - 4
         ry = y0 + spec.get('right_label_dy', -14)
         rlw = max(tw(job, l, 7.5, True) for l in rl[:-1] or rl)
-        rlr = (rx - rlw - 2, ry - 6, rx, ry + len(rl) * 9 + 2)
+        rlp = U.pitch(job, 7.5)
+        rlr = (rx - rlw - 2, ry - 6, rx, ry + len(rl) * rlp + 2)
         obst.append(rlr)
     if spec.get('key'):
         kw_ = max(tw(job, l, 6.5) for l in spec['key'])
         ky0 = frame_top + (24 if spec.get('corner') else 6)
-        kr = (W - kw_ - 8, ky0, W - 2, ky0 + 4 + len(spec['key']) * 8)
+        kp = U.pitch(job, 6.5)
+        kr = (W - kw_ - 8, ky0, W - 2, ky0 + 4 + len(spec['key']) * kp)
         obst.append(kr)
     if spec.get('corner'):
         obst.append((W - 46, frame_top + 2, W - 4, frame_top + 18))
@@ -266,10 +268,10 @@ def draw_cost_curve(job, spec):
     if rl:
         for k, l in enumerate(rl):
             last = k == len(rl) - 1 and len(rl) > 1
-            tx(job, l, W - 4, rlr[1] + 6 + k * 9, 7.5, '7F7F7F' if last else blue, not last, align='r', key='rl')
+            tx(job, l, W - 4, rlr[1] + 6 + k * rlp, 7.5, '7F7F7F' if last else blue, not last, align='r', key='rl')
     if spec.get('key'):
         for k, l in enumerate(spec['key']):
-            tx(job, l, W - 6 - kw_, ky0 + 5 + k * 8, 6.5, INK, key='key')
+            tx(job, l, W - 6 - kw_, ky0 + 5 + k * kp, 6.5, INK, key='key')
     if spec.get('corner'):
         box(job, (W - 44, frame_top + 3, 40, 15), None, 'A6A6A6', 0.6, key='corner')
         tx(job, spec['corner'], W - 24, frame_top + 10.5, 11, '7F7F7F', align='c', key='corner')
