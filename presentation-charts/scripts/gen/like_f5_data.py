@@ -11,7 +11,7 @@ def _l(f, t, **k):
 
 
 LIKES[9] = dict(
-    type='ecosystem', title='Many players shape the food chain',
+    type='ecosystem', title='Food processors and agri-tech firms both reach the shopper',
     subtitle='Who takes part in the food supply web, and how they connect', source=S,
     nodes=[dict(id='coop', name='Farm co-ops\n& grower groups', note='land, harvest data', italic=True, col=0, row=0.46),
            dict(id='proc', name='Food processors', note='cold storage, packing lines & national retail contracts',

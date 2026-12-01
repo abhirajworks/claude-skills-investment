@@ -89,7 +89,7 @@ def draw_ecosystem(job, spec):
         if sty == 'thin':
             U.arrow(job, a, b, arr_c, lw=1.9, hl=7, hw=3.6, key='thin')
         else:
-            U.block_arrow(job, a, b, arr_c, shaft, hw, hl, both=L.get('both', True), key='block')
+            U.block_arrow(job, a, b, arr_c, shaft, hw, hl, both=L.get('both', True), key='link2')
     for S in spec.get('stubs', []):
         r = R[S['node']]
         a = _anchor(r, S.get('side', 't'), S.get('frac', 0.5), S.get('m', m))
@@ -100,11 +100,11 @@ def draw_ecosystem(job, spec):
     for n in nodes:
         x, y, w, h = R[n['id']]
         if n.get('plain'):
-            U.rbox(job, (x, y, w, h), 'F9F9F9', '595959', 5, 0.75, key='plain')
+            U.rbox(job, (x, y, w, h), 'F9F9F9', '595959', 5, 0.75, key='tile')
             C.text(job, n['name'].upper(), x + w / 2, y + h / 2, sb.but(color=INK), align='c', valign='middle',
                    key='node')
             continue
-        U.rbox(job, (x, y, w, h), box_c, None, spec.get('radius', 5.5), key='node')
+        U.rbox(job, (x, y, w, h), box_c, None, spec.get('radius', 5.5), key='tile')     # an actor: the diagram's mark
         nl = U.wrap_lines(n['name'].upper(), sb, w - 10)
         ns = sn.but(italic=bool(n.get('italic')))
         notes = U.wrap_lines(n['note'], ns, w - 12) if n.get('note') else []
