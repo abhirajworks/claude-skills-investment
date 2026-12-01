@@ -142,7 +142,7 @@ def _e(year, glyph, vs):
 
 
 L55 = dict(
-    title='Electric fleets win on cost', subtitle='Year new electric fleets cost less than old ones',
+    title='Electric fleets beat old ones on cost', subtitle='Year new electric fleets cost less than old ones',
     source=S,
     header=dict(country='Market', bar='Share of diesel and gas trucks in fleet 2022,', bar_unit='%',
                 timeline_bold='Break-even years',
@@ -212,7 +212,7 @@ _rows64 = ['Radiology', 'Labs', 'Pharmacy', 'Billing office', 'Cardiology', 'Onc
            'Home care', 'Estates', 'Clinics', 'Emergency', 'Mental health', 'Long-stay wards']
 _vals64 = [[max(0.0, min(0.99, 0.97 - _i * 0.043 + (_r() - 0.5) * 0.6)) for _ in range(11)] for _i in range(22)]
 L64 = dict(
-    title='Departments go digital unevenly', subtitle='Data use index by department', source=S,
+    title='Departments vary in data use', subtitle='Data use index by department', source=S,
     index_title='Sample Ward Data Index', index_note='2023 or latest sample data',
     row_header='Department',
     cols=['Overall data score', 'System spend', 'Device stock', 'Bookings', 'Patient contact', 'Care steps',
@@ -235,7 +235,7 @@ L64 = dict(
 
 # ------------------------------------------------------------------------------------------------- like 69
 L69 = dict(
-    title='Hurdles differ little between groups', subtitle='Hurdles to each water saving step', source=S,
+    title='Hurdles vary little by group', subtitle='Hurdles to each water saving step', source=S,
     row_header='Grouped steps',
     bar=dict(title='Impact by 2035', unit='GL saved', format=dict(decimals=1)),
     cols=['Owner and user split', 'Set-up costs', 'Little awareness', 'Not a priority', 'Risk and doubt',

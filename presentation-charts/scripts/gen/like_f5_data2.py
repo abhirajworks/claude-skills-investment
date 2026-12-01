@@ -103,7 +103,7 @@ EXAMPLES['team_of_teams'] = dict(
 
 # ------------------------------------------------------------------------------------------------ 72 flow_hierarchy
 LIKES[72] = dict(
-    type='flow_hierarchy', title='How the screening scheme works',
+    type='flow_hierarchy', title='How the screening runs',
     subtitle='Who sets targets, who pays and who chooses', source=S,
     steps=[dict(name='Health ministry', style='cyan'),
            dict(name='Regional health trusts', style='navy', label='Set screening targets in law for ...'),

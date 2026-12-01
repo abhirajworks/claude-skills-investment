@@ -267,7 +267,7 @@ _r = _knots(30, [(0, 27.1), (5, 27.3), (10, 26.0), (20, 23.2), (29, 21.0)], 0.08
 _a = _knots(30, [(0, 27.1), (2, 26.8), (10, 23.9), (20, 20.2), (29, 17.4)], 0.08, 44)
 _p = _knots(30, [(0, 27.1), (10, 11.8), (20, 7.0), (29, 4.5)], 0, 45)
 SPEC_57 = dict(
-    title='Output peaks far off target', subtitle='Paths to 2055', source=S,
+    title='Output peaks far under target', subtitle='Paths to 2055', source=S,
     type='scenario_lines', heading='Yearly output of the sector,', unit='units per year', start=1990,
     ticks=[0, 5, 10, 15, 20, 25, 30], history=dict(values=_hist, color='4A5562'),
     scenarios=[dict(name='Slow Shift', values=_d, color='7F4FC9', **{'from': 36}),
@@ -297,7 +297,7 @@ for _k, (_nm, _c, _s, _e) in enumerate(zip(_names61, _cols61, _start61, _end61))
                  for i in range(24)]
     _ser61.append(dict(name=_nm, values=_vals, color=_c))
 SPEC_61 = dict(
-    title='Group A leads, Group B speeds up', subtitle='Running total', source=S, type='stacked_area_legend',
+    title='Group A leads, Group B grows faster', subtitle='Running total', source=S, type='stacked_area_legend',
     heading='Running total of cases from day 1 to day 24', unit='Thousands',
     dates=['%02d' % (i + 1) for i in range(24)], series=_ser61, ticks=list(range(0, 326, 25)), x_title='Day',
     footnote='1. Group A count for day 24 is an early figure',
@@ -420,7 +420,7 @@ SPEC_71 = dict(
 _rows53 = lambda a: [['Homes, m', a[0], a[1]], ['Output, $b', a[2], a[3]], ['Pay / head, $', a[4], a[5]],
                      ['Mean age', a[6], a[7]], ['Kids / home', a[8], a[9]]]
 SPEC_53 = dict(
-    title='Five forces shape new tech', subtitle='Five forces', source=S,
+    title='City growth and smaller homes lead', subtitle='Five forces', source=S,
     type='map_tables', key=['Measure', "'19", "'24"],
     items=[dict(title='Growing middle class', icon='group',
                 text='Led by South and East Asia, where 1.2 billion more people join the middle class by 2035'),
@@ -455,7 +455,7 @@ _v60.update({'United States of America': 44000, 'Canada': 4100, 'China': 88000, 
              'Kazakhstan': 140, 'Mongolia': 12, 'Egypt': 1300, 'Algeria': 180, 'South Africa': 950, 'Saudi Arabia': 2100,
              'Turkey': 16500, 'Japan': 3100, 'Indonesia': 1200, 'Peru': 2800, 'Chile': 3300, 'Pakistan': 2200})
 SPEC_60 = dict(
-    title='The outbreak spread worldwide', subtitle='Reported cases', source=S,
+    title='Reported cases spread far', subtitle='Reported cases', source=S,
     type='callout_map', bins=[25, 75, 200, 500, 2500, 15000],
     colors=['184E78', '1F6FA8', '0A9FE3', '6CC5EE', 'BDE6F2', 'FFFFFF', 'F3C3CB'],
     bin_labels=['<25', '25-74', '75-199', '200-499', '500-2,499', '2,500-14,999 reported cases',

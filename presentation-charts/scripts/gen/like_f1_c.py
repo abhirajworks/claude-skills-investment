@@ -536,7 +536,7 @@ _L66 = [23, 21, 20, 21, 22, 20, 21, 20, 23, 21, 20, 23, 25, 24, 27, 28, 30, 31, 
         37, 31, 40, 41, 39, 38, 39, 34, 34, 36]
 EXAMPLES = {
     'cagr_columns': dict(
-        title='EVs drive cell demand', subtitle='Battery cell demand by sector, GWh', source=S,
+        title='One sector drives most cell demand', subtitle='Battery cell demand by sector, GWh', source=S,
         heading='World battery cell demand by sector', unit='GWh',
         categories=['2016', '21', '26', '31', '36', '2041'],
         series=[dict(name='Transport', values=[24, 318, 1090, 3410, 6150, 8460]),
@@ -548,7 +548,7 @@ EXAMPLES = {
                                 'carried by fast growth in transport (split shown next) and a steady rise in grid storage'],
                                ['The outlook keeps rising', 'as each new model run lifts the expected pace of electric car uptake']])),
     'stacked_dual_axis': dict(
-        title='Investment timing needs cooperation', subtitle='Sector revenue and investment, USD billion', source=S,
+        title='Investment timing matters', subtitle='Sector revenue and investment, USD billion', source=S,
         categories=['2001', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '2015'],
         series=[dict(name='Corporate M&A', values=[31, 26, 35, 30, 47, 73, 103, 121, 71, 35, 91, 126, 133, 48, 10]),
                 dict(name='Asset M&A', values=[3, 2, 4, 4, 5, 9, 13, 16, 9, 14, 21, 24, 15, 6, 4]),
@@ -560,7 +560,7 @@ EXAMPLES = {
         note={'text': 'Wrong timing'},
         side_note='For better timing, early backers and later producers need to work more closely, and sharp market and trend checks are needed'),
     'mini_stack_grid': dict(
-        title='Fossil use falls fast', subtitle='Fuel use and installed capacity by type', source=S,
+        title='Fuel use falls fast', subtitle='Fuel use and installed capacity by type', source=S,
         kpis=[dict(big='+65%', text='solar capacity by 2050'), dict(big='+45%', text='land wind capacity by 2050'),
               dict(big='x4', text='sea wind capacity by 2050')],
         left=dict(title='Use of crude, gas and coal drops fast...', series=['Power', 'Plants', 'Homes', 'Farms', 'Transport'],
@@ -581,7 +581,7 @@ EXAMPLES = {
                           dict(title='Sea wind capacity,', unit='TW', icon='sea_turbine', categories=['2020', '2030', '2050'],
                                values=[[0.1, 0.0], [0.3, 0.3], [0.9, 1.7]], format={'decimals': 1})])),
     'stack_demand_lines': dict(
-        title='New projects needed in a faster shift', subtitle='World fuel supply and demand, mb/d', source=S,
+        title='A faster shift needs new supply', subtitle='World fuel supply and demand, mb/d', source=S,
         heading='World fuel supply and demand view', unit='mb/d',
         categories=['2016', '21', '26', '31', '36', '2041'],
         series=[dict(name='Other fuels', values=[14, 16, 17, 19, 20, 20]),
@@ -594,7 +594,7 @@ EXAMPLES = {
         gaps={'base': 2, 'total': '+42mb/d', 'lines': [{'line': 1, 'label': '22mb/d', 'fill': 'FFFFFF'},
                                                       {'line': 2, 'label': '-24mb/d', 'fill': 'E3E3E3'}]}),
     'stack_line_inset': dict(
-        title='Trade flows have fallen against GDP', subtitle='Flows of goods, services and capital, $ trillion', source=S,
+        title='Flows have fallen against GDP', subtitle='Flows of goods, services and capital, $ trillion', source=S,
         categories=_yrs66, show=[0, 9, 19, 27, 29, 37],
         series=[dict(name='Goods', values=[round(t * g, 2) for t, g in zip(_T66, _G66)]),
                 dict(name='Service', values=[round(t * 0.15, 2) for t in _T66]),

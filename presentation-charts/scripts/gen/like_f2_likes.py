@@ -232,7 +232,7 @@ def make(EX):
                                          'Country A and Country B mostly turn out the cheaper grade B form']))
 
     # ------------------------------------------------------------------ like 51: stacked cost curve
-    L[51] = _sp(EX, 'stacked_cost_curve', title='A carbon charge lifts the curve', subtitle='Cash cost incl. royalty, USD/t metal',
+    L[51] = _sp(EX, 'stacked_cost_curve', title='A carbon charge moves the curve up', subtitle='Cash cost incl. royalty, USD/t metal',
                 legend=['2025 base', '2025 with carbon charge'], tags=['2025 Q3', 'Sensitivity view'],
                 heading='Refined metal cost curve, base vs 80 USD/t carbon charge, 2025',
                 unit='Cash cost incl. royalty, USD/t metal',
@@ -248,7 +248,7 @@ def make(EX):
                                      first=[[0.11, -2900, -1700], [0.06, 1200, 2100], [0.03, 2600, 3900]])
 
     # ------------------------------------------------------------------ like 67: framed bridge and notes panel
-    L[67] = _sp(EX, 'reduction_bridge', title='Savings could cut 2040 water use', subtitle='Water demand, million m3',
+    L[67] = _sp(EX, 'reduction_bridge', title='Savings cut 2040 water use', subtitle='Water demand, million m3',
                 header='Region water demand, 2040, million m3', share_label='Share of baseline',
                 start=dict(label='2040 "no action" outlook', value=540),
                 steps=[dict(label='Households', value=95, share='52%', sub=18), dict(label='Farms', value=61, share='33%'),
