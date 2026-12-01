@@ -8,6 +8,17 @@ BLUE = '2D55E6'
 
 
 # ================================================================================================= like 5
+def _wrap_width(runs, width, size, bullet=None):
+    """a wrap width at most width whose last line is not one short word alone (an orphan): narrows in 4 pt steps."""
+    ind = tw(bullet + ' ', size) + 1 if bullet else 0
+    for k in range(10):
+        w = width - 4 * k
+        ls = U.rich_layout(runs, w - ind, size)
+        if len(ls) < 2 or len(ls[-1]) > 1 or len(ls[-1][0][0]) > 12:
+            return w
+    return width
+
+
 def draw_bump_chart(job, spec):
     """periods, ranks: [[name in rank order] per period], colors: {name: hex}, panel_title?, notes_title?,
     notes: [[(text, bold, color)...] per note] (optional right panel)."""
@@ -73,8 +84,11 @@ def draw_bump_chart(job, spec):
     # rank ladder
     rx = x0 / 2 + 1
     rr = min(pit * 0.3, 8.5)
-    U.line(job, [(rx, y0 + pit / 2), (rx, y0 + (m - 0.5) * pit + rr + 5)], BLUE, 0.75)
-    U.arrow(job, (rx, y0 + (m - 0.5) * pit + rr), (rx, y0 + (m - 0.5) * pit + rr + 6), BLUE, 0.75, 3.5, open_head=False)
+    for r in range(m - 1):                    # the ladder runs between the rank circles, never through their numbers
+        U.line(job, [(rx, y0 + (r + 0.5) * pit + rr + 1), (rx, y0 + (r + 1.5) * pit - rr - 1)], BLUE, 0.75)
+    ye = y0 + (m - 0.5) * pit + rr
+    U.line(job, [(rx, ye + 1), (rx, ye + 5)], BLUE, 0.75)
+    U.arrow(job, (rx, ye + 5), (rx, ye + 10), BLUE, 0.75, 3.5, open_head=False)
     for r in range(m):
         cy = y0 + (r + 0.5) * pit
         U.circle(job, rx, cy, rr, 'D3D9EC', key='rank')
@@ -91,17 +105,18 @@ def draw_bump_chart(job, spec):
         gap = 4
         s = spec.get('notes_size', 11.0)
         while True:
-            cnt = [U.rich_lines(t, nw - 22, s, bullet='•') for t in notes]
+            wds = [_wrap_width(t, nw - 22, s, '•') for t in notes]
+            cnt = [U.rich_lines(t, w_, s, bullet='•') for t, w_ in zip(notes, wds)]
             need = sum(c * pitch(s) + 10 for c in cnt) + gap * (len(notes) - 1)
             if need <= py1 - py0 or s <= 6:
                 break
             s -= 0.25
         extra = (py1 - py0 - need) / len(notes)
         y = py0
-        for t, c in zip(notes, cnt):
+        for t, c, w_ in zip(notes, cnt, wds):
             h = c * pitch(s) + 10 + extra
             U.rect(job, (nx + 5, y, nw - 10, h), 'E3E7F1', 'note')
-            U.rich(job, t, nx + 11, y + (h - c * pitch(s)) / 2 + pitch(s) / 2, nw - 22, s, bullet='•',
+            U.rich(job, t, nx + 11, y + (h - c * pitch(s)) / 2 + pitch(s) / 2, w_, s, bullet='•',
                    bullet_color=BLUE, key='note')
             y += h + gap
 
