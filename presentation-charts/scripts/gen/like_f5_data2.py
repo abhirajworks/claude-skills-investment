@@ -14,7 +14,7 @@ def _m(i, p, g=False):
 
 
 LIKES[11] = dict(
-    type='org_chart', title='A leaner store network',
+    type='org_chart', title='Both options cut two levels between the MD and the stores',
     subtitle='Both options cut layers and make each store owner clear', source=S, divider=0.375, gap=0.08,
     headers=[dict(text='Today', span=(0.0, 0.345)), dict(text='Option A\n(own stores)', span=(0.373, 0.676)),
              dict(text='Option B\n(franchise stores)', span=(0.696, 1.0))],

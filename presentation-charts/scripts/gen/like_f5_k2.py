@@ -104,7 +104,10 @@ def draw_org_chart(job, spec):
     them, dashed groups around the working teams, P marks under the teams, a green key-change banner and a P legend.
     headers [{text, span}], trees [{span, nodes [{id, name, parent?, style, stack?, side?, noline?, note?, small?,
     w?, gap_before?, tier?, at?}], groups [{nodes|under}]}], divider, banner, legend [{text, grey?}]."""
-    job = U.frame(job, spec.get('aspect', 1.83), stretch=spec.get('stretch', 1.06))
+    # the liked page is 1.83 wide per unit of height; a wider box is used in full (an org chart has no bars to
+    # distort, and narrow boxes would force the names below the type floor)
+    asp = spec.get('aspect') or max(1.83, min(2.6, job.w_pt / max(job.h_pt, 1)))
+    job = U.frame(job, asp, stretch=spec.get('stretch', 1.06))
     W, H = job.w_pt, job.h_pt
     fz = spec.get('font_pt', 10.5)
     s_hd = _st(job, fz + 3.5, bold=True)
@@ -129,53 +132,84 @@ def draw_org_chart(job, spec):
     top = rule_y + 10
     if spec.get('divider'):
         dx = spec['divider'] * W
-        U.P(job, [(dx - 7, top - 2), (dx + 9, (top + bot) / 2), (dx - 7, bot - 6)], fill='E2E2E2', key='wedge')
+        U.P(job, [(dx - 7, top - 2), (dx + 9, (top + bot) / 2), (dx - 7, bot - 6)], fill='E2E2E2', key='sect')
     gap_u = spec.get('gap', 0.12)
     for T in spec['trees']:
-        N, order, roots = _tree(T['nodes'])
-        ext, cur = 0.0, 0.0
-        for r in roots:
-            r.tier = r.d.get('tier', 0)
-            x0 = r.d.get('at', cur + (gap_u if cur else 0))
-            cur = _place(r, x0, gap_u)
-            ext = max(ext, cur)
+        wide = {}                 # node id -> width (units) grown so its longest word fits at the drawn size
+        tx0, tx1 = T['span'][0] * W, T['span'][1] * W
+        nodes = [dict(d, side=dict(d['side'])) if d.get('side') else dict(d) for d in T['nodes']]
+        for _round in range(5):
+            N, order, roots = _tree(nodes)
+            for n in set(N.values()):
+                n.w = max(n.w, wide.get(n.id, 0.0))
+            ext, cur = 0.0, 0.0
+            for r in roots:
+                r.tier = r.d.get('tier', 0)
+                x0 = r.d.get('at', cur + (gap_u if cur else 0))
+                cur = _place(r, x0, gap_u)
+                ext = max(ext, cur)
+            unit = min((tx1 - tx0) / ext, T.get('max_unit', 60.0))
+            grow = False
+            for n in set(N.values()):
+                for d in n.stack:
+                    if d.get('style', 'light').startswith('mark'):
+                        continue
+                    ss = s_sm if d.get('small') else (s_big if d.get('big') else s_box)
+                    need = max(C.text_width(w_, ss) for w_ in d['name'].split()) + 6
+                    if need > n.w * unit + 0.5:
+                        wide[n.id] = need / unit * 1.03
+                        grow = True
+                    sd = d.get('side')
+                    if sd:
+                        need = max(C.text_width(w_, s_sm) for w_ in sd['name'].split()) + 6
+                        if need > sd.get('w', 1.0) * unit + 0.5:
+                            sd['w'] = need / unit * 1.03
+                            grow = True
+            if not grow:
+                break
         allnodes = [n for r in roots for n in _walk(r)]
         for r in roots:
             for n in _walk(r):
                 for k in n.kids:
                     k.tier = k.d.get('tier', n.tier + 1)
-        tx0, tx1 = T['span'][0] * W, T['span'][1] * W
-        unit = min((tx1 - tx0) / ext, T.get('max_unit', 60.0))
         ox = tx0 + ((tx1 - tx0) - ext * unit) / 2 if T.get('center', True) else tx0
-        # heights per box
-        info = {}
-        for n in allnodes:
-            hs = []
-            for d in n.stack:
-                sty = d.get('style', 'light')
-                if sty.startswith('mark'):
-                    hs.append((d, [d['name']], 11.0, s_mark))
-                    continue
-                ss = s_sm if d.get('small') else (s_big if d.get('big') else s_box)
-                lines, ss = U.fit_lines(d['name'], ss, n.w * unit - 4)
-                hh = len(lines) * C.line_pitch(ss) + (5 if d.get('small') else 8)
-                hs.append((d, lines, max(hh, d.get('min_h', 0)), ss))
-            info[n.id] = hs
-        ntier = max(n.tier for n in allnodes) + 1
-        tier_h = [0.0] * ntier
-        for n in allnodes:
-            hh = sum(h for _, _, h, _ in info[n.id]) + 2 * (len(info[n.id]) - 1)
-            tier_h[n.tier] = max(tier_h[n.tier], hh)
-        need = sum(tier_h)
-        g = max(10.0, min(T.get('tier_gap', 22.0), (bot - top - need) / max(1, ntier - 1)))
-        tg = T.get('tier_gaps', {})
-        fixed = sum(tg.get(k, tg.get(str(k), 0)) for k in range(1, ntier) if (k in tg or str(k) in tg))
-        nfree = sum(1 for k in range(1, ntier) if not (k in tg or str(k) in tg))
-        if nfree:
-            g = max(8.0, min(T.get('tier_gap', 22.0), (bot - top - need - fixed) / nfree))
+        # heights per box; when the tiers do not fit over the banner, the gaps close and then the box padding
+        for pad in (8, 6, 4, 2):
+            info = {}
+            for n in allnodes:
+                hs = []
+                for d in n.stack:
+                    sty = d.get('style', 'light')
+                    if sty.startswith('mark'):
+                        hs.append((d, [d['name']], 11.0, s_mark))
+                        continue
+                    ss = s_sm if d.get('small') else (s_big if d.get('big') else s_box)
+                    lines, ss = U.fit_lines(d['name'], ss, n.w * unit - 4)
+                    hh = len(lines) * C.line_pitch(ss) + (min(5, pad) if d.get('small') else pad)
+                    hs.append((d, lines, max(hh, d.get('min_h', 0)), ss))
+                info[n.id] = hs
+            ntier = max(n.tier for n in allnodes) + 1
+            tier_h = [0.0] * ntier
+            for n in allnodes:
+                hh = sum(h for _, _, h, _ in info[n.id]) + 2 * (len(info[n.id]) - 1)
+                tier_h[n.tier] = max(tier_h[n.tier], hh)
+            need = sum(tier_h)
+            g = max(10.0, min(T.get('tier_gap', 22.0), (bot - top - need) / max(1, ntier - 1)))
+            tg = T.get('tier_gaps', {})
+            fixed = sum(tg.get(k, tg.get(str(k), 0)) for k in range(1, ntier) if (k in tg or str(k) in tg))
+            nfree = sum(1 for k in range(1, ntier) if not (k in tg or str(k) in tg))
+            if nfree:
+                g = max(8.0, min(T.get('tier_gap', 22.0), (bot - top - need - fixed) / nfree))
+            gaps = [tg.get(k, tg.get(str(k), g)) for k in range(1, ntier)]
+            room = bot - 9 - top - need          # 9: the dashed group's own margin under the last tier
+            if sum(gaps) > room and gaps:
+                f = max(room, 0) / sum(gaps)
+                gaps = [max(5.0, q * f) for q in gaps]
+            if need + sum(gaps) <= bot - 9 - top + 0.5:
+                break
         ty = [top]
         for k in range(1, ntier):
-            ty.append(ty[-1] + tier_h[k - 1] + tg.get(k, tg.get(str(k), g)))
+            ty.append(ty[-1] + tier_h[k - 1] + gaps[k - 1])
         rects = {}
         for n in allnodes:
             x = ox + n.x * unit
@@ -185,10 +219,10 @@ def draw_org_chart(job, spec):
                 sty = d.get('style', 'light')
                 fill, ln, dash, tc = ORG_STYLE.get(sty, ORG_STYLE['light'])
                 if sty.startswith('mark'):
-                    C.text(job, d['name'], x + n.w * unit / 2, y + h / 2, s_mark.but(color=tc), align='c',
+                    C.text(job, d['name'], x + n.w * unit / 2, y + h / 2 + 1.5, s_mark.but(color=tc), align='c',
                            valign='middle', key='mark')
                 else:
-                    U.rbox(job, (x + 0.5, y, n.w * unit - 1, h), fill, ln, 0, 0.9, dash=dash, key='org')
+                    U.rbox(job, (x + 0.5, y, n.w * unit - 1, h), fill, ln, 0, 0.9, dash=dash, key='tile')
                     C.text_lines(job, lines, x + n.w * unit / 2, y + h / 2, ss.but(color=tc), align='c',
                                  valign='middle', key='org')
                 boxes.append((x, y, n.w * unit, h))
@@ -243,7 +277,7 @@ def draw_org_chart(job, spec):
             for k, kx in zip(kids, xs):
                 kt = rects[k.id][0][1]
                 if k.d.get('style', '').startswith('mark'):
-                    kt += 1.5
+                    kt -= 0.5
                 U.line(job, [(kx, bus), (kx, kt)], '595959', 0.75, key='con')
         for gdef in T.get('groups', []):
             pts = []

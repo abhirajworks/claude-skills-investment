@@ -61,14 +61,14 @@ def draw_shaded_map(job, spec):
         x, y = P(*c)
         nm = short.get(n) or next((k for k, vv in spec['values'].items() if U.canon(k) == n), n)
         w = max(tw(job, nm, ls), tw(job, _fmt(v, f), ls)) + 2
-        r = (x - w / 2, y - 7.5, x + w / 2, y + 7.5)
+        hp = U.pitch(job, ls)
+        r = (x - w / 2, y - hp, x + w / 2, y + hp)
         if any(not (r[2] < q[0] or r[0] > q[2] or r[3] < q[1] or r[1] > q[3]) for q in placed):
             continue
         if r[0] < 0 or r[2] > mapw or r[3] > clip[3]:
             continue
         placed.append(r)
-        tx(job, _fmt(v, f), x, y - 3.3, ls, '3A3A3A', align='c', key='lab')
-        tx(job, nm, x, y + 3.3, ls, '3A3A3A', align='c', key='lab')
+        lines(job, [_fmt(v, f), nm], x, y, ls, '3A3A3A', align='c', valign='middle', key='lab')
     # legend under the map, left: caption with a drop arrow, a ramp bar, min and max; the note beside and below
     ly = min(P.box[1] + P.box[3] + 6, H - 52)
     lw_ = 112

@@ -65,7 +65,7 @@ def _region_values(seed, by_region):
 
 # ------------------------------------------------------------------------------------------------ like 8
 SPEC_08 = dict(
-    title='Young firms in 50 markets', subtitle='Number of young tech firms by country', source=S,
+    title='3,512 of the young firms are in the United States', subtitle='Number of young tech firms by country', source=S,
     type='shaded_map', legend_title='Count of young firms', list=True, list_n=27, tag='Market spread',
     format={'decimals': 0},
     values={'United States': 3512, 'Germany': 612, 'China': 598, 'Japan': 455, 'United Kingdom': 401, 'France': 377,
