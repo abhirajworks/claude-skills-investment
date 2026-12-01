@@ -76,7 +76,7 @@ L6 = dict(
 
 # ------------------------------------------------------------------------------------------------- like 12
 L12 = dict(
-    title='Every hurdle now has a tool', subtitle='Hurdles and the tools set up to clear them', source=S,
+    title='Every hurdle has at least one tool', subtitle='Hurdles and the tools set up to clear them', source=S,
     band='Hurdles to clear', row_header='Tools and bodies',
     cols=['Clear goals and enough budget', 'Data sharing and trust', 'Decision rights', 'Progress tracking tools',
           'Skill gaps in key teams', 'Support from the board'],
@@ -117,7 +117,7 @@ for _g in _groups13:      # the All Sites column is the reply-weighted mean of t
     _g['overall'][-1] = _wavg(_g['overall'][:-1])
     _g['parts'][-1] = [_wavg([p[k] for p in _g['parts'][:-1]]) for k in range(2)]
 L13 = dict(
-    title='Every site shows a different pattern', subtitle='Theme and topic scores by site for one region', source=S,
+    title='Feedback and reward score highest across sites', subtitle='Theme and topic scores by site for one region', source=S,
     cols=_cols13,
     info_rows=[dict(name='No. replies', values=_rep13 + ['{:,}'.format(sum(int(v) for v in _rep13))]),
                dict(name='% replies', values=_pct13)],
@@ -136,7 +136,7 @@ _g23 = {'Corvex': 'West', 'Arvel': 'East', 'Dalmar': 'East', 'Bastion': 'West', 
         'Kavari': 'South', 'Lorne': 'West', 'Norvale': 'South', 'Ostra': 'West', 'Marsh Devices': 'Central',
         'Pykon': 'West', 'Sennet Systems': 'West', 'Quillon': 'West', 'Rastor': 'South', 'Tavon': 'South'}
 L23 = dict(
-    title='No leader holds the top spot for long', subtitle='Top 10 firms by sales', source=S,
+    title='Kavari moves to the top by 2022', subtitle='Top 10 firms by sales', source=S,
     panel_title='Top 10 sample firms by sales',
     periods=['1992', '2002', '2012', '2022'], future='2032', future_note='Order still open',
     table=[['Corvex', 'Corvex', 'Bastion', 'Kavari'],

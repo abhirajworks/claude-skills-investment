@@ -546,7 +546,7 @@ DRAW = {
 GR, GD, BLU, LT, RG, LG = '66788A', '0A7CFF', '00677F', '7B9CF0', '1D3D3F', 'D5D9DE'
 EXAMPLES = {
     'profile_cards': dict(
-        title='Three groups make up most buyers', subtitle='Profile of the three largest buyer groups', source=S,
+        title='Urban Explorers are 18% of all premium buyers', subtitle='Profile of the three largest buyer groups', source=S,
         rows=[dict(label='Mindset', kind='bullets', icon='gem'),
               dict(label='Age and town band', kind='rings', icon='fold', headers=['% aged 22-34', '% in large towns']),
               dict(label='Buying habits', kind='rings', icon='tag',

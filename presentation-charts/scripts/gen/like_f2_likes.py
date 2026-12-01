@@ -55,7 +55,7 @@ def make(EX):
                panel=dict(text='Leading retailers plan on a much bigger lift in yearly sales from their new loyalty app'))
 
     # ------------------------------------------------------------------ like 15: bridge with funnel into factors
-    L[15] = _sp(EX, 'bridge_factors', title='The new routing saves 5,180 van hours', subtitle='Van hours',
+    L[15] = _sp(EX, 'bridge_factors', title='The new routing cuts 5,180 van hours', subtitle='Van hours',
                 heading='Projected effect of the new routing on yearly van hours (2026)', y_title='Van hours',
                 start=dict(label='Total van hours booked 2026', value=86240),
                 steps=[dict(label='Estimated hours saved by the new routing plan', value=-5180,

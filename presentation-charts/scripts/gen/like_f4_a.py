@@ -7,6 +7,12 @@ from like_f4_util import T, TL, tw, wrap, pitch
 BLUE = '2D55E6'
 
 
+def _ink(fill, dark='333333'):
+    """white or dark text, whichever reads better on the shade the fill is drawn in (the brand shade when one is set)."""
+    f = C.CS.colour(fill) if C.CS.ACTIVE.get('brand') else fill
+    return 'FFFFFF' if C.CS.contrast('FFFFFF', f) >= C.CS.contrast(dark, f) else dark
+
+
 # ================================================================================================= like 5
 def _wrap_width(runs, width, size, bullet=None):
     """a wrap width at most width whose last line is not one short word alone (an orphan): narrows in 4 pt steps."""
@@ -290,7 +296,7 @@ def draw_check_table(job, spec):
     by, bh = 0.0, 18.0
     if spec.get('band'):
         U.rect(job, (gx + 10, by, W - gx - 10, bh), 'E1E1E1', 'band')
-        T(job, spec['band'], (gx + 10 + W) / 2, by + bh / 2, 12, color='111111', align='c', key='band')
+        T(job, spec['band'], (gx + 10 + W) / 2, by + bh / 2, 12, color='111111', align='c', key='hdr')   # the table's heading
     hs = 10
     cs = 11.0
     while cs > 8.5 and any(tw(w_, cs, True) > cwid - 16 for c in cols for w_ in c.split()):
@@ -570,7 +576,7 @@ def draw_rank_table(job, spec):
             f = gcol.get(groups.get(name), 'EEEEEE')
             x = x0 + j * cwid
             U.rect(job, (x, y, cwid, rp), f, 'cell')
-            ink = U.ink_on(f, '333333')
+            ink = _ink(f, '333333')
             new = j > 0 and name not in [tab[k][j - 1] for k in range(m)] and spec.get('stars', True)
             s = 10.5
             room = cwid - (42 if new else 10)
