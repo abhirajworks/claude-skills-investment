@@ -254,8 +254,8 @@ L69 = dict(
                 dict(name='Water reuse loops', a=0.4, b=13.3, cells=list('NNMMNHNHM')),
                 dict(name='Cooling tower tuning', a=1.1, b=5.6, cells=list('MNNHNMNNN')),
                 dict(name='Dry cleaning of floors', a=0.0, b=3.4, cells=list('NNHNNNMNH'))])],
-    levels={'H': ['FF0000', 'Blocks the step in most cases'], 'M': ['FFC000', 'Blocks the step in a few cases'],
-            'N': ['EDEBE1', 'No hurdle']},
+    levels={'H': ['1F4E9A', 'Blocks the step in most cases'], 'M': ['8DB4E2', 'Blocks the step in a few cases'],
+            'N': ['EDEDED', 'No hurdle']},
     legend=dict(bar=['Saving already captured', 'Saving still open'], title='Hurdle strength for each step'),
     type='barrier_matrix')
 

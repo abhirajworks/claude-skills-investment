@@ -259,15 +259,15 @@ def draw_barrier_matrix(job, spec):
         y = hdr_b + k * rp
         yc = y + rp / 2
         ls = wrap(r['name'], 6.8, bx0 - mx - 8)
-        TL(job, ls[:3], mx + 2, yc, 6.8, False, '1A1A1A', 'l', key='mname', pitch=7.8)
+        TL(job, ls[:3], mx + 2, yc, 6.8, False, '1A1A1A', 'l', key='mname', pitch=pitch(6.8))
         bh = rp * 0.58
         xa = bx0 + 1
         U.rect(job, (xa, yc - bh / 2, r['a'] * bsc, bh), NAVY, 'bar')
         U.rect(job, (xa + r['a'] * bsc, yc - bh / 2, r['b'] * bsc, bh), 'A9DDF5', 'bar')
         T(job, '%.*f' % (dec, r['a'] + r['b']), xa + (r['a'] + r['b']) * bsc + 5, yc, 6.5, False, '1A1A1A', key='bval')
         for j, code in enumerate(r['cells']):
-            f = lv.get(code, ['EDEBE1'])[0]
-            U.rect(job, (gx0 + j * cwid + 0.9, y + 1.1, cwid - 1.8, rp - 2.2), f, 'cell')
+            f = lv.get(code, ['EDEDED'])[0]
+            U.rect(job, (gx0 + j * cwid + 0.9, y + 1.1, cwid - 1.8, rp - 2.2), f, 'tile')     # the matrix cells are its data
     lg = spec.get('legend', {})
     lx0, lx1 = W * 0.6, W - 0.5
     lx0 = W * 0.52
@@ -275,7 +275,7 @@ def draw_barrier_matrix(job, spec):
     for k, (c, lab) in enumerate(zip([NAVY, 'A9DDF5'], lg.get('bar', []))):
         yy = 14 + k * 20
         U.rect(job, (lx0 + 6, yy - 6, 11, 12), c, 'lg')
-        TL(job, wrap(lab, 7.2, 78), lx0 + 21, yy, 7.2, False, '1A1A1A', 'l', key='lg', pitch=8.2)
+        TL(job, wrap(lab, 7.2, 78), lx0 + 21, yy, 7.2, False, '1A1A1A', 'l', key='lg', pitch=pitch(7.2))
     mx0 = lx0 + (lx1 - lx0) * 0.4
     if lg.get('title'):
         T(job, lg['title'], mx0, 6.5, 6.2, True, NAVY, key='lg')
@@ -287,7 +287,7 @@ def draw_barrier_matrix(job, spec):
         else:
             xx, yy, ww = mx0 + (lx1 - mx0) * 0.63, 27, (lx1 - mx0) * 0.37
         U.rect(job, (xx, yy - 6, 11, 12), c, 'lg')
-        TL(job, wrap(lab, 7.2, ww - 18), xx + 15, yy, 7.2, False, '1A1A1A', 'l', key='lg', pitch=8.2)
+        TL(job, wrap(lab, 7.2, ww - 18), xx + 15, yy, 7.2, False, '1A1A1A', 'l', key='lg', pitch=pitch(7.2))
 
 
 # ================================================================================================= like 70
