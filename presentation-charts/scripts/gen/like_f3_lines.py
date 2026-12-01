@@ -35,7 +35,7 @@ def _spread(ys, gap):
 
 # ================================================================================================ twin_line_panels (18)
 def _panel(job, p, x0, pw, H, plot_bottom, green, y0=0):
-    tops = U.wrap(job, p['heading'], pw - 10, 11, True)
+    tops = U.wrap(job, p['heading'], pw - 30, 11, True)      # heads of side-by-side panels never meet
     lines(job, tops, x0 + pw / 2, y0, 11, INK, True, align='c', key='head')
     C.line(job, [(x0, y0 + 32), (x0 + pw, y0 + 32)], pen(green, 1.8), 'rule')
     tx(job, p.get('axis_title', ''), x0 + 2, y0 + 44, 9, INK, key='axt')

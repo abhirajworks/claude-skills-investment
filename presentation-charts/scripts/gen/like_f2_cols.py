@@ -92,7 +92,7 @@ def draw_uplift_pairs(job, spec):
         gw = (fx1 - fx0) / n
         bl = gw * 0.92
         yb = H * 0.677
-        k = H * 0.2 / vmax
+        k = H * 0.225 / vmax                 # the tallest bar a little over a fifth of the page
         if spec.get('heading'):
             hl = Wbal(jb, spec['heading'], Wd * 0.33, s_head)
             TL(jb, hl, (fx0 + fx1) / 2 + gw * 0.08, H * 0.25, s_head, align='c', valign='top', key='head')
