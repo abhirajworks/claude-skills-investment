@@ -156,7 +156,7 @@ SPEC_31 = dict(
              legend1=[['0 to 2,200', 'B4C7E7'], ['2,201 to 5,800', '5B9BD5'], ['5,801 to 11,500', '2F7BF5'],
                       ['Over 11,500', '000000']],
              regions=[None, None, None, None, None, None, None, None, None, None, None, 1, 0, 1, 2, 1, 0, 1, 1,
-                      2, 1, 1, 1, 0, 0, 0, 1, 1, 2, 2, 0, 0, 1, 1],
+                      3, 1, 1, 1, 0, 0, 0, 1, 1, 2, 2, 0, 0, 1, 1],
              title2='Clinic links map', legend2_title='Clinic link score',
              legend2=[['0 to 15', 'ED7D31'], ['15 to 32', 'C55A11'], ['32 to 48', 'F8CBAD'],
                       ['48 to 64', 'C5E0B4'], ['64 to 80', '8FAADC'], ['80 to 100', '4472C4']]))

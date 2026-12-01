@@ -564,7 +564,7 @@ def draw_pnl_bridge(job, spec):
     rows_total = sum(row_h) + 14 * len(rows)
     ytop = leg_h + 16
     avail = H - ytop - name_h - rows_total - 26
-    chart_h = min(avail, H * spec.get('chart_frac', 0.3))
+    chart_h = min(avail, H * spec.get('chart_frac', 0.34))
     spare = avail - chart_h                  # squat bridge: the rest of the height goes into the gaps between rows
     row_gap = 14 + spare / (len(rows) + 2.0) if rows else 14
     name_gap = 18 + spare / (len(rows) + 2.0) * 0.6
@@ -581,7 +581,23 @@ def draw_pnl_bridge(job, spec):
         else:
             box(job, (0, 0, lw, H), band, None, 'band')
     labels = [spec.get('chart_label', '')] + [r.get('label', '') for r in rows]
-    ln(job, [(x0 - 4, y0), (Wd, y0)], pen('A6A6A6', 0.9), 'zero')
+    # the zero line runs between the columns and across any column that does not meet it (a column standing on or
+    # hanging from zero draws that edge itself), so no column's words sit on it
+    spans = [(Y(C_), y0)]
+    lv_ = C_
+    for st_ in steps:
+        spans.append((Y(lv_), Y(lv_ - st_['value'] - st_.get('extra', 0))))
+        lv_ -= st_['value'] + st_.get('extra', 0)
+    spans.append((y0, max(Y(-sur['value']), Y(lv_))))
+    xa = cxs[0] - bw / 2
+    for i, (ya_, yb2) in enumerate(spans):
+        meets = min(ya_, yb2) - 1 <= y0 <= max(ya_, yb2) + 1
+        if meets:
+            if cxs[i] - bw / 2 > xa + 0.5:
+                ln(job, [(xa, y0), (cxs[i] - bw / 2, y0)], pen('A6A6A6', 0.9), 'zero')
+            xa = cxs[i] + bw / 2
+    if Wd > xa + 0.5:
+        ln(job, [(xa, y0), (Wd, y0)], pen('A6A6A6', 0.9), 'zero')
     # cost column
     segs = cost['segments']
     top = Y(C_)
@@ -596,18 +612,15 @@ def draw_pnl_bridge(job, spec):
         ww = tw(lab, s_tag) + 5
         if h >= 12.5:
             T(job, lab, cxs[0], yy + h / 2, sty(job, 9, color=C.text_color(col)), align='c', valign='middle', key='seg')
-        elif si == len(segs) - 1 or v < 0.06 * C_:
+        else:                                         # too thin to hold its value: the tag goes out to the left
             small_out.append((yy + h / 2, lab))
-        else:
-            tx = cxs[0] - bw / 2 + 2 + ww / 2 if tag_side == 0 else cxs[0] + bw / 2 - 2 - ww / 2
-            tag_side ^= 1
-            th = 12
-            box(job, (tx - ww / 2, yy + h / 2 - th / 2, ww, th), col, None, 'tag')
-            T(job, lab, tx, yy + h / 2, sty(job, 9, color=C.text_color(col)), align='c', valign='middle', key='seg')
         yy += h
-    for (cy, lab) in small_out:
-        ln(job, [(cxs[0] + bw / 2 - 2, cy), (cxs[0] + bw / 2 + 6, cy)], pen('000000', 0.6), 'lead')
-        T(job, lab, cxs[0] + bw / 2 + 8, cy, s, align='l', valign='middle', key='seg')
+    last_y = -1e9
+    for (cy, lab) in small_out:                       # small segments: tags at the left, clear of the links at the right
+        cy = max(cy, last_y + lh(s))
+        last_y = cy
+        ln(job, [(cxs[0] - bw / 2 + 2, cy), (cxs[0] - bw / 2 - 6, cy)], pen('000000', 0.6), 'lead')
+        T(job, lab, cxs[0] - bw / 2 - 8, cy, s, align='r', valign='middle', key='seg')
     T(job, fmt(C_, f), cxs[0], top - 4, s, align='c', valign='baseline', key='tot')
     dp = pen('7F7F7F', 1.4, 'dash')
     cp = pen('7F7F7F', 0.6, 'dash')
@@ -625,19 +638,20 @@ def draw_pnl_bridge(job, spec):
             if ya - ytop_ >= 11:
                 T(job, fmt(ex, f), cxs[i], (ytop_ + ya) / 2, s, align='c', valign='middle', key='extra')
             else:
-                T(job, fmt(ex, f), cxs[i] + bw / 2 + 3, (ytop_ + ya) / 2 - 6, sty(job, 9), align='l', valign='middle',
+                # a thin extra box: its tag stands over the box's right end, clear of the link out of the step
+                ey = ytop_ - 11 if abs(ytop_ - y0) > 16 else min(ytop_, y0) - 12     # and clear of the zero line
+                T(job, fmt(ex, f), cxs[i] + bw / 2 + 3, ey, sty(job, 9), align='l', valign='middle',
                   key='extra')
-                t_y = min(t_y, (ytop_ + ya) / 2 - 7)
         box(job, (cxs[i] - bw / 2, ya, bw, max(yb_ - ya, 1.6)), teal, None, 'step')
         lab = fmt(v, f)
         if yb_ - ya >= 12.5:
             T(job, lab, cxs[i], (ya + yb_) / 2, s_tag, align='c', valign='middle', key='val')
         else:
-            ww = tw(lab, s_tag) + 5
-            tx = cxs[i] - bw * 0.3 if ex and ya - ytop_ < 11 else cxs[i]
-            box(job, (tx - ww / 2, (ya + yb_) / 2 - 6.5, ww, 13), teal, None, 'tag')
-            T(job, lab, tx, (ya + yb_) / 2, s_tag, align='c', valign='middle', key='val')
-            t_y = min(t_y, (ya + yb_) / 2 - 7)
+            ww = tw(lab, s_tag) + 8
+            # a thin step: its value on a plate of the step's colour just under it, clear of the links and the box
+            ty_ = max(ya, yb_) + 3
+            box(job, (cxs[i] - ww / 2, ty_, ww, 14), teal, None, 'steptag')
+            T(job, lab, cxs[i], ty_ + 7, s_tag, align='c', valign='middle', key='val')
         T(job, fmt(v + ex, f), cxs[i], t_y - 4, s, align='c', valign='baseline', key='tot')
         lvl -= v + ex
     # surplus
@@ -669,7 +683,7 @@ def draw_pnl_bridge(job, spec):
             TL(job, W(job, lab, lw - 14 - tile / 2 - (8 if spec.get('bleed') else 0), s_row), 0 if spec.get('bleed') else 8, yc, s_row if spec.get('band', True) else s_row.but(color=band),
                align='l', valign='middle', key='rowlab')
         if icons and li < len(icons) and icons[li]:
-            icon_tile(job, lw, yc, tile, icons[li], band, 'tile')
+            icon_tile(job, lw, yc, tile, icons[li], band, 'card')   # a row label's icon card, not a data mark
 
 
 EX_PNL = dict(

@@ -570,6 +570,37 @@ def _place_bubbles(P, W, H, top, gap, keep=()):
     return P
 
 
+def _name_lines(job, name, size, r):
+    """the bubble's name as one or two lines that fit inside it (above its value), or None when it does not fit."""
+    if r < 30:
+        return None
+    if tw(job, name, size, True) <= r * 1.6:
+        return [name]
+    ws = name.split()
+    if len(ws) < 2:
+        return None
+    best = None
+    for k in range(1, len(ws)):
+        a, b = ' '.join(ws[:k]), ' '.join(ws[k:])
+        w = max(tw(job, a, size, True), tw(job, b, size, True))
+        if best is None or w < best[0]:
+            best = (w, [a, b])
+    return best[1] if best[0] <= r * 1.45 else None
+
+
+def _clear_dots(job, rect, pad=3):
+    """take out the map dots under rect (x0, y0, x1, y1 in chart points), so a label outside a bubble reads clean."""
+    E = float(C.EMU_PT)
+    x0, y0, x1, y1 = rect
+    for sh in list(job.slide.shapes):
+        if not (sh.name or '').startswith('gen_fill_dot'):
+            continue
+        cx = (sh.left + sh.width / 2 - job.ox) / E
+        cy = (sh.top + sh.height / 2 - job.oy) / E
+        if x0 - pad <= cx <= x1 + pad and y0 - pad <= cy <= y1 + pad:
+            sh._element.getparent().remove(sh._element)
+
+
 def _value_bubbles(job, spec, W, H, red):
     """one number per region: bubble area in proportion to the value (largest r_max pt), the value bold inside, the
     region's name beside it in dark text, so the bubble stays small enough for the map to show. Bubbles are pushed
@@ -611,10 +642,14 @@ def _value_bubbles(job, spec, W, H, red):
         v = '%s%s%s' % (f.get('prefix', ''), ('{:,.%df}' % f.get('decimals', 0)).format(b['value']), f.get('suffix', ''))
         vs = max(12, min(24, r * 0.42))
         ns = 12 if r < 50 else 13
-        if r >= 34 and tw(job, b['name'], ns, True) <= r * 1.6:
-            inside.add(id(b))                        # the name over the value, both inside, as the liked page
-            tx(job, b['name'], cx, cy - vs * 0.55, ns, 'FFFFFF', True, align='c', key='bname')
-            tx(job, v, cx, cy + ns * 0.6, vs, 'FFFFFF', True, align='c', key='bval')
+        nl = _name_lines(job, b['name'], ns, r)
+        if nl:                                       # the name over the value, both inside, as the liked page
+            inside.add(id(b))
+            pz = U.pitch(job, ns)
+            blk = len(nl) * pz + vs * 1.1
+            ytop = cy - blk / 2
+            lines(job, nl, cx, ytop, ns, 'FFFFFF', True, align='c', valign='top', key='bname')
+            tx(job, v, cx, ytop + len(nl) * pz + vs * 0.55, vs, 'FFFFFF', True, align='c', key='bval')
         else:
             tx(job, v, cx, cy, vs if r > 30 else 12, 'FFFFFF', True, align='c', key='bval')
     for cx, cy, r, b in P:                           # names after all bubbles: beside, on the side with more room
@@ -623,16 +658,21 @@ def _value_bubbles(job, spec, W, H, red):
         nm = b['name']
         size = 12
         wd = tw(job, nm, size, True)
+        hp = U.pitch(job, size) / 2
         right = cx + r + 6 + wd < W - 2 and not any(abs(q[1] - cy) < q[2] + 8 and cx + r < q[0] - q[2] < cx + r + 10 + wd
                                                      for q in P if q[3] is not b)
         left_free = cx - r - 6 - wd > 2 and not any(kx0 < cx - r - 6 and cx - r - 6 - wd < kx1 and ky0 < cy + 8 and cy - 8 < ky1
                                                     for kx0, ky0, kx1, ky1 in keep)
         if right:
             tx(job, nm, cx + r + 6, cy, size, INK, True, align='l', key='bname')
+            rb = (cx + r + 6, cy - hp, cx + r + 6 + wd, cy + hp)
         elif left_free:
             tx(job, nm, cx - r - 6, cy, size, INK, True, align='r', key='bname')
+            rb = (cx - r - 6 - wd, cy - hp, cx - r - 6, cy + hp)
         else:                                        # neither side is free: the name under the bubble
             tx(job, nm, cx, cy + r + 10, size, INK, True, align='c', key='bname')
+            rb = (cx - wd / 2, cy + r + 10 - hp, cx + wd / 2, cy + r + 10 + hp)
+        _clear_dots(job, rb, 4)                      # a name outside its bubble sits on clear paper, not on the dots
     cn = spec.get('note')
     if cn:
         lines(job, U.wrap(job, cn, W * 0.25, 11), 0, H - 4, 11, '404040', align='l', valign='bottom', key='note')
@@ -784,29 +824,29 @@ def draw_bars_and_map(job, spec):
         its = b['items']
         f = b.get('format', {'decimals': 1})
         nw = max(tw(job, n, 8) for n, v in its)
-        ax = x0 + nw + 6
+        ax = x0 + nw + 6 + (12 if i > 0 and spec.get('chevrons', True) else 0)   # the chevron's room stays clear
         vmax = max(v for n, v in its)
         vw = max(tw(job, _fmt(v, f), 8) for n, v in its) + 4
         span = x0 + bw_ - ax - vw - 2
         top = 54
         p_ = (H - top) / len(its)
-        bh = min(p_ * 0.6, 9)
+        bh = min(p_ * 0.58, 21.6)                       # bars 58% of the row, as the liked page
         polyline(job, [(ax, top), (ax, H)], 'BFBFBF', 0.6, key='axis')
         for k, (n, v) in enumerate(its):
             cy = top + p_ * (k + 0.5)
             L = span * v / vmax
             C.rect(job, (ax, cy - bh / 2, L, bh), blue, 'bar')
             tx(job, n, ax - 4, cy, 8, '262626', align='r', key='name')
-            tx(job, _fmt(v, f), ax + L + 3, cy, 8, '262626', key='val')
+            tx(job, _fmt(v, f), ax + L + 4, cy, 8, '262626', True, key='val')
         sx = x0 + bw_ + 6
         polyline(job, [(sx, 22), (sx, H)], 'BFBFBF', 0.75, key='sep')
         if spec.get('chevrons', True):
             _chev(job, sx, top + (H - top) * 0.34, blue)
     m = spec['map']
-    mx = W - mw + 6
+    mx = W - mw + 6 + (12 if spec.get('chevrons', True) else 0)   # clear of the last chevron
     c, (lo0, lo1, la0, la1) = _arch(m)
     geo = _geo(c, m.get('seed', 3))
-    para(job, m.get('header', ''), mx, 0, W - mx, 11, blue, key='head')
+    para(job, m.get('header', ''), mx, 0, W - mx - 8, 11, blue, key='head')
     tx(job, m['title1'], mx, 40, 8, '7F7F7F', key='unit')
     clip1 = (mx + 40, 48, W - mx - 40, 128)
     P1 = U.proj(clip1, lo0, lo1, la0, la1, align='r', ys=1.12, valign='t')
