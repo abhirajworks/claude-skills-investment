@@ -12,6 +12,30 @@ value that a script or `reference/style.json` holds.**
 Every chart is native PowerPoint shapes: a person can recolour, move, edit or delete every bar and label. The shapes do
 not hold the numbers: when a number changes, change the JSON and run the script again.
 
+## Forced rules before any chart is built (read first, every time, also in full-deck mode)
+
+These five rules come before every other step in this skill, and before any chart goes into a deck. They hold
+for one chart, for a deck built slide by slide, and for the full deck built in one run. Skipping them to get
+output faster is the failure they exist to stop.
+
+1. **Forms first, with proof.** Before choosing a chart for any data, list the chart forms
+   (`python scripts/gen/extra_make.py --list` in presentation-charts), open their pictures in the chart library
+   PDF, and write a shortlist of 3 to 5 forms per dataset with the form numbers. A gallery chart only if no form
+   fits, and say why. A new chart type of your own only if neither fits, and say why. Never judge a form by its
+   name: look at its picture.
+2. **The user chooses.** For each chart, show the 5-option picture built from that shortlist
+   (`scripts/options_sheet.py`), say which one you recommend and why, and wait for the user's pick. In a deck,
+   show the options for every chart before building the deck. Never choose a chart alone unless the user tells
+   you to in words.
+3. **No hand-over until DECK CLEAN.** Fix every flag the checker raises (`fill.py`, `deck.py`, `balance.py`) and
+   rebuild until it prints `CLEAN` / `DECK CLEAN`. If a flag truly cannot be fixed, list each one with the reason
+   and ask the user to accept it before calling the work done. Never call a flag a false alarm on your own.
+4. **Side-by-side check.** Before showing a chart slide, put it next to its form's picture in the chart library
+   (or the page it was copied from) and compare: scale, bar thickness, white space, alignment, type sizes. It
+   must hold up beside it. Fix it, or pick another form, before the user sees it.
+5. **The user chooses the frame style.** Before building the cover and dividers of a deck, show the frame
+   options picture (`deck.py --plan deck.json --frames`) and wait for the user's pick.
+
 ## Setup (once per PC)
 - Windows with Python 3.10 or newer: `pip install python-pptx lxml Pillow PyMuPDF`.
 - Optional, for a PNG preview (`--render`): Microsoft PowerPoint installed. The render runs PowerPoint without a window.
