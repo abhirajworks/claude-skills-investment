@@ -337,6 +337,24 @@ def _phase_arrow(job, x0, x1, y, label, sty, color):
     U.arrow(job, (mid + tw / 2 + 1, y), (x1, y), INK, 0.75, 4.5, 2.4, key='phase')
 
 
+def _even_width(items, width, sty, indent=7.5):
+    """the wrap width (100 % down to 80 %) with the fewest bullets that end on one short word under a longer line;
+    the widest of those."""
+    best = None
+    for k in range(21):
+        w = width * (1 - 0.01 * k)
+        bad = 0
+        for it in items:
+            ls = U.rich_wrap(U.runs_from_marks(it, sty, sty), w - indent)
+            if len(ls) >= 2 and len(ls[-1]) == 1 and len(ls[-2]) >= 2 and len(ls[-1][0][0]) <= 12:
+                bad += 1
+        if best is None or bad < best[0]:
+            best = (bad, w)
+        if bad == 0:
+            break
+    return best[1]
+
+
 def draw_team_of_teams(job, spec):
     """Two stacked leadership boxes on a trunk, a side 'decide' box (label with arrows both ways, fanned arrows to the
     leadership boxes), a dashed grey advisory panel joined by a thin line, a bus down to a row of tall navy team boxes
@@ -386,12 +404,16 @@ def draw_team_of_teams(job, spec):
         lines = U.wrap_lines(t['title'], s_t, bw - W * 0.02)
         C.text_lines(job, lines, xs[i] + W * 0.0095, by0 + H * 0.035, s_t, align='l', valign='top', key='team')
         yb = by0 + H * 0.035 + len(lines) * C.line_pitch(s_t) + 1.5
-        U.bullets(job, t.get('bullets', []), xs[i] + W * 0.0095, yb, bw - W * 0.016, s_b, gap=0.6, indent=7.5,
-                  key='tbul')
+        U.bullets(job, t.get('bullets', []), xs[i] + W * 0.0095, yb,
+                  _even_width(t.get('bullets', []), bw - W * 0.016, s_b), s_b, gap=0.6, indent=7.5, key='tbul')
     for p in phases:
         _phase_arrow(job, xs[p['from']] + bw * 0.06, xs[p['to']] + bw * 0.97, H * 0.978, p['name'], s_ph, blue)
     sd = spec.get('side')
     mid_y = H * 0.27
+    hd = spec.get('heading') or spec.get('subtitle')
+    if hd:      # what the chart shows, one quiet line top left, clear of the steer arrow
+        hl = U.wrap_lines(hd, s_b, W * 0.33)
+        C.text_lines(job, hl[:2], 0, 0, s_b.but(color='595959'), align='l', valign='top', key='subtitle')
     if sd:
         sx0, sx1 = W * 0.032, W * 0.287
         sy0 = H * 0.1
@@ -438,7 +460,7 @@ def draw_team_of_teams(job, spec):
 
 # ========================================================================================== flow_hierarchy (like 72)
 FLOW_STYLE = {'cyan': ('00B6F6', WHITE), 'navy': ('00295F', WHITE), 'light': ('AEEAFF', '1F3864'),
-              'grey': ('818181', WHITE), 'blue': ('0066CC', WHITE)}
+              'grey': ('666666', WHITE), 'blue': ('0066CC', WHITE)}
 
 
 def draw_flow_hierarchy(job, spec):
@@ -457,9 +479,13 @@ def draw_flow_hierarchy(job, spec):
     pitch = (H - bh) / (n - 1)
     ys = [k * pitch for k in range(n)]
     cx = (sx0 + sx1) / 2
+    hd = spec.get('heading') or spec.get('subtitle')
+    if hd:      # what the diagram shows, top left (the space over the left stack is free)
+        hl = U.wrap_lines(hd, _st(job, 12, bold=True), sx0 - 16)
+        C.text_lines(job, hl, 0, 0, _st(job, 12, bold=True).but(color=col), align='l', valign='top', key='head')
     for k, s in enumerate(steps):
         fill, tc = FLOW_STYLE.get(s.get('style', 'light'))
-        C.rect(job, (sx0, ys[k], sx1 - sx0, bh), fill, 'step', 'fill')
+        C.rect(job, (sx0, ys[k], sx1 - sx0, bh), fill, 'steptile', 'fill')     # boxes of a diagram, not bars
         C.text(job, s['name'], cx, ys[k] + bh / 2, s_b.but(color=tc), align='c', valign='middle', key='step')
     for k in range(1, n - (1 if spec.get('last_links') else 0)):
         a, b = ys[k - 1] + bh, ys[k]
@@ -486,7 +512,7 @@ def draw_flow_hierarchy(job, spec):
         fill, tc = FLOW_STYLE.get(br.get('style', 'blue'))
         for i, it in enumerate(items):
             iy = iy0 + i * (ih + 10)
-            C.rect(job, (bx0, iy, W - bx0, ih), fill, 'branch', 'fill')
+            C.rect(job, (bx0, iy, W - bx0, ih), fill, 'branchtile', 'fill')
             lines = U.wrap_lines(it, s_b, W - bx0 - 10)
             C.text_lines(job, lines, bx0 + 5, iy + ih / 2, s_b.but(color=tc), align='l', valign='middle', key='branch')
             U.arrow(job, (jx, yb), (bx0 - 1, iy + ih / 2), col, 1.25, 6, 3.2, key='branch')
@@ -500,7 +526,7 @@ def draw_flow_hierarchy(job, spec):
         ih = (y1 - y0 - (len(items) - 1) * 3) / len(items)
         for i, it in enumerate(items):
             iy = y0 + i * (ih + 3)
-            C.rect(job, (0, iy, lx1, ih), 'AEEAFF', 'ex', 'fill')
+            C.rect(job, (0, iy, lx1, ih), 'AEEAFF', 'extile', 'fill')
             lines = U.wrap_lines(it, s_b, lx1 - 10)
             C.text_lines(job, lines, 6, iy + ih / 2, s_b.but(color=col), align='l', valign='middle', key='ex')
         ay = ys[k] + bh * 0.55
