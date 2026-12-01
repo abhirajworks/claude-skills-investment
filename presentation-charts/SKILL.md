@@ -99,7 +99,18 @@ The numbers live in one file, `scripts/gen/chart_style.py`, and the checker read
 slide, and `DECK CLEAN` only when there are none. It blocks: TEXT OVERLAP, TEXT ON EDGE (a label half on a bar),
 LINE ON MARK (an arrow, bracket or icon on a bar), LINE ON TEXT, SMALL TEXT (under 9 pt), VALUE NOT BOLD,
 OFF PALETTE, LOW CONTRAST, SMALL CHART (the chart uses under 70% of its box, or its data under 20%), FAT BAR,
-THIN BAR and OFF PAGE. Fix the spec or pick another form until it is clean.
+THIN BAR, OFF PAGE, VALUE TAGS NOT ALIGNED (tags in one column of bars must share one x), ORPHAN WRAP (a label
+ending on one word), TITLE NUMBER NOT ON SLIDE (every number in the action title must be shown, roundings allowed)
+and LABEL TOUCHES LINE (a bracket, arrow or pointer closer than 4 pt to a label). Bar caps can be set per form
+from its liked page (`FORM_CAPS` in chart_style.py); every shape carries its form's name so the check uses them.
+Fix the spec or pick another form until it is clean.
+
+Rules the forms follow for any data:
+- A title only states numbers the slide shows. If the data has no number for a claim, retitle from the numbers it has.
+- Factors that do not make up a bridge step (they neither multiply nor add to it) go in a side note
+  (`"factor_join": "note"`, `"factor_note"`), never under the step bar.
+- A 100% stack has its axis at 100, no total labels and no total line. One series has no legend. An axis title
+  never repeats the heading.
 
 ## The chart library and the gallery: 290 example slides (use them)
 - **Chart library: `reference/chart-library.pdf`** (46 pages). Page 2 lists the 25 chart types with the page of each;

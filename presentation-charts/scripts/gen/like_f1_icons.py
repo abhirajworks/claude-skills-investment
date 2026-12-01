@@ -196,6 +196,9 @@ def rich_lines(job, runs, width, st):
             cur = trial
     if cur:
         lines.append(cur)
+    if C.CS.ACTIVE['scale'] and len(lines) >= 2 and len(lines[-1]) == 1 and len(lines[-2]) >= 2             and width_of(lines[-2][-1:] + lines[-1]) <= width:
+        lines[-1] = lines[-2][-1:] + lines[-1]     # no orphan: the last line takes the word before it
+        lines[-2] = lines[-2][:-1]
     out = []
     for ln_ in lines:          # merge same-weight neighbours into parts
         parts = []

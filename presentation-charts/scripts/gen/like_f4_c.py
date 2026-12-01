@@ -67,8 +67,16 @@ def draw_nested_circles(job, spec):
     bx0, bx1 = W * 0.73, W
     y0 = 24.0
     pit = (H - y0) / len(bars)
-    bh = C.CS.bar_width(pit, 'row') if C.CS.ACTIVE['scale'] else min(pit * 0.72, 20)
-    U.line(job, [(bx0 - 2, y0), (bx0 - 2, H)], 'D9D9D9', 0.75)
+    if C.CS.ACTIVE['scale']:
+        # rows as on the liked page: thin bars (chart_style caps for this form), compact rows, the block centred in
+        # the height; a key under the bars names the filled part and the remainder
+        bh = C.CS.bar_width(pit, 'row')
+        pit = min(pit, bh * 1.75)
+        key_h = 26 if spec.get('track_label') or spec.get('fill_label') else 0
+        y0 = y0 + max(0.0, (H - y0 - key_h - pit * len(bars)) / 2)
+    else:
+        bh = min(pit * 0.72, 20)
+    U.line(job, [(bx0 - 2, y0), (bx0 - 2, y0 + pit * len(bars))], 'D9D9D9', 0.75)
     s = 9.6
     while s > 6.5 and any(len(wrap(b['name'], s, bx0 - rx0 - 8)) > 2 for b in bars):
         s -= 0.3
@@ -81,11 +89,21 @@ def draw_nested_circles(job, spec):
         fw = (bx1 - bx0) * b['value'] / vmax
         U.rect(job, (bx0, yc - bh / 2, fw, bh), 'B5B28C', 'bar')
         lab = '%g%s' % (b['value'], suf)
-        lx = bx0 + 3 + max(0, fw * 0.32 - 14)
+        # every tag starts at the bar start, so the tags make one column
+        lx = bx0 + 3 if C.CS.ACTIVE['scale'] else bx0 + 3 + max(0, fw * 0.32 - 14)
         if b.get('hl'):
-            w = tw(lab, 9, True) + 5
-            U.rect(job, (lx - 1, yc - bh * 0.36, w, bh * 0.72), ORANGE, 'hl')
+            w = tw(lab, 11 if C.CS.ACTIVE['scale'] else 9, True) + 6
+            U.rect(job, (lx - 1, yc - bh * 0.4, w, bh * 0.8), ORANGE, 'hl')
         T(job, lab, lx + 1.5, yc, 9, True, 'FFFFFF', 'l', key='bval')
+    if C.CS.ACTIVE['scale'] and (spec.get('track_label') or spec.get('fill_label')):
+        ky = y0 + pit * len(bars) + 14
+        x = bx0
+        for col, lab in (('B5B28C', spec.get('fill_label')), ('B4B4B4', spec.get('track_label'))):
+            if not lab:
+                continue
+            U.rect(job, (x, ky - 5, 10, 10), col, 'leg')
+            T(job, lab, x + 14, ky, 11, False, '111111', 'l', key='leg')
+            x += 14 + tw(lab, 11) + 18
 
 
 # ================================================================================================= like 64

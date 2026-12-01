@@ -34,7 +34,7 @@ def _uplift_group(job, g, gi, bx0, bl, yb, k, f, acc, basec, dark, lit, st):
     if up is None:
         up = '%+.0fpp' % (bars[-1]['value'] - bars[0]['value'])
     big = gi == lit
-    s_up = sty(job, big_size, color=acc) if big else sty(job, small_size, bold=True, color=dark)
+    s_up = sty(job, big_size, bold=C.CS.ACTIVE['scale'], color=acc) if big else sty(job, small_size, bold=True, color=dark)
     (xl, yl), (xr, yr) = tops[0], tops[-1]
     tip_y = yr - 5
     top_lab = min(t[1] for t in tops)
@@ -43,13 +43,14 @@ def _uplift_group(job, g, gi, bx0, bl, yb, k, f, acc, basec, dark, lit, st):
     ln(job, [(xl, yl - 9), (xl, ybr)], gp, 'brk')
     wt = tw(up, s_up)
     mx = (xl + xr) / 2
+    g_ = 8 if C.CS.ACTIVE['scale'] else 3      # the label keeps clear of its bracket
     if big:                                  # big uplift starts right of the left leg, the line runs on from its end
-        mx = xl + 3 + wt / 2
-    if mx - wt / 2 - 3 > xl:
-        ln(job, [(xl, ybr), (mx - wt / 2 - 3, ybr)], gp, 'brk')
-    if mx + wt / 2 + 3 < xr:
-        ln(job, [(mx + wt / 2 + 3, ybr), (xr, ybr)], gp, 'brk')
-    rtop = ybr if mx + wt / 2 + 3 < xr else ybr + s_up.size * 0.45
+        mx = xl + g_ + wt / 2
+    if mx - wt / 2 - g_ > xl:
+        ln(job, [(xl, ybr), (mx - wt / 2 - g_, ybr)], gp, 'brk')
+    if mx + wt / 2 + g_ < xr:
+        ln(job, [(mx + wt / 2 + g_, ybr), (xr, ybr)], gp, 'brk')
+    rtop = ybr if mx + wt / 2 + g_ < xr else ybr + s_up.size * 0.45 + g_
     ln(job, [(xr, rtop), (xr, tip_y - 4)], gp, 'brk')
     head(job, (xr, tip_y), (xr, ybr), '8C8C8C', 4.0, 'brk')
     T(job, up, mx, ybr, s_up, align='c', valign='middle', key='uplift')
@@ -129,7 +130,7 @@ def draw_uplift_pairs(job, spec):
     gw = (Wd - gx0 - (Wd * 0.01 if panel else 0)) / n
     y = (H * 0.04 if C.CS.ACTIVE['scale'] else H * 0.13) if panel else 0
     if spec.get('heading'):
-        hl = W(job, spec['heading'], (Wd - X0) * 0.62, s_head)
+        hl = Wbal(job, spec['heading'], (Wd - X0) * (0.85 if C.CS.ACTIVE['scale'] else 0.62), s_head)
         TL(job, hl, X0 + (Wd - X0) / 2 + lw * 0.35, y, s_head, align='c', valign='top', key='head')
         y += len(hl) * lh(s_head) + 10
     gnames = [W(job, g['name'], gw * 0.7, s_grp) for g in groups]
@@ -225,6 +226,10 @@ def draw_bridge_factors(job, spec):
     yt_w = tw(spec.get('y_title', ''), s_t) + 10 if spec.get('y_title') else 0
     ax = max(yt_w + tl_w + 10, 84 if spec.get('note') else 0)
     pr = Wd - 44
+    side = spec.get('factor_join', 'x') in ('none', 'note') and any(st_.get('factors') for st_ in
+                                                                     (spec.get('steps') or [spec.get('step', {})]))
+    side_w = Wd * 0.22 if side else 0
+    pr -= side_w
     ytop = y0 + 16
     note = spec.get('note')
     cats = [start] + steps + [end]
@@ -239,7 +244,7 @@ def draw_bridge_factors(job, spec):
     fn_lines = W(job, fn, Wd - 4, s_fn) if fn else []
     sv_ = sty(job, 11.5, bold=True, italic=True)
     sl_ = sty(job, 11)
-    fac_cols = [(i, st_['factors']) for i, st_ in enumerate(steps, 1) if st_.get('factors')]
+    fac_cols = [(i, st_['factors']) for i, st_ in enumerate(steps, 1) if st_.get('factors') and not side]
     if end.get('factors'):
         fac_cols.append((n - 1, end['factors']))
     fac_lines = {i: [Wbal(job, fc['label'], sw * 0.44, sl_) for fc in fac[:2]] for i, fac in fac_cols}
@@ -286,16 +291,33 @@ def draw_bridge_factors(job, spec):
         return y_a, y_b
     ya, _ = bar(0, 0, start['value'])
     T(job, fmt(start['value'], f), cxs[0], ya - 4, s, align='c', valign='baseline', key='val')
-    tops.append(ya - 4 - 9 * 0.74)
+    tops.append(ya - 4 - (11 if C.CS.ACTIVE['scale'] else 9) * 0.74)
     lvl = start['value']
     for i, st_ in enumerate(steps, 1):
         nl = lvl + st_['value']
         ya, yb_ = bar(i, lvl, nl)
         ln(job, [(cxs[i - 1] + bw / 2, sc(lvl)), (cxs[i] - bw / 2, sc(lvl))], pen('9A9A9A', 0.75, 'dot'), 'conn')
         T(job, fmt(abs(st_['value']), f), cxs[i], ya - 4, s, align='c', valign='baseline', key='val')
-        tops.append(ya - 4 - 9 * 0.74)
+        tops.append(ya - 4 - (11 if C.CS.ACTIVE['scale'] else 9) * 0.74)
         fac = st_.get('factors')
-        if fac and i not in below:
+        if fac and side:
+            # factors that do not make up the step (they do not multiply or add to it) go in a side note, never
+            # under the bar, so no reader takes them for its parts
+            nx = pr + 26
+            ny = sc(lvl)
+            if spec.get('factor_note'):
+                T(job, spec['factor_note'], nx, ny, sty(job, 12, bold=True), align='l', valign='top', key='snote')
+                ny += lh(sty(job, 12, bold=True)) + 6
+            svn = sty(job, 12, bold=True, italic=True, color=badge_c)
+            sln = sty(job, 11)
+            for fc in fac:
+                T(job, fmt(fc['value']), nx, ny, svn, align='l', valign='top', key='fval')
+                ny += lh(svn)
+                ls = W(job, fc['label'], side_w - 30, sln)
+                TL(job, ls, nx, ny, sln, align='l', valign='top', key='flab')
+                ny += len(ls) * lh(sln) + 10
+            ln(job, [(pr + 14, sc(lvl)), (pr + 14, ny - 10)], pen('BFBFBF', 1.0), 'rule')
+        elif fac and i not in below:
             ft = yb_ + 6
             fh = max((yb - yb_) * 0.2, 10) if (yb - yb_) * 0.2 < fac_h[i] else (yb - yb_) * 0.2
             fh = min(fh, max(8, (yb - yb_) - fac_h[i] - 12))
@@ -311,17 +333,23 @@ def draw_bridge_factors(job, spec):
     ya, _ = bar(ie, 0, endv)
     ln(job, [(cxs[ie - 1] + bw / 2, sc(endv)), (cxs[ie] - bw / 2, sc(endv))], pen('9A9A9A', 0.75, 'dot'), 'conn')
     T(job, fmt(endv, f), cxs[ie], ya - 4, s, align='c', valign='baseline', key='val')
-    tops.append(ya - 4 - 9 * 0.74)
+    tops.append(ya - 4 - (11 if C.CS.ACTIVE['scale'] else 9) * 0.74)
     # bracket + badge
     ybr = ytop + 10
     bp = pen('808080', 1.5)
-    ln(job, [(cxs[0], tops[0] - 5), (cxs[0], ybr), (cxs[ie], ybr), (cxs[ie], tops[-1] - 9)], bp, 'brk')
-    head(job, (cxs[ie], tops[-1] - 2), (cxs[ie], ybr), '808080', 7.0, 'brk')
+    gap_ = 8 if C.CS.ACTIVE['scale'] else 5         # the bracket keeps clear of the value labels
     d = endv - start['value']
     l1 = spec.get('badge', [fmt(d, f) if d < 0 else '+' + fmt(d, f), '(%+.0f%%)' % (100.0 * d / start['value'])])
     sbd = sty(job, 12, bold=True, color='FFFFFF')
     r = max(max(tw(t, sbd) for t in l1) / 2 + 9, 25)
     bxc = sum(cxs[1:ie]) / max(1, ie - 1) if ie > 1 else (cxs[0] + cxs[ie]) / 2
+    if C.CS.ACTIVE['scale']:                      # the bracket stops at the badge instead of running under it
+        ln(job, [(cxs[0], tops[0] - gap_), (cxs[0], ybr), (bxc - r - 3, ybr)], bp, 'brk')
+        ln(job, [(bxc + r + 3, ybr), (cxs[ie], ybr), (cxs[ie], tops[-1] - 13)], bp, 'brk')
+    else:
+        ln(job, [(cxs[0], tops[0] - gap_), (cxs[0], ybr), (cxs[ie], ybr), (cxs[ie], tops[-1] - 9)], bp, 'brk')
+    tip_ = 6 if C.CS.ACTIVE['scale'] else 2
+    head(job, (cxs[ie], tops[-1] - tip_), (cxs[ie], ybr), '808080', 7.0, 'brk')
     C.oval(job, (bxc - r, ybr - r * 0.92, 2 * r, 2 * r * 0.92 * 2 / 2), badge_c, 'badge', pen=pen('FFFFFF', 2.0))
     TL(job, l1, bxc, ybr, sbd, align='c', valign='middle', key='badge')
     # category labels
@@ -329,8 +357,7 @@ def draw_bridge_factors(job, spec):
         TL(job, cat_lines[i], cxs[i], yb + 7, s_cat, align='c', valign='top', key='cat')
     for i in sorted(below):                    # the reserved row under the labels: a small pointer, then the factors
         fac = end['factors'] if i == n - 1 else steps[i - 1]['factors']
-        ty = yb + 7 + cat_h + 3
-        poly(job, [(cxs[i] - 7, ty + 6), (cxs[i] + 7, ty + 6), (cxs[i], ty)], 'BFBFBF', None, 'tri')
+        ty = yb + 7 + cat_h + 3                # straight under its own label: no pointer
         _factors(job, spec, fac, fac_lines[i], cxs[i], ty + 10 + lh(sv_) * 0.8, bw, sw, badge_c)
     if note:
         u = note.get('under', 0)
@@ -358,7 +385,7 @@ def draw_bridge_factors(job, spec):
             else:
                 T(job, line_, 1 + bwid / 2, base, sn, align='c', valign='baseline', key='note')
         dl = max(tw(l, si) for l in det_lines)
-        ex = cxs[u] - dl / 2 - 4
+        ex = cxs[u] - dl / 2 - (7 if C.CS.ACTIVE['scale'] else 4)
         if ex > bwid + 8:
             ln(job, [(bwid + 2, by + bh / 2), (ex, dmid)], pen('000000', 0.75, 'dash'), 'notearrow')
             head(job, (ex, dmid), (bwid + 2, by + bh / 2), '000000', 4, 'notearrow', open_=True, w=0.75)

@@ -76,6 +76,8 @@ def _insight_panel(job, ins, px, H_):
     ins = {title, bullets: [[bold lead, rest] ...]}. Returns px (the panel's left edge)."""
     xr, t_, b_ = _navy_panel(job, px, H_)
     ph = b_ - t_
+    if C.CS.ACTIVE['scale']:      # drawn for the slide: larger text set in the middle of the panel, not a top strip
+        ins = dict(dict(size=14, title_size=18, gap=22, valign='middle'), **ins)
     pad = 26
     x0, x1 = px + pad, xr - pad
     ln(job, [(x0, t_ + ph * 0.17), (x1, t_ + ph * 0.17)], '8C96B4', 0.75, key='prule')
@@ -120,7 +122,8 @@ def draw_cagr_columns(job, spec):
         W_ = _insight_panel(job, ins, W_ * (1 - spec.get('panel_share', 0.34)), H_) - 18
     tots = [sum(s['values'][i] for s in Ser) for i in range(n)]
     f = spec.get('format', {'decimals': 0})
-    _legend_row(job, W_ - 2, 10, [(s['name'], cols[k % len(cols)], 'sq') for k, s in enumerate(Ser)], sz)
+    if len(Ser) > 1 or not C.CS.ACTIVE['scale']:      # one series needs no legend
+        _legend_row(job, W_ - 2, 10, [(s['name'], cols[k % len(cols)], 'sq') for k, s in enumerate(Ser)], sz)
     hy = 48
     if spec.get('heading'):
         hb = spec['heading'] + (',' if spec.get('unit') else '')

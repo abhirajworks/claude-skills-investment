@@ -524,6 +524,11 @@ def wrap(s, st, width_pt):
             cur = t
     if cur:
         out.append(cur)
+    if CS.ACTIVE['scale'] and len(out) >= 2 and ' ' not in out[-1] and ' ' in out[-2]:
+        # no orphan: a last line of one word takes the word before it, when that still fits
+        head, last = out[-2].rsplit(' ', 1)
+        if text_width(last + ' ' + out[-1], st) <= width_pt:
+            out[-2], out[-1] = head, last + ' ' + out[-1]
     return out
 
 

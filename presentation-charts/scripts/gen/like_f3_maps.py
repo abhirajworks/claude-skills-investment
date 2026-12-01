@@ -396,6 +396,10 @@ def draw_bubble_map(job, spec):
     bbs = [(min(p[0] for p in r), max(p[0] for p in r), min(p[1] for p in r), max(p[1] for p in r)) for r in rings]
     lon0, lon1, lat0, lat1 = spec.get('window', (-165, 178, -52, 80))
     keep_out = [(0, 0, 118, 92)]                      # the legend corner stays clear of dots
+    if spec.get('heading'):
+        keep_out.append((0, 0, W, 28))               # the heading line stays clear of dots
+    if spec.get('callout'):
+        keep_out.append((0, H - min(W, H) * 0.31, min(W, H) * 0.31, H))
     cn = spec.get('corner')
     R = spec.get('corner_r', 200)
     ccx, ccy = l_ + 40, b_ + 30
@@ -478,6 +482,27 @@ def _value_bubbles(job, spec, W, H, red):
     apart until no two touch and no name lands on another bubble."""
     bs = spec['bubbles']
     vmax = max(b['value'] for b in bs) or 1
+    top = 0.0
+    if spec.get('heading'):            # the metric the bubbles show, bold, top left, like a legend
+        tx(job, spec['heading'], 0, 8, 14, INK, True, align='l', key='head')
+        top = 26.0
+    call = spec.get('callout')
+    keep = []
+    if call:
+        # a large grey disk in the bottom left corner of the box holding one big number and its words
+        R = min(W, H) * 0.30
+        ccx, ccy = 0.0, H
+        pts = [(ccx + R * math.cos(math.radians(a)), ccy - R * math.sin(math.radians(a))) for a in range(0, 91, 3)]
+        poly(job, [(0, H)] + pts, 'E3E3E3', key='corner')
+        y = H - R * 0.80
+        for t in call.get('head', []):
+            tx(job, t, 10, y, 11, INK, True, align='l', key='corner')
+            y += 14
+        tx(job, call['big'], 10, y + 16, 30, red, True, align='l', key='cbig')
+        bw_ = tw(job, call['big'], 30, True)
+        for k, t in enumerate(call.get('lines', [])):
+            tx(job, t, 16 + bw_, y + 6 + k * 13, 11, INK, k == 0, align='l', key='corner')
+        keep.append((0, H - R, R * 1.05, H))
     rmax = spec.get('r_max', min(W, H) * 0.12)
     rmin = spec.get('r_min', 16)
     f = spec.get('format', {'suffix': '%', 'decimals': 0})
@@ -485,6 +510,8 @@ def _value_bubbles(job, spec, W, H, red):
     for b in bs:
         r = max(rmin, rmax * (b['value'] / vmax) ** 0.5)
         P.append([b['x'] * W, b['y'] * H, r, b])
+    for q in P:                                      # under the heading, clear of the callout disk
+        q[1] = max(q[1], top + q[2] + 4)
     for _ in range(200):                             # push overlapping bubbles apart, a little each pass
         moved = False
         for i in range(len(P)):
@@ -499,7 +526,11 @@ def _value_bubbles(job, spec, W, H, red):
                     moved = True
         for q in P:
             q[0] = min(max(q[0], q[2] + 4), W - q[2] - 4)
-            q[1] = min(max(q[1], q[2] + 4), H - q[2] - 4)
+            q[1] = min(max(q[1], top + q[2] + 4), H - q[2] - 4)
+            for kx0, ky0, kx1, ky1 in keep:          # out of the callout disk's square
+                if q[0] - q[2] < kx1 and q[1] + q[2] > ky0:
+                    q[0] = kx1 + q[2] + 2
+                    moved = True
         if not moved:
             break
     for cx, cy, r, b in P:

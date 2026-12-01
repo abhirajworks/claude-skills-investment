@@ -104,15 +104,35 @@ def text_style(key, text, size, bold):
 
 # ---------------------------------------------------------------- bars
 PT_IN = 72.0
-COL = dict(share=0.62, min_in=0.30, max_in=1.45)       # upright bars: width = share of the slot, inside the caps
-ROW = dict(share=0.62, min_in=0.20, max_in=0.55)       # sideways bars: thickness = share of the row
+COL = dict(share=0.62, min_in=0.30, max_in=1.40)       # upright bars: width = share of the slot, inside the caps
+ROW = dict(share=0.60, min_in=0.18, max_in=0.40)       # sideways bars: thickness = share of the row
 # what the checker accepts (a little wider than what the forms draw)
-CHECK = dict(col_share=(0.30, 0.82), col_in=(0.22, 1.60), row_share=(0.35, 0.85), row_in=(0.14, 0.70))
+CHECK = dict(col_share=(0.35, 0.75), col_in=(0.25, 1.50), row_share=(0.40, 0.80), row_in=(0.14, 0.45))
+# a form whose liked page draws its bars another way carries its own caps (measured on that page); the form's
+# name travels with its shapes (descr="form:<kind>"), so the checker applies the same numbers the form drew with
+FORM_CAPS = {
+    'nested_circles': dict(row=dict(share=0.60, min_in=0.18, max_in=0.30), check=dict(row_in=(0.14, 0.32))),
+    'total_breakout_column': dict(col=dict(share=0.62, min_in=0.5, max_in=3.0), check=dict(col_in=(0.5, 3.1))),
+}
+KIND = {'name': ''}                                    # the form being drawn (set by extra_make)
+
+
+def caps(kind='col'):
+    """the bar caps for the form being drawn."""
+    base = COL if kind == 'col' else ROW
+    fc = FORM_CAPS.get(KIND['name'], {}).get(kind)
+    return fc or base
+
+
+def check_caps(form=''):
+    c = dict(CHECK)
+    c.update(FORM_CAPS.get(form, {}).get('check', {}))
+    return c
 
 
 def bar_width(pitch_pt, kind='col', share=None, n=1):
     """width (pt) of one bar in a slot of pitch_pt. n bars side by side in one slot share it."""
-    r = COL if kind == 'col' else ROW
+    r = caps(kind)
     w = pitch_pt * (share or r['share'])
     w = min(max(w, r['min_in'] * PT_IN * n), r['max_in'] * PT_IN * n, pitch_pt * 0.9)
     return w / n
@@ -123,7 +143,7 @@ def slots(x, w, n, kind='col', share=None, n_in=1):
     filling its slot, the bars move closer together and the group stays centred, so few bars never look fat or lost."""
     p = w / max(n, 1)
     bw = bar_width(p, kind, share, n_in) * n_in
-    p_use = min(p, bw / (share or (COL if kind == 'col' else ROW)['share']))
+    p_use = min(p, bw / (share or caps(kind)['share']))
     x0 = x + (w - p_use * n) / 2
     return [x0 + p_use * i + (p_use - bw) / 2 for i in range(n)], bw, p_use
 

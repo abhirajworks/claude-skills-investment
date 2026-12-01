@@ -1083,7 +1083,7 @@ def chart_pages(plan, items, brand, out, base):
                 for c in el.iter(qn("a:srgbClr")):
                     if c.getparent().tag == qn("a:solidFill") and c.getparent().getparent().tag == qn("p:spPr"):
                         c.set("val", col)
-        if panel_l is not None:
+        if panel_l is not None and not it.get("spec"):     # a drawn chart keeps its own panel layout
             # one grid across the page: the panel heading's rule sits on the chart heading's rule, the bullets follow
             # straight under it; the panel's loose top and bottom rules go
             def _named(prefix):

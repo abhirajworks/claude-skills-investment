@@ -266,7 +266,13 @@ def build_deck(specs, out, wide=False, box_in=None):
                     shp.left, shp.top, shp.width, shp.height = Inches(0.29), Inches(box_in[3] + 0.08), Inches(12.8), Inches(0.3)
                 else:
                     shp._element.getparent().remove(shp._element)
+        C.CS.KIND['name'] = spec['type']
+        n0 = len(sl.shapes)
         K.DRAW[spec['type']](C.Job(slide=sl, box_emu=C.chart_box(chart), chart=chart, page=page), spec)
+        for shp in list(sl.shapes)[n0:]:       # the form's name travels with its shapes, for the checker's caps
+            cn = shp._element.find('.//{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPr')
+            if cn is not None and (shp.name or '').startswith('gen_'):
+                cn.set('descr', 'form:' + spec['type'])
         if C.CS.ACTIVE['scale']:
             mv, dr = fit_labels(sl)
             if dr:

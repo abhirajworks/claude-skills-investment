@@ -16,6 +16,10 @@ It prints the exact faults of each slide and DECK CLEAN only when there are none
                    chart is taken out of the box first)
   FAT BAR / THIN BAR   a bar wider or thinner than the caps in presentation-charts/scripts/gen/chart_style.py
   OFF PAGE         text that runs off the slide
+  VALUE TAGS NOT ALIGNED   value tags inside a column of sideways bars that do not share one x
+  ORPHAN WRAP      a wrapped label whose last line is one short word
+  TITLE NUMBER NOT ON SLIDE   a number in the action title that the slide does not show (roundings allowed)
+  LABEL TOUCHES LINE   a bracket, arrow or pointer closer than 4 pt to a label
 The caps and the type scale come from chart_style.py, so the drawing rule and the check are the same numbers.
 """
 import argparse
@@ -308,7 +312,7 @@ def is_filled(el):
 
 
 # ------------------------------------------------------------------------------------------------ bars
-def bar_faults(marks, slide_w):
+def bar_faults(marks, slide_w, form=""):
     """FAT BAR / THIN BAR: a set of upright bars (one width, side by side) or sideways bars (one height, one left
     edge), measured against chart_style.CHECK. Bars that touch (a mekko, a cost curve) are not bars of a slot."""
     out = []
@@ -317,7 +321,8 @@ def bar_faults(marks, slide_w):
              and not re.search(r"circle|bub|wedge|slice|pie|area|curve|tile|cost", m["name"])]
     if not rects:
         return out
-    lo, hi = CS.CHECK["col_share"], CS.CHECK["col_in"]
+    CK = CS.check_caps(form)
+    lo, hi = CK["col_share"], CK["col_in"]
     # upright: columns = rects stacked at one x and width
     cols = {}
     for r in rects:
@@ -367,7 +372,7 @@ def bar_faults(marks, slide_w):
     for r in rects:
         if r["w"] > r["h"] * 1.5:
             rows.setdefault((round(r["x"] / 3), round(r["h"])), []).append(r)
-    rlo, rhi = CS.CHECK["row_share"], CS.CHECK["row_in"]
+    rlo, rhi = CK["row_share"], CK["row_in"]
     for (_, hh), g in rows.items():
         ys = sorted({round(q["y"]) for q in g})
         if len(ys) < 3:
@@ -384,6 +389,137 @@ def bar_faults(marks, slide_w):
         elif inch < rhi[0] or share < rlo[0]:
             out.append(f"THIN BAR: {len(ys)} bars {inch:.2f} in thick, {share:.0%} of their row (floors {rhi[0]} in, "
                        f"{rlo[0]:.0%}); make the bars thicker or the rows closer")
+    return out
+
+
+# ------------------------------------------------------------------------------------------------ reading faults
+_NUMRE = re.compile(r"(?<![\w.])[-+]?\d[\d,]*(?:\.\d+)?")
+
+
+def _nums(t):
+    out = []
+    for m in _NUMRE.finditer(t or ""):
+        try:
+            out.append((m.group(0).lstrip("+"), float(m.group(0).replace(",", ""))))
+        except ValueError:
+            pass
+    return out
+
+
+def title_number_faults(slide, texts):
+    """TITLE NUMBER NOT ON SLIDE: each number in the action title must be on the slide, or be a rounding of one
+    (25,000 for 25,217; 74% for 73.6%)."""
+    title = None
+    for sh in slide.shapes:
+        if sh.is_placeholder and sh.placeholder_format.type in (1, 3) and sh.has_text_frame:
+            title = sh
+    if title is None:
+        return []
+    others = [v for s, b in texts if s["el"] is not title._element for _, v in _nums(text_of(s["el"]))]
+    out = []
+    for raw, v in _nums(title.text_frame.text):
+        dec = len(raw.split(".")[1]) if "." in raw else 0
+        ok = False
+        for o in others:
+            oo = abs(o)
+            if abs(oo - abs(v)) < 1e-9 or round(oo, dec) == abs(v):
+                ok = True
+            elif dec == 0 and abs(v) >= 100:            # a round threshold: 25,000 for 25,217
+                z = len(str(int(abs(v)))) - len(str(int(abs(v))).rstrip("0"))
+                if z and round(oo, -z) == abs(v):
+                    ok = True
+        if not ok:
+            out.append(f"TITLE NUMBER NOT ON SLIDE: '{raw}' in the title is not shown on the slide; show it or "
+                       f"retitle from the slide's numbers")
+    return out
+
+
+def tag_faults(texts, marks):
+    """VALUE TAGS NOT ALIGNED: value labels inside a column of sideways bars must share one x (the bar start, or
+    one centre), not wander with each bar's length."""
+    out = []
+    rows = {}
+    for m in marks:
+        if m["w"] > m["h"] * 1.5:
+            rows.setdefault(round(m["x"] / 3), []).append(m)
+    for _, g in rows.items():
+        if len({round(m["y"]) for m in g}) < 3:
+            continue
+        lefts, cens = [], []
+        for s, b in texts:
+            if not CS.is_value(CS.key_of(s["name"]), text_of(s["el"])):
+                continue
+            cy = (b[1] + b[3]) / 2
+            for m in g:
+                if m["y"] <= cy <= m["y"] + m["h"] and m["x"] - 1 <= b[0] and b[2] <= m["x"] + m["w"] + 1:
+                    lefts.append(b[0])
+                    cens.append((b[0] + b[2]) / 2)
+                    break
+        if len(lefts) >= 3 and max(lefts) - min(lefts) > 3 and max(cens) - min(cens) > 3:
+            out.append(f"VALUE TAGS NOT ALIGNED: {len(lefts)} value tags inside one column of bars start at "
+                       f"{min(lefts):.0f} to {max(lefts):.0f} pt; put them at one x (the bar start)")
+    return out
+
+
+def orphan_faults(texts):
+    """ORPHAN WRAP: a label wrapped over lines (one text box per line, as the forms draw them) whose last line is a
+    single short word under a much longer line."""
+    out = []
+    lines = []
+    for s, b in texts:
+        if not s["name"].startswith("gen_text") or abs(s["rot"]) > 1:
+            continue
+        t = text_of(s["el"])
+        szs = [pt for _, pt, _, _ in runs(s["el"]) if pt]
+        lines.append((CS.key_of(s["name"]), b, t, max(szs) if szs else 10))
+
+    def same_col(a, b):
+        return abs((a[0] + a[2]) / 2 - (b[0] + b[2]) / 2) < 3 or abs(a[0] - b[0]) < 3 or abs(a[2] - b[2]) < 3
+    for k, b, t, z in lines:
+        if " " in t.strip() or CS.is_number(t) or len(t) > 18:
+            continue
+        for k2, b2, t2, z2 in lines:
+            if k2 != k or abs(z2 - z) > 0.2 or b2 is b:
+                continue
+            pitch = b[1] - b2[1]
+            if 0.9 * z < pitch < 1.6 * z and same_col(b, b2) and len(t2.split()) >= 2 \
+                    and (b2[2] - b2[0]) > 2.2 * (b[2] - b[0]):
+                below = [x for x in lines if x[0] == k and 0.9 * z < x[1][1] - b[1] < 1.6 * z and same_col(x[1], b)]
+                if not below:
+                    out.append(f"ORPHAN WRAP: '{t2[-20:]} / {t}' ends on one word; rewrap the label")
+                break
+    return out
+
+
+def _seg_rect_gap(a, b, r):
+    """the gap (pt) between the segment a-b and the rectangle r (0 if they meet)."""
+    if seg_hits_rect(a, b, r):
+        return 0.0
+    best = 1e9
+    for k in range(41):
+        t = k / 40
+        x, y = a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t
+        dx = max(r[0] - x, 0, x - r[2])
+        dy = max(r[1] - y, 0, y - r[3])
+        best = min(best, (dx * dx + dy * dy) ** 0.5)
+    return best
+
+
+def touch_faults(gen, texts):
+    """LABEL TOUCHES LINE: a bracket, arrow or pointer passes closer than 4 pt to a label it does not cross."""
+    out = []
+    for s in gen:
+        nm = s["name"]
+        if not (ANNOT_LINE.match(nm) or re.match(r"gen_line_(brk|notearrow|elbow)", nm)) or PLATE.match(nm):
+            continue
+        segs = segments(s)
+        for t, b in texts:
+            if not t["name"].startswith("gen_text"):
+                continue
+            g = min((_seg_rect_gap(a, c, b) for a, c in segs), default=1e9)
+            if 0 < g < 4.0 - 1e-6:
+                out.append(f"LABEL TOUCHES LINE: '{text_of(t['el'])[:24]}' is {g:.1f} pt from {nm} (keep 4 pt)")
+                break
     return out
 
 
@@ -418,8 +554,16 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
             ox, oy = overlap(ba, bc)
             if ox > 1.5 and oy > 1.5:
                 faults.append(f"TEXT OVERLAP: '{text_of(a['el'])[:24]}' and '{text_of(c['el'])[:24]}'")
+    if chart:
+        faults += title_number_faults(slide, texts)
     if not chart or not gen:
         return faults
+    form = ""
+    for s in gen:
+        cn = s["el"].find(".//" + qn("p:cNvPr"))
+        if cn is not None and (cn.get("descr") or "").startswith("form:"):
+            form = cn.get("descr")[5:]
+            break
     marks = [s for s in gen if MARK.match(s["name"]) and s["w"] > 0.5 and s["h"] > 0.5 and is_filled(s["el"])]
     mrect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in marks]
     # LOW CONTRAST: text on a filled chart shape
@@ -535,7 +679,10 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         duse = (mx1 - mx0) * (my1 - my0) / area
         if duse < 0.20:
             faults.append(f"SMALL CHART: the data marks use {duse:.0%} of the box (at least 20%); the chart is lost in its page")
-    faults += bar_faults([m for m in marks if m["x"] < x1], sw)
+    faults += bar_faults([m for m in marks if m["x"] < x1], sw, form)
+    faults += tag_faults(texts, marks)
+    faults += orphan_faults(texts)
+    faults += touch_faults(gen, texts)
     seen, out = set(), []
     for f in faults:                                    # one line per fault
         if f not in seen:

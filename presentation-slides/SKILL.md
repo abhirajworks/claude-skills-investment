@@ -293,7 +293,9 @@ scale is off by more than 10% the slide is flagged `SCALED COPY`. Give the spec 
 **The geometry check.** `deck.py` and `fill.py` run `tool/geocheck.py` on every slide's shapes. A slide is `CLEAN`,
 and the deck `DECK CLEAN`, only when it finds no text overlap, no label half on a bar, no arrow or icon on a bar,
 no line through text, no text under 9 pt, no value that is not bold, no colour outside the brand, no low contrast
-text, no chart lost in its box and no bar wider or thinner than the caps. Run it alone with
+text, no chart lost in its box, no bar wider or thinner than the caps, value tags in one column at one x, no label
+ending on one word, no bracket or pointer within 4 pt of a label, and no number in the title that the slide does
+not show. Run it alone with
 `python tool/geocheck.py deck.pptx --brand <brand>`. Look at every chart slide next to the form's picture in the
 chart library as well; the check does not replace the look.
 
