@@ -324,13 +324,13 @@ def draw_bar_table(job, spec):
 
     def head(x, title, unit, width, under=None):
         ls = wrap(title, hs, width, True)
-        TL(job, ls, x, ub - (pitch(hs) if unit else 0), hs, True, '111111', 'l', 'bottom', key='head')
+        TL(job, ls, x, ub - (pitch(hs) if unit else 0), hs, True, '111111', 'l', 'bottom', key='th')
         if unit:
-            T(job, unit, x, ub, hs, False, 'A0A0A0', 'l', 'baseline', key='head')
+            T(job, unit, x, ub, hs, False, 'A0A0A0', 'l', 'baseline', key='unit')
         if under:
             U.line(job, [(under[0], hdr_b - 1), (under[1], hdr_b - 1)], '1A1A1A', 0.75)
 
-    T(job, spec.get('row_header', ''), mx0 + 3, ub, hs, True, '111111', 'l', 'baseline', key='head')
+    T(job, spec.get('row_header', ''), mx0 + 3, ub, hs, True, '111111', 'l', 'baseline', key='th')
     U.line(job, [(mx0, hdr_b - 1), (mx1, hdr_b - 1)], '1A1A1A', 0.75)
     for key_, x, w in (('total', tc - 22, 52), ('a', ax0, ax1 - ax0 + 6), ('b', ux0, ux1 - ux0)):
         t = heads.get(key_)
@@ -339,17 +339,17 @@ def draw_bar_table(job, spec):
     for g in spec.get('cell_groups', []):
         xa, xb = cx0 + g['from'] * cwid, cx0 + (g['to'] + 1) * cwid
         ls = wrap(g['name'], hs, xb - xa - 4, True)
-        TL(job, ls, xa + 2, up2, hs, True, '111111', 'l', 'bottom', key='head')
+        TL(job, ls, xa + 2, up2, hs, True, '111111', 'l', 'bottom', key='th')
         U.line(job, [(xa + 2, up2 + 3), (xb - 3, up2 + 3)], '1A1A1A', 0.75)
     for j, c in enumerate(ccols):
         ls = wrap(c, hs, cwid - 6, True)
-        TL(job, ls, cx0 + j * cwid + 2, ub, hs, True, '111111', 'l', 'bottom', key='head')
+        TL(job, ls, cx0 + j * cwid + 2, ub, hs, True, '111111', 'l', 'bottom', key='th')
         U.line(job, [(cx0 + j * cwid + 2, hdr_b - 1), (cx0 + (j + 1) * cwid - 3, hdr_b - 1)], '1A1A1A', 0.75)
     mg = heads.get('merged')
     if mg:
-        TL(job, wrap(mg[0], hs, gx1 - gx0 - 4, True), gx0 + 2, up2, hs, True, '111111', 'l', 'bottom', key='head')
+        TL(job, wrap(mg[0], hs, gx1 - gx0 - 4, True), gx0 + 2, up2, hs, True, '111111', 'l', 'bottom', key='th')
         if len(mg) > 1:
-            TL(job, wrap(mg[1], hs, gx1 - gx0 - 4, True), gx0 + 2, ub, hs, True, '111111', 'l', 'bottom', key='head')
+            TL(job, wrap(mg[1], hs, gx1 - gx0 - 4, True), gx0 + 2, ub, hs, True, '111111', 'l', 'bottom', key='th')
         U.line(job, [(gx0 + 2, hdr_b - 1), (gx1, hdr_b - 1)], '1A1A1A', 0.75)
     amax = max([r['a'] for _, _, r in rows] + [r['a'] * 1.5 for _, _, r in rows if r.get('split')]) or 1
     asc = (ax1 - ax0 - 22) / amax

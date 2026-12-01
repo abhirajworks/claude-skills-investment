@@ -36,7 +36,7 @@ def draw_cost_curve(job, spec):
     items = sorted(spec['items'], key=lambda i: i['cost'])
     gcol = dict((g, c) for g, c in spec['groups'])
     fs = spec.get('label_pt', 6)
-    lp = fs * spec.get('label_pitch', 1.45)
+    lp = max(fs * spec.get('label_pitch', 1.45), U.pitch(job, fs) * spec.get('label_pitch_k', 1.0))
     blue = spec.get('title_color', '0B2F6B')
     frame_top = 46
     # ---------------------------------------------------------------- legend (top)
@@ -88,29 +88,22 @@ def draw_cost_curve(job, spec):
         cum += it['volume']
         top, bot = (sy(it['cost']), y0) if it['cost'] > 0 else (y0, sy(it['cost']))
         c = gcol.get(it.get('group'), '9DC3E6')
-        C.rect(job, (x0, top, max(x1 - x0 - 0.35, 0.3), max(bot - top, 0.4)), c, 'bar')
+        # 'cost' in the name: steps of one curve, their widths are data (the liked pages run from hairlines to wide
+        # blocks), so they are not bars of a slot
+        C.rect(job, (x0, top, max(x1 - x0 - 0.35, 0.3), max(bot - top, 0.4)), c, 'cost')
         bars.append(dict(it=it, x0=x0, x1=x1, top=top, bot=bot, c=c))
-    # x numbers on the zero line, coloured for the bar under them
-    step = spec.get('x_step', 5)
-    t = 0
-    while t <= xmax + 1e-9:
-        xx = sx(t)
-        under = next((b for b in bars if b['x0'] <= xx < b['x1'] and b['bot'] > y0 + 8), None)
-        col = C.text_color(under['c']) if under else INK
-        if col == '000000':
-            col = '262626'
-        tx(job, '%g' % t, xx, y0 + 5, 5.5, col, align='c', key='xnum')
-        t += step
     # ---------------------------------------------------------------- obstacles
     obst = []
     for b in bars:
         obst.append((b['x0'], b['top'], b['x1'], b['bot']))
-    obst.append((0, y0 + 1, W, y0 + 9))            # the x numbers row
+    obst.append((0, y0 - 9, W, y0 - 1))            # the x numbers row, on top of the zero line
     cm = spec.get('comments')
     cmr = None
     if cm:
-        cw_, ch_ = 150, 84
-        cmr = (W - cw_ - 2, H - ch_ - 2, W - 2, H - 2)
+        cw_ = max(150, min(W * 0.2, 200))
+        cm_ls = [U.wrap(job, bl, cw_ - 20, 7) for bl in cm['bullets']]
+        ch_ = 19 + sum(len(ls) * U.pitch(job, 7) + 3 for ls in cm_ls) + 3
+        cmr = (W - cw_ - 4, H - ch_ - 4, W - 4, H - 4)
         obst.append(cmr)
     rl = spec.get('right_label')
     rlr = None
@@ -244,6 +237,31 @@ def draw_cost_curve(job, spec):
         for b, s, wv, lx_ in reversed(pending_above):
             _place_above_vertical(job, b, s, wv, lx_, above_rows, ok_box, labs, leads, fs, lp)
     job.f3_unplaced = sum(1 for b in bars) - len(labs)
+    # x numbers ride on top of the zero line; a number that would sit on a step, a leader or a label drops below
+    # the line, and is left out when both spots are taken (the liked pages lose numbers the same way)
+    step = spec.get('x_step', 5)
+    t = 0
+    while t <= xmax + 1e-9:
+        xx = sx(t)
+        s_ = '%g' % t
+        nw = tw(job, s_, 5.5) + 1
+        al = 'l' if t == 0 else 'c'
+        xl = xx + 2.5 if t == 0 else xx - nw / 2
+        for yy in (y0 - 5.5, y0 + 5.5):
+            r = (xl, yy - 4.5, xl + nw, yy + 4.5)
+            if any(_hit(r, (b['x0'], b['top'], b['x1'], b['bot']), 0.3, 0.3) for b in bars):
+                continue
+            if any(_hit(r, q, 0.3, 0.5) for q in labs):
+                continue
+            if any(_vcross(L[0], L[1], L[2], r) for L in leads if L[3] == 'v'):
+                continue
+            if any(_hcross(L[1], L[0], L[2], r) for L in leads if L[3] == 'h'):
+                continue
+            if rlr and _hit(r, rlr, 0.3, 0.5):
+                continue
+            tx(job, s_, xl if t == 0 else xx, yy, 5.5, '262626', align=al, key='xnum')
+            break
+        t += step
     # ---------------------------------------------------------------- furniture
     if rl:
         for k, l in enumerate(rl):
@@ -262,8 +280,7 @@ def draw_cost_curve(job, spec):
         C.rect(job, (x0, y0_, x1 - x0, 14), '00A0E3', 'cm', kind='fill')
         tx(job, cm.get('title', 'Comments'), x0 + 8, y0_ + 7, 7, 'FFFFFF', True, key='cm')
         yy = y0_ + 19
-        for bl in cm['bullets']:
-            ls = U.wrap(job, bl, x1 - x0 - 20, 7)
+        for ls in cm_ls:
             circle(job, x0 + 7, yy + 3.6, 1.2, '262626', key='cm')
             lines(job, ls, x0 + 12, yy, 7, '262626', key='cm')
             yy += len(ls) * U.pitch(job, 7) + 3

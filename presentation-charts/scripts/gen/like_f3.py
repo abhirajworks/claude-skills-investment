@@ -389,7 +389,7 @@ _cm = dict(title='Comments', bullets=['Step width shows the full saving, includi
                                       'Costs are direct only: no tax, grants, set up costs, knock on costs for other '
                                       'fuels or lost output'])
 SPEC_68 = dict(
-    title='Firms see the same savings', subtitle='Cost of each step, 2030',
+    title='Firms get the same savings', subtitle='Cost of each step, 2030',
     source=S, type='cost_curve', legend='squares', legend_title='2030, PRIVATE FIRMS', groups=_grp68,
     items=[dict(name=n, volume=v, cost=c, group=_gname[_gseq68[k]]) for k, (n, v, c) in enumerate(_m68)],
     up_bands=[[47, 56], [90, 99], [124, 134]], up_max=5,
