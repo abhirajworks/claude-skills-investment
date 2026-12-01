@@ -145,31 +145,61 @@ def draw_drill_histogram(job, spec):
         cum += c
         pts.append((cx, sp(100.0 * cum / tot)))
     T(job, hi.get('x_title', ''), axr, yb + 5 + lh(s_ax) + 10, s_sm, align='r', valign='top', key='xtitle')
-    ln(job, pts, dict(color='000000', width_pt=1.8, dash='dash'), 'cum')
+    ln(job, pts, dict(color='000000', width_pt=1.8, dash='dash'), 'series')     # the cumulative share: a data line
     m = hi.get('marker')
     if m is not None:
         mx = axl + pitch * (m + 0.5)
         lvl = sp(hi.get('marker_pct', 100.0 * sum(counts[:m + 1]) / tot))
         ln(job, [(mx, lvl), (axr, lvl)], pen('A6A6A6', 0.9, 'dash'), 'level')
-        arrow(job, (mx, sc(counts[m]) - 3), (mx, lvl + 1), '8C8C8C', 1.0, 5, 'mark', both=True)
         sb1 = sty(job, 10)
         sb2 = sty(job, 8.5)
+
+        def clear_of_curve(bx, by, bw_, bh_):
+            # the callout box slides right until the cumulative line passes 4 pt clear of it
+            def hits(x_):
+                r = (x_ - 4, by - 4, x_ + bw_ + 4, by + bh_ + 4)
+                for (xa, ya), (xb, yb_) in zip(pts, pts[1:]):
+                    for k in range(9):
+                        t = k / 8.0
+                        px, py = xa + (xb - xa) * t, ya + (yb_ - ya) * t
+                        if r[0] <= px <= r[2] and r[1] <= py <= r[3]:
+                            return True
+                return False
+            while hits(bx) and bx + bw_ < axr - 4:
+                bx += 4
+            return bx
+        boxes = []
         if hi.get('box1'):
             lines = W(job, hi['box1'], (axr - axl) * 0.5, sb1)
             bw1 = max(tw(l, sb1) for l in lines) + 12
             bh1 = len(lines) * lh(sb1) + 6
-            bx = min(max(mx - bw1 / 2, axl + 4), axr - bw1 - 2)
             by = yt + (yb - yt) * 0.2
+            bx = clear_of_curve(min(max(mx - bw1 / 2, axl + 4), axr - bw1 - 2), by, bw1, bh1)
             box(job, (bx, by, bw1, bh1), 'E1E1E1', None, 'box1')
             TL(job, lines, bx + bw1 / 2, by + bh1 / 2, sb1, align='c', valign='middle', key='box1')
+            boxes.append((bx, by, bw1, bh1))
         if hi.get('box2'):
             lines = W(job, hi['box2'], (axr - axl) * 0.36, sb2)
             bw2 = max(tw(l, sb2) for l in lines) + 12
             bh2 = len(lines) * lh(sb2) + 6
-            bx = min(max(mx - bw2 / 2, axl + 4), axr - bw2 - 2)
             by = yt + (yb - yt) * 0.56
+            bx = clear_of_curve(min(max(mx - bw2 / 2, axl + 4), axr - bw2 - 2), by, bw2, bh2)
             box(job, (bx, by, bw2, bh2), 'E1E1E1', pen('A6A6A6', 0.75), 'box2')
             TL(job, lines, bx + bw2 / 2, by + bh2 / 2, sb2, align='c', valign='middle', key='box2')
+            boxes.append((bx, by, bw2, bh2))
+        # the marker arrow runs from the bar to the level line and breaks where a callout box stands across it
+        ya_, yz_ = lvl + 1, sc(counts[m]) - 3
+        cuts = sorted((b_[1] - 2, b_[1] + b_[3] + 2) for b_ in boxes if b_[0] - 2 <= mx <= b_[0] + b_[2] + 2)
+        cuts = [c for c in cuts if c[1] > ya_ and c[0] < yz_]
+        if not cuts:
+            arrow(job, (mx, yz_), (mx, ya_), '8C8C8C', 1.0, 5, 'mark', both=True)
+        else:
+            arrow(job, (mx, cuts[0][0]), (mx, ya_), '8C8C8C', 1.0, 5, 'mark')
+            for (c0, c1), (d0, d1) in zip(cuts, cuts[1:]):
+                if d0 - c1 > 3:
+                    ln(job, [(mx, c1), (mx, d0)], pen('8C8C8C', 1.0), 'mark')
+            if yz_ - cuts[-1][1] > 7:
+                arrow(job, (mx, cuts[-1][1]), (mx, yz_), '8C8C8C', 1.0, 5, 'mark')
 
 
 EX_DRILL = dict(

@@ -408,7 +408,7 @@ def _signs(job, ks, cx, cy, s, col='FFFFFF'):
     """the bubble's trend as one bold string of arrow and equals signs (like the liked page, whose trend marks are
     type set inside the bubble): it is the bubble's own label, so it sits inside it like the region name."""
     t = ''.join(SIGN[g] for g in ks)
-    size = s * 1.55
+    size = s * 1.3
     tx(job, t, cx, cy, size, col, True, align='c', key='sign')
 
 
@@ -500,8 +500,11 @@ def draw_bubble_map(job, spec):
     tx(job, lg[1], 44, 41, 9, INK, key='leg')
     suitcases(job, 6, 58, 24)
     tx(job, lg[2], 44, 71, 9, INK, key='leg')
-    for b in spec['bubbles']:
-        cx, cy, r = b['x'] * W, b['y'] * H, b['r']
+    big = max(b['r'] for b in spec['bubbles'])
+    k_ = spec.get('r_scale', min(W * 0.095, H * 0.235) / big)   # largest about 18 to 19% of the width across
+    TP = [[b['x'] * W, b['y'] * H, b['r'] * k_, b] for b in spec['bubbles']]
+    _place_bubbles(TP, W, H, 0, 10, [(0, 0, 118, 92)] + ([(0, H - R, R * 0.75, H)] if cn else []))
+    for cx, cy, r, b in TP:
         circle(job, cx, cy, r + 2.2, 'D9D9D9', key='bub')
         circle(job, cx, cy, r, red, 'FFFFFF', 2.6, key='bub')
         size = b.get('size', 19 if r > 56 else 17)
@@ -513,7 +516,7 @@ def draw_bubble_map(job, spec):
         if sub:
             lines(job, sub, cx, cy - r * 0.2 + size * 0.55, 8, 'FFFFFF', align='c', valign='top', key='bub')
         gs = r * 0.4
-        ty = cy - r * 0.56 if not sub else cy - r * 0.64
+        ty = cy - r * 0.56 if not sub else cy - r * 0.6
         by = cy + r * 0.5 if not sub else cy + r * 0.66
         if sub:                                       # the bottom signs sit clear under the sub lines
             by = max(by, cy - r * 0.2 + size * 0.55 + len(sub) * U.pitch(job, 8) + gs * 0.75)
@@ -525,6 +528,46 @@ def draw_bubble_map(job, spec):
         house(job, cx + r * 0.36, cy - r * 1.0, hs)
         suitcases(job, cx - r * 1.0, cy + r * 0.3, r * 0.58)
         del name_lines
+
+
+def _place_bubbles(P, W, H, top, gap, keep=()):
+    """P = [[cx, cy, r, item], ...]: push the bubbles apart (gap pt between rims), keep them in the box under top and
+    out of the keep squares; when they still overlap after the pushes, shrink every bubble 6% and try again, so the
+    bubbles are as big as the box allows and never touch."""
+    x0s = [(q[0], q[1]) for q in P]
+    for _try in range(14):
+        for q, (x, y) in zip(P, x0s):
+            q[0], q[1] = x, y
+            q[1] = max(q[1], top + q[2] + 4)
+        for _ in range(300):
+            moved = False
+            for i in range(len(P)):
+                for j in range(i + 1, len(P)):
+                    a, c = P[i], P[j]
+                    dx, dy = c[0] - a[0], c[1] - a[1]
+                    d = math.hypot(dx, dy) or 0.1
+                    need = a[2] + c[2] + gap
+                    if d < need:
+                        k = (need - d) / 2 / d
+                        a[0] -= dx * k; a[1] -= dy * k; c[0] += dx * k; c[1] += dy * k
+                        moved = True
+            for q in P:
+                q[0] = min(max(q[0], q[2] + 4), W - q[2] - 4)
+                q[1] = min(max(q[1], top + q[2] + 4), H - q[2] - 4)
+                for kx0, ky0, kx1, ky1 in keep:      # out of a keep square (the callout disk, the legend)
+                    if q[0] - q[2] < kx1 and q[1] + q[2] > ky0 and q[0] + q[2] > kx0 and q[1] - q[2] < ky1:
+                        q[0] = kx1 + q[2] + 2
+                        moved = True
+            if not moved:
+                break
+        bad = any(math.hypot(P[i][0] - P[j][0], P[i][1] - P[j][1]) < P[i][2] + P[j][2] + gap * 0.5
+                  for i in range(len(P)) for j in range(i + 1, len(P)))
+        bad = bad or any(q[0] - q[2] < 0 or q[0] + q[2] > W or q[1] + q[2] > H for q in P)
+        if not bad:
+            return P
+        for q in P:
+            q[2] *= 0.94
+    return P
 
 
 def _value_bubbles(job, spec, W, H, red):
@@ -554,50 +597,42 @@ def _value_bubbles(job, spec, W, H, red):
         for k, t in enumerate(call.get('lines', [])):
             tx(job, t, 16 + bw_, y + 6 + k * 13, 11, INK, k == 0, align='l', key='corner')
         keep.append((0, H - R, R * 1.05, H))
-    rmax = spec.get('r_max', min(W, H) * 0.12)
+    rmax = spec.get('r_max', min(W * 0.09, H * 0.22))   # largest bubble about 18% of the width across, as liked
     rmin = spec.get('r_min', 16)
     f = spec.get('format', {'suffix': '%', 'decimals': 0})
     P = []
     for b in bs:
-        r = max(rmin, rmax * (b['value'] / vmax) ** 0.5)
+        r = max(rmin, rmax * (b['value'] / vmax) ** 0.5)    # area in proportion to the value
         P.append([b['x'] * W, b['y'] * H, r, b])
-    for q in P:                                      # under the heading, clear of the callout disk
-        q[1] = max(q[1], top + q[2] + 4)
-    for _ in range(200):                             # push overlapping bubbles apart, a little each pass
-        moved = False
-        for i in range(len(P)):
-            for j in range(i + 1, len(P)):
-                a, c = P[i], P[j]
-                dx, dy = c[0] - a[0], c[1] - a[1]
-                d = math.hypot(dx, dy) or 0.1
-                need = a[2] + c[2] + 26
-                if d < need:
-                    k = (need - d) / 2 / d
-                    a[0] -= dx * k; a[1] -= dy * k; c[0] += dx * k; c[1] += dy * k
-                    moved = True
-        for q in P:
-            q[0] = min(max(q[0], q[2] + 4), W - q[2] - 4)
-            q[1] = min(max(q[1], top + q[2] + 4), H - q[2] - 4)
-            for kx0, ky0, kx1, ky1 in keep:          # out of the callout disk's square
-                if q[0] - q[2] < kx1 and q[1] + q[2] > ky0:
-                    q[0] = kx1 + q[2] + 2
-                    moved = True
-        if not moved:
-            break
+    _place_bubbles(P, W, H, top, 26, keep)
+    inside = set()
     for cx, cy, r, b in P:
         circle(job, cx, cy, r, red, 'FFFFFF', 2.0, key='bub')
         v = '%s%s%s' % (f.get('prefix', ''), ('{:,.%df}' % f.get('decimals', 0)).format(b['value']), f.get('suffix', ''))
-        tx(job, v, cx, cy, 15 if r > 30 else 12, 'FFFFFF', True, align='c', key='bval')
+        vs = max(12, min(24, r * 0.42))
+        ns = 12 if r < 50 else 13
+        if r >= 34 and tw(job, b['name'], ns, True) <= r * 1.6:
+            inside.add(id(b))                        # the name over the value, both inside, as the liked page
+            tx(job, b['name'], cx, cy - vs * 0.55, ns, 'FFFFFF', True, align='c', key='bname')
+            tx(job, v, cx, cy + ns * 0.6, vs, 'FFFFFF', True, align='c', key='bval')
+        else:
+            tx(job, v, cx, cy, vs if r > 30 else 12, 'FFFFFF', True, align='c', key='bval')
     for cx, cy, r, b in P:                           # names after all bubbles: beside, on the side with more room
+        if id(b) in inside:
+            continue
         nm = b['name']
         size = 12
         wd = tw(job, nm, size, True)
         right = cx + r + 6 + wd < W - 2 and not any(abs(q[1] - cy) < q[2] + 8 and cx + r < q[0] - q[2] < cx + r + 10 + wd
                                                      for q in P if q[3] is not b)
+        left_free = cx - r - 6 - wd > 2 and not any(kx0 < cx - r - 6 and cx - r - 6 - wd < kx1 and ky0 < cy + 8 and cy - 8 < ky1
+                                                    for kx0, ky0, kx1, ky1 in keep)
         if right:
             tx(job, nm, cx + r + 6, cy, size, INK, True, align='l', key='bname')
-        else:
+        elif left_free:
             tx(job, nm, cx - r - 6, cy, size, INK, True, align='r', key='bname')
+        else:                                        # neither side is free: the name under the bubble
+            tx(job, nm, cx, cy + r + 10, size, INK, True, align='c', key='bname')
     cn = spec.get('note')
     if cn:
         lines(job, U.wrap(job, cn, W * 0.25, 11), 0, H - 4, 11, '404040', align='l', valign='bottom', key='note')

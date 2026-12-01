@@ -68,7 +68,7 @@ def make(EX):
                 plot_frac=0.5, format=dict(decimals=0))
 
     # ------------------------------------------------------------------ like 19: 100% column -> 100% column -> histogram
-    L[19] = _sp(EX, 'drill_histogram', title='41% of tagged stock sells in full', subtitle='Tagged stock and how long it waits',
+    L[19] = _sp(EX, 'drill_histogram', title='41% of tagged stock is sold', subtitle='Tagged stock and how long it waits',
                 head_size=14.5, head_wrap=[0.9, 0.9, 0.82],
                 headings=['12% of new stock is tagged...', '...83% find a buyer...',
                           '...91% of tagged sales happen inside the 8 week window'],
