@@ -336,10 +336,20 @@ def draw_map_tables(job, spec):
         if r:
             fills[n] = rc.get(r, 'DDDDDD')
     mx0 = lw + 12
-    P = U.proj((mx0, 90, W - mx0, 214), -168, 192, -56, 78, ys=1.08)
+    # tables sized from their own text: values are bold value labels (the type scale's value size), labels plain
+    vs, ls_ = 7.5, 7.5
+    allrows = [r for tb in spec['tables'] for r in tb['rows']]
+    rw = max(tw(job, r[0], ls_) for r in allrows) + 8
+    cw = max(tw(job, str(v), vs, True) for r in allrows for v in r[1:3]) + 8
+    rh = U.pitch(job, vs) + 2
+    nmax = max(len(tb['rows']) for tb in spec['tables'])
+    thmax = 14 + nmax * rh
+    has_top = any(tb.get('pos', 'top') == 'top' for tb in spec['tables'])
+    has_bot = any(tb.get('pos', 'top') != 'top' for tb in spec['tables'])
+    my0 = (16 + thmax - 4) if has_top else 16
+    my1 = (H - thmax + 4) if has_bot else H
+    P = U.proj((mx0, my0, W - mx0, my1 - my0), -168, 192, -56, 78, ys=1.08)
     U.draw_countries(job, P, fills, border='FFFFFF', bw=0.35)
-    # tables
-    rw, cw = 62, 30
     tw_ = rw + 2 * cw + 4
     groups = {}
     for tb in spec['tables']:
@@ -351,9 +361,8 @@ def draw_map_tables(job, spec):
             auto_x[id(tb)] = mx0 + (span * k / (len(tbs) - 1) if len(tbs) > 1 else span / 2)
     for tb in spec['tables']:
         n = len(tb['rows'])
-        rh = min(11.6, 68.0 / max(n, 1))
-        th = 12 + n * rh
-        x0 = tb.get('x', auto_x[id(tb)])
+        th = 14 + n * rh
+        x0 = min(tb.get('x', auto_x[id(tb)]), W - tw_)
         y0 = 16 if tb.get('pos', 'top') == 'top' else H - th
         ax, ay = P(*tb['at'])
         lx = min(max(ax, x0 + 10), x0 + rw)
@@ -363,15 +372,15 @@ def draw_map_tables(job, spec):
         else:
             polyline(job, [(lx, sy), (lx, ay), (ax, ay)], '1F3F66', 0.75, key='lead')
         poly(job, [(ax, ay - 4.5), (ax + 4.5, ay), (ax, ay + 4.5), (ax - 4.5, ay)], '0B2B4F', 'FFFFFF', 0.75, key='dia')
-        tx(job, tb['name'], x0, y0 + 5, 8, '1F6FC0', True, key='tbl')
+        tx(job, tb['name'], x0, y0 + 6, 8, '1F6FC0', True, key='th')
         for k, row in enumerate(tb['rows']):
-            ry = y0 + 12 + k * rh
+            ry = y0 + 14 + k * rh
             C.rect(job, (x0, ry, rw, rh - 1.2), 'F2F2F2', 'tbl', kind='fill')
-            tx(job, row[0], x0 + 2, ry + rh / 2 - 0.6, 7.5, INK, key='tbl')
+            tx(job, row[0], x0 + 3, ry + rh / 2 - 0.6, ls_, INK, key='rowlab')
             C.rect(job, (x0 + rw + 2, ry, cw, rh - 1.2), 'D9D9D9', 'tbl', kind='fill')
-            tx(job, row[1], x0 + rw + 2 + cw / 2, ry + rh / 2 - 0.6, 7.5, INK, align='c', key='tbl')
+            tx(job, row[1], x0 + rw + 2 + cw / 2, ry + rh / 2 - 0.6, vs, INK, True, align='c', key='val')
             C.rect(job, (x0 + rw + 4 + cw, ry, cw, rh - 1.2), '00B0F0', 'tbl', kind='fill')
-            tx(job, row[2], x0 + rw + 4 + cw * 1.5, ry + rh / 2 - 0.6, 7.5, 'FFFFFF', align='c', key='tbl')
+            tx(job, row[2], x0 + rw + 4 + cw * 1.5, ry + rh / 2 - 0.6, vs, 'FFFFFF', True, align='c', key='val')
 
 
 # ================================================================================================ bubble_map (like 36)
