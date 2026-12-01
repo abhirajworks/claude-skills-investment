@@ -723,7 +723,9 @@ def chart_pages(plan, items, brand, out, base):
                     blip.set(qn("r:embed"), nr)
             s.shapes._spTree.insert_element_before(el, "p:extLst")
         placed = []
-        for el in list(s.shapes._spTree.iterchildren())[len(tmpl):]:
+        tset2 = set(id(e) for e in tmpl)
+        for el in [e for e in s.shapes._spTree.iterchildren()
+                   if id(e) not in tset2 and e.tag in (qn("p:sp"), qn("p:grpSp"), qn("p:cxnSp"))]:
             o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
             if o_ is None or e_ is None or int(e_.get("cy")) >= Inches(5):
                 continue
@@ -743,6 +745,20 @@ def chart_pages(plan, items, brand, out, base):
                 for q in placed:
                     if q[0] >= best[1]:
                         q[4].set("y", str(q[0] - int(shift)))
+                for q in placed:                              # share the freed room above and below the chart
+                    q[4].set("y", str(int(q[4].get("y")) + int(shift * 0.45)))
+        lim = Inches(y0 - 0.05)
+        tset = set(id(e) for e in tmpl)
+        for el in list(s.shapes._spTree.iterchildren()):
+            if id(el) in tset or el.tag not in (qn("p:sp"), qn("p:grpSp"), qn("p:cxnSp"), qn("p:graphicFrame")):
+                continue
+            o_ = el.find(".//" + qn("a:off"))
+            if o_ is not None and int(o_.get("y")) < lim:
+                nm = (el.find(".//" + qn("p:cNvPr")).get("name", "") if el.find(".//" + qn("p:cNvPr")) is not None else "")
+                if panel_l is not None and int(o_.get("x")) >= Inches(panel_l):
+                    continue                                  # the panel and its text may run to the top edge
+                faults.append(f"OVER TITLE: '{nm}' starts above the title line; moved down")
+                o_.set("y", str(int(lim)))
         if smallest < 8 and f < 0.9:
             faults.append("SMALL LABELS: the chart had to shrink, so some labels were raised to 8 pt and may crowd. "
                           "Give the chart fewer categories")
@@ -775,7 +791,27 @@ def chart_pages(plan, items, brand, out, base):
         columns = {}
         for r in rects:
             columns.setdefault((round(r["x"] / 9144), round(r["w"] / 9144)), []).append(r)
-        cols_ = sorted(((k[0] * 9144, k[1] * 9144, v) for k, v in columns.items()), key=lambda q: q[1])
+        # touching columns of one width (a clustered chart) merge into one unit, so the cluster is slimmed as a whole
+        by_x = sorted(((k[0] * 9144, k[1] * 9144, v) for k, v in columns.items()), key=lambda q: q[0])
+        units = []
+        for c in by_x:
+            if units:
+                u = units[-1]
+                last = u["members"][-1]
+                if abs(c[1] - last[1]) <= 0.1 * last[1] and 0 <= c[0] - (last[0] + last[1]) < 0.06 * last[1]:
+                    u["members"].append(c)
+                    continue
+            units.append({"members": [c]})
+        cols_ = []
+        for u in units:
+            m = u["members"]
+            x_ = m[0][0]
+            w_ = m[-1][0] + m[-1][1] - x_
+            parts_ = [p for c in m for p in c[2]]
+            for p in parts_:
+                p["unit_x"], p["unit_w"] = x_, w_
+            cols_.append((x_, w_, parts_))
+        cols_.sort(key=lambda q: q[1])
         clusters, cur = [], []
         for c in cols_:                                       # columns of one width, within 10%
             if cur and c[1] > cur[0][1] * 1.10:
@@ -793,7 +829,7 @@ def chart_pages(plan, items, brand, out, base):
         slimmed = []
         for cl in clusters:
             cl.sort(key=lambda q: q[0])
-            if len(cl) < 3:
+            if len(cl) < 2:
                 continue
             centres = [x + w / 2 for x, w, _ in cl]
             pitches = sorted(b - a_ for a_, b in zip(centres, centres[1:]))
@@ -810,18 +846,39 @@ def chart_pages(plan, items, brand, out, base):
             w0 = max(w for _, w, _ in cl)
             if w0 <= pitch * 0.6:                             # already slim
                 continue
-            cap = int(min(Inches(cap_in), pitch * 0.45))
+            n_bars = max(len({round(p["x"] / 9144) for p in parts}) for _, _, parts in cl)
+            cap = int(min(Inches(cap_in) if n_bars == 1 else Inches(0.6) * n_bars,
+                          pitch * (0.45 if n_bars == 1 else 0.6)))
             label_in = any(tx < x + w and tx + tw > x and ty < max(p["y"] + p["h"] for p in parts)
                            and ty + th > min(p["y"] for p in parts) and tw > cap
                            and tx >= x - Inches(0.02) and tx + tw <= x + w + Inches(0.02)
                            for x, w, parts in cl for tx, ty, tw, th in texts)
             if label_in:                                      # a label inside a bar would be clipped
                 continue
+            moves = []
             for x, w, parts in cl:
+                k_ = cap / w                                  # a cluster keeps its bars side by side, scaled together
+                nx = x + (w - cap) / 2
                 for p in parts:
-                    p["off"].set("x", str(int(p["x"] + (p["w"] - cap) / 2)))
-                    p["ext"].set("cx", str(cap))
-                slimmed.append((int(x + (w - cap) / 2), int(x + (w + cap) / 2), parts))
+                    new_x = nx + (p["x"] - x) * k_
+                    new_w = p["w"] * k_
+                    moves.append((p["x"], p["x"] + p["w"], (new_x + new_w / 2) - (p["x"] + p["w"] / 2)))
+                    p["off"].set("x", str(int(new_x)))
+                    p["ext"].set("cx", str(int(new_w)))
+                slimmed.append((int(nx), int(nx + cap), parts))
+            # a value label centred on a bar moves with that bar
+            for el in s.shapes._spTree.iterchildren():
+                cn_ = el.find(".//" + qn("p:cNvPr"))
+                if cn_ is None or not cn_.get("name", "").startswith("gen_text"):
+                    continue                                  # chart labels only, never the template title
+                o_, e_ = el.find(".//" + qn("a:off")), el.find(".//" + qn("a:ext"))
+                if o_ is None or e_ is None:
+                    continue
+                cx_ = int(o_.get("x")) + int(e_.get("cx")) / 2
+                for x0_, x1_, d_ in moves:
+                    if x0_ <= cx_ <= x1_ and abs(cx_ - (x0_ + x1_) / 2) < (x1_ - x0_) * 0.2 and abs(d_) > 0:
+                        o_.set("x", str(int(int(o_.get("x")) + d_)))
+                        break
         if slimmed:                                           # re-join waterfall connectors to the new bar edges
             for el in s.shapes._spTree.iterchildren():
                 cn = el.find(".//" + qn("p:cNvPr"))
@@ -860,7 +917,7 @@ def chart_pages(plan, items, brand, out, base):
                     end = para.find(qn("a:endParaRPr"))
                     (end.addprevious(copy.deepcopy(r)) if end is not None else para.append(copy.deepcopy(r)))
                 el.getparent().remove(el)
-        floors = {"tot": 13, "val": 13, "fval": 14, "badge": 14, "growth": 13, "phead": 20, "pbul": 14}
+        floors = {"tot": 13, "val": 13, "fval": 14, "badge": 14, "growth": 13}
         if one_heading:
             floors["head"] = 16
         for el in s.shapes._spTree.iterchildren():
