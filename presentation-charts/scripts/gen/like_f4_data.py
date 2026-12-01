@@ -52,7 +52,7 @@ L5 = dict(
 
 # ------------------------------------------------------------------------------------------------- like 6
 L6 = dict(
-    title='Older heavy users carry device reach', subtitle='Reach by device type', source=S,
+    title='Smart watch reach is highest among users aged 30+', subtitle='Reach by device type', source=S,
     panel_title='Device reach by user group',
     cols=['Average', 'Light users aged 18-29', 'Regular users aged 18-29', 'Aged 18-29', 'Aged 30+'],
     groups=[dict(name='Group 1: light and regular users aged 18-29', **{'from': 1, 'to': 2}),

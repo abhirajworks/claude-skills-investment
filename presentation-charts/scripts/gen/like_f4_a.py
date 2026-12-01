@@ -137,16 +137,19 @@ def draw_trend_line_table(job, spec):
         x, w = tx0 + a * cwid + 2, (b - a + 1) * cwid - 4
         U.rrect(job, (x, pill_y, w, pill_h), BLUE, radius=0.5, key='pill')
         ls = wrap(g['name'], 8.5, w - 22)[:3]
-        TL(job, ls, x + w / 2, pill_y + pill_h / 2, 8.5, color='FFFFFF', align='c', key='pill', pitch=9.2)
-    hy, hh = pill_y + pill_h + 3, 30
+        TL(job, ls, x + w / 2, pill_y + pill_h / 2, 8.5, color='FFFFFF', align='c', key='pill')
+    # column heads: wrapped at the drawn size, the head row as tall as the longest head
+    hy = pill_y + pill_h + 3
+    heads = [wrap(c, 7.5, cwid - 8)[:3] for c in cols]
+    hh = max(30.0, max(len(l) for l in heads) * pitch(7.5) + 6)
     for j, c in enumerate(cols):
         x = tx0 + j * cwid
         U.rect(job, (x + 1.5, hy, cwid - 3, hh), 'FFFFFF', 'chead')
-        ls = wrap(c, 7.5, cwid - 8)
+        ls = heads[j]
         if len(ls) == 1:
             T(job, c, x + cwid / 2, hy + hh / 2 + 2, 10, color='333333', align='c', key='chead')
         else:
-            TL(job, ls[:3], x + cwid / 2, hy + hh / 2 + 1, 7.5, color='333333', align='c', key='chead', pitch=7.6)
+            TL(job, ls, x + cwid / 2, hy + hh / 2 + 1, 7.5, color='333333', align='c', key='chead')
     ry0 = hy + hh + 4
     rp = (H - 4 - ry0) / nr
     # shading of the top k per column
@@ -163,9 +166,21 @@ def draw_trend_line_table(job, spec):
     for i in range(nr + 1):
         y = ry0 + i * rp
         U.line(job, [(tx0, y), (tx1, y)], '8E9FEA', 0.6, 'dash', key='rowsep')
+    co = spec.get('callout')
+    co_box = None
+    if co:
+        i_, (a_, b_) = co['row'], co['cols']
+        w_ = max((b_ - a_) * cwid + 12, tw(co['text'], 9) + 14)
+        cx_ = tx0 + (a_ + b_ + 1) / 2 * cwid
+        y_ = ry0 + (i_ + 1) * rp - 9
+        co_box = (cx_ - w_ / 2 - 2, y_ - 9, cx_ + w_ / 2 + 2, y_ + 10)
     for j in range(1, nc):
         x = tx0 + j * cwid
-        U.line(job, [(x, ry0), (x, ry0 + nr * rp)], '6F86F0', 0.5, key='colsep')
+        if co_box and co_box[0] < x < co_box[2]:     # the column rule stops at the callout pill and starts again under it
+            U.line(job, [(x, ry0), (x, co_box[1])], '6F86F0', 0.5, key='colsep')
+            U.line(job, [(x, co_box[3]), (x, ry0 + nr * rp)], '6F86F0', 0.5, key='colsep')
+        else:
+            U.line(job, [(x, ry0), (x, ry0 + nr * rp)], '6F86F0', 0.5, key='colsep')
     for i, r in enumerate(rows):
         y = ry0 + i * rp
         vals = r['values']
@@ -188,7 +203,6 @@ def draw_trend_line_table(job, spec):
         U.glyph(job, r.get('icon', 'bag'), 19, cy, 14, 'FFFFFF', 1.0, 'icon')
         ls = wrap(r['name'], 10.5, tx0 - 40)
         TL(job, ls[:2], (36 + tx0) / 2 + 2, cy, 10.5, color=BLUE, align='c', key='rname')
-    co = spec.get('callout')
     if co:
         i, (a, b) = co['row'], co['cols']
         x = tx0 + (a + 0.5) * cwid - 6
