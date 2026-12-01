@@ -59,6 +59,11 @@ def draw_likert_panels(job, spec):
     n = len(qs)
     pitch = (yb - yt) / n
     bh = pitch * 0.62
+    # the question column widens (to a quarter of the page) until every question fits its row
+    while qw < Wd * 0.26 and max(len(W(job, q, qw - 6, s_q)) for q in qs) * lh(s_q) > pitch - 4:
+        qw += 6
+        pw = (Wd - qw - 8 - gap * (npn - 1)) / npn
+        pxs = [qw + 8 + (pw + gap) * i for i in range(npn)]
     for p, px in enumerate(pxs):
         T(job, panels[p], px + pw / 2, y0, s_h, align='c', valign='top', key='head')
         ln(job, [(px - 6, y0 + lh(s_h) + 6), (px + pw + 4, y0 + lh(s_h) + 6)], pen(acc, 2.0), 'rule')
@@ -99,7 +104,7 @@ def draw_likert_panels(job, spec):
         wa = pw * vals[a] / tot
         xa += wa * 0.06
         xb -= 6                                  # stay clear of a small end box (N/A) at 100
-        loop_ring(job, xa, xb, cy, bh * 0.42, 'E36C0A', 1.7, -2.0, 'ring')
+        loop_ring(job, xa, xb, cy, max(bh * 0.42, lh(s) + 12), 'E36C0A', 1.7, -2.0, 'ring')   # clear of the values
 
 
 EX_LIKERT = dict(
