@@ -723,7 +723,19 @@ def _notes_panel(job, P, Wd, H, bright, navy):
             T(job, '\u2022', px + 8, y + pitch * 0.78, sty(job, size + 1, color=bright), align='l', valign='baseline',
               key='pdot')
             for runs_ in lines:
-                runs(job, runs_, tx, y + pitch * 0.78, align='l', key='ptext')
+                # one text box per stretch of one style (not per word); key words keep their own key
+                merged = []
+                for t_, st_ in runs_:
+                    if merged and (t_ == ' ' or (merged[-1][1].bold, merged[-1][1].color) == (st_.bold, st_.color)):
+                        merged[-1] = (merged[-1][0] + t_, merged[-1][1])
+                    else:
+                        merged.append((t_, st_))
+                cx_ = tx
+                for t_, st_ in merged:
+                    if t_.strip():
+                        C.text(job, t_.rstrip(), cx_, y + pitch * 0.78, st_, align='l', valign='baseline',
+                               key='pkey' if st_.bold else 'ptext')
+                    cx_ += tw(t_, st_)
                 y += pitch
             y += P.get('bullet_gap', 3.5)
     return px - 10
@@ -747,7 +759,7 @@ def draw_reduction_bridge(job, spec):
     poly(job, [(Wd - 20, -1.5), (Wd - 2, 3.5), (Wd - 20, 8.5)], '2DB5E8', None, 'band')
     outline(job, (1, 13, Wd - 2, H - 14), pen(frame, 2.2), 'frame')
     box(job, (1, 13, Wd - 2, 19), 'BDE8F8', None, 'header')
-    T(job, spec.get('header', ''), 8, 22.5, sty(job, 9, bold=True), align='l', valign='middle', key='header')
+    T(job, spec.get('header', ''), 8, 22.5, sty(job, 9, bold=True), align='l', valign='middle', key='ptitle')
     start, steps, res, fin = spec['start'], spec['steps'], spec['result'], spec['final']
     cats = [start] + steps + [res, fin]
     n = len(cats)
@@ -787,17 +799,17 @@ def draw_reduction_bridge(job, spec):
         box(job, (lefts[i], ya, bw, max(yb_ - ya, 2)), light, None, 'step')
         sub = st_.get('sub')
         if sub:
-            sh = max(sub * k, 9)
+            sh = max(sub * k, lh(sty(job, 9, bold=True)) + 3)      # tall enough to hold its figure
             box(job, (lefts[i], yb_ - sh, bw, sh), navy, None, 'sub')
             T(job, fmt(sub, f), lefts[i] + bw / 2, yb_ - sh / 2, sty(job, 9, bold=True, color='FFFFFF'), align='c',
               valign='middle', key='sub')
             T(job, fmt(st_['value'], f), lefts[i] + bw / 2, (ya + yb_ - sh) / 2, s, align='c', valign='middle', key='val')
             nb = (i, yb_)
         else:
-            if yb_ - ya < 12:
-                ww = tw(fmt(st_['value'], f), s) + 6
-                box(job, (lefts[i] + bw / 2 - ww / 2, (ya + yb_) / 2 - 6, ww, 12), light, None, 'tag')
-            T(job, fmt(st_['value'], f), lefts[i] + bw / 2, (ya + yb_) / 2, s, align='c', valign='middle', key='val')
+            if yb_ - ya < lh(s) + 3:                # a step too short for its figure: the figure sits above it
+                T(job, fmt(st_['value'], f), lefts[i] + bw / 2, ya - 4, s, align='c', valign='baseline', key='val')
+            else:
+                T(job, fmt(st_['value'], f), lefts[i] + bw / 2, (ya + yb_) / 2, s, align='c', valign='middle', key='val')
         if i < len(steps):
             ln(job, [(lefts[i] + bw, yb_), (lefts[i + 1], yb_)], dpen, 'conn')
         else:
@@ -815,11 +827,16 @@ def draw_reduction_bridge(job, spec):
     # thick arrows with % ovals
     for axx, v0, v1 in ((a1x, start['value'], resv), (a2x, fv, resv)):
         y_a, y_b = Y(v0), Y(resv)
-        ln(job, [(axx, y_a), (axx, y_b - 7)], pen(navy, 2.6), 'arrow')
-        poly(job, [(axx - 5, y_b - 8), (axx + 5, y_b - 8), (axx, y_b)], navy, None, 'arrow')
         pct = '%+.0f%%' % (100.0 * (resv - v0) / v0)
         ow = tw(pct, s_b) + 10
         oy = y_a + (y_b - y_a) * 0.32
+        oy = min(max(oy, y_a + 12), y_b - 20)
+        # the shaft stops at the oval and starts again under it: the label is never crossed
+        if oy - 11 > y_a + 1:
+            ln(job, [(axx, y_a), (axx, oy - 11)], pen(navy, 2.6), 'arrow')
+        if y_b - 7 > oy + 11:
+            ln(job, [(axx, oy + 11), (axx, y_b - 7)], pen(navy, 2.6), 'arrow')
+        poly(job, [(axx - 5, y_b - 8), (axx + 5, y_b - 8), (axx, y_b)], navy, None, 'arrow')
         C.oval(job, (axx - ow / 2, oy - 8, ow, 16), 'C5EAF8', 'pct', pen=pen(navy, 0.9))
         T(job, pct, axx, oy, sty(job, 9, bold=True, color=navy), align='c', valign='middle', key='pct')
     ln(job, [(xl - 2, yb), (xr + 2, yb)], pen('000000', 2.6), 'base')
