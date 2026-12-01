@@ -681,6 +681,16 @@ def chart_pages(plan, items, brand, out, base):
                     shp.width = Inches(panel_l - 0.25) - shp.left
         smallest = 99.0
         for sh in keep:
+            if (sh.name or "").startswith("gen_subtitle"):
+                # the unit line, drawn as plain 12 pt grey text: a copy of the chart's placeholder would take the
+                # template's bulleted body style and print at 24 pt
+                ux = Emu(int(ox + (sh.left - bx) * f)).inches
+                uy = Emu(int(oy + (sh.top - by) * fy)).inches
+                uw = min(Emu(int(sh.width * f)).inches, Emu(int(band_r_ if False else Inches(x1))).inches - ux)
+                K.text(s, ux, uy, max(1.0, uw), 0.3, [(sh.text_frame.text.strip(), 1, False)], pt=12, color=K.GREY,
+                       floor=10)
+                s.shapes[-1].name = "gen_text_unit"
+                continue
             el = copy.deepcopy(sh._element)
             xf = None
             for tag in ("p:spPr", "p:grpSpPr"):
