@@ -35,7 +35,7 @@ EXAMPLES = {
         rings=dict(label='Will you spend more on one label next year?', ref=33, values=[36, 49, 31, 24, 15],
                    format={'suffix': '%'})),
     'shift_split_columns': dict(
-        title='Relaxed wear is now a major trend',
+        title='69% lean toward relaxed premium, up from 58%',
         subtitle='Share of buyers moving toward relaxed premium wear, %', source=S,
         left=dict(title='69% vs 58% a year ago lean toward relaxed premium', categories=['2022', '2023'],
                   values=[[58, 42], [69, 31]], labels=['Lean toward relaxed premium', 'No move toward relaxed premium'],
@@ -44,7 +44,7 @@ EXAMPLES = {
                    values=[[62, 38], [68, 32], [66, 34], [81, 19], [77, 23]], lit=[3, 4],
                    bracket={'from': 3, 'to': 4, 'label': 'Ageless Buyers'})),
     'stack_to_waterfall': dict(
-        heading='Last purchase route mix', title='Mixed routes hold firm', subtitle='Share of last purchases by route, %', source=S,
+        heading='Last purchase route mix', title='Mixed routes gain a little this year', subtitle='Share of last purchases by route, %', source=S,
         segments=['Shop only', 'Browse web', 'Showroom', 'Web only'], years=['2020', '2023'],
         values=[[52, 33, 9, 6], [43, 38, 7, 12]],
         group={'from': 1, 'to': 2, 'label': 'Mixed route'}, year_tag='2023',

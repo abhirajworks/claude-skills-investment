@@ -302,8 +302,8 @@ def draw_stack_to_waterfall(job, spec):
         else:
             a, b = 0, total
         rect(job, (xs2[i], sc(b), bw2, sc(a) - sc(b)), wcols[i])
-        T(job, _pct(vals[i] if i < len(vals) else total, spec.get('format')), xs2[i] + bw2 / 2, sc(b) - 3, sz, False, DGREY,
-          valign='baseline', key='val')
+        T(job, _pct(vals[i] if i < len(vals) else total, spec.get('format')), xs2[i] + bw2 / 2, sc(b) - 5.5, sz, True, DGREY,
+          valign='baseline', key='val')                 # 5.5 pt over the bar: clear of the dashed link at its top
         if prev_top is not None:
             ln(job, [(xs2[i - 1] + bw2, prev_top), (xs2[i], prev_top)], '6E6E6E', 0.6, 'dash', key='link')
         prev_top = sc(b)

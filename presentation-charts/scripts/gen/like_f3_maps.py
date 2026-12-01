@@ -677,13 +677,22 @@ def _bands_map(job, P, geo, colors, clip):
         G.fill(job, b, P, clip, c, key='relief', min_area=0.1)
 
 
-def _network_map(job, P, geo, clip, seed=7):
+def _network_map(job, P, geo, clip, seed=7, hole=None):
+    """hole (x, y, w, h): a box at the bottom left of clip (the legend) that the lines stop short of, so no cable
+    runs under the legend's words; the lines are drawn in the two clip boxes around it."""
     fibre, sea, radio = G.cable_network(geo['land'], geo['prov'], seed)
-    G.lines(job, sea, P, clip, 'B0B0B0', 0.3, key='sea')
+    clips = [clip]
+    if hole:
+        cx, cy, cw, ch = clip
+        hx, hy, hw, hh = hole
+        clips = [(cx, cy, hx + hw + 2 - cx, hy - 2 - cy), (hx + hw + 2, cy, cx + cw - hx - hw - 2, ch)]
+    for cl in clips:
+        G.lines(job, sea, P, cl, 'B0B0B0', 0.3, key='sea')
     G.fill(job, geo['land'], P, clip, 'C8C8C8', key='land')
-    G.outline(job, _prov_lines(geo), P, clip, 'FFFFFF', 0.45, key='prov')
-    G.lines(job, fibre, P, clip, '2F7BF5', 0.75, key='fibre')
-    G.lines(job, radio, P, clip, '0B3A8C', 1.1, key='radio')
+    for cl in clips:
+        G.outline(job, _prov_lines(geo), P, cl, 'FFFFFF', 0.45, key='prov')
+        G.lines(job, fibre, P, cl, '2F7BF5', 0.75, key='fibre')
+        G.lines(job, radio, P, cl, '0B3A8C', 1.1, key='radio')
 
 
 def draw_route_map(job, spec):
@@ -718,7 +727,9 @@ def draw_route_map(job, spec):
         if p.get('mode', 'bands') == 'bands':
             _bands_map(job, P, geo, p.get('colors', ['C5DCF0', '8DB9F5', '2F7BF5', '0A3B8F']), clip)
         else:
-            _network_map(job, P, geo, clip)
+            lg_ = p['legend']
+            lw_ = (4 + len(lg_['swatches']) * 26 + 40) if 'swatches' in lg_ else min(pw - 8, 214)
+            _network_map(job, P, geo, clip, hole=(x0 + 4, fb - legend_h - 2, lw_, legend_h - 2))
         if p.get('marker'):
             mk = p['marker']
             mx, my_ = P(mk['lon'], mk['lat'])

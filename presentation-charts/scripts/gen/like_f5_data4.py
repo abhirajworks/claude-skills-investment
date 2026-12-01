@@ -7,7 +7,7 @@ _STAGES = [dict(name='Awareness', icon='megaphone'), dict(name='Dialogue', icon=
            dict(name='Checkout', icon='cart'), dict(name='Repeat & rewards', icon='chart')]
 
 LIKES[28] = dict(
-    type='journey_matrix', title='A video app at every buying step', subtitle='Tools a brand can use at each step',
+    type='journey_matrix', title='Brand channels reach buyers from awareness to checkout', subtitle='Tools a brand can use at each step',
     source=S, stages=_STAGES, lanes=['Story ads', 'Brand channels', 'Click-to-store', 'Loyalty wallet', 'Trend tracker'],
     items=[dict(lane=0, text='*Lookalike push:* find new buyers who resemble fans', **{'from': 0, 'to': 0}),
            dict(lane=0, text='*Poll stickers:* invite viewers to vote and leave a reply', **{'from': 1, 'to': 1}),
@@ -22,7 +22,7 @@ LIKES[28] = dict(
                              'tags, watch time, and share counts by city', **{'from': 1, 'to': 3})])
 
 LIKES[29] = dict(
-    type='journey_matrix', title='Its media reaches many buyers', subtitle='Content tools at each step',
+    type='journey_matrix', title='Event apps and podcasts run from awareness to repeat', subtitle='Content tools at each step',
     source=S, stages=_STAGES, lanes=['Morning news app', 'Live events', 'Podcast app', 'Game tie-ins', 'Smart TV'],
     items=[dict(lane=0, badge=0, text='*City Desk Studio/ Partner Newsrooms:* co-write and run sponsored, in-feed '
                                       'stories', **{'from': 0, 'to': 1}),
@@ -71,7 +71,7 @@ EXAMPLES['process_numbers'] = dict(
 
 # ------------------------------------------------------------------------------------------------ 41 journey_line
 LIKES[41] = dict(
-    type='journey_line', title='Buyers mix app and branch', subtitle='One home insurance buyer, step by step',
+    type='journey_line', title='Home insurance: price sites, then a broker over the phone', subtitle='One home insurance buyer, step by step',
     source=S, heading='Home insurance',
     stages=[dict(name='Learn', icon='search'), dict(name='Weigh up', icon='compare'), dict(name='Buy', icon='basket'),
             dict(name='Claim', icon='headset'), dict(name='Renew', icon='loop')],

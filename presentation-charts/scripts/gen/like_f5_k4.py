@@ -32,6 +32,36 @@ def _avatar(job, cx, cy, r, av):
     C.oval(job, (cx - r, cy - r, 2 * r, 2 * r), None, 'avatar', pen=dict(color='BFBFBF', width_pt=max(1.5, r * 0.16)))
 
 
+def _wrap_even(runs, width):
+    """rich_wrap, but a last line of one lone word is pulled up: the width narrows (same line count) until the last
+    line carries at least two words, as a typesetter would rewrap it."""
+    base = U.rich_wrap(runs, width)
+    if len(base) < 2 or len(base[-1]) > 1:
+        return base
+    w = width
+    while w > width * 0.6:
+        w -= width * 0.03
+        ls = U.rich_wrap(runs, w)
+        if len(ls) > len(base):
+            break
+        if len(ls[-1]) > 1:
+            return ls
+    return base
+
+
+def _rule_gaps(x, y0, y1, boxes):
+    """the parts of a column rule from y0 to y1 not covered by an item box (the boxes stand over the rule)."""
+    cuts = sorted((by, by + bh) for bx, by, bw, bh in boxes if bx - 1 <= x <= bx + bw + 1)
+    out, y = [], y0
+    for c0, c1 in cuts:
+        if c0 - 2 > y:
+            out.append((y, c0 - 2))
+        y = max(y, c1 + 2)
+    if y1 > y:
+        out.append((y, y1))
+    return out
+
+
 def draw_journey_matrix(job, spec):
     """Stage columns (green name + two-tone line icon) over swim lanes (green right-aligned lane name with a green
     bar); thin grey column rules; rounded boxes with a dark-to-light green gradient span the stages each tool covers,
@@ -40,7 +70,7 @@ def draw_journey_matrix(job, spec):
     job = U.frame(job, spec.get('aspect', 2.54), stretch=spec.get('stretch', 1.15))
     W, H = job.w_pt, job.h_pt
     green, lead = spec.get('accent', '29B974'), spec.get('lead_color', 'E6EA36')
-    g0, g1 = spec.get('box_dark', '17774F'), spec.get('box_light', '2DBB70')
+    g0, g1 = spec.get('box_dark', '17774F'), spec.get('box_light', '1C8450')   # white words read on both ends
     ink = spec.get('icon_ink', '1D1D1B')
     stages, lanes = spec['stages'], spec['lanes']
     ns, nl = len(stages), len(lanes)
@@ -64,14 +94,26 @@ def draw_journey_matrix(job, spec):
         C.text(job, lines[0], cx, H * 0.03, ss, align='c', valign='middle', key='stage')
         kind, c1, c2 = two.get(ic, (ic, green, ink))
         U.icon2(job, kind, cx, H * 0.122, H * 0.112, c1, accent=c2, key='sicon')
-    for k in range(1, ns):
+    lane_i = {ln: i for i, ln in enumerate(lanes)}
+    boxes = []
+    for it in spec['items']:
+        i = lane_i[it['lane']] if it['lane'] in lane_i else int(it['lane'])
+        boxes.append((x0 + cw * it['from'] + 3, grid_top + lp * i, cw * (it['to'] - it['from'] + 1) - 8, lp - 3.5))
+    for k in range(1, ns):                            # column rules run in the gaps between the item boxes
         x = x0 + cw * k - 2
-        U.line(job, [(x, grid_top), (x, H)], 'A6A6A6', 0.6, key='colrule')
+        for ya, yb in _rule_gaps(x, grid_top, H, boxes):
+            U.line(job, [(x, ya), (x, yb)], 'A6A6A6', 0.6, key='colrule')
+    unit = spec.get('unit', spec.get('subtitle'))
+    shown = any(sh.is_placeholder and sh.has_text_frame and sh.text_frame.text.strip() == str(unit or '').strip()
+                for sh in job.slide.shapes)
+    if unit and not shown:                            # what the grid shows, in the empty corner over the lane names
+        ul, us = U.fit_lines(unit, _st(job, 10, color='595959'), lab_w - 4, 9, 3)
+        C.text_lines(job, ul, lab_w - 4, grid_top * 0.5, us, align='r', valign='middle', key='head')
     lane_i = {}
     for i, ln in enumerate(lanes):
         lane_i[ln] = i
         y = grid_top + lp * i
-        lines, ls = U.fit_lines(ln, s_lane, lab_w - 4, 7, 2)
+        lines, ls = U.fit_lines(ln, s_lane, lab_w - 4, 9, 2)
         C.text_lines(job, lines, lab_w - 4, y + lp / 2 - 1, ls, align='r', valign='middle', key='lane')
         C.rect(job, (lab_w, y, 1.5, lp - 3), green, 'lanebar', 'fill')
     for it in spec['items']:
@@ -85,8 +127,8 @@ def draw_journey_matrix(job, spec):
         st_b, st_l = s_box, s_lead
         runs = U.runs_from_marks(it['text'], st_b, st_l)
         while True:
-            lines = U.rich_wrap(runs, bw - 10)
-            if len(lines) * C.line_pitch(st_b) <= bh - 2 or st_b.size <= 7:
+            lines = _wrap_even(runs, bw - 10)
+            if len(lines) * C.line_pitch(st_b) <= bh - 2 or st_b.size <= 9:
                 break
             st_b, st_l = st_b.but(size=st_b.size - 0.5), st_l.but(size=st_l.size - 0.5)
             runs = U.runs_from_marks(it['text'], st_b, st_l)

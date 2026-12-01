@@ -116,7 +116,7 @@ def make(EX):
 
     # ------------------------------------------------------------------ like 32 and 33: P&L bridges
     legend = ['Yearly building costs', 'Yearly staff costs', 'Yearly power and supplies costs', 'Shared overhead costs']
-    L[32] = _sp(EX, 'pnl_bridge', title='Clinic hubs can break even', subtitle='Yearly P&L, $ million', bleed=True,
+    L[32] = _sp(EX, 'pnl_bridge', title='Visit fees and board grants pay for the clinic hub', subtitle='Yearly P&L, $ million', bleed=True,
                 chart_label='P&L per year ($ million)', legend=legend,
                 cost=dict(name='Costs', segments=[17, 36, 19, 7]),
                 steps=[dict(name='Clinic as a hub (visit fees)', value=58, extra=58),
@@ -133,7 +133,7 @@ def make(EX):
                            texts=['', 'Visit fee as share of pay (%): 1.5% to 2.5%',
                                   'Saving on buildings (%): 8% to 15%; on staff (%): 3% to 6%',
                                   'Rise in board budget (%): 0.6% to 1.1%', '', ''])])
-    L[33] = _sp(EX, 'pnl_bridge', title='Other funding mixes also work', subtitle='Yearly P&L, $ million', bleed=True,
+    L[33] = _sp(EX, 'pnl_bridge', title='Patient groups and a sponsored app also pay for clinics', subtitle='Yearly P&L, $ million', bleed=True,
                 chart_label='P&L per year ($ million)', legend=legend,
                 cost=dict(name='Costs', segments=[23, 34, 6, 18]),
                 steps=[dict(name='Sponsored health app', value=6, extra=2),
@@ -195,7 +195,7 @@ def make(EX):
             -11.6, -13.2, -15.1, -19.4]
     rneg = [-0.1, -0.1, -0.2, -0.3, -0.3, -0.4, -0.5, -0.6, -0.8, -0.9, -1.0, -1.2, -1.3, -1.4, -1.6, -1.7, -1.9,
             -2.1, -2.4, -2.6, -2.9, -3.2, -3.6, -4.9]
-    L[39] = _sp(EX, 'winners_link', title='Growth now costs more', subtitle='Change by brand', link_size=19,
+    L[39] = _sp(EX, 'winners_link', title='Only sales winners gain profit', subtitle='Change by brand', link_size=19,
                 left=dict(title='Sales change', subtitle='(selected brands | 2015-2019E yearly growth)',
                           values=_sorted_spread(38, 21.5, 0.6, 1.7, 0.4) + lneg),
                 right=dict(title='Profit change', subtitle='(sales winners | 2015-2019E change in points)',
@@ -204,7 +204,7 @@ def make(EX):
                 neg_label='Negative change')
 
     # ------------------------------------------------------------------ like 45: columns on a strip of shares
-    L[45] = _sp(EX, 'strip_columns', title='Some tasks automate far more',
+    L[45] = _sp(EX, 'strip_columns', title='Highest risk tasks hold $3.1 trillion in pay',
                 subtitle='Hours on tasks that tools in use today can automate, %',
                 categories=['Coach', 'Judge', 'Negotiate', 'Field repair', 'Record entry', 'Sort and route', 'Line assembly'],
                 values=[6, 13, 23, 31, 57, 72, 86], shares=[10, 11, 18, 13, 14, 19, 15], strip_h=44,

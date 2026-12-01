@@ -118,7 +118,7 @@ SPEC_18 = dict(
 
 # ------------------------------------------------------------------------------------------------ like 30
 SPEC_30 = dict(
-    title='Many islands, uneven links', subtitle='Land and network', source=S,
+    title='Links follow the people, so the far east is thin', subtitle='Land and network', source=S,
     type='route_map', country='Indonesia', ys=1.5, neighbours=['Malaysia', 'Papua New Guinea', 'Timor-Leste', 'Brunei'],
     panels=[
         dict(header='Spread over thousands of islands, the land splits into plains, hills and a few high ranges ...',
@@ -143,7 +143,7 @@ _R2 = ['Coral Bay', 'Lake Basin', 'High Moor', 'Hill Coast', 'Salt Bay', 'Iron R
        'Palm Delta', 'Reed Coast', 'Pine Hills', 'Cape Lowa', 'Mist Valley', 'Far Banks', 'Stone Isles', 'Sun Isles',
        'Ash Isles']
 SPEC_31 = dict(
-    title='Outer island clinics lag', subtitle='Regions ranked', source=S,
+    title='Far islands have fewer homes and less output per head', subtitle='Regions ranked', source=S,
     type='bars_and_map',
     bars=[dict(header='Fewer homes on the far islands ...', unit='Homes (m)',
                items=list(zip(_R, [7.6, 6.9, 6.1, 5.5, 4.8, 4.0, 3.7, 3.3, 2.9, 2.2, 2.0, 1.7, 1.6, 1.3, 1.0, 0.8, 0.5]))),
@@ -163,7 +163,7 @@ SPEC_31 = dict(
 
 # ------------------------------------------------------------------------------------------------ like 34
 SPEC_34 = dict(
-    title='Trips pull ahead', subtitle='Spend per guest, indexed', source=S,
+    title='Trips keep the largest gain since 2017', subtitle='Spend per guest, indexed', source=S,
     type='indexed_line', heading='SPEND PER GUEST BY PRODUCT LINE (FIRST YEAR = 100)',
     dates=['2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024E'],
     series=[dict(name='Trips', color='CC0000', dash='dash', width=1.75,
