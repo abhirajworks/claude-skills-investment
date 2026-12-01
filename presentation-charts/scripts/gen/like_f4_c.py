@@ -70,10 +70,10 @@ def draw_nested_circles(job, spec):
     if C.CS.ACTIVE['scale']:
         # rows as on the liked page: thin bars (chart_style caps for this form), compact rows, the block centred in
         # the height; a key under the bars names the filled part and the remainder
-        bh = C.CS.bar_width(pit, 'row')
-        pit = min(pit, bh * 1.75)
         key_h = 26 if spec.get('track_label') or spec.get('fill_label') else 0
-        y0 = y0 + max(0.0, (H - y0 - key_h - pit * len(bars)) / 2)
+        pit = min(pit, (1.8 * R) / len(bars))        # the rows span the circle's height, centred on it
+        bh = C.CS.bar_width(pit, 'row')
+        y0 = min(max(y0, cy - pit * len(bars) / 2), H - key_h - pit * len(bars))
     else:
         bh = min(pit * 0.72, 20)
     U.line(job, [(bx0 - 2, y0), (bx0 - 2, y0 + pit * len(bars))], 'D9D9D9', 0.75)
@@ -97,7 +97,7 @@ def draw_nested_circles(job, spec):
         T(job, lab, lx + 1.5, yc, 9, True, 'FFFFFF', 'l', key='bval')
     if C.CS.ACTIVE['scale'] and (spec.get('track_label') or spec.get('fill_label')):
         ky = y0 + pit * len(bars) + 14
-        x = bx0
+        x = rx0
         for col, lab in (('B5B28C', spec.get('fill_label')), ('B4B4B4', spec.get('track_label'))):
             if not lab:
                 continue

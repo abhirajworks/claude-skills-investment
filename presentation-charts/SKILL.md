@@ -101,7 +101,7 @@ LINE ON MARK (an arrow, bracket or icon on a bar), LINE ON TEXT, SMALL TEXT (und
 OFF PALETTE, LOW CONTRAST, SMALL CHART (the chart uses under 70% of its box, or its data under 20%), FAT BAR,
 THIN BAR, OFF PAGE, VALUE TAGS NOT ALIGNED (tags in one column of bars must share one x), ORPHAN WRAP (a label
 ending on one word), TITLE NUMBER NOT ON SLIDE (every number in the action title must be shown, roundings allowed)
-and LABEL TOUCHES LINE (a bracket, arrow or pointer closer than 4 pt to a label). Bar caps can be set per form
+and LABEL TOUCHES LINE (a bracket, arrow or pointer closer than 4 pt to a label), TITLE WORD NOT ON SLIDE (a content word of the title that no text on the slide carries, such as crypto over a chart of gold), NO HEADING (every chart needs a heading or unit line saying what it measures) and NO FORM TAG (chart shapes not drawn by extra_make.py). Bar caps can be set per form
 from its liked page (`FORM_CAPS` in chart_style.py); every shape carries its form's name so the check uses them.
 Fix the spec or pick another form until it is clean.
 

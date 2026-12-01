@@ -105,13 +105,14 @@ def text_style(key, text, size, bold):
 # ---------------------------------------------------------------- bars
 PT_IN = 72.0
 COL = dict(share=0.62, min_in=0.30, max_in=1.40)       # upright bars: width = share of the slot, inside the caps
-ROW = dict(share=0.60, min_in=0.18, max_in=0.40)       # sideways bars: thickness = share of the row
+ROW = dict(share=0.60, min_in=0.18, max_in=0.30)       # sideways bars: thickness = share of the row
 # what the checker accepts (a little wider than what the forms draw)
-CHECK = dict(col_share=(0.35, 0.75), col_in=(0.25, 1.50), row_share=(0.40, 0.80), row_in=(0.14, 0.45))
+CHECK = dict(col_share=(0.35, 0.75), col_in=(0.25, 1.50), row_share=(0.40, 0.80), row_in=(0.14, 0.32))
 # a form whose liked page draws its bars another way carries its own caps (measured on that page); the form's
 # name travels with its shapes (descr="form:<kind>"), so the checker applies the same numbers the form drew with
 FORM_CAPS = {
-    'nested_circles': dict(row=dict(share=0.60, min_in=0.18, max_in=0.30), check=dict(row_in=(0.14, 0.32))),
+    'nested_circles': dict(row=dict(share=0.45, min_in=0.18, max_in=0.36), check=dict(row_in=(0.14, 0.38),
+                                                                                      row_share=(0.30, 0.80))),
     'total_breakout_column': dict(col=dict(share=0.62, min_in=0.5, max_in=3.0), check=dict(col_in=(0.5, 3.1))),
 }
 KIND = {'name': ''}                                    # the form being drawn (set by extra_make)

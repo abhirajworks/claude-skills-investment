@@ -20,6 +20,9 @@ It prints the exact faults of each slide and DECK CLEAN only when there are none
   ORPHAN WRAP      a wrapped label whose last line is one short word
   TITLE NUMBER NOT ON SLIDE   a number in the action title that the slide does not show (roundings allowed)
   LABEL TOUCHES LINE   a bracket, arrow or pointer closer than 4 pt to a label
+  TITLE WORD NOT ON SLIDE   a content word of the title that no text on the slide carries
+  NO HEADING       a chart with no heading or unit line saying what it measures
+  NO FORM TAG      chart shapes that do not say which form drew them (its own caps cannot be checked)
 The caps and the type scale come from chart_style.py, so the drawing rule and the check are the same numbers.
 """
 import argparse
@@ -434,6 +437,76 @@ def title_number_faults(slide, texts):
     return out
 
 
+HEADING_KEYS = {'head', 'heading', 'unit', 'axt', 'ytitle', 'axlab', 'yt', 'bhead', 'hdr', 'leg', 'legend', 'lg',
+                'ptitle', 'subtitle', 'units', 'mh', 'ct', 'cu', 'th', 'colhead', 'xt', 'xtitle', 'yaxis_t'}
+# words an action title may use without the slide showing them: verbs, comparisons, links and common nouns of a claim
+TITLE_FREE = set("""
+a an the and or but nor of in on at to for from by with without into onto over under than then as is are was were be been
+being has have had do does did not no yes it its this that these those their there here which who whom whose what when where
+while why how all any each every both either neither more most less least much many few fewer one two three four five six
+seven eight nine ten half third quarter fifth sixth tenth twice double triple times per about around nearly almost only
+just still even also already yet again ever never always often rarely barely hardly mostly largely mainly partly well
+far near high higher highest low lower lowest big bigger biggest small smaller smallest large larger largest strong
+stronger strongest weak weaker weakest fast faster fastest slow slower slowest good better best bad worse worst top bottom
+early earlier late later new old same other another own main key major minor real clear wide widely deep
+rise rises rose risen rising grow grows grew grown growing growth fall falls fell fallen falling drop drops dropped
+gain gains gained lose loses lost climb climbs climbed jump jumped slip slipped stay stays stayed remain remains remained
+hold holds held keep keeps kept move moves moved moving shift shifts shifted lead leads led lag lags lagged beat beats
+pass passes passed reach reaches reached hit hits match matches matched exceed exceeds exceeded double doubled doubles
+halve halved cut cuts take takes took taken make makes made give gives gave show shows showed shown come comes came
+run runs ran set sets go goes went gone get gets got put puts drive drives drove driven drawn draw draws pay pays paid
+include includes included including depend depends depending vary varies varied flow flows flowing spend spends
+change changes changed account accounts accounted matter matters mattered help helps helped need needs needed
+year years month months quarter quarters decade decades since until through during against versus
+share shares part parts amount amounts number numbers level levels rate rates size value values sum total totals
+case cases way ways kind kinds point points pt pts percent bn billion million crore lakh trillion
+interest money cash plan plans planned planning count counts list lists range ranges average averages
+very them they among below above across within split manager managers matter matters asset assets class classes
+""".split())
+# a title word the slide shows under another name
+TITLE_SYNONYMS = {
+    'property': ['real estate', 'reit', 'invit'], 'properties': ['real estate', 'reit'],
+    'listed': ['sensex', 'index', 'listed'], 'private': ['pe ', 'vc ', 'pe/vc', 'aif', 'fund'],
+    'shares': ['sensex', 'equit', 'index'], 'stocks': ['equit', 'sensex'], 'equities': ['equit'],
+    'crypto': ['crypto', 'token'], 'offices': ['office'], 'firms': ['firm', 'compan'],
+}
+
+
+def _stem(w):
+    w = re.sub(r"['\u2019]s$", "", w.lower()).strip("'\u2019")
+    for suf in ("ies", "es", "s", "ed", "ing", "ly"):
+        if len(w) > len(suf) + 3 and w.endswith(suf):
+            return w[:-len(suf)][:5]
+    return w[:5]
+
+
+def title_word_faults(slide, texts):
+    """TITLE WORD NOT ON SLIDE: a content word of the action title (not a verb, comparison or common word of a
+    claim) that no text on the slide carries, such as 'crypto' over a chart of gold and commodities."""
+    title = None
+    for sh in slide.shapes:
+        if sh.is_placeholder and sh.placeholder_format.type in (1, 3) and sh.has_text_frame:
+            title = sh
+    if title is None:
+        return []
+    body = " ".join(text_of(s["el"]) for s, b in texts if s["el"] is not title._element)
+    have = {_stem(w) for w in re.findall(r"[A-Za-z][A-Za-z'\u2019-]+", body)}
+    for w in re.findall(r"[A-Za-z][A-Za-z'\u2019-]+", body):
+        for part in w.split("-"):
+            if part:
+                have.add(_stem(part))
+    out = []
+    for w in re.findall(r"[A-Za-z][A-Za-z'\u2019-]+", title.text_frame.text):
+        for part in w.split("-"):
+            lw = part.lower().strip("'\u2019")
+            if len(lw) < 3 or lw in TITLE_FREE or _stem(lw) in have or lw.rstrip("s") in TITLE_FREE:
+                continue
+            if any(syn in body.lower() for syn in TITLE_SYNONYMS.get(lw, [])):
+                continue
+            out.append(f"TITLE WORD NOT ON SLIDE: '{part}' in the title is not on the chart; show it or retitle")
+    return out
+
+
 def tag_faults(texts, marks):
     """VALUE TAGS NOT ALIGNED: value labels inside a column of sideways bars must share one x (the bar start, or
     one centre), not wander with each bar's length."""
@@ -517,7 +590,7 @@ def touch_faults(gen, texts):
             if not t["name"].startswith("gen_text"):
                 continue
             g = min((_seg_rect_gap(a, c, b) for a, c in segs), default=1e9)
-            if 0 < g < 4.0 - 1e-6:
+            if g < 4.0 - 1e-6:
                 out.append(f"LABEL TOUCHES LINE: '{text_of(t['el'])[:24]}' is {g:.1f} pt from {nm} (keep 4 pt)")
                 break
     return out
@@ -556,6 +629,7 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
                 faults.append(f"TEXT OVERLAP: '{text_of(a['el'])[:24]}' and '{text_of(c['el'])[:24]}'")
     if chart:
         faults += title_number_faults(slide, texts)
+        faults += title_word_faults(slide, texts)
     if not chart or not gen:
         return faults
     form = ""
@@ -564,6 +638,11 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         if cn is not None and (cn.get("descr") or "").startswith("form:"):
             form = cn.get("descr")[5:]
             break
+    if not form:
+        faults.append("NO FORM TAG: the chart's shapes do not say which form drew them, so its own bar caps cannot be "
+                      "checked; draw it with extra_make.py (deck.py \"spec\")")
+    if not any(CS.key_of(s["name"]) in HEADING_KEYS and text_of(s["el"]) for s in gen):
+        faults.append("NO HEADING: the chart has no heading or unit line saying what its numbers measure")
     marks = [s for s in gen if MARK.match(s["name"]) and s["w"] > 0.5 and s["h"] > 0.5 and is_filled(s["el"])]
     mrect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in marks]
     # LOW CONTRAST: text on a filled chart shape
