@@ -36,7 +36,10 @@ def draw_impact_chain(job, spec):
     assumptions {title, rows [{label, value}], list_title, items [{tag, label}]},
     panels [{tag, title, axis_label, kind: bars|tagged|waterfall, items [{name, value, grey?, tag?}], max, step,
     format, note?, total?}], logic [{tag?, text, op?: arrow|x|=, color?, result?}]."""
-    job = U.frame(job, spec.get('aspect', 1.78), stretch=spec.get('stretch', 1.05))
+    # the liked page is 1.78 wide per unit of height; a wider deck box is used in full so the many thin columns
+    # get room for their value labels
+    asp = spec.get('aspect') or max(1.78, min(2.45, job.w_pt / max(job.h_pt, 1)))
+    job = U.frame(job, asp, stretch=spec.get('stretch', 1.05))
     W, H = job.w_pt, job.h_pt
     s_hd = _st(job, 12, bold=True)
     s_lab = _st(job, 9.5, bold=True)
@@ -89,6 +92,7 @@ def draw_impact_chain(job, spec):
                   ([p.get('total', 'Total')] if p.get('kind') == 'waterfall' else []))
     plot_top, plot_bot = rule_y + 26, body_bot - longest - 6
     total_xy = None
+    total_lab = 0.0
     for pi, p in enumerate(panels):
         x0 = px0 + pi * (pw + pgap)
         lines = U.wrap_lines(p['title'], s_hd, pw - 24)
@@ -97,7 +101,7 @@ def draw_impact_chain(job, spec):
         if p.get('tag'):
             _tag_circle(job, x0 + 4, rule_y - 4 - len(lines) * C.line_pitch(s_hd) + 2, 8, p['tag'], s_tc)
         if p.get('axis_label'):
-            C.text(job, p['axis_label'], x0, rule_y + 9, s_ax, align='l', valign='middle', key='axl')
+            C.text(job, p['axis_label'], x0, rule_y + 9, s_ax, align='l', valign='middle', key='unit')
         f = p.get('format', {})
         items = p['items']
         tot = None
@@ -105,6 +109,16 @@ def draw_impact_chain(job, spec):
             tot = sum(i['value'] for i in items)
         vmax = p.get('max') or (tot if tot else max(i['value'] for i in items)) * 1.1
         step = p.get('step') or vmax / 4
+        s_v = s_val.but(size=max(6.5, s_val.size), bold=True)
+        lab_h = C.line_pitch(s_v)
+        lift = lab_h * 0.85 + 8.0 if tot else 0.0      # the ringed total floats one label above the last step's label
+        if tot:
+            # the scale leaves room over the total for its ring under the tag row
+            need_y = plot_top + 10 + 9 + 14 + lift + 2
+            if plot_bot - need_y > 10:
+                need = tot * (plot_bot - plot_top) / (plot_bot - need_y)
+                while vmax < need - 1e-6:
+                    vmax += step
         ticks = [step * k for k in range(int(vmax / step + 1e-6) + 1)]
         tick_w = max(C.text_width(_fmt(t, f), s_ax) for t in ticks)
         ax = x0 + tick_w + 6
@@ -118,7 +132,28 @@ def draw_impact_chain(job, spec):
         slot = (x0 + pw - ax - 2) / n
         bw = slot * (0.62 if p.get('kind') != 'tagged' else 0.55)
         tag_y = plot_top + 10
-        s_v = s_val.but(size=max(6.5, min(s_val.size, slot * 0.72)))
+        # value labels sit on their column; one that would touch the label before it (equal or close values)
+        # moves up clear of it, and none runs into the ringed total or across the value axis
+        placed = []
+        ring = None
+        if tot:
+            cxt = ax + slot * (n - 0.5)
+            rxt = max(bw, C.text_width(_fmt(tot, f), s_val)) / 2 + 6
+            ring = (cxt - rxt - 2, sc(tot) - lift - 13 - 2, cxt + rxt + 2, sc(tot) - lift + 1 + 2)
+            placed.append(ring)
+
+        def _vlabel(txt, cx, base):
+            w_ = C.text_width(txt, s_v)
+            cx = max(cx, ax + w_ / 2 + 3)
+            y = base
+            for _ in range(len(placed) + 1):
+                r_ = (cx - w_ / 2, y - lab_h * 0.85, cx + w_ / 2, y + lab_h * 0.1)
+                hit = [q for q in placed if r_[0] < q[2] + 1 and r_[2] > q[0] - 1 and r_[1] < q[3] + 1 and r_[3] > q[1] - 1]
+                if not hit:
+                    break
+                y = min(q[1] for q in hit) - 1.5 - lab_h * 0.1
+            placed.append((cx - w_ / 2, y - lab_h * 0.85, cx + w_ / 2, y + lab_h * 0.1))
+            C.text(job, txt, cx, y, s_v, align='c', valign='baseline', key='bval')
         run = 0.0
         for k, it in enumerate(items):
             cx = ax + slot * (k + 0.5)
@@ -131,28 +166,33 @@ def draw_impact_chain(job, spec):
             else:
                 fill = BAR_GREY if it.get('grey') else GREEN_L
                 y0 = sc(v)
-                U.rbox(job, (cx - bw / 2, y0, bw, plot_bot - y0), fill, '7FB08A' if not it.get('grey') else None, 0,
-                       0.5, key='bar')
+                C.rect(job, (cx - bw / 2, y0, bw, plot_bot - y0), fill, 'bar', 'fill')
                 ly = y0
-            C.text(job, _fmt(v, p.get('label_format', {})), cx, ly - 2, s_v, align='c', valign='baseline', key='bval')
+            _vlabel(_fmt(v, p.get('label_format', {})), cx, ly - 2)
             if it.get('tag') and p.get('kind') in ('tagged', 'waterfall'):
                 _tag_box(job, cx, tag_y, it['tag'], s_tag, w=slot - 2)
         if p.get('kind') == 'tagged':
             # a dashed rule after each tagged column, from the tag row to the axis
             for k, it in enumerate(items):
                 if it.get('tag'):
-                    xr = ax + slot * (k + 1)
-                    U.line(job, [(xr, tag_y + 6.5), (xr, plot_bot)], '7F7F7F', 0.6, 'dash', key='drop')
-                    xl = ax + slot * k
-                    U.line(job, [(xl, tag_y + 6.5), (xl, plot_bot)], '7F7F7F', 0.6, 'dash', key='drop')
+                    for xd in (ax + slot * k, ax + slot * (k + 1)):
+                        # the rule breaks where a value label stands beside it (4 pt clear each way)
+                        cuts = sorted((q[1] - 5, q[3] + 5) for q in placed if q[0] - 5.5 < xd < q[2] + 5.5)
+                        ya = tag_y + 9
+                        for c0, c1 in cuts + [(plot_bot, plot_bot)]:
+                            if c0 - ya > 3:
+                                U.line(job, [(xd, ya), (xd, min(c0, plot_bot))], '7F7F7F', 0.6, 'dash', key='drop')
+                            ya = max(ya, c1)
         if tot:
             cx = ax + slot * (n - 0.5)
             C.rect(job, (cx - bw / 2, sc(tot), bw, plot_bot - sc(tot)), GREEN, 'wf', 'fill')
-            C.text(job, _fmt(tot, f), cx + 3, sc(tot) - 2, s_val, align='c', valign='baseline', key='bval')
+            C.text(job, _fmt(tot, f), cx, sc(tot) - 2 - lift, s_val.but(bold=True), align='c', valign='baseline',
+                   key='bval')
             rx, ry = max(bw, C.text_width(_fmt(tot, f), s_val)) / 2 + 6, 7.0
-            C.oval(job, (cx - rx, sc(tot) - 6 - ry, 2 * rx, 2 * ry), None, 'ring',
+            C.oval(job, (cx - rx, sc(tot) - 6 - lift - ry, 2 * rx, 2 * ry), None, 'ring',
                    pen=dict(color='2DB84B', width_pt=1.5))
-            total_xy = (cx + rx, sc(tot) - 6)
+            total_xy = (cx + rx, sc(tot) - 6 - lift)
+            total_lab = cx + C.VK['ARIAL'] * s_cat.size + C.line_pitch(s_cat)
         U.line(job, [(ax, plot_bot), (x0 + pw, plot_bot)], '595959', 0.75, key='xax')
         for k, nm in enumerate(names):
             cx = ax + slot * (k + 0.5)
@@ -212,7 +252,8 @@ def draw_impact_chain(job, spec):
                 if t.get('result') and total_xy:
                     tx, ty = total_xy
                     bx_ = min(W - 3, tx + 22)
-                    sp = U.smooth_path([(x + w * 0.82, y0 + 3), (bx_, (ty + y0) * 0.55), (tx + 3, ty + 2)])
+                    sx_ = min(x + w - 4, max(x + w * 0.82, total_lab + 8))   # clear of the 'Total' name above it
+                    sp = U.smooth_path([(sx_, y0 + 3), (bx_, (ty + y0) * 0.55), (tx + 3, ty + 2)])
                     C.path(job, [sp], None, dict(color='2DB84B', width_pt=1.75, dash='dash'), 'curve', kind='line')
                     U.head(job, (tx + 1, ty + 1), (tx + 8, ty + 10), '2DB84B', 6, 3.5, key='curve')
             x += w
