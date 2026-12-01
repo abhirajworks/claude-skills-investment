@@ -341,33 +341,48 @@ def draw_channel_shift_columns(job, spec):
         return DG if fill == 'D9D9D9' else ('FFFFFF' if C._lum(fill) < 0.45 else NAVY)
 
     allr = []
+    thin = []                                # per column: boxes of the thin-segment labels set just outside its right edge
+    lp = B.pitch(job, sz)
+
+    def thin_labels(x_edge, rs, vals):
+        out, last_y = [], -1e9
+        for k in range(len(rs) - 1, -1, -1):   # top down, each label at least one line under the one above
+            yy, hh = rs[k]
+            if hh <= 0 or hh >= sz * 1.25:
+                continue
+            lab = B.fmtv(vals[k], {'suffix': '%'})
+            yl = max(yy + hh / 2, last_y + lp)
+            yl = min(yl, y_base - lp * 0.5)
+            T(job, lab, x_edge + 3, yl, sz, False, DG, align='l', key='val')
+            out.append((x_edge + 3, yl - lp / 2, x_edge + 3 + tw(job, lab, sz, True) + 2, yl + lp / 2))
+            last_y = yl
+        return out
+
     for i, vals in enumerate(V):
         rs = stack(vals)
         allr.append(rs)
         for k, (yy, hh) in enumerate(rs):
             if hh > 0:
                 rect(job, (xs[i], yy, bw, hh), cols[k % len(cols)])
-        last_thin = [None, False]
         for k, (yy, hh) in enumerate(rs):
-            if hh <= 0:
+            if hh <= 0 or hh < sz * 1.25:
                 continue
             fill = cols[k % len(cols)]
-            lab = B.fmtv(vals[k], {'suffix': '%'})
-            if hh >= sz * 1.25:
-                T(job, lab, xs[i] + bw / 2, yy + hh / 2, sz, False, tcol(fill), key='val')
-            else:   # thin segment: small label inside the column edge, alternating sides when two sit close
-                yl = yy + hh / 2 - 2
-                side_r = not (last_thin[0] is not None and abs(last_thin[0] - yl) < sz and last_thin[1])
-                tcl = NAVY if C._lum(fill) > 0.3 else 'FFFFFF'
-                if side_r:
-                    T(job, lab, xs[i] + bw - 3, yl, sz - 0.5, False, tcl, align='r', key='val')
-                else:
-                    T(job, lab, xs[i] + 3, yl, sz - 0.5, False, tcl, align='l', key='val')
-                last_thin[0], last_thin[1] = yl, side_r
+            T(job, B.fmtv(vals[k], {'suffix': '%'}), xs[i] + bw / 2, yy + hh / 2, sz, False, tcol(fill), key='val')
+        # thin segment: its label stands just past the column's right edge (as on the liked page)
+        thin.append(thin_labels(xs[i] + bw, rs, vals))
         T(job, years[i], xs[i] + bw / 2, y_base + 10, sz, False, DG, key='cat')
+
+    def clear_x(x, y, boxes):
+        # a dashed link or leader starts past any thin label it would run through or touch
+        for b_ in boxes:
+            if b_[1] - 5 <= y <= b_[3] + 5:
+                x = max(x, b_[2] + 5)
+        return x
     for i in range(len(V) - 1):
         for k in range(len(segs)):
-            ln(job, [(xs[i] + bw, allr[i][k][0]), (xs[i + 1], allr[i + 1][k][0])], '8FA2F2', 0.6, 'dash', key='link')
+            ya, yb = allr[i][k][0], allr[i + 1][k][0]
+            ln(job, [(clear_x(xs[i] + bw, ya, thin[i]), ya), (xs[i + 1], yb)], '8FA2F2', 0.6, 'dash', key='link')
     ln(job, [(4, y_base), (fw - 8, y_base)], 'B4C2FA', 0.75, key='base')
     sl = spec['sales']
     sv = sl['values']
@@ -407,7 +422,8 @@ def draw_channel_shift_columns(job, spec):
         nm = segs[k]
         wv = tw(job, nm, sz + 1)
         T(job, nm, namex, yc, sz + 1, False, DG, key='name')
-        ln(job, [(lx0, yy + hh / 2), (namex - wv / 2 - 6, yc)], '8FA2F2', 0.6, 'dash', key='lead')
+        ln(job, [(clear_x(lx0, yy + hh / 2, thin[-1]), yy + hh / 2), (namex - wv / 2 - 6, yc)], '8FA2F2', 0.6, 'dash',
+           key='lead')
         if sv[k] > 0:
             sy, sh = srs[k]
             ln(job, [(namex + wv / 2 + 6, yc - 3), (sbx - 3, sy + sh / 2)], '8FA2F2', 0.6, 'dash', key='lead')
