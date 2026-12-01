@@ -200,9 +200,11 @@ def _clipped_circle(job, cx, cy, r, fill, key, rect=None):
 def draw_era_steps(job, spec):
     """categories, values, eras [{name, from, to}], estimate (index drawn dark), estimate_label, format, stats:
     [{title, rows: [{big, note?}], dark?}], bleed (the staircase runs to the slide's left, right and bottom edges, as
-    the liked page; the source line then sits in white on the steps). Touching step columns across named eras (small
-    caps names, dotted era lines), value on top of each step and the year inside it, and big ringed circles cut by the
-    bottom (and right) edge."""
+    the liked page; the source line then sits in white on the steps), unit (the line saying what the steps measure;
+    the subtitle by default). Touching step columns across named eras (small caps names, dotted era lines), value on
+    top of each step and the year inside it, and big ringed discs cut by the bottom (and right) edge. The steps stop
+    at each disc's rim (they are cut, not covered), so no step runs under a disc's words; a disc shrinks until its rim
+    clears the year labels of the steps above it, and rises until its words clear the bottom edge."""
     bleed = spec.get('bleed')
     if bleed:
         jb = page_job(job)
@@ -218,61 +220,107 @@ def draw_era_steps(job, spec):
     n = len(V)
     est = spec.get('estimate')
     pitch = Wd / n
-    s_v = sty(job_, spec.get('val_size', 8), bold=True)
-    s_y = sty(job_, spec.get('year_size', 8.5), color='FFFFFF')
+    s_v = sty(job_, spec.get('val_size', 9), bold=True)
+    s_y = sty(job_, spec.get('year_size', 9), color='FFFFFF')
     lab_base = Y0 + spec.get('era_y', 40)
     top = lab_base + spec.get('top_gap', 26)
     vmax = max(V)
     k = (H - top - 12) / vmax
-    for i, v in enumerate(V):
-        x = X0 + pitch * i
-        y = H - v * k
-        box(job_, (x, y, pitch + 0.3 if i < n - 1 else pitch, H - y), darkc if i == est else red, None, 'step')
-        T(job_, fmt(v, f), x + pitch / 2, y - 3, s_v, align='c', valign='baseline', key='val')
-        T(job_, str(cats[i]), x + pitch / 2, y + 4 + s_y.size, s_y, align='c', valign='baseline', key='year')
-    esz = spec.get('era_size', 14)
-    for e in spec['eras']:
-        x0, x1 = X0 + pitch * e['from'], X0 + pitch * (e['to'] + 1)
-        size = esz
-        while size > 7 and small_caps_width(job_, e['name'], size) > x1 - x0 - 4:
-            size -= 0.5
-        small_caps(job_, e['name'], (x0 + x1) / 2, lab_base, size, red, key='era')
-        if e['from'] > 0:
-            ln(job_, [(x0, lab_base + 8), (x0, H)], DOT, 'era')
-    if est is not None:
-        x0 = X0 + pitch * est
-        ln(job_, [(x0, lab_base + 8), (x0, H)], DOT, 'era')
-        words = spec.get('estimate_label', 'New phase').split(' ')
-        lsz = spec.get('est_size', 12.5)
-        for j, wd in enumerate(words[:2]):
-            small_caps(job_, wd, X1 - 2, lab_base - (len(words[:2]) - 1 - j) * (lsz * 1.35) - (lsz * 1.2 if bleed else 0)
-                       if bleed else Y0 + 14 + j * 17, lsz, greyl, align='r', key='estlab')
-    # circles cut by the bottom (and right) edge
-    stats = spec.get('stats', [])
+    tops = [H - v * k for v in V]
+    unit = spec.get('unit', spec.get('subtitle'))
+    shown = any(sh.is_placeholder and sh.has_text_frame and sh.text_frame.text.strip() == str(unit or '').strip()
+                for sh in job.slide.shapes)          # the page's own subtitle already says it
+    if unit and not shown:                            # what the steps measure, top left over the era names
+        T(job_, unit, (job.ox / float(C.EMU_PT) if bleed else X0) + 2, Y0 + 8, sty(job_, 10, color=greyl), align='l', valign='middle', key='unit')
+    # ---- the discs, placed first so the steps can stop at their rims
+    stats = spec.get('stats', [])[:2]
     geo = spec.get('circles') or ([(0.665, 0.12, 0.92), (0.95, 0.165, 0.97)] if bleed else [(0.655, 84, None), (0.925, 104, None)])
-    rect = (X0, -1e4, X1, H)
-    for si, stt in enumerate(stats[:2]):
+    discs = []
+    for si, stt in enumerate(stats):
         if bleed:
             fx, fr, fy = geo[si]
             cx, r, cy = X0 + Wd * fx, Wd * fr, Y0 + (H - Y0) * fy
         else:
             fx, r, _ = geo[si] if len(stats) > 1 else (0.8, 100, None)
             cx, cy = Wd * fx, H - 30
+        rows = stt.get('rows', [])
+        cyy = cy
+        for _ in range(40):
+            R = r * (1 + 0.05 * 1.9)
+            if len(rows) == 1 and not rows[0].get('note'):
+                low = -0.12 * r + r * 0.5 * 0.55
+            else:
+                low = -0.3 * r + (len(rows) - 1) * 0.36 * r + r * 0.3 * 0.55
+            cyy = min(cy, H - low - 6)                # the lowest words stay on the page
+            ok = True                                 # the rim clears every year label above it
+            for i in range(n):
+                xa, xb = X0 + pitch * i, X0 + pitch * (i + 1)
+                xn = min(max(cx, xa), xb)
+                if abs(xn - cx) < R:
+                    arc = cyy - math.sqrt(R * R - (xn - cx) ** 2)
+                    if arc < tops[i] + 8 + s_y.size * 1.3:
+                        ok = False
+                        break
+            if ok:
+                break
+            r *= 0.95
+        discs.append((cx, cyy, r, stt))
+
+    def floor_at(x):
+        """the bottom of the steps at x: the page (box) bottom, or the top of a disc's outer rim."""
+        y = H
+        for cx, cy, r, _ in discs:
+            R = r * (1 + 0.05 * 1.9)
+            if abs(x - cx) < R:
+                y = min(y, cy - math.sqrt(R * R - (x - cx) ** 2))
+        return y
+    for i, v in enumerate(V):
+        x = X0 + pitch * i
+        y = tops[i]
+        w = pitch + 0.3 if i < n - 1 else pitch
+        xs = [x + w * t / 24.0 for t in range(25)]
+        fl = [max(floor_at(xx), y) for xx in xs]
+        col = darkc if i == est else red
+        if min(fl) >= H - 0.01:                       # one outline for every step: a touching staircase
+            poly(job_, [(x, y), (x + w, y), (x + w, H), (x, H)], col, None, 'step')
+        else:
+            poly(job_, [(x, y), (x + w, y)] + [(xx, yy) for xx, yy in zip(xs[::-1], fl[::-1])], col, None, 'step')
+        T(job_, fmt(v, f), x + pitch / 2, y - 3, s_v, align='c', valign='baseline', key='val')
+        T(job_, str(cats[i]), x + pitch / 2, y + 4 + s_y.size, s_y, align='c', valign='baseline', key='year')
+    esz = spec.get('era_size', 14)
+    for e in spec['eras']:
+        x0, x1 = X0 + pitch * e['from'], X0 + pitch * (e['to'] + 1)
+        size = esz
+        while size > 9 and small_caps_width(job_, e['name'], size) > x1 - x0 - 4:
+            size -= 0.5
+        small_caps(job_, e['name'], (x0 + x1) / 2, lab_base, size, red, key='era')
+        if e['from'] > 0:
+            ln(job_, [(x0, lab_base + 8), (x0, floor_at(x0) - 3)], DOT, 'era')
+    if est is not None:
+        x0 = X0 + pitch * est
+        ln(job_, [(x0, lab_base + 8), (x0, floor_at(x0) - 3)], DOT, 'era')
+        words = spec.get('estimate_label', 'New phase').split(' ')
+        lsz = spec.get('est_size', 12.5)
+        for j, wd in enumerate(words[:2]):
+            small_caps(job_, wd, X1 - 2, lab_base - (len(words[:2]) - 1 - j) * (lsz * 1.35) - (lsz * 1.2 if bleed else 0)
+                       if bleed else Y0 + 14 + j * 17, lsz, greyl, align='r', key='estlab')
+    # ---- the discs: a white gap, a coloured ring, the disc, cut by the bottom (and right) edge
+    rect = (X0, -1e4, X1 - X0, H + 1e4)              # (x, y, w, h) as _clip reads it
+    for cx, cy, r, stt in discs:
         dark = stt.get('dark')
         rim = r * 0.05
-        _clipped_circle(job_, cx, cy, r + rim * 1.9, 'FFFFFF', 'circle', rect)
-        _clipped_circle(job_, cx, cy, r + rim * 1.4, red, 'circle', rect)
+        _clipped_circle(job_, cx, cy, r + rim * 1.9, 'FFFFFF', 'stat', rect)
+        _clipped_circle(job_, cx, cy, r + rim * 1.4, red, 'stat', rect)
         if dark:
-            _clipped_circle(job_, cx, cy, r + rim * 0.55, 'FFFFFF', 'circle', rect)
-        _clipped_circle(job_, cx, cy, r, darkc if dark else 'FFFFFF', 'circle', rect)
+            _clipped_circle(job_, cx, cy, r + rim * 0.55, 'FFFFFF', 'stat', rect)
+        _clipped_circle(job_, cx, cy, r, darkc if dark else 'FFFFFF', 'stat', rect)
         tc = 'FFFFFF' if dark else red
-        vis_r = min(X1 - 6, cx + r) - max(X0 + 6, cx - r)        # visible width at the centre line
         vcx = (min(X1 - 6, cx + r) + max(X0 + 6, cx - r)) / 2
         tsz = spec.get('stat_title_size', 14 if not bleed else 15)
         ty = cy - r * (0.62 if bleed else 0.6)
         half = math.sqrt(max(r * r - (cy - ty + 8) ** 2, 1))
         tvis = min(X1 - 8, cx + half) - max(X0 + 8, cx - half)
-        while tsz > 8 and tw(stt.get('title', ''), sty(job_, tsz)) > tvis - 6:
+        while tsz > 9 and tw(stt.get('title', ''), sty(job_, tsz)) > tvis - 6:
             tsz -= 0.5
         tcx = (min(X1 - 8, cx + half) + max(X0 + 8, cx - half)) / 2
         T(job_, stt.get('title', ''), tcx, ty, sty(job_, tsz, color=tc), align='c', valign='middle', key='stitle')
@@ -287,10 +335,10 @@ def draw_era_steps(job, spec):
                 big = rw['big'].rstrip('%')
                 wbig = tw(big, sty(job_, rsz, bold=True)) + tw('%', sty(job_, rsz * 0.57, bold=True))
                 note = rw.get('note', '')
-                nsz = max(7, rsz * 0.24)
+                nsz = max(9, rsz * 0.24)
                 nl = W(job_, note, nsz * 7.5, sty(job_, nsz, color=tc)) if note else []
                 wn = max([tw(l, sty(job_, nsz)) for l in nl] or [0])
-                x0 = min(vcx if bleed else cx, X1 - (wbig + 6 + wn) / 2 - 8) - (wbig + 6 + wn) / 2
+                x0 = min(vcx if bleed else cx, X1 - (wbig + 6 + wn) / 2 - 16) - (wbig + 6 + wn) / 2
                 pct_text(job_, big, x0, yy, rsz, rsz * 0.57, tc, align='l', key='sbig')
                 if nl:
                     TL(job_, nl, x0 + wbig + 6, yy + 2, sty(job_, nsz, color=tc), align='l', valign='middle', key='snote')

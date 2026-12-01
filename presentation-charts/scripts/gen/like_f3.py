@@ -177,7 +177,7 @@ SPEC_34 = dict(
 
 # ------------------------------------------------------------------------------------------------ like 36
 SPEC_36 = dict(
-    title='Visitor spend gives extra lift', subtitle='Trend by region', source=S, type='bubble_map',
+    title='Visitor spend grows faster than home buyer spend', subtitle='Trend by region', source=S, type='bubble_map',
     legend=['TREND 24-25E', 'HOMES', 'VISITORS'],
     bubbles=[dict(name='N. AMERICA', x=0.29, y=0.53, r=64, top=['eq'], bottom=['up', 'up']),
              dict(name='EUROPE', x=0.47, y=0.29, r=56, top=['eq', 'up'], bottom=['up']),
@@ -192,7 +192,7 @@ SPEC_36 = dict(
 
 # ------------------------------------------------------------------------------------------------ like 47
 SPEC_47 = dict(
-    title='Tools could touch every country', subtitle='Share of tasks that tools can take on', source=S,
+    title='Tools take on a share of tasks in every economy', subtitle='Share of tasks that tools can take on', source=S,
     type='map_donut', heading='Share of work tools can take on, by economy',
     subheading='Staff weighted share of tasks that current tools can take on, %',
     legend_caption='Staff weighted share of tasks that can be taken on by adapting tools shown today',
@@ -201,11 +201,11 @@ SPEC_47 = dict(
                                          'Asia': (44, 50.5, 0.2), 'Oceania': (37, 41, 0.3)}),
              bins=[40, 43, 46, 49], colors=['D3EEFB', '9DDAF7', '00ABEA', '0062BB', '002A5E'],
              labels=['<40', '40-43', '43-46', '46-49', '>49'], nodata='DEDEDE', nodata_label='No data'),
-    donut=dict(series=[['Million staff', '00ABEA', '9DDCF7'], ['$ trillion', '57B96A', 'A8D8A8']],
+    donut=dict(series=[['Million staff', '00ABEA', '9DDCF7'], ['$ trillion', '2F8F46', 'A8D8A8']],
                items=[dict(name='Brazil', a=210, b=18), dict(name='Indonesia', a=160, b=14),
                       dict(name='Mexico', a=95, b=9), dict(name='Big 4 in Asia', a=120, b=22),
                       dict(name='Canada', a=45, b=6), dict(name='Other countries', a=470, b=41)],
-               centre=['100% =', '1,100M staff', '$11.0 trillion'], cx=506, r=88))
+               centre=['100% =', '1,100M staff', '$11.0 trillion']))
 
 # ------------------------------------------------------------------------------------------------ like 52
 SPEC_52 = dict(

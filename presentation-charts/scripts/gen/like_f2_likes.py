@@ -152,7 +152,7 @@ def make(EX):
                                   'Member spend on the hub (%): 0.2% to 0.5%', ''])])
 
     # ------------------------------------------------------------------ like 35: full bleed staircase with discs
-    L[35] = _sp(EX, 'era_steps', title='A healthier new phase', subtitle='Market size, $ billion', bleed=True,
+    L[35] = _sp(EX, 'era_steps', title='Market size keeps growing', subtitle='Market size, $ billion', bleed=True,
                 categories=["'%02d" % y for y in range(1, 22)] + ["'22E"],
                 values=[71, 78, 87, 99, 114, 121, 119, 116, 123, 138, 149, 161, 156, 141, 158, 181, 199, 206, 215, 237,
                         239, 248],

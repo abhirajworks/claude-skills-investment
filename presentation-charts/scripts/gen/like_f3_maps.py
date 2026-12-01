@@ -102,48 +102,76 @@ def draw_shaded_map(job, spec):
 def draw_map_donut(job, spec):
     """map: {values {country: v}, bins [edges], colors [hex per bin], labels [text per bin], nodata, nodata_label};
     heading, subheading, legend_caption; donut: {series [name, colour, light colour] x 2, items [{name, a, b}],
-    centre [lines]}. A shaded world map on the left, a binned legend strip and a two-ring donut on the right."""
+    centre [lines]}. A shaded world map on the left (about 58% of the width, under its own heading and rule), a binned
+    legend strip with its caption top right, the series key under it, and a two-ring donut on the right with the
+    item names outside the outer ring. Every place is a share of the box, so the page fills any box."""
     W, H = job.w_pt, job.h_pt
     m = spec['map']
     bins, cols = m['bins'], m['colors']
     vals = {U.canon(k): v for k, v in m['values'].items()}
     fill = lambda v: cols[sum(v >= b for b in bins)]
-    # left: section heading, rule, map
-    tx(job, spec.get('heading', ''), 0, 74, 11.5, INK, True, key='head')
-    tx(job, spec.get('subheading', ''), 0, 89, 11, '7F7F7F', key='head')
-    mw = 384
-    C.line(job, [(0, 100), (mw, 100)], pen('595959', 0.6), 'rule')
-    P = U.proj((0, 108, mw, H - 120), -168, 192, -56, 80, ys=1.08, valign='t')
-    U.draw_countries(job, P, {k: fill(v) for k, v in vals.items()}, default=m.get('nodata', 'DEDEDE'), bw=0.4)
-    # right top: caption, strip legend
-    rx = 404
-    para(job, spec.get('legend_caption', ''), rx - 6, 0, W - rx + 6, 9.5, INK, key='cap')
-    sw = 37
+    mw = W * spec.get('map_frac', 0.56)
+    rx = mw + W * 0.05                                # the right block starts here
+    # right top: caption, strip legend (the bins and the no data box share one width, as the liked page)
+    cap_h = para(job, spec.get('legend_caption', ''), rx, 0, W - rx, 10, INK, key='cap')
+    sy = cap_h + 10
+    nb = len(cols)
+    sw = (W - rx - 10) / (nb + 1)
     for k, c in enumerate(cols):
-        C.rect(job, (rx - 6 + k * sw, 34, sw, 10), c, 'strip', kind='fill')
-        tx(job, m['labels'][k], rx - 6 + k * sw + sw / 2, 56, 9.5, INK, align='c', key='strip')
-    nx = rx - 6 + len(cols) * sw + 9
-    C.rect(job, (nx, 34, W - nx, 10), m.get('nodata', 'DEDEDE'), 'strip', kind='fill')
-    tx(job, m.get('nodata_label', 'No data'), (nx + W) / 2, 56, 9.5, INK, align='c', key='strip')
+        C.rect(job, (rx + k * sw, sy, sw, 11), c, 'strip', kind='fill')
+        tx(job, m['labels'][k], rx + k * sw + sw / 2, sy + 23, 10, INK, align='c', key='strip')
+    nx = rx + nb * sw + 10
+    C.rect(job, (nx, sy, W - nx, 11), m.get('nodata', 'DEDEDE'), 'strip', kind='fill')
+    tx(job, m.get('nodata_label', 'No data'), (nx + W) / 2, sy + 23, 10, INK, align='c', key='strip')
+    # left: section heading, sub heading and rule level with the series key, then the map
+    hy = sy + 44
+    tx(job, spec.get('heading', ''), 0, hy, 12, INK, True, key='head')
+    tx(job, spec.get('subheading', ''), 0, hy + 16, 11, '7F7F7F', key='head')
+    C.line(job, [(0, hy + 28), (mw, hy + 28)], pen('595959', 0.6), 'rule')
+    my = hy + 38
+    P = U.proj((0, my, mw, H - my), -168, 192, -56, 80, ys=1.08, valign='t')
+    U.draw_countries(job, P, {k: fill(v) for k, v in vals.items()}, default=m.get('nodata', 'DEDEDE'), bw=0.4)
     d = spec['donut']
     (n1, c1, l1), (n2, c2, l2) = d['series']
-    lx = W - max(tw(job, n1, 9.5), tw(job, n2, 9.5)) - 14
+    lx = W - max(tw(job, n1, 10), tw(job, n2, 10)) - 14
     for k, (nm, c) in enumerate(((n1, c1), (n2, c2))):
-        C.rect(job, (lx, 72 + 16 * k, 9, 9), c, 'leg', kind='fill')
-        tx(job, nm, lx + 12, 76.5 + 16 * k, 9.5, INK, key='leg')
+        C.rect(job, (lx, hy - 6 + 16 * k, 9, 9), c, 'key', kind='fill')
+        tx(job, nm, lx + 13, hy - 1.5 + 16 * k, 10, INK, key='leg')
     # donut: outer ring = series a, inner ring = series b; the last item in the light colours
-    R0 = d.get('r', 94)
-    cx, cy = d.get('cx', 532), P.box[1] + R0 + d.get('dy', 2)
-    r_out, r_mid, r_in = R0, R0 - 26, R0 - 55
     items = d['items']
+    lab = 11.5
+    namew = max(max(tw(job, l, lab) for l in U.wrap(job, it['name'], W * 0.09, lab)) for it in items)
+    top = hy + 16 + 12
+    gx = mw + 12                                      # the donut's names may use the gap beside the map
+    R0 = min((H - top - 4) / 2, (W - gx - 2 * (namew + 10)) / 2)
+    R0 = d.get('r', R0)
+    cx = gx + (W - gx) / 2
+    cy = top + (H - top) / 2
+    r_out, r_mid, r_in = R0, R0 * 0.75, R0 * 0.45
     for ring, (key_, c, lc, ra, rb) in enumerate((('a', c1, l1, r_mid, r_out), ('b', c2, l2, r_in, r_mid))):
         tot = sum(i[key_] for i in items)
         a = 0.0
         for k, it in enumerate(items):
             span = 360.0 * it[key_] / tot
             last = k == len(items) - 1
-            poly(job, U.sector(cx, cy, ra, rb, a, a + span), lc if last else c, 'FFFFFF', 1.0, key='ring')
+            # each wedge in pieces of at most 10 degrees, so every piece's box hugs the ring (a label beside the
+            # ring, or the total in the hole, is then clear of it); the pieces overlap a little so no seam shows
+            npc = max(1, int(math.ceil(span / 10.0)))
+            for q in range(npc):
+                a0 = a + span * q / npc
+                a1 = a + span * (q + 1) / npc + (2.0 if q < npc - 1 else 0)
+                poly(job, U.sector(cx, cy, ra, rb, a0, a1), lc if last else c, key='wedge')
             a += span
+    for ring, (key_, ra, rb) in enumerate((('a', r_mid, r_out), ('b', r_in, r_mid))):
+        tot = sum(i[key_] for i in items)
+        a = 0.0
+        for it in items:                              # white gaps between the wedges and between the rings
+            s_ = math.radians(a)
+            C.line(job, [(cx + ra * math.sin(s_), cy - ra * math.cos(s_)), (cx + rb * math.sin(s_), cy - rb * math.cos(s_))],
+                   pen('FFFFFF', 1.2), 'sep')
+            a += 360.0 * it[key_] / tot
+    circle(job, cx, cy, r_mid, None, 'FFFFFF', 1.2, key='sep')   # the white line between the two rings
+    circle(job, cx, cy, r_in, 'FFFFFF', key='hole')   # the hole: the total sits on white
     # outer labels at the middle angle of each outer segment
     tot = sum(i['a'] for i in items)
     a = 0.0
@@ -153,15 +181,16 @@ def draw_map_donut(job, spec):
         a += span
         lx_, ly_ = cx + (r_out + 8) * math.sin(mid), cy - (r_out + 8) * math.cos(mid)
         right = math.sin(mid) >= 0
-        ls = U.wrap(job, it['name'], 76, 11.5)
+        ls = U.wrap(job, it['name'], W * 0.09, lab)
         if right:
-            lx_ = min(lx_, W - max(tw(job, l, 11.5) for l in ls))
-        lines(job, ls, lx_, ly_, 11.5, INK, align='l' if right else 'r', valign='middle', key='seg')
+            lx_ = min(lx_, W - max(tw(job, l, lab) for l in ls))
+        lines(job, ls, lx_, ly_, lab, INK, align='l' if right else 'r', valign='middle', key='seg')
     ctr = d.get('centre', [])
     cc = [INK, c1, c2]
-    pz = U.pitch(job, 12)
+    csz = min(14, r_in * 2 * 0.9 / max(1.0, max(tw(job, t, 1, True) for t in ctr) if ctr else 1.0))
+    pz = U.pitch(job, csz)
     for k, t in enumerate(ctr):
-        tx(job, t, cx, cy + (k - (len(ctr) - 1) / 2) * pz, 12, cc[k % 3], True, align='c', key='ctr')
+        tx(job, t, cx, cy + (k - (len(ctr) - 1) / 2) * pz, csz, cc[k % 3], True, align='c', key='ctr')
 
 
 INK = '000000'
@@ -363,6 +392,17 @@ def _glyphs(job, ks, cx, cy, s, col='FFFFFF'):
         _glyph(job, g, cx - w / 2 + k * gap, cy, s, col)
 
 
+SIGN = {'up': '↑', 'down': '↓', 'eq': '='}
+
+
+def _signs(job, ks, cx, cy, s, col='FFFFFF'):
+    """the bubble's trend as one bold string of arrow and equals signs (like the liked page, whose trend marks are
+    type set inside the bubble): it is the bubble's own label, so it sits inside it like the region name."""
+    t = ''.join(SIGN[g] for g in ks)
+    size = s * 1.55
+    tx(job, t, cx, cy, size, col, True, align='c', key='sign')
+
+
 def house(job, x, y, s):
     poly(job, [(x, y + s * 0.42), (x + s * 0.5, y), (x + s, y + s * 0.42)], '7F7F7F', key='house')
     C.rect(job, (x + s * 0.1, y + s * 0.42, s * 0.8, s * 0.5), 'A6A6A6', 'house', kind='fill')
@@ -466,10 +506,12 @@ def draw_bubble_map(job, spec):
         gs = r * 0.4
         ty = cy - r * 0.56 if not sub else cy - r * 0.64
         by = cy + r * 0.5 if not sub else cy + r * 0.66
+        if sub:                                       # the bottom signs sit clear under the sub lines
+            by = max(by, cy - r * 0.2 + size * 0.55 + len(sub) * U.pitch(job, 8) + gs * 0.75)
         if b.get('top'):
-            _glyphs(job, b['top'], cx, ty, gs)
+            _signs(job, b['top'], cx, ty, gs)
         if b.get('bottom'):
-            _glyphs(job, b['bottom'], cx + r * 0.05, by, gs)
+            _signs(job, b['bottom'], cx + r * 0.05, by, gs)
         hs = r * 0.7
         house(job, cx + r * 0.36, cy - r * 1.0, hs)
         suitcases(job, cx - r * 1.0, cy + r * 0.3, r * 0.58)
