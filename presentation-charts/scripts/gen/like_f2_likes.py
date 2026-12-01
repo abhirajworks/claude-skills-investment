@@ -100,7 +100,7 @@ def make(EX):
                 banner='Should more stock go to hub B early, so hub A frees shelf space for new lines?')
 
     # ------------------------------------------------------------------ like 22: likert panels with hand loops
-    L[22] = _sp(EX, 'likert_panels', title='Residents favour tidier pavements', subtitle='Answers by area',
+    L[22] = _sp(EX, 'likert_panels', title='Most would support clearing hire scooters off the pavements', subtitle='Answers by area',
                 head_size=14.5, q_size=11, val_size=10, ax_size=11, leg_size=10,
                 top_note='Answers come from an open web poll, so keen users may be over-represented. Repeat entries deleted.',
                 panels=['Whole borough', 'East side', 'West side'],

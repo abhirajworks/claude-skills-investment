@@ -30,12 +30,13 @@ def draw_likert_panels(job, spec):
         names = ans[c * nrow:(c + 1) * nrow]
         colw.append(max(tw(a, s_leg) for a in names) + 22)
     leg_w = sum(colw)
-    leg_y = H - nrow * 15 - 1
+    rowp = max(15.0, C._sz(s_leg) * 1.7)      # legend rows a little apart, so two names never read as one wrapped label
+    leg_y = H - nrow * rowp - 1
     lx = pxs[0] + (pxs[-1] + pw - pxs[0]) / 2 - leg_w / 2
     for kk, a in enumerate(ans):
         c, r = divmod(kk, nrow)
         xx = lx + sum(colw[:c])
-        yy = leg_y + r * 15
+        yy = leg_y + r * rowp
         box(job, (xx, yy + 1, 12, 11), cols[kk % len(cols)], pen('A6A6A6', 0.5), 'legend')
         T(job, a, xx + 16, yy + 6.5, s_leg, align='l', valign='middle', key='legend')
     yax = leg_y - 8 - lh(s_ax)
@@ -76,9 +77,8 @@ def draw_likert_panels(job, spec):
                 if w >= need or (kk < len(vals) - 1 and v > 0 and w >= tw(lab, s) * 0.8):
                     T(job, lab, x + w / 2, cy, s.but(color=C.text_color(col)), align='c', valign='middle', key='val')
                 elif kk == len(vals) - 1:
-                    tx = min(x + w / 2, px + pw + need / 2 - 1)
-                    box(job, (tx - need / 2, cy - 6.5, need, 13), col, None, 'tag')
-                    T(job, lab, tx, cy, s, align='c', valign='middle', key='val')
+                    # a sliver at the end (N/A): its value stands just past the 100 line, clear of the bar
+                    T(job, lab, px + pw + 3, cy, s, align='l', valign='middle', key='val')
                 x += w
     for i, q in enumerate(qs):
         cy = yt + pitch * (i + 0.5)
