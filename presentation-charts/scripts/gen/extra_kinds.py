@@ -168,14 +168,14 @@ def draw_peer_multiples(job, spec):
         C.line(job, [(0, top), (job.w_pt, top)], pen('9A9A9A', 0.75), 'rule')
         top += 6
     valw = max(C.text_width(fmt(p['value'], f), sb) for p in peers) + 10
-    plot = (namew, top + 34, job.w_pt - namew - valw, job.h_pt - top - 40)
+    lead = (14 * len(refs) + 20) if refs else 8          # room for the reference labels only
+    plot = (namew, top + lead, job.w_pt - namew - valw, job.h_pt - top - lead - 6)
     x, y, w, h = plot
     sc = C.Scale(0, vmax * 1.05, x, x + w)
     pitch = h / len(peers)
     if C.CS.ACTIVE['scale']:
         bh = C.CS.bar_width(pitch, 'row')
-        pitch = min(pitch, bh / 0.55)
-        y += (h - pitch * len(peers)) / 2
+        pitch = min(pitch, bh / 0.45)                # rows start just under the heading, any row count
         h = pitch * len(peers)
     else:
         bh = min(pitch * 0.66, 22)

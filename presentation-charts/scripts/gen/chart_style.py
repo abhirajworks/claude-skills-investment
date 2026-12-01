@@ -113,6 +113,7 @@ CHECK = dict(col_share=(0.35, 0.75), col_in=(0.25, 1.50), row_share=(0.40, 0.80)
 FORM_CAPS = {
     'nested_circles': dict(row=dict(share=0.45, min_in=0.18, max_in=0.36), check=dict(row_in=(0.14, 0.38),
                                                                                       row_share=(0.30, 0.80))),
+    'peer_multiples': dict(row=dict(share=0.45, min_in=0.18, max_in=0.45), check=dict(row_in=(0.14, 0.48))),
     'total_breakout_column': dict(col=dict(share=0.62, min_in=0.5, max_in=3.0), check=dict(col_in=(0.5, 3.1))),
 }
 KIND = {'name': ''}                                    # the form being drawn (set by extra_make)
