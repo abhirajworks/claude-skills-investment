@@ -35,7 +35,7 @@ def _side_rules(job, cx, y, text_w, half, color, key='rule'):
 
 def _section_title(job, text, cx, y_top, width, size, color, half=None):
     lines = W(job, text, width, size, True)
-    TL(job, lines, cx, y_top, size, True, color, valign='top', key='sect')
+    TL(job, lines, cx, y_top, size, True, color, valign='top', key='ptitle')     # the panel's heading
     w0 = tw(job, lines[0], size, True)
     _side_rules(job, cx, y_top + B.pitch(job, size) * 0.62, w0, half or (width / 2 + 14), color)
     return _lines_h(job, lines, size)
@@ -286,7 +286,7 @@ def draw_breakout_split_bars(job, spec):
         ends = []
         for k, b in enumerate(bars):
             cy = by0 + bp * k + bp / 2
-            bh = min(bp * 0.62, 15)
+            bh = min(bp * 0.5, 22.0)                  # half the row, as on the liked page (0.3 in at most)
             wv = bmax * b['value'] / vmax
             rect(job, (bx0, cy - bh / 2, max(wv, 1.5), bh), bar_c[k % len(bar_c)])
             TL(job, W(job, b['name'], 62, sz - 0.5), bx0 - 5, cy, sz - 0.5, False, '7F7F7F', align='r', key='blab')
@@ -410,7 +410,7 @@ def draw_channel_shift_columns(job, spec):
         am = (sl.get('amounts') or [None] * len(sv))[k]
         if am is not None:
             bxw = 26
-            rect(job, (sbx + sbw + 6, yy + hh / 2 - 6, bxw, 12), 'FFFFFF', line=BL, lw=0.75)
+            rect(job, (sbx + sbw + 6, yy + hh / 2 - 6, bxw, 12), 'FFFFFF', line=BL, lw=0.75, key='plate')   # the amount's plate
             T(job, B.fmtv(am, {'decimals': 1}), sbx + sbw + 6 + bxw / 2, yy + hh / 2, sz - 0.5, False, BL, key='amt')
     T(job, sl.get('year', ''), sbx + sbw / 2, y_base + 10, sz, False, DG, key='cat')
     prev = 1e9
@@ -574,7 +574,7 @@ EXAMPLES = {
         groups=[{'label': 'Better home shopping setting', 'from': 0, 'to': 1, 'segment': 1},
                 {'label': 'New ways of spending', 'from': 2, 'to': 3, 'segment': 0}]),
     'breakout_split_bars': dict(
-        title='New buyers are young big spenders', subtitle='Buyer base and spend by first premium purchase', source=S,
+        title='Recent buyers are mostly born after 1992', subtitle='Buyer base and spend by first premium purchase', source=S,
         left_title='Split of premium buyer base and sales by the year of first premium buy',
         columns=[dict(name='Buyer base', values=[22, 78]), dict(name='Spending', values=[15, 85])],
         labels=[dict(name='Recent buyers', note='(First premium buy in 2022 or later)'),
