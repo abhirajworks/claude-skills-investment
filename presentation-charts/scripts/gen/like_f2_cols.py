@@ -228,7 +228,7 @@ def draw_bridge_factors(job, spec):
     pr = Wd - 44
     side = spec.get('factor_join', 'x') in ('none', 'note') and any(st_.get('factors') for st_ in
                                                                      (spec.get('steps') or [spec.get('step', {})]))
-    side_w = Wd * 0.22 if side else 0
+    side_w = Wd * 0.24 if side else 0
     pr -= side_w
     ytop = y0 + 16
     note = spec.get('note')
@@ -313,7 +313,9 @@ def draw_bridge_factors(job, spec):
             for fc in fac:
                 T(job, fmt(fc['value']), nx, ny, svn, align='l', valign='top', key='fval')
                 ny += lh(svn)
-                ls = W(job, fc['label'], side_w - 30, sln)
+                lab_ = fc['label']                  # a bracketed part starts its own line, never split
+                parts_ = [lab_[:lab_.index(' (')], lab_[lab_.index(' (') + 1:]] if ' (' in lab_ else [lab_]
+                ls = [l for q in parts_ for l in W(job, q, side_w - 30, sln)]
                 TL(job, ls, nx, ny, sln, align='l', valign='top', key='flab')
                 ny += len(ls) * lh(sln) + 10
             ln(job, [(pr + 14, sc(lvl)), (pr + 14, ny - 10)], pen('BFBFBF', 1.0), 'rule')

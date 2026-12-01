@@ -303,8 +303,10 @@ def contrast(a, b):
     return (lb + 0.05) / (la + 0.05)
 
 
-def ink_for(fill, want='000000'):
-    """the text colour to use on fill: the drawn one when it reads (3:1 or better), else white or near-black."""
-    if contrast(want, fill) >= 3.0:
+def ink_for(fill, want='000000', size=10.0, bold=False):
+    """the text colour to use on fill: the drawn one when it reads (4.5:1, or 3:1 for 18 pt, or 14 pt bold, and up),
+    else white or near-black."""
+    need = 3.0 if (size >= 18 or (size >= 14 and bold)) else 4.5
+    if contrast(want, fill) >= need:
         return want
-    return 'FFFFFF' if contrast('FFFFFF', fill) >= contrast('262626', fill) else '262626'
+    return 'FFFFFF' if contrast('FFFFFF', fill) >= contrast('000000', fill) else '000000'

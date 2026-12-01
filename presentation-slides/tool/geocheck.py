@@ -23,6 +23,11 @@ It prints the exact faults of each slide and DECK CLEAN only when there are none
   TITLE WORD NOT ON SLIDE   a content word of the title that no text on the slide carries
   NO HEADING       a chart with no heading or unit line saying what it measures
   NO FORM TAG      chart shapes that do not say which form drew them (its own caps cannot be checked)
+  MARKS OVERLAP    bubbles, dots or markers of one kind that cut into each other
+  VALUE SCALE      a printed value that does not match its bar's length (3% after rounding)
+  PAST AXIS        a bar or mark that runs past the top of its value axis
+Low contrast needs 4.5 to 1 for text under 14 pt bold or 18 pt; 3 to 1 for larger text.
+Without --brand or --colors the colours cannot be checked: the run ends PALETTE NOT CHECKED and exits non-zero.
 The caps and the type scale come from chart_style.py, so the drawing rule and the check are the same numbers.
 """
 import argparse
@@ -507,6 +512,128 @@ def title_word_faults(slide, texts):
     return out
 
 
+def _ellipse(s):
+    g = s["el"].find(".//" + qn("a:prstGeom"))
+    return g is not None and g.get("prst") == "ellipse" and abs(s["w"] - s["h"]) < 0.5 and is_filled(s["el"])
+
+
+def overlap_mark_faults(gen):
+    """MARKS OVERLAP: round marks of one kind (bubbles, dots, markers) that cut into each other. A circle drawn
+    fully inside another (nested circles, a ring and its centre) is a design, not a collision."""
+    out = []
+    groups = {}
+    for s in gen:
+        m = re.match(r"gen_fill_(bub|bubble|dot|marker|pt|point|circle|disc)(_\d+)?$", s["name"])
+        if m and _ellipse(s) and s["w"] > 6:
+            groups.setdefault(m.group(1), []).append(s)
+    for k, g in groups.items():
+        hit = 0
+        for i in range(len(g)):
+            for j in range(i + 1, len(g)):
+                a, b = g[i], g[j]
+                ra, rb = a["w"] / 2, b["w"] / 2
+                d = ((a["x"] + ra - b["x"] - rb) ** 2 + (a["y"] + ra - b["y"] - rb) ** 2) ** 0.5
+                if abs(ra - rb) + 1 < d < ra + rb - 1:
+                    hit += 1
+                    if hit == 1:
+                        out.append(f"MARKS OVERLAP: {a['name']} and {b['name']} cut into each other; move or size "
+                                   f"them so every mark stands alone")
+    return out
+
+
+def _value_of(t):
+    t = (t or "").strip()
+    m = re.match(r"^[\(\[]?[+\-\u2212]?\s?(?:[$\u20ac\u00a3\u20b9]|Rs\.?\s?|US\$\s?)?(\d[\d,]*(?:\.\d+)?)", t)
+    if not m or not CS.is_number(t):
+        return None
+    raw = m.group(1)
+    dec = len(raw.split(".")[1]) if "." in raw else 0
+    return float(raw.replace(",", "")), 10 ** -dec
+
+
+SCALE_KEYS = {'val', 'tot', 'bval', 'cval', 'barv', 'value', 'sv', 'pv', 'lv', 'rv', 'amt', 'total', 'bvalue'}
+
+
+def value_scale_faults(texts, marks):
+    """VALUE SCALE: in one series of bars from one baseline, every printed value must match its bar's length to
+    within 3% (after the printed rounding): a 71.1 on a bar drawn for 17.1 is caught."""
+    out = []
+    vals = [(s, b, _value_of(text_of(s["el"]))) for s, b in texts if s["name"].startswith("gen_text")]
+    vals = [(s, b, v) for s, b, v in vals if v and CS.key_of(s["name"]) in SCALE_KEYS]
+    rects = [m for m in marks if not _ellipse(m) and not re.search(r"circle|bub|wedge|slice|pie|area|curve|cost", m["name"])
+             and (m["el"].find(".//" + qn("a:prstGeom")) is None
+                  or m["el"].find(".//" + qn("a:prstGeom")).get("prst") == "rect")]
+    # columns: one segment per x, bottoms on one line
+    xs = {}
+    for r in rects:
+        xs.setdefault(round(r["x"]), []).append(r)
+    single = [g[0] for g in xs.values() if len(g) == 1]
+    bases = {}
+    for r in single:
+        bases.setdefault(round(r["y"] + r["h"]), []).append(r)
+    sets = [(g, "col") for g in bases.values() if len(g) >= 3]
+    lefts = {}
+    for r in rects:
+        if r["w"] > r["h"]:
+            lefts.setdefault(round(r["x"]), []).append(r)
+    for g in lefts.values():
+        ys = {}
+        for r in g:
+            ys.setdefault(round(r["y"]), []).append(r)
+        one = sorted((v[0] for v in ys.values() if len(v) == 1), key=lambda r: r["y"])
+        gaps_ok = all(b["y"] - (a["y"] + a["h"]) > 2 for a, b in zip(one, one[1:]))   # a stack is not a set of rows
+        hs = [r["h"] for r in one]
+        if len(one) >= 3 and gaps_ok and max(hs) <= 1.15 * min(hs):
+            sets.append((one, "row"))
+    for g, kind in sets:
+        pairs = []
+        for r in g:
+            best = None
+            for s, b, v in vals:
+                cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+                if kind == "col" and r["x"] - 1 <= cx <= r["x"] + r["w"] + 1 and r["y"] - 30 <= cy <= r["y"] + r["h"]:
+                    d = abs(cy - r["y"])
+                elif kind == "row" and r["y"] - 1 <= cy <= r["y"] + r["h"] + 1 and r["x"] <= cx <= r["x"] + r["w"] + 60:
+                    d = 0
+                else:
+                    continue
+                if best is None or d < best[0]:
+                    best = (d, v, text_of(s["el"]))
+            if best:
+                ln_ = r["h"] if kind == "col" else r["w"]
+                pairs.append((ln_, best[1], best[2]))
+        good = [(l, v, u, t) for l, (v, u), t in pairs if v > u / 2 and l > 2]
+        if len(good) < 3:
+            continue
+        hi = min(l / (v - u / 2) for l, v, u, t in good)
+        lo = max(l / (v + u / 2) for l, v, u, t in good)
+        if lo > hi * 1.03:
+            med = sorted(q[0] / q[1] for q in good)[len(good) // 2]
+            worst = max(good, key=lambda q: abs(q[0] / q[1] - med))
+            out.append(f"VALUE SCALE: the label '{worst[3]}' does not match its bar's length (the other bars of the "
+                       f"series are drawn to another scale)")
+    return out
+
+
+def past_axis_faults(gen, marks):
+    """PAST AXIS: no bar or mark runs beyond the top tick (end) of its value axis."""
+    out = []
+    axes = []
+    for s in gen:
+        if re.match(r"gen_line_axis(_\d+)?$", s["name"]):
+            for a, b in segments(s):
+                if abs(a[0] - b[0]) < 0.5 and abs(a[1] - b[1]) > 20:
+                    axes.append((a[0], min(a[1], b[1]), max(a[1], b[1])))
+    for x, top, bot in axes:
+        right = [ax for ax in axes if ax[0] > x + 40]
+        x_end = min(ax[0] for ax in right) if right else 1e9
+        for m in marks:
+            if x < m["x"] < x_end and m["y"] + m["h"] <= bot + 2 and m["y"] + m["h"] > top and m["y"] < top - 2:
+                out.append(f"PAST AXIS: {m['name']} runs {top - m['y']:.0f} pt past the top of its axis")
+                break
+    return out
+
+
 def tag_faults(texts, marks):
     """VALUE TAGS NOT ALIGNED: value labels inside a column of sideways bars must share one x (the bar start, or
     one centre), not wander with each bar's length."""
@@ -655,9 +782,13 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
             cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
             under = [f for f in filled if f[0] <= cx <= f[2] and f[1] <= cy <= f[3]]
             if under:
+                rr = runs(s["el"])
+                big = any(pt and (pt >= 18 or (pt >= 14 and bold)) for _, pt, bold, _ in rr if _.strip())
+                need = 3.0 if big else 4.5
                 for where, h in fills(s["el"]):
-                    if where == "text" and CS.contrast(h, under[-1][4]) < 3.0:
-                        faults.append(f"LOW CONTRAST: '{text_of(s['el'])[:24]}' (#{h}) on #{under[-1][4]}")
+                    if where == "text" and CS.contrast(h, under[-1][4]) < need - 1e-6:
+                        faults.append(f"LOW CONTRAST: '{text_of(s['el'])[:24]}' (#{h}) on #{under[-1][4]}: "
+                                      f"{CS.contrast(h, under[-1][4]):.1f} to 1, needs {need:g} to 1")
                         break
             continue
         sp = s["el"].find(qn("p:spPr"))
@@ -760,6 +891,9 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
             faults.append(f"SMALL CHART: the data marks use {duse:.0%} of the box (at least 20%); the chart is lost in its page")
     faults += bar_faults([m for m in marks if m["x"] < x1], sw, form)
     faults += tag_faults(texts, marks)
+    faults += overlap_mark_faults(gen)
+    faults += value_scale_faults(texts, marks)
+    faults += past_axis_faults(gen, marks)
     faults += orphan_faults(texts)
     faults += touch_faults(gen, texts)
     seen, out = set(), []
@@ -782,7 +916,7 @@ def brand_colours(name):
     return None
 
 
-def report(path, slides=None, box_in=None, brand=None, chart_only=True, quiet=False):
+def report(path, slides=None, box_in=None, brand=None, chart_only=True, quiet=False, palette=True):
     """check a deck; print the faults per slide and DECK CLEAN or DECK NOT CLEAN. Returns {slide number: faults}."""
     prs = Presentation(path)
     sw, sh = prs.slide_width / EMU_PT, prs.slide_height / EMU_PT
@@ -801,7 +935,10 @@ def report(path, slides=None, box_in=None, brand=None, chart_only=True, quiet=Fa
                 print("   ", x)
     bad = {k: v for k, v in out.items() if v}
     if not quiet:
-        print("DECK CLEAN" if not bad else f"DECK NOT CLEAN: {len(bad)} slide(s), {sum(len(v) for v in bad.values())} fault(s)")
+        if not palette:
+            print("PALETTE NOT CHECKED: give --brand <folder> or --colors MAIN,ACCENT so the brand colours are checked")
+        print("DECK CLEAN" if not bad and palette else ("DECK NOT CLEAN: palette not checked" if not bad else
+              f"DECK NOT CLEAN: {len(bad)} slide(s), {sum(len(v) for v in bad.values())} fault(s)"))
     return bad
 
 
@@ -820,5 +957,8 @@ if __name__ == "__main__":
         c = a.colors.split(",")
         br = dict(main=c[0].upper(), accent=(c[1] if len(c) > 1 else c[0]).upper(), dark=(c[2] if len(c) > 2 else c[0]).upper())
     bad = report(a.pptx, [int(x) for x in a.slides.split(",")] if a.slides else None,
-                 [float(v) for v in a.band.split(",")] if a.band else None, br, chart_only=not a.all)
+                 [float(v) for v in a.band.split(",")] if a.band else None, br, chart_only=not a.all,
+                 palette=br is not None)
+    if br is None:
+        sys.exit(2)
     sys.exit(1 if bad else 0)

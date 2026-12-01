@@ -223,8 +223,10 @@ def fix_contrast(slide):
                 continue
             fill = under[-1][4]
             for c in sh._element.iter(qn('a:srgbClr')):
-                if c.getparent().tag == qn('a:solidFill') and c.getparent().getparent().tag == qn('a:rPr'):
-                    c.set('val', C.CS.ink_for(fill, c.get('val')))
+                rp = c.getparent().getparent()
+                if c.getparent().tag == qn('a:solidFill') and rp.tag == qn('a:rPr'):
+                    z = int(rp.get('sz', '1000')) / 100.0       # large text needs 3 to 1, small text 4.5 to 1
+                    c.set('val', C.CS.ink_for(fill, c.get('val'), z, rp.get('b') in ('1', 'true')))
 
 
 def build_deck(specs, out, wide=False, box_in=None):
