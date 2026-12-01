@@ -312,8 +312,8 @@ def draw_process_numbers(job, spec):
         if k:
             pts.append((x + t, 130))
         U.P(job, [(X(a), Y(b)) for a, b in pts], fill=red, key='chev')
-        lines = U.wrap_lines(sp['title'], s_ch, X(cw - 52))
-        C.text_lines(job, lines, X(x + cw / 2 + 10), Y(130), s_ch, align='c', valign='middle', key='chev')
+        lines, st_ch = U.fit_lines(sp['title'], s_ch, X(cw - 52), 9, 2)   # two lines at most: inside the chevron
+        C.text_lines(job, lines, X(x + cw / 2 + 10), Y(130), st_ch, align='c', valign='middle', key='chev')
         C.oval(job, (X(x - 6), Y(92), X(30), X(30)), '333332', 'num', pen=dict(color=WHITE, width_pt=max(1.0, X(3))))
         C.text(job, str(sp.get('num', k + 1)), X(x + 9), Y(92) + X(15), s_num, align='c', valign='middle', key='num')
     for g in spec.get('groups', []):
@@ -323,7 +323,13 @@ def draw_process_numbers(job, spec):
     for k in range(n):
         for fx in (0.2, 0.46, 0.72):
             _loop_mark(job, X(xs[k] + cw * fx), Y(166), X(13), '8A8A8A')
-    top, bot = 177.0, 448.0
+    top, bot = 186.0, 448.0                     # the content starts under the sprint loops
+    unit = spec.get('unit', spec.get('subtitle'))
+    shown = any(sh.is_placeholder and sh.has_text_frame and sh.text_frame.text.strip() == str(unit or '').strip()
+                for sh in job.slide.shapes)
+    if unit and not shown:                      # what the page shows, in the open sky over the annex
+        ul, us = U.fit_lines(unit, _st(job, 10, color='595959'), X(x_a1 - x_b1 - 16), 9, 4)
+        C.text_lines(job, ul, X(x_a1), Y(100), us, align='r', valign='top', key='head')
     for k, sp in enumerate(steps):
         x = xs[k]
         kind = sp.get('kind', 'bullets')
@@ -461,6 +467,19 @@ def draw_journey_line(job, spec):
                     yy = p[1] + (q[1] - p[1]) * f
                     U.line(job, [(xr - 1.2, yy), (xr + 1.2, yy)], WHITE, 2.6, key='break')
     lane_mid = lane_top + lh + lgap / 2
+    curve_pts = [U.bez(a, c1, c2, b, t / 80.0) for a, c1, c2, b in segs for t in range(81)]
+    placed = []
+    grow = s_pt.size / float(spec.get('label_pt', 7.5))   # label widths were set for the drawn size; type scale grows them
+
+    def free(r):
+        x0_, y0_, x1_, y1_ = r
+        if x0_ < lab_w + 1 or x1_ > W or y0_ < lane_top - 2 or y1_ > H:
+            return False
+        if any(x0_ - 5 <= px <= x1_ + 5 and y0_ - 5 <= py <= y1_ + 5 for px, py in curve_pts):
+            return False
+        if any(x0_ - 3 < lab_w + cw * kk < x1_ + 3 for kk in range(1, ns)):     # not across a column rule
+            return False
+        return not any(x0_ < q[2] + 3 and q[0] < x1_ + 3 and y0_ < q[3] + 2 and q[1] < y1_ + 2 for q in placed)
     for k, d in enumerate(spec.get('dots', [])):
         a, c1, c2, b = segs[d['seg']]
         if 'x' in d:
@@ -477,19 +496,43 @@ def draw_journey_line(job, spec):
         else:
             rr = 3.3
             C.oval(job, (x - rr, y - rr, 2 * rr, 2 * rr), col, 'dot')
-        lines = U.wrap_lines(d.get('text', ''), s_pt, d.get('w', 62))
-        if not lines or not lines[0]:
-            continue
-        bw = max(C.text_width(l, s_pt) for l in lines)
-        bh = len(lines) * C.line_pitch(s_pt)
-        g = rr + 4
-        ps = d.get('pos', 'r')
-        lx = {'r': x + g, 'l': x - g - bw, 't': x - bw / 2, 'b': x - bw / 2, 'tl': x + 4 - bw, 'tr': x - 4,
-              'bl': x + 4 - bw, 'br': x - 2}[ps]
-        ly = {'r': y - bh / 2, 'l': y - bh / 2, 't': y - g - bh, 'b': y + g, 'tl': y - g - bh, 'tr': y - g - bh,
-              'bl': y + g, 'br': y + g - 1}[ps]
-        lx, ly = lx + d.get('dx', 0), ly + d.get('dy', 0)
-        lx = max(lab_w + 2, min(W - bw - 1, lx))
+        best_ = None
+        # the asked side first, then the others: the first spot clear of the curve and of every label already set;
+        # each side also tries a wider, shorter wrap
+        order = [d.get('pos', 'r')] + [q for q in ('r', 'l', 'br', 'tr', 'bl', 'tl', 'b', 't') if q != d.get('pos', 'r')]
+        w0 = d.get('w', 62) * grow
+        for g, ww_ in ((rr + 5, max(w0, W * 0.1)), (rr + 5, W * 0.13), (rr + 5, w0), (rr + 12, max(w0, W * 0.1)),
+                       (rr + 12, W * 0.13)):
+            lines = U.wrap_lines(d.get('text', ''), s_pt, ww_)
+            if not lines or not lines[0]:
+                break
+            bw = max(C.text_width(l, s_pt) for l in lines)
+            bh = len(lines) * C.line_pitch(s_pt)
+            for j, ps in enumerate(order):
+                lx = {'r': x + g, 'l': x - g - bw, 't': x - bw / 2, 'b': x - bw / 2, 'tl': x - g - bw, 'tr': x + g,
+                      'bl': x - g - bw, 'br': x + g}[ps]
+                ly = {'r': y - bh / 2, 'l': y - bh / 2, 't': y - g - bh, 'b': y + g, 'tl': y - g - bh, 'tr': y - g - bh,
+                      'bl': y + g, 'br': y + g}[ps]
+                if j == 0:
+                    lx, ly = lx + d.get('dx', 0), ly + d.get('dy', 0)
+                r_ = (lx, ly, lx + bw, ly + bh)
+                if free(r_):
+                    best_ = (lines, lx, ly, r_)
+                    break
+            if best_:
+                break
+        if not best_:                                 # no clear spot: the asked side at the drawn width
+            g = rr + 5
+            lines = U.wrap_lines(d.get('text', ''), s_pt, d.get('w', 62) * grow)
+            if not lines or not lines[0]:
+                continue
+            bw = max(C.text_width(l, s_pt) for l in lines)
+            bh = len(lines) * C.line_pitch(s_pt)
+            lx, ly = x + g + d.get('dx', 0), y - bh / 2 + d.get('dy', 0)
+            lx = max(lab_w + 2, min(W - bw - 1, lx))
+            best_ = (lines, lx, ly, (lx, ly, lx + bw, ly + bh))
+        lines, lx, ly, r_ = best_
+        placed.append(r_)
         C.text_lines(job, lines, lx, ly, s_pt, align='l', valign='top', key='plab')
 
 
