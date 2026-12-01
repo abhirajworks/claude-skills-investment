@@ -366,7 +366,7 @@ def draw_peak_stacked_area(job, spec):
     _frame_rules(job, spec, cw - 10)
     hy = spec.get('heading_y', 44)
     tx(job, spec.get('heading', ''), 0, hy, 10, INK, True, key='head')
-    tx(job, spec.get('unit', ''), 0, hy + 13, 8, INK, key='head')
+    tx(job, spec.get('unit', ''), 0, hy + U.pitch(job, 14) / 2 + U.pitch(job, 8) / 2 + 1, 8, INK, key='unit')
     ser = spec['series']
     n = len(ser[0]['values'])
     cum = []
@@ -460,7 +460,7 @@ def draw_scenario_lines(job, spec):
     _frame_rules(job, spec, cw - 10)
     hy = spec.get('heading_y', 44)
     tx(job, spec.get('heading', ''), 0, hy, 10, INK, True, key='head')
-    tx(job, spec.get('unit', ''), 0, hy + 13, 8, INK, key='head')
+    tx(job, spec.get('unit', ''), 0, hy + U.pitch(job, 14) / 2 + U.pitch(job, 8) / 2 + 1, 8, INK, key='unit')
     f = spec.get('format', {})
     ticks = spec['ticks']
     aw = max(tw(job, _f(t, f), 9) for t in ticks) + 10
@@ -560,7 +560,7 @@ def draw_stacked_area_legend(job, spec):
     if sd:
         _dark_side(job, dict(sd, fill2=sd.get('fill2', sd.get('fill', '061A2C')), rules=False, pad=0.09), cw + 10)
     tx(job, spec.get('heading', ''), 0, 18, 11, '0B1F33', True, key='head')
-    tx(job, spec.get('unit', ''), 0, 34, 10, INK, key='head')
+    tx(job, spec.get('unit', ''), 0, 34, 10, INK, key='unit')
     if spec.get('footnote'):
         tx(job, spec['footnote'], 0, H - 6, 6.5, INK, key='foot')
     ser = spec['series']
@@ -616,9 +616,10 @@ def draw_labelled_scatter(job, spec):
     box(job, (0.8, 0.8, W - 1.6, min(H - 1.6, y + h + 52)), None, frame, 1.3, key='frame')
     sx = C.Scale(xt[0], xt[-1], x, x + w)
     sy = C.Scale(yt[0], yt[-1], y + h, y)
+    gx1 = min(x + w, nx - 1) if nb else x + w          # the grid stops at the note box laid over the plot
     for t in yt:
         if t:
-            C.line(job, [(x, sy(t)), (x + w, sy(t))], pen('E6E6E6', 0.5), 'grid')
+            C.line(job, [(x, sy(t)), (gx1, sy(t))], pen('E6E6E6', 0.5), 'grid')
         tx(job, '%g' % t, x - 6, sy(t), 8.5, INK, align='r', key='tick')
     for t in xt:
         tx(job, '%g' % t, sx(t), y + h + 10, 8.5, INK, align='c', key='tick')

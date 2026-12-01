@@ -49,14 +49,10 @@ def draw_nested_circles(job, spec):
             U.circle(job, dx, vy, 3.2, '8A8A8A', key='ldot')
             U.line(job, [(dx, vy), (W * 0.095, vy)], '7F7F7F', 1.5, key='leader')
             T(job, c.get('label', txt), 0, vy - 0.5, 13, True, ORANGE, 'l', key='clab')
-            import math as _m
-            cap_w = W * 0.2
-            for yy in (vy + 8, vy + 8 + 3 * 9.2):
-                d_ = R * R - (yy - cy) ** 2
-                if d_ > 0:
-                    cap_w = min(cap_w, cx - _m.sqrt(d_) - 6)
+            # the caption keeps left of the outer circle and runs at its drawn line pitch
+            cap_w = min(W * 0.2, cx - R - 8)
             ls = wrap(c.get('caption', ''), 7.8, max(cap_w, 50))
-            TL(job, ls[:3], 0, vy + 8, 7.8, False, '111111', 'l', 'top', key='ccap', pitch=9.2)
+            TL(job, ls[:3], 0, vy + 8, 7.8, False, '111111', 'l', 'top', key='ccap', pitch=pitch(7.8))
     bh_ = spec.get('bars_heading')
     if bh_:
         T(job, bh_[0], rx0, 7, 13, True, ORANGE, 'l', key='bhead')
@@ -87,14 +83,19 @@ def draw_nested_circles(job, spec):
         TL(job, ls, rx0, yc, s, False, '111111', 'l', key='bname', pitch=pitch(s) * 0.98)
         U.rect(job, (bx0, yc - bh / 2, bx1 - bx0, bh), 'B4B4B4', 'track')
         fw = (bx1 - bx0) * b['value'] / vmax
-        U.rect(job, (bx0, yc - bh / 2, fw, bh), 'B5B28C', 'bar')
+        tagw = tw('%g%s' % (b['value'], suf), 11 if C.CS.ACTIVE['scale'] else 9, True) + 8
+        if not (b.get('hl') and fw <= tagw + 2):     # a short highlighted bar is shown by its tag alone
+            U.rect(job, (bx0, yc - bh / 2, fw, bh), 'B5B28C', 'bar')
         lab = '%g%s' % (b['value'], suf)
         # every tag starts at the bar start, so the tags make one column
         lx = bx0 + 3 if C.CS.ACTIVE['scale'] else bx0 + 3 + max(0, fw * 0.32 - 14)
         if b.get('hl'):
-            w = tw(lab, 11 if C.CS.ACTIVE['scale'] else 9, True) + 6
+            # the tag box is centred on its figure, so the figure reads on the tag, not on the track behind it
+            w = tw(lab, 11 if C.CS.ACTIVE['scale'] else 9, True) + 8
             U.rect(job, (lx - 1, yc - bh * 0.4, w, bh * 0.8), ORANGE, 'hl')
-        T(job, lab, lx + 1.5, yc, 9, True, 'FFFFFF', 'l', key='bval')
+            T(job, lab, lx - 1 + w / 2, yc, 9, True, 'FFFFFF', 'c', key='bval')
+        else:
+            T(job, lab, lx + 1.5, yc, 9, True, 'FFFFFF', 'l', key='bval')
     if C.CS.ACTIVE['scale'] and (spec.get('track_label') or spec.get('fill_label')):
         ky = y0 + pit * len(bars) + 14
         x = rx0

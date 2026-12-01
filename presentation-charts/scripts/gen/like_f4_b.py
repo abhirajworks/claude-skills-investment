@@ -487,14 +487,14 @@ def draw_dot_timeline(job, spec):
         y = y0 + i * rp
         U.line(job, [(0, y), (bx0 - 2, y)], 'BDBDBD', 0.5, key='rsep')
         U.line(job, [(tx0, y), (tx1, y)], 'BDBDBD', 0.5, key='rsep')
-    T(job, hd.get('country', ''), 0, y0 - 6, fs, True, '111111', 'l', 'baseline', key='head')
+    T(job, hd.get('country', ''), 0, y0 - 6, fs, True, '111111', 'l', 'baseline', key='th')
     bl = wrap(hd.get('bar', ''), fs, (tx0 - bx0) - 4, True)
-    TL(job, bl, bx0 - 6, y0 - 6 - pitch(fs), fs, True, '111111', 'l', 'bottom', key='head')
-    T(job, hd.get('bar_unit', '%'), bx0 - 6, y0 - 6, fs, False, '111111', 'l', 'baseline', key='head')
+    TL(job, bl, bx0 - 6, y0 - 6 - pitch(fs), fs, True, '111111', 'l', 'bottom', key='th')
+    T(job, hd.get('bar_unit', '%'), bx0 - 6, y0 - 6, fs, False, '111111', 'l', 'baseline', key='unit')
     if hd.get('timeline_bold'):
         runs = [(hd['timeline_bold'], True, '111111'), (hd.get('timeline_rest', ''), False, '111111')]
         n_ = U.rich_lines(runs, tx1 - tx0, fs)
-        U.rich(job, runs, tx0, y0 - 6 - (n_ - 0.5) * pitch(fs) + pitch(fs) * 0.17, tx1 - tx0, fs, key='head')
+        U.rich(job, runs, tx0, y0 - 6 - (n_ - 0.5) * pitch(fs) + pitch(fs) * 0.17, tx1 - tx0, fs, key='th')
     lg = spec.get('legend', {})
     items = [('sq', b['name'], b['color']) for b in lg.get('bars', [])] +             [('gl', g['name'], g['glyph']) for g in lg.get('glyphs', [])]
     x = W
