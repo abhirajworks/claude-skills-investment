@@ -323,14 +323,26 @@ def draw_mini_stack_grid(job, spec):
                 li = len(vals) - 1
                 xa = xs[li] + bw / 2
                 ytop = sc(tots[0])
-                ln(job, [(xs[0] + bw, ytop), (xa, ytop)], INK, 0.9, key='chg')
+                lp_ = B.pitch(job, sz + 0.5)
+                # the bracket runs over the middle totals with a clear gap; it rises from the first column's top
+                mids = [sc(tots[i]) - 3 - lp_ for i in range(1, li)]
+                yl = min([ytop] + [m - 6 for m in mids])
+                if yl < ytop:
+                    ln(job, [(xs[0] + bw, ytop), (xs[0] + bw, yl)], INK, 0.9, key='chg')
+                ln(job, [(xs[0] + bw, yl), (xa, yl)], INK, 0.9, key='chg')
                 lab_y = sc(tots[li]) - 3
-                yend = lab_y - B.pitch(job, sz + 0.5) - 1
-                B.tick_arrow(job, (xa, ytop), (xa, yend), INK, 0.9, 4.5, key='chg')
+                yend = lab_y - lp_ - 2
                 T(job, B.fmtv(tots[li], f), xa, lab_y, sz + 0.5, False, INK, valign='baseline', key='tot')
                 pw_ = tw(job, c['change'], sz + 0.5, True) + 12
-                py = ytop + (yend - ytop) * 0.38
-                C.oval(job, (xa - pw_ / 2, py - 8, pw_, 16), 'FFFFFF', 'pill',
+                ph_ = 16
+                py = yl + (yend - yl) * 0.42
+                py = max(py, yl + ph_ / 2 + 6)
+                # the line stops short of the pill and the arrow starts below it: nothing runs through the label
+                if py - ph_ / 2 - 3 > yl:
+                    ln(job, [(xa, yl), (xa, py - ph_ / 2 - 3)], INK, 0.9, key='chg')
+                if yend - (py + ph_ / 2 + 3) > 6:
+                    B.tick_arrow(job, (xa, py + ph_ / 2 + 3), (xa, yend), INK, 0.9, 4.5, key='chg')
+                C.oval(job, (xa - pw_ / 2, py - ph_ / 2, pw_, ph_), 'FFFFFF', 'pill',
                        pen=dict(color='C8C8C8', width_pt=0.75, dash='solid'))
                 T(job, c['change'], xa, py, sz + 0.5, True, INK, key='pill')
     ln(job, [(hw + 9, 22), (hw + 9, H_ - 4)], 'C8C8C8', 0.75, key='div')
@@ -370,7 +382,12 @@ def draw_stack_demand_lines(job, spec):
     sc = C.Scale(0, ticks[-1], y_base, y_top)
     aw = max(tw(job, B.fmtv(t, {'decimals': 0}), sz + 1) for t in ticks) + 10
     x0 = aw + 2
-    x1 = W_ * 0.83
+    g = spec.get('gaps')
+    room = 0
+    if g:      # the gap arrows and their pills sit right of the last column: keep room for them
+        pw0 = [tw(job, lg['label'], sz + 1, True) + 20 for lg in g.get('lines', [])]
+        room = 9 + 8 + (max(pw0) if pw0 else 0) + 18 + 6 + (tw(job, g.get('total', ''), sz + 1, True) + 24) + 4
+    x1 = min(W_ * 0.83, W_ - room)
     for t in ticks:
         T(job, B.fmtv(t, {'decimals': 0}), x0 - 6, sc(t), sz + 1, False, INK, align='r', key='axis')
     ln(job, [(x0, y_top - 6), (x0, y_base)], INK, 0.9, key='axis')
@@ -380,7 +397,7 @@ def draw_stack_demand_lines(job, spec):
         _stack(job, xs[i], bw, [s['values'][i] for s in Ser], sc, cols, sep=None)
         T(job, cats[i], xs[i] + bw / 2, y_base + 4, sz + 1.5, False, INK, valign='top', key='cat')
     for l_ in Lns:
-        C.line(job, [(xs[i] + bw / 2, sc(v)) for i, v in enumerate(l_['values'])], B.pen(l_['color'], 2.0), 'dline')
+        C.line(job, [(xs[i] + bw / 2, sc(v)) for i, v in enumerate(l_['values'])], B.pen(l_['color'], 2.0), 'series')
     g = spec.get('gaps')
     if g:
         li = n - 1
@@ -390,17 +407,25 @@ def draw_stack_demand_lines(job, spec):
         yb = sc(base_v)
         yt = sc(tots[li])
         xr = xs[li] + bw
-        xa = xr + 50
+        # the line gaps: arrows just right of the last column (never across its segments), each pill to the right of
+        # its arrow, a dotted leader from the line's end; the bracketed total gap further right
+        xg = xr + 9
+        lgs = g.get('lines', [])
+        pws = [tw(job, lg['label'], sz + 1, True) + 20 for lg in lgs]
+        xa = xg + 8 + (max(pws) if pws else 0) + 18
         ln(job, [(xr, yt), (xa + 4, yt)], INK, 0.75, key='gap')
         ln(job, [(xr, yb), (xa + 4, yb)], INK, 0.75, key='gap')
         B.tick_arrow(job, (xa, yb), (xa, yt + 0.5), '19B5F0', 1.2, 5, key='gap')
         if g.get('total'):
-            B.pill(job, xa, (yt + yb) / 2, g['total'], 'E3E3E3', sz + 1, True, INK, padx=12, h=20)
-        for lg in g.get('lines', []):
+            pt_ = tw(job, g['total'], sz + 1, True) + 24
+            B.pill(job, xa + 6 + pt_ / 2, (yt + yb) / 2, g['total'], 'E3E3E3', sz + 1, True, INK, padx=12, h=20)
+        for lg, pw_ in zip(lgs, pws):
             l_ = Lns[lg['line']]
             ye = sc(l_['values'][li])
-            B.tick_arrow(job, (cx, yb), (cx, ye), l_['color'], 1.2, 4.5, key='gap')
-            B.pill(job, cx, (yb + ye) / 2, lg['label'], lg.get('fill', 'FFFFFF'), sz + 1, True, INK, padx=10, h=20)
+            ln(job, [(cx, ye), (xg, ye)], l_['color'], 0.75, 'dot', key='lead')
+            B.tick_arrow(job, (xg, yb), (xg, ye), l_['color'], 1.2, 4.5, key='gap')
+            B.pill(job, xg + 6 + pw_ / 2, (yb + ye) / 2, lg['label'], lg.get('fill', 'FFFFFF'), sz + 1, True, INK,
+                   padx=10, h=20)
 
 
 # ================================================================================================= like 66
@@ -442,7 +467,7 @@ def draw_stack_line_inset(job, spec):
     lsc = C.Scale(lmin, lmax, H_ * 0.66, H_ * 0.215)
     pts = [(xs[i] + bw / 2, lsc(v)) for i, v in enumerate(lv)]
     B.smooth_line(job, pts, teal, 1.6)
-    curve = _sample_smooth(pts, 16)
+    curve = _sample_smooth(pts, 32)
     boxes = []
     for i in range(n):
         t_ = B.fmtv(tots[i], f)
@@ -460,6 +485,9 @@ def draw_stack_line_inset(job, spec):
         py_ = pts[i][1]
 
         def box_at(u, o):
+            if u in ('r', 'l'):                      # beside the point, for a point on a steep stretch
+                x0_ = px_ + o if u == 'r' else px_ - o - w_
+                return (x0_, py_ - ls * 0.375, x0_ + w_, py_ + ls * 0.375)
             if u:
                 return (px_ - w_ / 2, py_ - o - ls * 0.75, px_ + w_ / 2, py_ - o)
             return (px_ - w_ / 2, py_ + o, px_ + w_ / 2, py_ + o + ls * 0.75)
@@ -470,12 +498,17 @@ def draw_stack_line_inset(job, spec):
                 qq = (q[0] - 1, q[1] - pad, q[2] + 1, q[3]) if j < nbar else q
                 if bx_[0] < qq[2] and bx_[2] > qq[0] and bx_[1] < qq[3] and bx_[3] > qq[1]:
                     return True
-            return any(bx_[0] - 2.5 <= x <= bx_[2] + 2.5 and bx_[1] - 2.5 <= y <= bx_[3] + 2.5 for x, y in curve)
+            return any(bx_[0] - 4 <= x <= bx_[2] + 4 and bx_[1] - 4 <= y <= bx_[3] + 4 for x, y in curve)
         peak = i == 0 or i == n - 1 or v >= lv[i - 1] or v >= lv[i + 1]
         order = ([(True, 6)] if peak else [(False, 6), (True, 6)]) + [(True, 6), (False, 6), (True, 9), (True, 12),
                                                                    (False, 9), (True, 15), (True, 18), (True, 22)]
-        up, off = next(((u, o) for u, o in order if not hits(box_at(u, o), not u)), (True, 6))
-        T(job, t_, px_, py_ - off if up else py_ + off, ls, False, INK, valign='baseline' if up else 'top', key='lv')
+        order += [('r', 6), ('l', 6), ('r', 10), ('l', 10)]
+        up, off = next(((u, o) for u, o in order if not hits(box_at(u, o), u is False)), (True, 6))
+        if up in ('r', 'l'):
+            bx_ = box_at(up, off)
+            T(job, t_, bx_[0], py_, ls, False, INK, align='l', key='lv')
+        else:
+            T(job, t_, px_, py_ - off if up else py_ + off, ls, False, INK, valign='baseline' if up else 'top', key='lv')
         boxes.append(box_at(up, off))
     d = spec.get('drop')
     if d:
@@ -488,7 +521,7 @@ def draw_stack_line_inset(job, spec):
     ins = spec.get('inset')
     if ins:
         bx, by, bwid, bh = 2, 4, W_ * 0.585, H_ * 0.31
-        rect(job, (bx, by, bwid, bh), 'FFFFFF', line='9A9A9A', lw=0.9)
+        rect(job, (bx, by, bwid, bh), 'FFFFFF', line='9A9A9A', lw=0.9, key='ibox')
         T(job, ins['title'], bx + 6, by + 10, sz + 2, False, '8C8C8C', align='l', key='ins')
         nm = ins.get('names', ['Bars', 'Line'])
         lgx = bx + bwid * 0.58
@@ -510,7 +543,7 @@ def draw_stack_line_inset(job, spec):
             T(job, ic[i], ixs[i] + ibw / 2, ib + 2, sz, False, INK, valign='top', key='icat')
         ln(job, [(bx + 6, ib), (bx + bwid - 6, ib)], '7F7F7F', 0.9, key='ibase')
         for b in ins.get('breaks', []):
-            B.axis_break(job, ixs[b] + ibw + (ipt - ibw) / 2, ib, '7F7F7F', 0.75)
+            B.axis_break(job, ixs[b] + ibw + (ipt - ibw) / 2, ib - 3, '7F7F7F', 0.75)
         imin, imax = min(il), max(il)
         ilsc = C.Scale(imin, imax, by + bh * 0.36, by + bh * 0.25)
         ipts = [(ixs[i] + ibw / 2, ilsc(v)) for i, v in enumerate(il)]
@@ -560,7 +593,7 @@ EXAMPLES = {
         note={'text': 'Wrong timing'},
         side_note='For better timing, early backers and later producers need to work more closely, and sharp market and trend checks are needed'),
     'mini_stack_grid': dict(
-        title='Fuel use falls fast', subtitle='Fuel use and installed capacity by type', source=S,
+        title='Crude, gas and coal use falls fast', subtitle='Fuel use and installed capacity by type', source=S,
         kpis=[dict(big='+65%', text='solar capacity by 2050'), dict(big='+45%', text='land wind capacity by 2050'),
               dict(big='x4', text='sea wind capacity by 2050')],
         left=dict(title='Use of crude, gas and coal drops fast...', series=['Power', 'Plants', 'Homes', 'Farms', 'Transport'],
