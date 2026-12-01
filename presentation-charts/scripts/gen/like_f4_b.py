@@ -85,6 +85,26 @@ def draw_pyramid_table(job, spec):
     # brackets (lines first so the bands cover the connector parts)
     circles = []
     LC = '8EA9C1'
+    DRX = 16 + 2                                    # half width of a delta circle and a little air
+
+    def vseg(x, ya, yb_):
+        # a bracket's upright, drawn only in the gaps between the bands (the bands hide it, as on the liked page)
+        lo, hi = min(ya, yb_), max(ya, yb_)
+        cuts = sorted((by[k], bbot(k)) for k in range(len(bands)))
+        y_ = lo
+        for c0, c1 in cuts + [(hi, hi)]:
+            if c0 > y_ and min(c0, hi) - y_ > 0.5:
+                U.line(job, [(x, y_), (x, min(c0, hi))], LC, 0.9, key='brk')
+            y_ = max(y_, c1)
+            if y_ >= hi:
+                break
+
+    def hseg(xa, xb, y_, t=''):
+        # the bracket's floor, broken where its delta circle sits (4 pt clear of the circle's number)
+        m = (xa + xb) / 2
+        r_ = max(DRX, tw(t, 10, True) / 2 + 7)
+        U.line(job, [(xa, y_), (m - r_, y_)], LC, 0.9, key='brk')
+        U.line(job, [(m + r_, y_), (xb, y_)], LC, 0.9, key='brk')
     for br in spec.get('brackets', []):
         if br['band'] == 'total':
             continue
@@ -93,8 +113,9 @@ def draw_pyramid_table(job, spec):
         y_start = bbot(br.get('start_band', k))
         yb = y_end + 18
         xa, xb = cx(br['from_col']), cx(br['to_col'])
-        U.line(job, [(xa, y_start), (xa, yb), (xb, yb), (xb, y_start if br.get('start_band') is not None else y_end)],
-               LC, 0.9, key='brk')
+        vseg(xa, y_start, yb)
+        hseg(xa, xb, yb, bracket_text(br))
+        vseg(xb, yb, y_start if br.get('start_band') is not None else y_end)
         U.arrow(job, (xb, y_end + 8), (xb, y_end + 1), LC, 0.9, 4)
         circles.append(((xa + xb) / 2, yb, bracket_text(br)))
     for k, b in enumerate(bands):
@@ -130,7 +151,9 @@ def draw_pyramid_table(job, spec):
                 continue
             xa, xb = cx(br['from_col']), cx(br['to_col'])
             yb = ty + 30
-            U.line(job, [(xa, ty + 16), (xa, yb), (xb, yb), (xb, ty + 24)], LC, 0.9, key='brk')
+            U.line(job, [(xa, ty + 16), (xa, yb)], LC, 0.9, key='brk')
+            hseg(xa, xb, yb, bracket_text(br))
+            U.line(job, [(xb, yb), (xb, ty + 24)], LC, 0.9, key='brk')
             U.arrow(job, (xb, ty + 24), (xb, ty + 16), LC, 0.9, 4)
             U.ellipse(job, (xa + xb) / 2, yb, 16, 12, 'FFFFFF', '22B14C', 1.6, 'delta')
             T(job, bracket_text(br), (xa + xb) / 2, yb, 10, True, '333333', 'c', key='delta')
