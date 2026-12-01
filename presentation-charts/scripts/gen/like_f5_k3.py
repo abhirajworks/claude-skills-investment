@@ -368,7 +368,7 @@ def draw_wheel(job, spec):
             m = 40
             pts = [ept(ccy, R, b0 + (b1 - b0) * t / m) for t in range(m + 1)] + \
                   [ept(ccy, r, b1 - (b1 - b0) * t / m) for t in range(m + 1)]
-            U.P(job, pts, fill=col, key='seg')
+            U.P(job, pts, fill=col, key='sect')      # a diagram sector (no value), not a data bar
             segs.append((ss[j], ccy, b0, b1, col))
     # white gaps between segments (drawn over the ring, so nothing behind shows through)
     for sg, ccy, b0, b1, col in segs:
@@ -417,6 +417,20 @@ def draw_wheel(job, spec):
     for co in spec.get('callouts', []):
         sx, sy = slots.get(co.get('slot', 'tr'))
         sx, sy = max(0.0, min(W - bw, sx)), max(0.0, min(H - bh2, sy))
+        # a callout never sits on the ring: it moves out sideways until its nearest corner clears the ring by 6 pt
+        side = -1 if sx + bw / 2 < cx else 1
+        for _ in range(60):
+            hit = False
+            for ccy in (cy_t, cy_b):
+                nx, ny = min(max(cx, sx), sx + bw), min(max(ccy, sy), sy + bh2)
+                if (nx - cx) ** 2 + (ny - ccy) ** 2 < (R + 6) ** 2 and ((ccy == cy_t and ny <= ccy) or (ccy == cy_b and ny >= ccy)):
+                    hit = True
+            if not hit:
+                break
+            nsx = sx + side * 3
+            if nsx < 0 or nsx + bw > W:
+                break
+            sx = nsx
         U.rbox(job, (sx, sy, bw, bh2), 'E3E3E3', None, 0, key='co')
         ls = bh2 * 0.62
         _logo(job, co.get('logo', {}), sx + 8 + ls / 2, sy + bh2 / 2, ls)

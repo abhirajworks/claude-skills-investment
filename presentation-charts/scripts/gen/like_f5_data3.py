@@ -51,7 +51,7 @@ EXAMPLES['impact_chain'] = dict(
 
 # ------------------------------------------------------------------------------------------------ 21 wheel
 LIKES[21] = dict(
-    type='wheel', title='Partners can help the city stay dry',
+    type='wheel', title='Fast fixes and lasting fixes both keep homes dry',
     subtitle='Flood fixes for this season and for the years ahead', source=S, hub='drop',
     halves=[dict(name='Lasting fixes',
                  note='Lasting fixes that cut the source of street flooding need years of building work before they pay '
