@@ -124,7 +124,7 @@ def draw_breakout_reasons(job, spec):
     dark = spec.get('panel', '4A63E8')
     B.rbox(job, (0, 0, pw, H_), dark, radius=0.03, key='panel')
     tl = W(job, L['title'], pw - 70, sz + 2.5) + ([L['unit']] if L.get('unit') else [])
-    TL(job, tl, pw / 2, 14, sz + 2.5, False, 'FFFFFF', valign='top', key='lt')
+    TL(job, tl, pw / 2, 14, sz + 2.5, False, 'FFFFFF', valign='top', key='unit')
     w0 = tw(job, tl[0], sz + 2.5)
     _side_rules(job, pw / 2, 14 + B.pitch(job, sz + 2.5) * 0.62, w0, pw / 2 - 14, 'FFFFFF')
     vals = L['values']
@@ -141,8 +141,9 @@ def draw_breakout_reasons(job, spec):
         T(job, L['categories'][i], xs[i] + bw / 2, base + 14, sz + 0.5, False, 'FFFFFF', key='cat')
     ln(job, [(pw * 0.07, base), (pw * 0.93, base)], 'C9D2FA', 0.75, key='base')
     if L.get('growth') and n >= 2:
-        a = (xs[0] - 12, sc(vals[0]) - 22)
-        b = (xs[1] + bw + 6, sc(vals[1]) - 34)
+        # the arrow runs clear over both value labels (its head ends past the second bar)
+        b = (xs[1] + bw + 6, sc(vals[1]) - 9 - B.pitch(job, sz + 1.5) / 2 - 18)
+        a = (xs[0] - 12, min(sc(vals[0]) - 22, b[1] + 12))
         mid = ((a[0] + b[0]) / 2, a[1] - 7)
         P, Ty = B.smooth([a, mid, b], 0.6)
         C.path(job, [dict(pts=P, types=Ty, closed=False)], None, B.pen(ORANGE, 2.2), 'growth', kind='line')
@@ -162,7 +163,7 @@ def draw_breakout_reasons(job, spec):
     ln(job, [(rx + 26, 24), (rx + 26, 30)], BL, 0.75, key='rule')
     segs = spec['segments']
     tot = sum(s_['value'] for s_ in segs) or 1
-    cbx, cbw = rx + 40, 62
+    cbx, cbw = rx + 40, max(62.0, W_ * 0.085)
     ctop, cbase = H_ * 0.31, H_ - 30
     colh = cbase - ctop
     seg_c = spec.get('segment_colors', [BL, BL_L, 'BDBDBD'])
@@ -176,7 +177,7 @@ def draw_breakout_reasons(job, spec):
     nr = len(reasons)
     r_top, r_bot = 46, H_ - 26
     rp = (r_bot - r_top) / nr
-    ring_x = rx + 190
+    ring_x = cbx + cbw + max(110.0, W_ * 0.12)
     box_x0, box_x1 = ring_x + 4, W_ - 112
     fan_c = spec.get('fan_colors', ['3D63F0', 'C2CBFA', 'E3E3E3'])
     for g in spec.get('groups', []):
@@ -203,7 +204,8 @@ def draw_breakout_reasons(job, spec):
         cy = r_top + rp * i + rp / 2
         rr = min((rp - 10) / 2 + 1, 19)
         bh = min(rp - 10, 2 * rr + 4)
-        rect(job, (box_x0, cy - bh / 2, box_x1 - box_x0, bh), 'FFFFFF', line=BL, lw=0.75)
+        bx0 = ring_x + rr + 2                    # the frame starts at the ring's edge, clear of its share
+        rect(job, (bx0, cy - bh / 2, box_x1 - bx0, bh), 'FFFFFF', line=BL, lw=0.75, key='card')
         B.ring_value(job, ring_x, cy, rr, r['value'] / 100.0, BL, 'B4C2FA', 4.0)
         T(job, B.fmtv(r['value'], {'suffix': '%'}), ring_x, cy, sz + 2, False, BL, key='rv')
         TL(job, W(job, r['text'], box_x1 - ring_x - rr - 14, sz + 0.5), ring_x + rr + 7, cy, sz + 0.5, False, '333333', align='l',
