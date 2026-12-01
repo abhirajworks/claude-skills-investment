@@ -264,7 +264,7 @@ def draw_trend_arrow_panels(job, spec):
         for i in range(n):
             C.line(job, [(sx(i), bot), (sx(i), bot - 3)], pen('595959', 0.5), 'mt')
             yr = st0 + i
-            if i == 0 or i == n - 1 or (yr % 5 == 0 and n - 1 - i >= 3):
+            if i == 0 or i == n - 1 or (yr % 5 == 0 and n - 1 - i >= 3 and i >= 3):     # no round year crowding the ends
                 lab = str(yr) if (i == 0 or i == n - 1 or yr % 100 == 0) else '%02d' % (yr % 100)
                 tx(job, lab, sx(i), bot + 9, 9, INK, align='c', key='xl')
         C.line(job, [(sx(i), sy(v)) for i, v in enumerate(vals)], pen(navy, 1.75), 'ser')

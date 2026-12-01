@@ -405,9 +405,9 @@ def _flag(job, x, y, w, h, flag):
     n = len(cols)
     for k, c in enumerate(cols):
         if flag.get('dir', 'h') == 'h':
-            U.rect(job, (x, y + k * h / n, w, h / n + 0.1), c, 'flag')
+            U.rect(job, (x, y + k * h / n, w, h / n + 0.1), c, 'flagtile')
         else:
-            U.rect(job, (x + k * w / n, y, w / n + 0.1, h), c, 'flag')
+            U.rect(job, (x + k * w / n, y, w / n + 0.1, h), c, 'flagtile')
     if flag.get('dot'):
         U.circle(job, x + w * 0.5, y + h * 0.5, h * 0.22, flag['dot'], key='flag')
 
@@ -512,9 +512,11 @@ def draw_dot_timeline(job, spec):
         cy = y0 + (i + 0.5) * rp
         fh = min(rp * 0.56, 14.0)
         _flag(job, 0, cy - fh / 2, fh * 1.5, fh, r.get('flag', {}))
-        T(job, r['name'], max(nx + 2, fh * 1.5 + 9), cy, fs, False, '111111', key='name')
+        nx_ = max(nx + 2, fh * 1.5 + 9)
+        nl_ = wrap(r['name'], fs, bx0 - 8 - nx_)        # a long market name wraps before the bars
+        TL(job, nl_[:2], nx_, cy, fs, False, '111111', 'l', key='name')
         x = bx0
-        bh = rp * 0.66
+        bh = min(rp * 0.62, 0.30 * 72)                 # as thick as the liked page's rows, inside the row cap
         for k, v in enumerate(r.get('bars', [])):
             w = (bx1 - bx0) * v / bmax
             U.rect(job, (x, cy - bh / 2, w, bh), bcol[k % len(bcol)], 'bar')

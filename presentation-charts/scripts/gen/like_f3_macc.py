@@ -64,7 +64,7 @@ def draw_cost_curve(job, spec):
     # ---------------------------------------------------------------- scales
     vals = [i['cost'] for i in items]
     ticks = spec.get('ticks') or C.nice_ticks(min(vals), max(max(vals), 0), 10)
-    ax = 30
+    ax = max(30, max(tw(job, _f(t), 9.5) for t in ticks) + 8)   # room for the widest tick (drawn at the axis label size)
     xe = W - spec.get('right_room', 92)
     ptop = frame_top + spec.get('plot_top', 28)
     pbot = frame_top + spec.get('plot_bottom', 186)

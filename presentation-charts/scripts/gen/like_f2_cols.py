@@ -806,6 +806,7 @@ def draw_reduction_bridge(job, spec):
     T(job, fmt(start['value'], f), lefts[0] + bw / 2, (Y(start['value']) + yb) / 2, s, align='c', valign='middle', key='val')
     lvl = start['value']
     nb = None
+    step_bots = []
     ires = len(steps) + 1
     a1x = lefts[ires] - 9
     ln(job, [(lefts[0] + bw, Y(lvl)), (a1x, Y(lvl))], dpen, 'conn')
@@ -813,13 +814,18 @@ def draw_reduction_bridge(job, spec):
         nl = lvl - st_['value']
         ya, yb_ = Y(lvl), Y(nl)
         box(job, (lefts[i], ya, bw, max(yb_ - ya, 2)), light, None, 'step')
+        step_bots.append((lefts[i], lefts[i] + bw, max(yb_, ya + 2)))
         sub = st_.get('sub')
         if sub:
             sh = max(sub * k, lh(sty(job, 9, bold=True)) + 3)      # tall enough to hold its figure
             box(job, (lefts[i], yb_ - sh, bw, sh), navy, None, 'sub')
             T(job, fmt(sub, f), lefts[i] + bw / 2, yb_ - sh / 2, sty(job, 9, bold=True, color='FFFFFF'), align='c',
               valign='middle', key='sub')
-            T(job, fmt(st_['value'], f), lefts[i] + bw / 2, (ya + yb_ - sh) / 2, s, align='c', valign='middle', key='val')
+            if yb_ - sh - ya < lh(s) + 3:              # no room over the sub block: the figure sits above the step
+                T(job, fmt(st_['value'], f), lefts[i] + bw / 2, ya - 4, s, align='c', valign='baseline', key='val')
+            else:
+                T(job, fmt(st_['value'], f), lefts[i] + bw / 2, (ya + yb_ - sh) / 2, s, align='c', valign='middle',
+                  key='val')
             nb = (i, yb_)
         else:
             if yb_ - ya < lh(s) + 3:                # a step too short for its figure: the figure sits above it
@@ -866,6 +872,14 @@ def draw_reduction_bridge(job, spec):
         nh = len(nlines) * lh(sn) + 14
         nx = lefts[i] - sw * 0.15
         ny = max(ysub + 26, Y(start['value'] * 0.62))
+        # the note keeps below every step it reaches under; if a deep step leaves no room, it narrows to its own slot
+        under = lambda x0_, x1_: max([b_ for a_, c_, b_ in step_bots if a_ < x1_ and c_ > x0_] + [ysub])
+        if max(ny, under(nx, nx + nw) + 10) + nh > yb - 8:
+            nw = sw * 0.98
+            nx = lefts[i] - (sw - bw) / 2
+            nlines = W(job, note['text'], nw - 14, sn)
+            nh = len(nlines) * lh(sn) + 14
+        ny = max(ny, under(nx, nx + nw) + 10)
         ny = min(ny, yb - nh - 8)
         cxn = lefts[i] + bw / 2
         ln(job, [(cxn, ysub), (cxn, ny)], pen('808080', 1.4), 'lead')
