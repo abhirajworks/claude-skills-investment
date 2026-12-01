@@ -199,15 +199,18 @@ def draw_funnel_steps(job, spec):
             U.rbox(job, (bx + bw / 2 - tw / 2, cy - th / 2, tw, th), cap_c, 'FFFFFF' if hc < th * 0.6 else None, 0,
                    0.5, key='captag')
             C.text(job, lbl, bx + bw / 2, cy, s_tag, align='c', valign='middle', key='captag')
+            # the elbow leaves from over the cap and its tag, not through them
+            tag_top = min(by - hc, cy - th / 2)
+            tops[0] = (bx, tag_top, h + (by - tag_top))
         for k in range(len(steps) - 1):
             (ax, ay, ah), (bx2, by2, bh2) = tops[k], tops[k + 1]
             # the elbow leaves the top of one column and lands on the top of the next: it never runs inside a bar
             yh = min(ay, by2) - spec.get('elbow_rise', 14.0)
             sx, ex = ax + bw * 0.5, bx2 + bw * 0.5
-            U.elbow_arrow(job, [(sx, ay - 1), (sx, yh), (ex, yh), (ex, by2 - 0.5)], arr_c, lw=1.9, hl=5.5, hw=4.0,
+            U.elbow_arrow(job, [(sx, ay - 4.5), (sx, yh), (ex, yh), (ex, by2 - 0.5)], arr_c, lw=1.9, hl=5.5, hw=4.0,
                           key='elbow')
             if spec.get('yes_word', 'Yes'):
-                C.text(job, spec.get('yes_word', 'Yes'), (sx + ex) / 2, yh - 3.5, s9, align='c', valign='baseline',
+                C.text(job, spec.get('yes_word', 'Yes'), (sx + ex) / 2, yh - 6, s9, align='c', valign='baseline',
                        key='yes')
             ratio = steps[k + 1].get('ratio', round(100.0 * steps[k + 1]['value'] / steps[k]['value']))
             C.text(job, '%g%%' % ratio, ex + 6, yh - 1, s_ratio, align='l', valign='bottom' if False else 'baseline',

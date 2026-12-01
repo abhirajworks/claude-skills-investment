@@ -53,7 +53,7 @@ EXAMPLES['ecosystem'] = dict(
 _q = ['Do you *plan* to sell to buyers in another country?', 'Have you *pitched* yet?',
       'Have you *closed* one export order?']
 LIKES[10] = dict(
-    type='funnel_steps', title='Brazilian makers export less often', subtitle='Share of makers at each step to a first export order',
+    type='funnel_steps', title='Brazil closes fewer export orders', subtitle='Share of makers at each step to a first export order',
     source=S, yes_word='Sim',
     groups=[dict(name='Brazil', flag=dict(type='diamond', colors=['229E45', 'F8E509', '2B49A3']),
                  steps=[dict(label=_q[0], value=91), dict(label=_q[1], value=76, big=True),
