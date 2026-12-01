@@ -58,8 +58,21 @@ def shift(h, target):
     return _hex(*colorsys.hls_to_rgb(th, (lo + hi) / 2, s))
 
 
+def brand_of(brand):
+    """the brand's hues: the table above, else its own brand.json (any brand folder the user adds works)."""
+    if brand in BRANDS:
+        return BRANDS[brand]
+    import json
+    import os
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendor", "presentations", "brands", brand, "brand.json")
+    j = json.load(open(p, encoding="utf-8"))
+    f = j.get("fonts", {})
+    return dict(main=j["primary"]["base"], accent=j.get("accent", {}).get("base", j["primary"]["base"]), exact={},
+                font=f.get("body", "Calibri"), title_font=f.get("title", f.get("body", "Calibri")))
+
+
 def rebrand_pptx(path, brand):
-    b = BRANDS[brand]
+    b = brand_of(brand)
     cache = {}
     prs = Presentation(path)
     n = 0

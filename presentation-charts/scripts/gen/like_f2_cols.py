@@ -16,7 +16,7 @@ def _uplift_group(job, g, gi, bx0, bl, yb, k, f, acc, basec, dark, lit, st):
     bars = g['bars']
     m = len(bars)
     pitch = bl / m
-    bw = pitch * 0.64
+    bw = C.CS.bar_width(pitch) if C.CS.ACTIVE['scale'] else pitch * 0.64
     ln(job, [(bx0, yb), (bx0 + bl, yb)], pen('A6A6A6', 1.25), 'base')
     tops = []
     for bi, b in enumerate(bars):
@@ -127,14 +127,17 @@ def draw_uplift_pairs(job, spec):
     lw = (max(tw(l, s_ax) for l in ax_lines) + 12) if ax_lines else 10
     gx0 = X0 + lw
     gw = (Wd - gx0 - (Wd * 0.01 if panel else 0)) / n
-    y = H * 0.13 if panel else 0
+    y = (H * 0.04 if C.CS.ACTIVE['scale'] else H * 0.13) if panel else 0
     if spec.get('heading'):
         hl = W(job, spec['heading'], (Wd - X0) * 0.62, s_head)
         TL(job, hl, X0 + (Wd - X0) / 2 + lw * 0.35, y, s_head, align='c', valign='top', key='head')
         y += len(hl) * lh(s_head) + 10
     gnames = [W(job, g['name'], gw * 0.7, s_grp) for g in groups]
     gn_h = max(len(g) for g in gnames) * lh(s_grp)
-    if panel:
+    if panel and C.CS.ACTIVE['scale']:     # drawn for its box: the bars take the height the labels leave
+        yb = H - 6 - gn_h - 4 - lh(s_cat) - 8
+        hmax = (yb - y) - 14 - 9 - 28 * 1.3 - 26
+    elif panel:
         yb = H * 0.68
         hmax = min(H * 0.25, (yb - y) - 14 - 9 - 28 * 1.2 - 20)
     else:
@@ -168,10 +171,31 @@ def _cross(job, cx, cy, r, key='cross'):
     poly(job, pts, 'E8E8E8', pen('3A3A3A', 0.9), key)
 
 
+def _factors(job, spec, fac, lines, cx, nb, bw, sw, badge_c):
+    """two factors side by side under a column: bold italic number, label lines under it; a cross between them when
+    they multiply (factor_join 'x'). nb = baseline of the numbers."""
+    sv = sty(job, 11.5, bold=True, italic=True, color=badge_c)
+    sl = sty(job, 11)
+    gap = sw * 0.25 if C.CS.ACTIVE['scale'] else bw * 0.6
+    if spec.get('factor_join', 'x') == 'x':
+        _cross(job, cx, nb - 11 * 0.36 + lh(sl) * 0.45, 9.0)
+    for side, fc, ls in zip((-1, 1), fac[:2], lines):
+        fx = cx + side * gap
+        vt = fmt(fc['value'])
+        T(job, vt, fx, nb, sv, align='c', valign='baseline', key='fval')
+        if fc.get('sup'):
+            T(job, fc['sup'], fx + tw(vt, sv) / 2 + 0.5, nb - 4, sty(job, 6.5, bold=True, italic=True, color=badge_c),
+              align='l', valign='baseline', key='fsup')
+        TL(job, ls, fx, nb + lh(sl), sl, align='c', valign='baseline', key='flab')
+
+
 def draw_bridge_factors(job, spec):
     """start {label, value}, steps [{label, value (negative = fall), factors?: [{value, label, sup?}]}], end {label},
     heading, y_title, note {lead, text, detail, under}. A three column bridge with a bracket and a badge with the change,
-    a funnel under the step that opens into 'A x B' factors, and a note box tied to a detail line."""
+    a funnel under the step that opens into 'A x B' factors, and a note box tied to a detail line.
+    factor_join: 'x' (default, the factors multiply), or 'none' (two facts side by side, no cross). end.factors puts
+    the factors under the end column. Factors never cross a bar or the axis: when the room under the step bar is too
+    small, they move into a reserved row under the category labels."""
     Wd, H = job.w_pt, job.h_pt
     f = spec.get('format', {'decimals': 0})
     green = spec.get('color', '5BAD84')
@@ -213,9 +237,31 @@ def draw_bridge_factors(job, spec):
     fn = spec.get('footnote')
     s_fn = sty(job, 8)
     fn_lines = W(job, fn, Wd - 4, s_fn) if fn else []
-    yb = H - 4 - det_h - cat_h - 8 - (len(fn_lines) * lh(s_fn) + 6 if fn_lines else 0)
-    if spec.get('plot_frac'):
-        yb = min(yb, ytop + H * spec['plot_frac'])
+    sv_ = sty(job, 11.5, bold=True, italic=True)
+    sl_ = sty(job, 11)
+    fac_cols = [(i, st_['factors']) for i, st_ in enumerate(steps, 1) if st_.get('factors')]
+    if end.get('factors'):
+        fac_cols.append((n - 1, end['factors']))
+    fac_lines = {i: [Wbal(job, fc['label'], sw * 0.44, sl_) for fc in fac[:2]] for i, fac in fac_cols}
+    fac_h = {i: lh(sv_) + max(len(l) for l in ls) * lh(sl_) + 10 for i, ls in fac_lines.items()}
+    yb0 = H - 4 - det_h - cat_h - 8 - (len(fn_lines) * lh(s_fn) + 6 if fn_lines else 0)
+    if spec.get('plot_frac') and not C.CS.ACTIVE['scale']:      # drawn for its box: the plot fills the height
+        yb0 = min(yb0, ytop + H * spec['plot_frac'])
+    # factors under a step bar need room between the bar's foot and the axis; if there is not enough, or the factors
+    # belong to the end column, they go in a reserved row under the category labels
+    below = set()
+    lv_ = start['value']
+    for i, st_ in enumerate(steps, 1):
+        lo_ = min(lv_, lv_ + st_['value'])
+        lv_ += st_['value']
+        if i in fac_h:
+            room = lo_ / ticks[-1] * (yb0 - ytop)
+            if room < fac_h[i] + 24:
+                below.add(i)
+    if end.get('factors'):
+        below.add(n - 1)
+    row_h = max([fac_h[i] for i in below] + [0])
+    yb = yb0 - (row_h + 6 if row_h and row_h > det_h else 0)
     if fn_lines:
         TL(job, fn_lines, 0, H - 1, s_fn, align='l', valign='bottom', key='footnote')
     sc = C.Scale(0, ticks[-1], yb, ytop)
@@ -230,7 +276,7 @@ def draw_bridge_factors(job, spec):
     ln(job, [(ax, yb), (pr, yb)], gp, 'axis')
     for i in range(n + 1):
         ln(job, [(ax + sw * i, yb), (ax + sw * i, yb + 4)], gp, 'tick')
-    bw = sw * 0.63
+    bw = C.CS.bar_width(sw) if C.CS.ACTIVE['scale'] else sw * 0.63
     cxs = [ax + sw * (i + 0.5) for i in range(n)]
     tops = []
     # start bar
@@ -249,27 +295,17 @@ def draw_bridge_factors(job, spec):
         T(job, fmt(abs(st_['value']), f), cxs[i], ya - 4, s, align='c', valign='baseline', key='val')
         tops.append(ya - 4 - 9 * 0.74)
         fac = st_.get('factors')
-        if fac:
+        if fac and i not in below:
             ft = yb_ + 6
-            fh = (yb - yb_) * 0.2
+            fh = max((yb - yb_) * 0.2, 10) if (yb - yb_) * 0.2 < fac_h[i] else (yb - yb_) * 0.2
+            fh = min(fh, max(8, (yb - yb_) - fac_h[i] - 12))
             tipx = cxs[i] + bw * 0.03
             L, R = cxs[i] - bw / 2 + bw * 0.04, cxs[i] + bw / 2 + bw * 0.04
             # one funnel, one gradient: a thin green lip at the top fading to white, then to grey at the tip
             fsh = poly(job, [(L, ft), (R, ft), (tipx, ft + fh)], 'D0D0D0', None, 'funnel')
             grad(fsh, [(0, '6F9C8C'), (0.12, 'A9C4BA'), (0.38, 'F7F8F8'), (0.55, 'E2E2E2'), (1, 'ABABAB')], 90)
-            sv = sty(job, 11.5, bold=True, italic=True, color=badge_c)
-            sl = sty(job, 11)
-            nb = ft + fh + 22                       # baseline of the factor numbers
-            cy = nb - 11 * 0.36 + lh(sl) * 0.45     # the X sits level between the numbers and the first label line
-            _cross(job, tipx, cy, 10.5)
-            for side, fc in zip((-1, 1), fac[:2]):
-                fx = tipx + side * bw * 0.6
-                vt = fmt(fc['value'])
-                T(job, vt, fx, nb, sv, align='c', valign='baseline', key='fval')
-                if fc.get('sup'):
-                    T(job, fc['sup'], fx + tw(vt, sv) / 2 + 0.5, nb - 4, sty(job, 6.5, bold=True, italic=True, color=badge_c),
-                      align='l', valign='baseline', key='fsup')
-                TL(job, Wbal(job, fc['label'], bw * 0.78, sl), fx, nb + lh(sl), sl, align='c', valign='baseline', key='flab')
+            _factors(job, spec, fac, fac_lines[i], tipx, ft + fh + 6 + lh(sv_) * 0.8, bw, sw, badge_c)
+        lvl = nl
         lvl = nl
     ie = n - 1
     ya, _ = bar(ie, 0, endv)
@@ -291,6 +327,11 @@ def draw_bridge_factors(job, spec):
     # category labels
     for i in range(n):
         TL(job, cat_lines[i], cxs[i], yb + 7, s_cat, align='c', valign='top', key='cat')
+    for i in sorted(below):                    # the reserved row under the labels: a small pointer, then the factors
+        fac = end['factors'] if i == n - 1 else steps[i - 1]['factors']
+        ty = yb + 7 + cat_h + 3
+        poly(job, [(cxs[i] - 7, ty + 6), (cxs[i] + 7, ty + 6), (cxs[i], ty)], 'BFBFBF', None, 'tri')
+        _factors(job, spec, fac, fac_lines[i], cxs[i], ty + 10 + lh(sv_) * 0.8, bw, sw, badge_c)
     if note:
         u = note.get('under', 0)
         ty = yb + 7 + cat_h + 3
@@ -306,7 +347,7 @@ def draw_bridge_factors(job, spec):
         words = (note.get('lead', 'Note') + ': ' + note.get('text', '')).split()
         nl_ = C.wrap(' '.join(words), sn, bwid - 8)
         bh = len(nl_) * lh(sn) + 8
-        by = min(max(dmid - bh / 2, yb + 7 + cat_h * 0.5), H - bh - 1)
+        by = min(max(dmid - bh / 2, yb + 7 + cat_h * 0.5), H - bh - 1 - (len(fn_lines) * lh(s_fn) + 6 if fn_lines else 0))
         outline(job, (1, by, bwid, bh), pen('000000', 0.75, 'dash'), 'note')
         lead = note.get('lead', 'Note')
         for li, line_ in enumerate(nl_):

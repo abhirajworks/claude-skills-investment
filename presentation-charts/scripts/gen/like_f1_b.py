@@ -82,7 +82,7 @@ def draw_profile_cards(job, spec):
             val = cd['rows'][ri]
             if r['kind'] == 'bullets':
                 bx, by, bw_, bh = x + 7, y + 5, cw - 14, h - 12
-                rect(job, (bx, by, bw_, bh), 'F7FBFA', line='D7DF4E', lw=1.75)
+                rect(job, (bx, by, bw_, bh), 'F7FBFA', key='box', line='D7DF4E', lw=1.75)
                 ty = by + 6
                 for b in val:
                     bl = W(job, b, bw_ - 28, sz + 1.5)

@@ -77,6 +77,30 @@ output faster is the failure they exist to stop.
    never on a page of its own. If `presentation-slides` is not installed, say so and stop: do not build a deck of
    plain chart pages.
 
+## One type scale, one bar rule, one colour rule (every chart form)
+
+Every chart form is drawn for the box it will sit in, at its final size. Nothing is drawn small and stretched later.
+The numbers live in one file, `scripts/gen/chart_style.py`, and the checker reads the same file.
+
+- **Type scale (points on a 13.33 x 7.5 in slide).** Chart heading 14 or more. Category and axis labels 11 to 12.
+  Value labels 11 to 12 and always bold. Notes 9 to 10. No text on a chart below 9.
+- **Bars.** A column is about 62% of its slot, never wider than 1.45 in or thinner than 0.3 in. A sideways bar is
+  about 62% of its row, at most 0.55 in thick. When few bars hit the cap, they move closer and stay centred.
+- **Colours.** Pass the brand: `--brand-colors MAIN,ACCENT,DARK`. The main data colour becomes the brand colour.
+  Other series become shades of it, apart from each other. Reds and oranges become the accent. Greys stay grey.
+  No red, yellow or green signal colours unless the brand has them.
+- **Labels and marks.** A value label that does not fit its bar or segment moves just beside it, or is left out.
+  Text on a dark fill turns white. Arrows, brackets and icons never cross a bar.
+- **Draw for a box:** `extra_make.py spec.json --out x.pptx --box 0.29,1.22,13.12,6.78 --brand-colors 722EB7,2A0F47,2A0F47 --check`.
+  `deck.py` in presentation-slides does this for every chart slide that gives a `"spec"`.
+
+### The geometry check
+`--check` runs `presentation-slides/tool/geocheck.py` on the shapes (not on a picture). It prints each fault per
+slide, and `DECK CLEAN` only when there are none. It blocks: TEXT OVERLAP, TEXT ON EDGE (a label half on a bar),
+LINE ON MARK (an arrow, bracket or icon on a bar), LINE ON TEXT, SMALL TEXT (under 9 pt), VALUE NOT BOLD,
+OFF PALETTE, LOW CONTRAST, SMALL CHART (the chart uses under 70% of its box, or its data under 20%), FAT BAR,
+THIN BAR and OFF PAGE. Fix the spec or pick another form until it is clean.
+
 ## The chart library and the gallery: 290 example slides (use them)
 - **Chart library: `reference/chart-library.pdf`** (46 pages). Page 2 lists the 25 chart types with the page of each;
   each type has one section: what it shows, how to tell it from its neighbour, the data it needs, and every gallery slide

@@ -181,6 +181,13 @@ def fill(a):
             if snip and any(t.startswith(snip) or snip in t for t in mine) and ln not in notes:
                 notes.append(ln.strip())
     print("built", final)
+    # the geometry check on the shapes: text over text, text under 9 pt, text off the page (geocheck.py)
+    from geocheck import check_slide
+    from pptx import Presentation as _P
+    _d = _P(final)
+    for g in check_slide(_d.slides[0], _d.slide_width / 12700.0, _d.slide_height / 12700.0, chart=False):
+        if g not in notes:
+            notes.append(g)
     png = None
     if not a.no_render:
         rr = subprocess.run([sys.executable, os.path.join(HERE, "render_check.py"), "--pptx", final, "--dpi", "150"],

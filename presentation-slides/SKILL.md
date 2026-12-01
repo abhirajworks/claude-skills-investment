@@ -267,31 +267,35 @@ of the shape it was drawn for: a breakout column needs four or more parts of sim
 most of the whole, it shows almost nothing; use a bridge or plain ranked bars); a growth arrow needs three or more
 periods; an insight panel needs three points that each add something the chart does not show.
 
-Build the form with `presentation-charts`, then add it to `deck.json`:
+Give the form's spec to `deck.json`. `deck.py` then draws the chart for the slide: presentation-charts draws it
+straight into the content band, in the brand's colours, on its one type scale and bar rule. Nothing is scaled,
+slimmed or moved afterwards.
 
 ```
-{"chart": "charts/revenue.pptx", "name": "c01_revenue", "tracker": "Financials",
+{"spec": "charts/revenue.json", "name": "c01_revenue", "tracker": "Financials",
  "title": "Revenue grew about 80% a year to Rs 132 Cr in FY26",
  "source": "Source: ...", "so_what": "optional, one line"}
 ```
 
-`deck.py` places the chart page on the brand template at full size, as the designed page it is: the chart's own
-title, subtitle and source give way to the message title, tracker and source line; everything else (the chart,
-its heading, notes, call-outs, insight panel) is kept as drawn and scaled into the content band. A part that runs
-the full height of the page, like an insight panel, is trimmed to the band so it clears the template title and
-logo; a full-height insight panel at the right edge bleeds to the top, right and bottom edges, keeps its text as
-drawn, and the title stops before it (for a short panel, set `"insights": {"size": 14, "title_size": 20, "gap":
-28, "valign": "middle"}` in the form's spec so its text fills the panel). The chart's main bars take the brand
-colour, so title and chart share one blue. Chart slides are brought to the sizes of real consulting chart pages: bars at most 45% of their slot and 0.75 in
-wide (`"bar_max_in"` to change), waterfall connectors re-joined to the slimmer bars, the title at 26 pt
-(`"title_pt"`), the chart heading at 16 pt bold in one line, numbers at 13 to 14 pt and labels at 12 pt; notes
-keep their drawn size. Never ship fat bars or small headings: compare the slide with the reference page.
-`"estimate": [3]` gives a plan or forecast bar a pale tint so it does
-not read as a result; `"no_legend": true` drops the legend of a one-series chart. `highlight` and `accent`
-(category numbers from 0) recolour a plain gallery chart: the lit category in the brand colour, the rest grey,
-losses in the accent. `SMALL LABELS` means the chart had to shrink: give it fewer
-categories or a shorter footnote. Look at every chart slide next to the form's picture in the chart library; it
-must hold up beside the page it was copied from.
+The spec is the form's JSON (`extra_make.py --form N` gives one to fill), as a file or written inline. The chart's
+own title and source give way to the slide's message title, tracker and source line. A full-height insight panel at
+the right edge bleeds to the page edges and the title stops before it. `"bleed"` in a spec is ignored in a deck,
+because a deck page has its title. `"estimate": [2]` gives a plan or forecast bar a pale tint and a tag, so it does
+not read as a result.
+
+The type scale, bar rule and colour rule are in presentation-charts `scripts/gen/chart_style.py`: chart heading 14 pt
+or more, labels 11 to 12 pt, values 11 to 12 pt bold, notes 9 pt or more; columns about 62% of their slot, at most
+1.45 in; brand shades only.
+
+An older `"chart": "x.pptx"` entry (a chart page made elsewhere) is still placed, but it is a scaled copy: when its
+scale is off by more than 10% the slide is flagged `SCALED COPY`. Give the spec instead.
+
+**The geometry check.** `deck.py` and `fill.py` run `tool/geocheck.py` on every slide's shapes. A slide is `CLEAN`,
+and the deck `DECK CLEAN`, only when it finds no text overlap, no label half on a bar, no arrow or icon on a bar,
+no line through text, no text under 9 pt, no value that is not bold, no colour outside the brand, no low contrast
+text, no chart lost in its box and no bar wider or thinner than the caps. Run it alone with
+`python tool/geocheck.py deck.pptx --brand <brand>`. Look at every chart slide next to the form's picture in the
+chart library as well; the check does not replace the look.
 
 ## The eight design moves
 

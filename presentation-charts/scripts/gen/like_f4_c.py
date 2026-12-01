@@ -1,4 +1,5 @@
 """F4 kinds, part C: nested_circles (like 63), heat_grid (like 64), barrier_matrix (like 69), bar_table (like 70)."""
+import common as C
 import like_f4_util as U
 from like_f4_util import T, TL, tw, wrap, pitch
 
@@ -14,6 +15,8 @@ def draw_nested_circles(job, spec):
     suf = spec.get('format', {}).get('suffix', '%')
     cols = spec.get('circle_colors', ['06A6B1', '8BA6B5', 'B6B28A'])
     rad = spec.get('radii', [1.0, 0.52, 0.19, 0.1][:len(circ)])
+    if rad == 'area':                                 # circles drawn to scale: area in proportion to the value
+        rad = [(c['value'] / float(circ[0]['value'])) ** 0.5 for c in circ]
     hb_ = 22.0
     if spec.get('heading'):
         ls = wrap(spec['heading'], 12.5, min(W * 0.36, W * 0.3 - 12), True)
@@ -64,7 +67,7 @@ def draw_nested_circles(job, spec):
     bx0, bx1 = W * 0.73, W
     y0 = 24.0
     pit = (H - y0) / len(bars)
-    bh = min(pit * 0.72, 20)
+    bh = C.CS.bar_width(pit, 'row') if C.CS.ACTIVE['scale'] else min(pit * 0.72, 20)
     U.line(job, [(bx0 - 2, y0), (bx0 - 2, H)], 'D9D9D9', 0.75)
     s = 9.6
     while s > 6.5 and any(len(wrap(b['name'], s, bx0 - rx0 - 8)) > 2 for b in bars):

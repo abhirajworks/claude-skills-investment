@@ -37,6 +37,7 @@ if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 from paths import PROTO                        # noqa: E402  user rule: decks and renders only under PROTO
 import fonts as F                              # noqa: E402
+import chart_style as CS                       # noqa: E402  the one type scale, bar rule and colour rule
 import rebuild as RB                           # noqa: E402  (primitives and the calibrated text box: add_rect/add_path/add_label)
 import gen_marimekko as GM                     # noqa: E402  (total_origin_gap)
 from lxml import etree                         # noqa: E402
@@ -321,12 +322,18 @@ class TextStyle:
     italic: bool = False
     underline: bool = False
     color: str = '000000'
+    fixed: bool = False          # True: size is final (already on the type scale), never snapped again
 
     def but(self, **kw):
         s = copy.copy(self)
         for k, v in kw.items():
             setattr(s, k, v)
         return s
+
+
+def _sz(st):
+    """the size a string is measured and drawn at: the form's size on the type scale (chart_style.snap)."""
+    return st.size if st.fixed else CS.snap(st.size)
 
 
 def _face(st):
@@ -336,19 +343,20 @@ def _face(st):
 def text_width(s, st):
     """GDI+ advance of s in pt (fonts.advance; the drawn PowerPoint width is corrected by the per-font spc fit)."""
     try:
-        return F.advance(s, _face(st), st.size, st.bold, st.italic)
+        return F.advance(s, _face(st), _sz(st), st.bold, st.italic)
     except Exception:
-        return len(s) * st.size * 0.55
+        return len(s) * _sz(st) * 0.55
 
 
 def metrics(st):
     """(pad, ascent, descent) in pt for the style: GDI+ pad 1/6 em, usWinAscent/Descent."""
-    pad, asc, _, _ = RB.text_anchor(_face(st), st.size)
+    z = _sz(st)
+    pad, asc, _, _ = RB.text_anchor(_face(st), z)
     try:
         d = F.win_metrics(_face(st), (1 if st.bold else 0) | (2 if st.italic else 0))[1]
     except Exception:
         d = 0.212
-    return pad * st.size, asc * st.size, d * st.size
+    return pad * z, asc * z, d * z
 
 
 # Line pitch of a wrapped / multi-line label in em, measured on the 290 full specs (consecutive lines of one block,
@@ -361,7 +369,7 @@ PITCH_EM = {'ARIAL': 1.1172, 'CENTURY GOTHIC': 1.1914, 'CALIBRI': 1.2207, 'VERDA
 def line_pitch(st):
     p = PITCH_EM.get(_face(st))
     if p:
-        return p * st.size
+        return p * _sz(st)
     _, a, d = metrics(st)
     return a + d
 
@@ -426,13 +434,16 @@ def text(job, s, x, y, st, align='l', valign='baseline', angle=0.0, key=None):
     (x0, y0, x1, y1) in chart pt (for collision tests)."""
     if not s:
         return None, None
+    if CS.ACTIVE['scale'] and not st.fixed:      # the type scale: the size on the scale, then the role's floor and weight
+        z, b = CS.text_style(key or '', str(s), st.size, st.bold)
+        st = st.but(size=z, bold=b, fixed=True)
     pad, asc, desc = metrics(st)
     wd = text_width(s, st)
     pen_x = x if align == 'l' else (x - wd / 2 if align == 'c' else x - wd)
     if valign == 'baseline':
         base = y
     elif valign == 'middle':
-        base = y + VK.get(_face(st), 0.35) * st.size
+        base = y + VK.get(_face(st), 0.35) * _sz(st)
     else:
         base = y + asc
     lx, ly = pen_x - pad, base - asc
@@ -440,7 +451,7 @@ def text(job, s, x, y, st, align='l', valign='baseline', angle=0.0, key=None):
         # rotate the (pad, asc) offset so the pen lands where asked for an unrotated string at (x, y)
         th = math.radians(angle); c, s_ = math.cos(th), math.sin(th)
         lx, ly = pen_x - (c * pad - s_ * asc), base - (s_ * pad + c * asc)
-    L = dict(text=s, font=_face(st), size_pt=st.size, bold=st.bold, italic=st.italic, underline=st.underline,
+    L = dict(text=s, font=_face(st), size_pt=_sz(st), bold=st.bold, italic=st.italic, underline=st.underline,
              color=st.color or '000000', x=lx, y=ly, angle_deg=angle or 0.0)
     tb = label_box(job.slide, job.ox, job.oy, L, job.name('text', key))
     if angle:            # the ink box turns with the text about the layout origin
@@ -484,7 +495,7 @@ def text_lines(job, lines, x, y, st, align='c', valign='middle', key=None, pitch
     p = pitch or line_pitch(st)
     n = len(lines)
     if valign == 'middle':
-        b0 = y + VK.get(_face(st), 0.35) * st.size - (n - 1) * p / 2
+        b0 = y + VK.get(_face(st), 0.35) * _sz(st) - (n - 1) * p / 2
     elif valign == 'top':
         b0 = y + metrics(st)[1]
     elif valign == 'bottom':

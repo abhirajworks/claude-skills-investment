@@ -228,7 +228,10 @@ def fmtv(v, f=None):
 
 
 def slots(x, w, n, gap=0.4):
-    """n equal bar slots across [x, x + w]: (left edges, bar width, pitch); gap = share of pitch left empty."""
+    """n equal bar slots across [x, x + w]: (left edges, bar width, pitch); gap = share of pitch left empty.
+    With the type scale on (every chart form), widths follow chart_style.bar_width: a share of the slot inside caps."""
+    if C.CS.ACTIVE['scale']:
+        return C.CS.slots(x, w, n, share=min(max(1 - gap, 0.5), 0.72))
     p = w / max(n, 1)
     bw = p * (1 - gap)
     return [x + p * i + (p - bw) / 2 for i in range(n)], bw, p

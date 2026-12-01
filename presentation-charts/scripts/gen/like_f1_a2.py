@@ -33,6 +33,9 @@ def draw_share_braces_columns(job, spec):
     axw = max(tw(job, B.fmtv(t, f), sz) for t in ticks) + 8
     x_ax = axw + 4
     right_w = 112
+    if C.CS.ACTIVE['scale'] and groups:          # room on the right for the widest ringed share and CAGR label
+        right_w = max(right_w, max(tw(job, '100%', sz + 3.5) + 4 + tw(job, '%s: %+.1f%%' % (g['name'], g.get('cagr', 0)),
+                                                                          sz + 0.5) for g in groups) + 50)
     x1 = W_ - right_w
     if spec.get('heading'):
         T(job, spec['heading'], (x_ax + W_) / 2 - 20, 4, sz + 1.5, True, INK_, valign='top', key='head')
@@ -59,7 +62,7 @@ def draw_share_braces_columns(job, spec):
             yy, hh = rows[k]
             if hh >= sz * 1.5:
                 share = s['values'][i] / tots[i] * 100
-                lx = xs[i] + bw / 2 - (bw * 0.16 if i == 0 and groups else 0)
+                lx = xs[i] + bw / 2 - (bw * 0.16 if i == 0 and groups and not C.CS.ACTIVE['scale'] else 0)
                 T(job, '%.0f%%' % share, lx, yy + hh / 2, sz, False, INK_, key='val')
         T(job, B.fmtv(tots[i], f), xs[i] + bw / 2, sc(tots[i]) - 3, sz, False, INK_, valign='baseline', key='tot')
         TL(job, W(job, cats[i], pt - 4, sz), xs[i] + bw / 2, y_base + 6, sz, False, INK_, valign='top', key='cat')
@@ -75,10 +78,11 @@ def draw_share_braces_columns(job, spec):
             continue
         ya = rows[lab[-1]][0] + rows[lab[-1]][1] / 2 - 6
         yb = rows[lab[0]][0] + rows[lab[0]][1] / 2 + 6
-        bx = xs[0] + bw - 8
+        bx = xs[0] + bw + (3 if C.CS.ACTIVE['scale'] else -8)     # outside the bar: a brace never sits on a column
         B.brace(job, bx, ya, yb, 'right', 7, '404040', 1.0)
         share = sum(S[k]['values'][0] for k in range(g['from'], g['to'] + 1)) / tots[0] * 100
-        T(job, '%.0f%%' % share, xs[0] + bw + 2, (ya + yb) / 2, sz + 2.5, False, INK_, align='l', key='gshare')
+        T(job, '%.0f%%' % share, bx + (10 if C.CS.ACTIVE['scale'] else 10), (ya + yb) / 2, sz + 2.5, False, INK_,
+          align='l', key='gshare')
     hx = x1 + right_w / 2 + 4
     TL(job, ['CAGR', spec.get('since', 'since start')], hx, 20, sz + 1.5, True, INK_, valign='top', key='cagrh')
     ln(job, [(hx - 38, 50), (hx + 38, 50)], '1A7A55', 2.0, key='cagrh')
@@ -111,7 +115,7 @@ def draw_share_braces_columns(job, spec):
     tot_w = sum(9 + 4 + tw(job, s['name'], sz) + 14 for _, s in items)
     lx = max(2, (W_ - tot_w) / 2)
     for k, s in items:
-        rect(job, (lx, ly - 4.5, 9, 9), cols[k % len(cols)], line='8C8C8C', lw=0.5)
+        rect(job, (lx, ly - 4.5, 9, 9), cols[k % len(cols)], key='leg', line='8C8C8C', lw=0.5)
         T(job, s['name'], lx + 13, ly, sz, False, INK_, align='l', key='leg')
         lx += 9 + 4 + tw(job, s['name'], sz) + 14
 
@@ -132,6 +136,8 @@ def draw_total_breakout_column(job, spec):
         ln(job, [(0, 22), (W_, 22)], 'BFBFBF', 0.75, key='rule')
         rect(job, (0, 21, 46, 2.4), red, key='accent')
         top0 = 30.0
+    if C.CS.ACTIVE['scale']:
+        return _total_breakout_scaled(job, spec, top0, red, ramp, sz)
     bw = W_ * 0.27
     colh = min(H_ - top0 - 46, bw * 1.75)
     y_top = top0 + 22 + max(0.0, (H_ - top0 - 46 - colh) * 0.3)
@@ -173,3 +179,56 @@ def draw_total_breakout_column(job, spec):
     rect(job, (xb - 6, ytop_parts - 1.5, bw + 12, y_base - ytop_parts + 2), None, line='4A6378', lw=0.75, dash='dash')
     if spec.get('sum_label'):
         T(job, spec['sum_label'], xb + bw + 6 + (W_ * 0.06), (ytop_parts + y_base) / 2, 30, True, red, align='l', key='sum')
+
+
+def _total_breakout_scaled(job, spec, top0, red, ramp, sz):
+    """the form drawn for its box: two columns of capped width (chart_style), the column as tall as the box allows,
+    each part's value bold inside its segment and its name beside it to the right, a bracket and the parts' share
+    in large type after the names. No text sits on a segment edge."""
+    W_, H_ = job.w_pt, job.h_pt
+    fm = spec.get('format', {'suffix': '%'})
+    parts, rest, tot = spec['parts'], spec.get('rest'), spec['total']
+    bw = C.CS.bar_width(W_ * 0.30)
+    y_top, y_base = top0 + 26, H_ - 24
+    colh = y_base - y_top
+    xa = W_ * 0.08
+    xb = xa + bw + W_ * 0.16
+    rect(job, (xa, y_top, bw, colh), red)
+    T(job, tot.get('label', ''), xa + bw / 2, y_top - 5, sz + 0.5, True, INK_, valign='baseline', key='tot')
+    T(job, tot['name'], xa + bw / 2, y_base + 5, sz + 0.5, True, INK_, valign='top', key='cat')
+    ln(job, [(xa + bw, y_top), (xb, y_top)], '404040', 0.5, 'dash', key='link')
+    vals = [p['value'] for p in parts] + ([rest['value']] if rest else [])
+    Ssum = sum(vals) or 1
+    y, rows = y_base, []
+    nx = xb + bw + 14
+    for k, p in enumerate(parts):
+        hh = colh * p['value'] / Ssum
+        fill = ramp[k % len(ramp)]
+        rect(job, (xb, y - hh, bw, hh), fill)
+        if k:
+            ln(job, [(xb, y), (xb + bw, y)], 'FFFFFF', 0.75, key='sep')
+        if hh >= 13:
+            T(job, B.fmtv(p['value'], fm), xb + bw / 2, y - hh / 2, sz + 0.5, True,
+              'FFFFFF' if C._lum(fill) < 0.3 else INK_, key='val')
+        T(job, p['name'], nx, y - hh / 2, sz + 0.5, False, INK_, align='l', key='name')
+        rows.append((y - hh, hh))
+        y -= hh
+    if rest:
+        hh = colh * rest['value'] / Ssum
+        IC.hatch_lines(job, (xb, y - hh, bw, hh), 'C8C8C8', 0.5, 6.5)
+        T(job, B.fmtv(rest['value'], fm), xb + bw / 2, y - hh / 2, sz + 0.5, True, INK_, key='val')
+        T(job, rest['name'], nx, y - hh / 2, sz + 0.5, False, '595959', align='l', key='name')
+    T(job, spec.get('breakout_label', tot.get('label', '')), xb + bw / 2, y_top - 5, sz + 0.5, True, INK_,
+      valign='baseline', key='tot')
+    T(job, spec.get('breakout_name', 'By part'), xb + bw / 2, y_base + 5, sz + 0.5, True, INK_, valign='top', key='cat')
+    ytop_parts = rows[-1][0] if rows else y_base
+    if spec.get('sum_label'):
+        names_w = max(tw(job, p['name'], snap_(sz + 0.5)) for p in parts)
+        bx = min(nx + names_w + 18, W_ - 120)
+        ln(job, [(bx - 6, ytop_parts + 1), (bx, ytop_parts + 1), (bx, y_base - 1), (bx - 6, y_base - 1)], '404040', 1.0,
+           key='brk')
+        T(job, spec['sum_label'], bx + 12, (ytop_parts + y_base) / 2, 30, True, red, align='l', key='sum')
+
+
+def snap_(z):
+    return z

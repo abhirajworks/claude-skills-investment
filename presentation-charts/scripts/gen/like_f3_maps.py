@@ -435,6 +435,8 @@ def draw_bubble_map(job, spec):
             for k, t in enumerate(tl):
                 tx(job, t, nx + 14, y + 3 + k * 10.5, 9.5, row['color'], k == 0, key='corner')
             y += max(10.5 * len(tl), 24) + 3
+    if any(b.get('value') is not None for b in spec['bubbles']):
+        return _value_bubbles(job, spec, W, H, red)
     # legend top left
     lg = spec.get('legend', ['Trend', 'Locals', 'Tourists'])
     for k, g in enumerate(('up', 'eq', 'down')):
@@ -468,6 +470,55 @@ def draw_bubble_map(job, spec):
         house(job, cx + r * 0.36, cy - r * 1.0, hs)
         suitcases(job, cx - r * 1.0, cy + r * 0.3, r * 0.58)
         del name_lines
+
+
+def _value_bubbles(job, spec, W, H, red):
+    """one number per region: bubble area in proportion to the value (largest r_max pt), the value bold inside, the
+    region's name beside it in dark text, so the bubble stays small enough for the map to show. Bubbles are pushed
+    apart until no two touch and no name lands on another bubble."""
+    bs = spec['bubbles']
+    vmax = max(b['value'] for b in bs) or 1
+    rmax = spec.get('r_max', min(W, H) * 0.12)
+    rmin = spec.get('r_min', 16)
+    f = spec.get('format', {'suffix': '%', 'decimals': 0})
+    P = []
+    for b in bs:
+        r = max(rmin, rmax * (b['value'] / vmax) ** 0.5)
+        P.append([b['x'] * W, b['y'] * H, r, b])
+    for _ in range(200):                             # push overlapping bubbles apart, a little each pass
+        moved = False
+        for i in range(len(P)):
+            for j in range(i + 1, len(P)):
+                a, c = P[i], P[j]
+                dx, dy = c[0] - a[0], c[1] - a[1]
+                d = math.hypot(dx, dy) or 0.1
+                need = a[2] + c[2] + 26
+                if d < need:
+                    k = (need - d) / 2 / d
+                    a[0] -= dx * k; a[1] -= dy * k; c[0] += dx * k; c[1] += dy * k
+                    moved = True
+        for q in P:
+            q[0] = min(max(q[0], q[2] + 4), W - q[2] - 4)
+            q[1] = min(max(q[1], q[2] + 4), H - q[2] - 4)
+        if not moved:
+            break
+    for cx, cy, r, b in P:
+        circle(job, cx, cy, r, red, 'FFFFFF', 2.0, key='bub')
+        v = '%s%s%s' % (f.get('prefix', ''), ('{:,.%df}' % f.get('decimals', 0)).format(b['value']), f.get('suffix', ''))
+        tx(job, v, cx, cy, 15 if r > 30 else 12, 'FFFFFF', True, align='c', key='bval')
+    for cx, cy, r, b in P:                           # names after all bubbles: beside, on the side with more room
+        nm = b['name']
+        size = 12
+        wd = tw(job, nm, size, True)
+        right = cx + r + 6 + wd < W - 2 and not any(abs(q[1] - cy) < q[2] + 8 and cx + r < q[0] - q[2] < cx + r + 10 + wd
+                                                     for q in P if q[3] is not b)
+        if right:
+            tx(job, nm, cx + r + 6, cy, size, INK, True, align='l', key='bname')
+        else:
+            tx(job, nm, cx - r - 6, cy, size, INK, True, align='r', key='bname')
+    cn = spec.get('note')
+    if cn:
+        lines(job, U.wrap(job, cn, W * 0.25, 11), 0, H - 4, 11, '404040', align='l', valign='bottom', key='note')
 
 
 # ================================================================================================ archipelago maps

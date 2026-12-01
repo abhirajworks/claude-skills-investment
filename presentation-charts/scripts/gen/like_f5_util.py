@@ -52,7 +52,7 @@ def rbox(job, r, fill, line=None, rad=5.0, lw=0.75, dash='solid', key='box'):
 
 
 def line(job, pts, color, lw=0.75, dash='solid', key='ln'):
-    return C.line(job, pts, dict(color=color, width_pt=lw, dash=dash))
+    return C.line(job, pts, dict(color=color, width_pt=lw, dash=dash), key)
 
 
 def head(job, tip, frm, color, hl=6.0, hw=4.0, key='head'):

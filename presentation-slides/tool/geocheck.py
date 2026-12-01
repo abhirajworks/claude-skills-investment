@@ -1,0 +1,598 @@
+"""geocheck.py - the geometry checker. Reads the shapes of a .pptx (not its picture) and blocks what a reader sees
+as broken on a chart page.
+
+  python geocheck.py deck.pptx [--slides 3,5] [--brand <brand folder> | --colors MAIN,ACCENT] [--band x0,y0,x1,y1]
+
+It prints the exact faults of each slide and DECK CLEAN only when there are none. It blocks:
+  TEXT OVERLAP     two strings whose ink overlaps
+  TEXT ON EDGE     a string that half covers a bar or another data mark (inside it, or clear of it, is fine)
+  LINE ON MARK     an arrow, bracket, connector or icon that crosses into a bar or another data mark
+  LINE ON TEXT     an arrow, bracket or connector that runs through a string
+  SMALL TEXT       any text under 9 pt
+  VALUE NOT BOLD   a value label (a number on the chart) that is not bold
+  OFF PALETTE      a fill, line or text colour that is not a grey or a shade of the brand
+  LOW CONTRAST     text on a filled shape that does not read (contrast under 3 to 1)
+  SMALL CHART      the chart uses less than 70% of its box, or its data less than 20% (a statement panel beside the
+                   chart is taken out of the box first)
+  FAT BAR / THIN BAR   a bar wider or thinner than the caps in presentation-charts/scripts/gen/chart_style.py
+  OFF PAGE         text that runs off the slide
+The caps and the type scale come from chart_style.py, so the drawing rule and the check are the same numbers.
+"""
+import argparse
+import json
+import math
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+for _p in (os.path.join(os.path.dirname(os.path.dirname(HERE)), "presentation-charts", "scripts", "gen"),
+           os.path.join(os.path.dirname(HERE), "..", "presentation-charts", "scripts", "gen")):
+    if os.path.isfile(os.path.join(_p, "chart_style.py")):
+        sys.path.insert(0, os.path.abspath(_p))
+        break
+import chart_style as CS                         # noqa: E402
+
+from pptx import Presentation                    # noqa: E402
+from pptx.oxml.ns import qn                      # noqa: E402
+
+EMU_PT = 12700.0
+BAND = (0.29, 1.22, 13.12, 6.78)                 # the deck's chart box (inches): under the title, over the source
+FLOOR = CS.FLOOR
+
+# shape roles, read from the names presentation-charts gives every shape: gen_<kind>_<key>
+MARK = re.compile(r"gen_(seg|fill)_(seg|bar|bars|col|cols|stack|bub|bubble|area|wedge|slice|pie|circle|tile|step|block|"
+                  r"cost|curve|track_?bar|hbar|vbar|colbar|s\d+)(_\d+)?$")
+ANNOT_LINE = re.compile(r"gen_line_(arrow|growth|cagr|cagrh|brk|brace|bracket|elbow|callout|ptr|pointer|notearrow|"
+                        r"delta|link|guide|conn|change|drop|jump|chg|up|down|curve)(_\d+)?$")
+ANNOT_FILL = re.compile(r"gen_fill_(cross|icon|badge|tri|arrow|head|brk|glyph|captag|elbow|ring|pill|tag|mark|"
+                        r"growth|cagr|delta|note)(_\d+)?$")
+PLATE = re.compile(r"gen_(fill|seg|line)_(badge|captag|pill|tag|tagb|tagc|hl|plate|ring|delta|lbl|label)(_\d+)?$")   # a label's own plate or ring
+LEADER = re.compile(r"gen_(line|fill)_(leader|ldot|lead|pin)")
+BACKGROUND = re.compile(r"gen_(seg|fill)_(panel|field|bg|back|band|zone|card|plate|corner|shade|frame|box|side|sect)")
+
+
+def _font_measure():
+    try:
+        from PIL import ImageFont
+        cache = {}
+
+        def width(s, pt, bold, face):
+            f = "arialbd.ttf" if bold else "arial.ttf"
+            if (face or "").lower().startswith("calibri"):
+                f = "calibrib.ttf" if bold else "calibri.ttf"
+            if f not in cache:
+                cache[f] = ImageFont.truetype(os.path.join(os.environ.get("WINDIR", "C:/Windows"), "Fonts", f), 100)
+            return cache[f].getlength(s) * pt / 100
+        width("x", 10, False, "Arial")
+        return width
+    except Exception:
+        return lambda s, pt, bold, face: len(s) * pt * (0.56 if bold else 0.52)
+
+
+WIDTH = _font_measure()
+
+
+# ------------------------------------------------------------------------------------------------ shapes, flattened
+def _xfrm(el):
+    for tag in ("p:spPr", "p:grpSpPr"):
+        n = el.find(qn(tag))
+        if n is not None and n.find(qn("a:xfrm")) is not None:
+            return n.find(qn("a:xfrm"))
+    return el.find(qn("p:xfrm"))
+
+
+def _geom(xf):
+    off, ext = xf.find(qn("a:off")), xf.find(qn("a:ext"))
+    return (int(off.get("x")), int(off.get("y")), int(ext.get("cx")), int(ext.get("cy"))) if off is not None and ext is not None else None
+
+
+def flatten(tree):
+    """every drawn shape as (element, name, x, y, w, h, rot) in slide points, groups resolved."""
+    out = []
+
+    def walk(parent, tf):
+        for el in parent.iterchildren():
+            if el.tag not in (qn("p:sp"), qn("p:pic"), qn("p:grpSp"), qn("p:cxnSp"), qn("p:graphicFrame")):
+                continue
+            xf = _xfrm(el)
+            if xf is None:
+                continue
+            g = _geom(xf)
+            if g is None:
+                continue
+            x, y, w, h = tf(*g)
+            cn = el.find(".//" + qn("p:cNvPr"))
+            name = cn.get("name", "") if cn is not None else ""
+            if el.tag == qn("p:grpSp"):
+                ch_off, ch_ext = xf.find(qn("a:chOff")), xf.find(qn("a:chExt"))
+                if ch_off is None or ch_ext is None:
+                    continue
+                cx, cy = int(ch_off.get("x")), int(ch_off.get("y"))
+                cw, chh = max(int(ch_ext.get("cx")), 1), max(int(ch_ext.get("cy")), 1)
+                sx, sy = (w / (cw / EMU_PT)), (h / (chh / EMU_PT))
+
+                def tf2(a, b, c, d, x=x, y=y, cx=cx, cy=cy, sx=sx, sy=sy, tf=tf):
+                    return x + (a - cx) / EMU_PT * sx, y + (b - cy) / EMU_PT * sy, c / EMU_PT * sx, d / EMU_PT * sy
+                walk(el, lambda a, b, c, d, f=tf2: f(a, b, c, d))
+                continue
+            out.append(dict(el=el, name=name, x=x, y=y, w=w, h=h, rot=float(xf.get("rot", "0")) / 60000,
+                            flipH=xf.get("flipH") == "1", flipV=xf.get("flipV") == "1"))
+    walk(tree, lambda a, b, c, d: (a / EMU_PT, b / EMU_PT, c / EMU_PT, d / EMU_PT))
+    return out
+
+
+def text_of(el):
+    return "".join(t.text or "" for t in el.iter(qn("a:t"))).strip()
+
+
+def runs(el):
+    """(text, size pt or None, bold, face) of every run."""
+    out = []
+    for p in el.iter(qn("a:p")):
+        dflt = p.find(qn("a:pPr") + "/" + qn("a:defRPr"))
+        for r in p.findall(qn("a:r")):
+            rp = r.find(qn("a:rPr"))
+            sz = rp.get("sz") if rp is not None and rp.get("sz") else (dflt.get("sz") if dflt is not None else None)
+            b = rp.get("b") if rp is not None and rp.get("b") is not None else (dflt.get("b") if dflt is not None else None)
+            lat = rp.find(qn("a:latin")) if rp is not None else None
+            out.append(((r.find(qn("a:t")).text or ""), int(sz) / 100 if sz else None, b in ("1", "true"),
+                        lat.get("typeface") if lat is not None else "Arial"))
+    return out
+
+
+def ink(s):
+    """the box the letters of a text shape cover, in slide points (None if it has no text)."""
+    el = s["el"]
+    body = el.find(qn("p:txBody"))
+    if body is None or not text_of(el):
+        return None
+    bp = body.find(qn("a:bodyPr"))
+    g = lambda k, d: float(bp.get(k)) / EMU_PT if bp is not None and bp.get(k) is not None else d
+    li, ri, ti, bi = g("lIns", 7.2), g("rIns", 7.2), g("tIns", 3.6), g("bIns", 3.6)
+    wrap = bp is None or bp.get("wrap") != "none"
+    anchor = bp.get("anchor", "t") if bp is not None else "t"
+    avail = max(s["w"] - li - ri, 1)
+    lines = []                                      # (width, height, align)
+    for p in body.findall(qn("a:p")):
+        ppr = p.find(qn("a:pPr"))
+        algn = ppr.get("algn", "l") if ppr is not None else "l"
+        rr = []
+        dflt = ppr.find(qn("a:defRPr")) if ppr is not None else None
+        for r in p.iter(qn("a:r")):
+            rp = r.find(qn("a:rPr"))
+            sz = (rp.get("sz") if rp is not None and rp.get("sz") else (dflt.get("sz") if dflt is not None else None))
+            pt = int(sz) / 100 if sz else 18.0
+            b = rp is not None and rp.get("b") in ("1", "true")
+            lat = rp.find(qn("a:latin")) if rp is not None else None
+            rr.append((r.find(qn("a:t")).text or "", pt, b, lat.get("typeface") if lat is not None else "Arial"))
+        if not rr:
+            end = p.find(qn("a:endParaRPr"))
+            pt = int(end.get("sz")) / 100 if end is not None and end.get("sz") else 10.0
+            lines.append((0, pt * 1.17, algn))
+            continue
+        pt = max(r[1] for r in rr)
+        if not wrap:
+            lines.append((sum(WIDTH(t, z, b, f) for t, z, b, f in rr), pt * 1.17, algn))
+            continue
+        cur, words = 0.0, []
+        for t, z, b, f in rr:
+            for w_ in re.split(r"(\s+)", t):
+                if not w_:
+                    continue
+                ww = WIDTH(w_, z, b, f)
+                if cur + ww > avail + 0.5 and cur > 0 and w_.strip():
+                    lines.append((cur, pt * 1.17, algn))
+                    cur = ww
+                else:
+                    cur += ww
+        lines.append((cur, pt * 1.17, algn))
+    tw = max((l[0] for l in lines), default=0)
+    th = sum(l[1] for l in lines)
+    if tw <= 0:
+        return None
+    top = s["y"] + ti if anchor == "t" else (s["y"] + s["h"] - bi - th if anchor == "b" else s["y"] + (s["h"] - th) / 2)
+    algns = {l[2] for l in lines}
+    al = algns.pop() if len(algns) == 1 else "l"
+    left = s["x"] + li if al == "l" else (s["x"] + s["w"] - ri - tw if al == "r" else s["x"] + (s["w"] - tw) / 2)
+    # the cap height sits inside the line box: trim a little at the top and bottom so stacked lines do not 'touch'
+    fz = lines[0][1] / 1.17
+    box = [left, top + fz * 0.12, left + tw, top + th - fz * 0.12]
+    if abs(s["rot"]) > 1:                            # turned text: the box turns about the shape's centre
+        cx, cy = s["x"] + s["w"] / 2, s["y"] + s["h"] / 2
+        a = math.radians(s["rot"])
+        pts = [(box[i], box[j]) for i in (0, 2) for j in (1, 3)]
+        pts = [(cx + (px - cx) * math.cos(a) - (py - cy) * math.sin(a), cy + (px - cx) * math.sin(a) + (py - cy) * math.cos(a)) for px, py in pts]
+        box = [min(p[0] for p in pts), min(p[1] for p in pts), max(p[0] for p in pts), max(p[1] for p in pts)]
+    return box
+
+
+def segments(s):
+    """the straight pieces of a line shape, in slide points (Bezier curves sampled)."""
+    el, x, y, w, h = s["el"], s["x"], s["y"], s["w"], s["h"]
+    segs = []
+    if el.tag == qn("p:cxnSp") or (el.find(".//" + qn("a:prstGeom")) is not None and
+                                   el.find(".//" + qn("a:prstGeom")).get("prst") in ("line", "straightConnector1")):
+        a, b = (x, y), (x + w, y + h)
+        if s["flipH"]:
+            a, b = (x + w, y), (x, y + h)
+        if s["flipV"]:
+            a, b = (a[0], y + h), (b[0], y)
+        return [(a, b)]
+    for path in el.iter(qn("a:path")):
+        pw, ph = float(path.get("w") or 0), float(path.get("h") or 0)
+        if pw <= 0 and ph <= 0:
+            continue
+        P = lambda q: (x + (float(q.get("x")) / pw * w if pw else 0), y + (float(q.get("y")) / ph * h if ph else 0))
+        cur = start = None
+        for c in path:
+            tag = c.tag.split("}")[1]
+            pts = [P(q) for q in c.findall(qn("a:pt"))]
+            if tag == "moveTo":
+                cur = start = pts[0]
+            elif tag == "lnTo" and cur:
+                segs.append((cur, pts[0]))
+                cur = pts[0]
+            elif tag == "cubicBezTo" and cur and len(pts) == 3:
+                p0 = cur
+                prev = p0
+                for k in range(1, 9):
+                    t = k / 8
+                    q = tuple((1 - t) ** 3 * p0[i] + 3 * t * (1 - t) ** 2 * pts[0][i] + 3 * t * t * (1 - t) * pts[1][i]
+                              + t ** 3 * pts[2][i] for i in (0, 1))
+                    segs.append((prev, q))
+                    prev = q
+                cur = pts[2]
+            elif tag == "close" and cur and start:
+                segs.append((cur, start))
+                cur = start
+    return segs
+
+
+def seg_hits_rect(a, b, r):
+    """does the segment a-b pass through the open rectangle r = [x0, y0, x1, y1]? (Liang-Barsky clip)"""
+    x0, y0, x1, y1 = r
+    if x1 <= x0 or y1 <= y0:
+        return False
+    dx, dy = b[0] - a[0], b[1] - a[1]
+    t0, t1 = 0.0, 1.0
+    for p, q in ((-dx, a[0] - x0), (dx, x1 - a[0]), (-dy, a[1] - y0), (dy, y1 - a[1])):
+        if p == 0:
+            if q <= 0:
+                return False
+        else:
+            t = q / p
+            if p < 0:
+                t0 = max(t0, t)
+            else:
+                t1 = min(t1, t)
+            if t0 >= t1:
+                return False
+    return t1 - t0 > 1e-6
+
+
+def shrink(r, d):
+    return [r[0] + d, r[1] + d, r[2] - d, r[3] - d]
+
+
+def overlap(a, b):
+    return max(0.0, min(a[2], b[2]) - max(a[0], b[0])), max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
+
+
+def fills(el):
+    """every explicit colour of a shape: (where, hex)."""
+    out = []
+    sp = el.find(qn("p:spPr"))
+    if sp is not None:
+        for c in sp.iterchildren():
+            if c.tag == qn("a:solidFill"):
+                v = c.find(qn("a:srgbClr"))
+                if v is not None:
+                    out.append(("fill", v.get("val")))
+            elif c.tag == qn("a:gradFill"):
+                out += [("fill", v.get("val")) for v in c.iter(qn("a:srgbClr"))]
+            elif c.tag == qn("a:ln"):
+                v = c.find(qn("a:solidFill") + "/" + qn("a:srgbClr"))
+                if v is not None:
+                    out.append(("line", v.get("val")))
+    for r in el.iter(qn("a:rPr")):
+        v = r.find(qn("a:solidFill") + "/" + qn("a:srgbClr"))
+        if v is not None:
+            out.append(("text", v.get("val")))
+    return out
+
+
+def is_filled(el):
+    sp = el.find(qn("p:spPr"))
+    return sp is not None and (sp.find(qn("a:solidFill")) is not None or sp.find(qn("a:gradFill")) is not None)
+
+
+# ------------------------------------------------------------------------------------------------ bars
+def bar_faults(marks, slide_w):
+    """FAT BAR / THIN BAR: a set of upright bars (one width, side by side) or sideways bars (one height, one left
+    edge), measured against chart_style.CHECK. Bars that touch (a mekko, a cost curve) are not bars of a slot."""
+    out = []
+    rects = [m for m in marks if m["el"].find(".//" + qn("a:prstGeom")) is not None
+             and m["el"].find(".//" + qn("a:prstGeom")).get("prst") == "rect" and m["w"] > 1 and m["h"] > 1
+             and not re.search(r"circle|bub|wedge|slice|pie|area|curve|tile|cost", m["name"])]
+    if not rects:
+        return out
+    lo, hi = CS.CHECK["col_share"], CS.CHECK["col_in"]
+    # upright: columns = rects stacked at one x and width
+    cols = {}
+    for r in rects:
+        cols.setdefault((round(r["x"]), round(r["w"])), []).append(r)
+    units = sorted(((k[0], k[1], sum(q["h"] for q in v)) for k, v in cols.items()), key=lambda q: q[0])
+    merged = []                                         # touching columns of one width: one cluster
+    for u in units:
+        if merged and abs(u[1] - merged[-1][3]) <= 0.12 * u[1] and 0 <= u[0] - merged[-1][1] < 1.5:
+            m = merged[-1]
+            merged[-1] = [m[0], u[0] + u[1], max(m[2], u[2]), u[1], m[4] + 1]
+        else:
+            merged.append([u[0], u[0] + u[1], u[2], u[1], 1])
+    upright = [m for m in merged if m[2] >= (m[1] - m[0]) * 0.8 or m[2] > 36]
+    groups = {}
+    for m in upright:
+        groups.setdefault(round((m[1] - m[0]) / 4), []).append(m)
+    seen_up = False
+    for _, g in groups.items():
+        g.sort(key=lambda q: q[0])
+        if len(g) < 2:
+            continue
+        gaps = [b[0] - a[1] for a, b in zip(g, g[1:])]
+        if min(gaps) < 2.0:
+            continue                                    # touching: a mekko or a cost curve
+        cen = [(q[0] + q[1]) / 2 for q in g]
+        pitches = sorted(b - a for a, b in zip(cen, cen[1:]))
+        pitch = pitches[len(pitches) // 2]
+        w = sum(q[1] - q[0] for q in g) / len(g)
+        if max(pitches) > 1.6 * pitch:                 # bars of several panels: measure each panel apart
+            pitch = pitches[0]
+        share, inch = w / pitch, w / 72
+        seen_up = True
+        if len(g) > 15 and inch <= hi[1]:
+            continue                                    # a distribution of many bars: its own rhythm
+        if inch > hi[1] or share > lo[1]:
+            out.append(f"FAT BAR: {len(g)} columns {inch:.2f} in wide, {share:.0%} of their slot (caps {hi[1]} in, "
+                       f"{lo[1]:.0%}); draw them with chart_style.slots")
+        elif len(g) >= 3 and (inch < hi[0] or (share < lo[0] and pitch > 40)):
+            out.append(f"THIN BAR: {len(g)} columns {inch:.2f} in wide, {share:.0%} of their slot (floors {hi[0]} in, "
+                       f"{lo[0]:.0%}); draw them with chart_style.slots")
+    for m in upright:                                   # one lone column wider than the cap
+        if (m[1] - m[0]) / 72 > hi[1] * 1.15 and m[2] > 72 and not seen_up:
+            out.append(f"FAT BAR: a column {(m[1] - m[0]) / 72:.2f} in wide (cap {hi[1]} in)")
+            break
+    # sideways: bars of one height that start at one left edge
+    rows = {}
+    for r in rects:
+        if r["w"] > r["h"] * 1.5:
+            rows.setdefault((round(r["x"] / 3), round(r["h"])), []).append(r)
+    rlo, rhi = CS.CHECK["row_share"], CS.CHECK["row_in"]
+    for (_, hh), g in rows.items():
+        ys = sorted({round(q["y"]) for q in g})
+        if len(ys) < 3:
+            continue
+        g.sort(key=lambda q: q["y"])
+        cen = sorted({round(q["y"] + q["h"] / 2, 1) for q in g})
+        pitches = sorted(b - a for a, b in zip(cen, cen[1:]))
+        pitch = pitches[len(pitches) // 2]
+        if pitch <= hh + 1:
+            continue                                    # touching rows: a table band
+        share, inch = hh / pitch, hh / 72
+        if inch > rhi[1] or share > rlo[1]:
+            out.append(f"FAT BAR: {len(ys)} bars {inch:.2f} in thick, {share:.0%} of their row (caps {rhi[1]} in, {rlo[1]:.0%})")
+        elif inch < rhi[0] or share < rlo[0]:
+            out.append(f"THIN BAR: {len(ys)} bars {inch:.2f} in thick, {share:.0%} of their row (floors {rhi[0]} in, "
+                       f"{rlo[0]:.0%}); make the bars thicker or the rows closer")
+    return out
+
+
+# ------------------------------------------------------------------------------------------------ one slide
+def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
+    faults = []
+    shapes = flatten(slide.shapes._spTree)
+    gen = [s for s in shapes if s["name"].startswith("gen_")]
+    texts = []
+    for s in shapes:
+        b = ink(s)
+        if b:
+            texts.append((s, b))
+    # SMALL TEXT, VALUE NOT BOLD
+    for s, b in texts:
+        key = CS.key_of(s["name"])
+        for t, pt, bold, _ in runs(s["el"]):
+            if not t.strip():
+                continue
+            if pt is not None and pt < FLOOR - 0.05:
+                faults.append(f"SMALL TEXT: '{t.strip()[:30]}' at {pt:g} pt (floor {FLOOR:g})")
+                break
+        if s["name"].startswith("gen_text") and CS.is_value(key, text_of(s["el"])):
+            if not all(bold for t, _, bold, _ in runs(s["el"]) if t.strip()):
+                faults.append(f"VALUE NOT BOLD: '{text_of(s['el'])[:24]}' ({s['name']})")
+        if b[0] < -1 or b[1] < -1 or b[2] > sw + 1 or b[3] > sh + 1:
+            faults.append(f"OFF PAGE: '{text_of(s['el'])[:30]}' runs off the slide")
+    # TEXT OVERLAP
+    for i in range(len(texts)):
+        for j in range(i + 1, len(texts)):
+            (a, ba), (c, bc) = texts[i], texts[j]
+            ox, oy = overlap(ba, bc)
+            if ox > 1.5 and oy > 1.5:
+                faults.append(f"TEXT OVERLAP: '{text_of(a['el'])[:24]}' and '{text_of(c['el'])[:24]}'")
+    if not chart or not gen:
+        return faults
+    marks = [s for s in gen if MARK.match(s["name"]) and s["w"] > 0.5 and s["h"] > 0.5 and is_filled(s["el"])]
+    mrect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in marks]
+    # LOW CONTRAST: text on a filled chart shape
+    filled = []
+    for s in gen:
+        if s["name"].startswith("gen_text"):
+            b = ink(s)
+            if not b:
+                continue
+            cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+            under = [f for f in filled if f[0] <= cx <= f[2] and f[1] <= cy <= f[3]]
+            if under:
+                for where, h in fills(s["el"]):
+                    if where == "text" and CS.contrast(h, under[-1][4]) < 3.0:
+                        faults.append(f"LOW CONTRAST: '{text_of(s['el'])[:24]}' (#{h}) on #{under[-1][4]}")
+                        break
+            continue
+        sp = s["el"].find(qn("p:spPr"))
+        v = sp.find(qn("a:solidFill") + "/" + qn("a:srgbClr")) if sp is not None else None
+        if v is not None and s["w"] > 2 and s["h"] > 2:
+            filled.append((s["x"], s["y"], s["x"] + s["w"], s["y"] + s["h"], v.get("val")))
+    # TEXT ON EDGE: a string half on a data mark
+    for s, b in texts:
+        if not s["name"].startswith("gen_text"):
+            continue
+        for m, r in mrect:
+            ox, oy = overlap(b, r)
+            if ox < 1.5 or oy < 1.5:
+                continue
+            inside = b[0] >= r[0] - 1 and b[2] <= r[2] + 1 and b[1] >= r[1] - 1 and b[3] <= r[3] + 1
+            if not inside and ox * oy > 0.15 * (b[2] - b[0]) * (b[3] - b[1]):
+                faults.append(f"TEXT ON EDGE: '{text_of(s['el'])[:24]}' half covers {m['name']}")
+                break
+    # LINE ON MARK (annotations only), LINE ON TEXT (every line: an axis through a label is as broken as an arrow)
+    for s in gen:
+        nm = s["name"]
+        if not nm.startswith("gen_line_") or re.match(r"gen_line_(sep|hatch|glyph|icon|seg|map|coast|dot|land|border|"
+                                                     r"shade|pattern)", nm):
+            if ANNOT_FILL.match(nm):
+                pass
+            else:
+                continue
+        if nm.startswith("gen_line_"):
+            segs = segments(s)
+            if not segs:
+                continue
+            structural = re.match(r"gen_line_(axis|base|grid|tick|rule|prule|div|frame|box|zero|ref|ref\d|leg|track|"
+                                  r"outline|edge|cap|whisker|range|line|trend|series|s\d+|ser|area|band|bar|step|stem|"
+                                  r"ln|l\d*|leader|lead|row|col|cell|ring|wire|route|link\d*)", nm) and not ANNOT_LINE.match(nm)
+            if not structural:
+                for m, r in mrect:
+                    rr = shrink(r, 2.0)
+                    if any(seg_hits_rect(a, b, rr) for a, b in segs):
+                        faults.append(f"LINE ON MARK: {nm} crosses {m['name']}")
+                        break
+            for t, b in texts:
+                if t is s:
+                    continue
+                if PLATE.match(nm) and b[0] >= s["x"] - 2 and b[2] <= s["x"] + s["w"] + 2 and b[1] >= s["y"] - 2                         and b[3] <= s["y"] + s["h"] + 2 and not any(seg_hits_rect(a, c, shrink(b, 1.2)) for a, c in segs):
+                    continue
+                bb = shrink(b, 1.2)
+                if any(seg_hits_rect(a, c, bb) for a, c in segs):
+                    faults.append(f"LINE ON TEXT: {nm} runs through '{text_of(t['el'])[:24]}'")
+                    break
+        elif ANNOT_FILL.match(nm):
+            r0 = shrink([s["x"], s["y"], s["x"] + s["w"], s["y"] + s["h"]], 1.5)
+            r1 = [s["x"] - 2, s["y"] - 2, s["x"] + s["w"] + 2, s["y"] + s["h"] + 2]
+            for m, r in mrect:
+                if m is s or PLATE.match(nm):
+                    continue
+                ox, oy = overlap(r0, shrink(r, 1.5))
+                if ox > 1 and oy > 1:
+                    faults.append(f"LINE ON MARK: {nm} sits on {m['name']}")
+                    break
+            for t, b in texts:
+                ox, oy = overlap(r0, b)
+                if ox > 1.5 and oy > 1.5 and not (b[0] >= r1[0] and b[2] <= r1[2] and b[1] >= r1[1] and b[3] <= r1[3]):
+                    faults.append(f"LINE ON TEXT: {nm} covers '{text_of(t['el'])[:24]}'")
+                    break
+    # OFF PALETTE
+    if brand:
+        bad = {}
+        for s in gen:
+            for where, h in fills(s["el"]):
+                if h and not CS.palette_ok(h, brand):
+                    bad.setdefault(h.upper(), []).append(s["name"])
+        for h, names in bad.items():
+            faults.append(f"OFF PALETTE: #{h} on {len(names)} shape(s) ({names[0]}); use a shade of the brand")
+    # SMALL CHART
+    x0, y0, x1, y1 = (v * 72 for v in band)
+    bleed = [s for s in gen if s["h"] > sh * 0.8 or BACKGROUND.match(s["name"]) and s["w"] * s["h"] > 0.25 * (x1 - x0) * (y1 - y0)]
+    panel = [s for s in bleed if s["x"] > (x0 + x1) / 2 and s["x"] + s["w"] >= sw - 2]
+    if panel:
+        x1 = min(x1, min(s["x"] for s in panel) - 6)
+    left = [s for s in bleed if s["x"] <= x0 + 2 and s["h"] >= (y1 - y0) * 0.8 and s["w"] < (x1 - x0) * 0.6
+            and re.search(r"panel", s["name"])]
+    if left:                                            # a statement panel at the left: the chart's box starts after it
+        x0 = max(x0, max(s["x"] + s["w"] for s in left))
+    body = [s for s in gen if s not in bleed and s["x"] < x1 and s["w"] * s["h"] > 0]
+    area = max((x1 - x0) * (y1 - y0), 1)
+    if body:
+        bx0 = max(x0, min(s["x"] for s in body))
+        by0 = max(y0, min(s["y"] for s in body))
+        bx1 = min(x1, max(s["x"] + s["w"] for s in body))
+        by1 = min(y1, max(s["y"] + s["h"] for s in body))
+        use = max(0, bx1 - bx0) * max(0, by1 - by0) / area
+        if use < 0.70:
+            faults.append(f"SMALL CHART: the chart uses {use:.0%} of its box (at least 70%)")
+    dm = [s for s in marks if s not in bleed and s["x"] < x1]
+    if dm:
+        mx0, my0 = min(s["x"] for s in dm), min(s["y"] for s in dm)
+        mx1, my1 = max(s["x"] + s["w"] for s in dm), max(s["y"] + s["h"] for s in dm)
+        duse = (mx1 - mx0) * (my1 - my0) / area
+        if duse < 0.20:
+            faults.append(f"SMALL CHART: the data marks use {duse:.0%} of the box (at least 20%); the chart is lost in its page")
+    faults += bar_faults([m for m in marks if m["x"] < x1], sw)
+    seen, out = set(), []
+    for f in faults:                                    # one line per fault
+        if f not in seen:
+            seen.add(f)
+            out.append(f)
+    return out
+
+
+def brand_colours(name):
+    """main, accent and dark of a brand folder (brand.json), as chart_style expects them."""
+    for root in (os.path.join(HERE, "vendor", "presentations", "brands"),):
+        p = os.path.join(root, name, "brand.json")
+        if os.path.isfile(p):
+            b = json.load(open(p, encoding="utf-8"))
+            pr = b.get("primary", {})
+            return dict(main=pr.get("base", "1F4E79").upper(), accent=b.get("accent", {}).get("base", pr.get("base")).upper(),
+                        dark=pr.get("900", pr.get("base")).upper())
+    return None
+
+
+def report(path, slides=None, box_in=None, brand=None, chart_only=True, quiet=False):
+    """check a deck; print the faults per slide and DECK CLEAN or DECK NOT CLEAN. Returns {slide number: faults}."""
+    prs = Presentation(path)
+    sw, sh = prs.slide_width / EMU_PT, prs.slide_height / EMU_PT
+    band = tuple(box_in) if box_in else BAND
+    out = {}
+    for i, s in enumerate(prs.slides, 1):
+        if slides and i not in slides:
+            continue
+        if chart_only and not any((x.name or "").startswith("gen_") for x in s.shapes):
+            continue
+        f = check_slide(s, sw, sh, band, brand)
+        out[i] = f
+        if not quiet:
+            print(f"slide {i}: {'CLEAN' if not f else str(len(f)) + ' fault(s)'}")
+            for x in f:
+                print("   ", x)
+    bad = {k: v for k, v in out.items() if v}
+    if not quiet:
+        print("DECK CLEAN" if not bad else f"DECK NOT CLEAN: {len(bad)} slide(s), {sum(len(v) for v in bad.values())} fault(s)")
+    return bad
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("pptx")
+    ap.add_argument("--slides")
+    ap.add_argument("--brand")
+    ap.add_argument("--colors")
+    ap.add_argument("--band")
+    ap.add_argument("--all", action="store_true", help="check every slide, not only chart slides")
+    a = ap.parse_args()
+    br = brand_colours(a.brand) if a.brand else None
+    if a.colors:
+        c = a.colors.split(",")
+        br = dict(main=c[0].upper(), accent=(c[1] if len(c) > 1 else c[0]).upper(), dark=(c[2] if len(c) > 2 else c[0]).upper())
+    bad = report(a.pptx, [int(x) for x in a.slides.split(",")] if a.slides else None,
+                 [float(v) for v in a.band.split(",")] if a.band else None, br, chart_only=not a.all)
+    sys.exit(1 if bad else 0)

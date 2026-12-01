@@ -142,33 +142,64 @@ def draw_premiums_paid(job, spec):
 
 # ------------------------------------------------------------------------------------------------- peer multiples
 def draw_peer_multiples(job, spec):
-    """peers: [{name, value, target?}], sort: desc|asc|none, lines: median/mean drawn automatically, format (suffix 'x')."""
+    """peers: [{name, value, target?}], sort: desc|asc|none, format (suffix 'x'), heading (bold line with a rule under it),
+    stats (default true: median and mean lines), lines: [{name, value}] reference lines of your own (a hurdle, 1.0x).
+    Sideways bars: thickness from chart_style (a share of the row, inside caps); reference labels sit above the plot,
+    never on a bar."""
     peers, f = list(spec['peers']), spec.get('format', {'suffix': 'x', 'decimals': 1})
     if spec.get('sort', 'desc') != 'none':
         peers.sort(key=lambda p: p['value'], reverse=spec.get('sort', 'desc') == 'desc')
     s, sb, ss = st(job), st(job, bold=True), st(job, size=job.font().size - 1, color=GREY)
     vs = [p['value'] for p in peers if not p.get('target')]
-    srt = sorted(vs)
-    med = srt[len(srt) // 2] if len(srt) % 2 else (srt[len(srt) // 2 - 1] + srt[len(srt) // 2]) / 2
-    mean = sum(vs) / len(vs)
-    namew = max(C.text_width(p['name'], sb if p.get('target') else s) for p in peers) + 10
-    vmax = max(p['value'] for p in peers)
-    plot = (namew, 34, job.w_pt - namew - 46, job.h_pt - 36)
+    refs = []
+    if spec.get('stats', True) and vs:
+        srt = sorted(vs)
+        med = srt[len(srt) // 2] if len(srt) % 2 else (srt[len(srt) // 2 - 1] + srt[len(srt) // 2]) / 2
+        mean = sum(vs) / len(vs)
+        refs += [('Median', med, MAIN_D), ('Mean', mean, GREY)]
+    refs += [(l['name'], l['value'], l.get('color', MAIN_D)) for l in spec.get('lines', [])]
+    namew = max(C.text_width(p['name'], sb if p.get('target') else s) for p in peers) + 12
+    vmax = max([p['value'] for p in peers] + [r[1] for r in refs])
+    top = 0
+    if spec.get('heading'):
+        hs = st(job, size=13, bold=True)
+        C.text(job, spec['heading'], 0, 0, hs, align='l', valign='top', key='head')
+        top = C.line_pitch(hs) + 6
+        C.line(job, [(0, top), (job.w_pt, top)], pen('9A9A9A', 0.75), 'rule')
+        top += 6
+    valw = max(C.text_width(fmt(p['value'], f), sb) for p in peers) + 10
+    plot = (namew, top + 34, job.w_pt - namew - valw, job.h_pt - top - 40)
     x, y, w, h = plot
     sc = C.Scale(0, vmax * 1.05, x, x + w)
     pitch = h / len(peers)
-    bh = min(pitch * 0.66, 22)
+    if C.CS.ACTIVE['scale']:
+        bh = C.CS.bar_width(pitch, 'row')
+        pitch = min(pitch, bh / 0.55)
+        y += (h - pitch * len(peers)) / 2
+        h = pitch * len(peers)
+    else:
+        bh = min(pitch * 0.66, 22)
     for i, p in enumerate(peers):
         cy = y + pitch * (i + 0.5)
         tgt = p.get('target')
-        C.text(job, p['name'], x - 6, cy, sb if tgt else s, align='r', valign='middle', key='name')
+        C.text(job, p['name'], x - 8, cy, sb if tgt else s, align='r', valign='middle', key='name')
         C.rect(job, (x, cy - bh / 2, sc(p['value']) - x, bh), ACCENT if tgt else MAIN, 'bar')
-        C.text(job, fmt(p['value'], f), sc(p['value']) + 4, cy, sb if tgt else s, align='l', valign='middle', key='val')
-    for k, (nm, v, col) in enumerate((('Median', med, MAIN_D), ('Mean', mean, GREY))):
+        C.text(job, fmt(p['value'], f), sc(p['value']) + 5, cy, sb if tgt else s, align='l', valign='middle', key='val')
+    for k, (nm, v, col) in enumerate(refs):
         lx = sc(v)
-        C.line(job, [(lx, y - 4), (lx, y + h)], pen(col, 1.25, 'dash'), 'ref')
-        C.text(job, '%s %s' % (nm, fmt(v, f)), lx, y - 8 - 12 * (1 - k if med >= mean else k), st(job, bold=True, color=col),
-               align='c', valign='baseline', key='ref')
+        lab = '%s %s' % (nm, fmt(v, f)) if spec.get('stats', True) else nm
+        # the label sits above the plot; the dashed line runs down behind the bars' gaps only
+        C.text(job, lab, lx, y - 10 - 14 * k, st(job, bold=True, color=col), align='c', valign='baseline', key='ref')
+        segs, y_ = [], y - 6
+        for i in range(len(peers)):
+            cy = y + pitch * (i + 0.5)
+            if sc(peers[i]['value']) > lx:           # the bar crosses the line: the line stops at the bar
+                segs.append((y_, cy - bh / 2 - 2))
+                y_ = cy + bh / 2 + 2
+        segs.append((y_, y + h))
+        for a_, b_ in segs:
+            if b_ > a_ + 1:
+                C.line(job, [(lx, a_), (lx, b_)], pen(col, 1.25, 'dash'), 'ref')
     C.line(job, [(x, y), (x, y + h)], pen(GREY, 0.75), 'base')
 
 
@@ -315,6 +346,9 @@ def _col_frame(job, spec, vals, f, legend_items=None, top_extra=0, bottom_extra=
 
 
 def _bar_slots(x, w, n, gap=0.36):
+    if C.CS.ACTIVE['scale']:                      # every chart form: bar widths from chart_style.bar_width
+        xs, bw, _ = C.CS.slots(x, w, n, share=min(max(1 - gap, 0.5), 0.72))
+        return xs, bw
     pitch = w / n
     bw = pitch * (1 - gap)
     return [x + pitch * i + (pitch - bw) / 2 for i in range(n)], bw

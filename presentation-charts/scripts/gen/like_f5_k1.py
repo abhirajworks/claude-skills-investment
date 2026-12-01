@@ -155,7 +155,7 @@ def draw_funnel_steps(job, spec):
     pw = (W - pgap * (G - 1)) / G
     nmax = max(len(g['steps']) for g in groups)
     slot = pw / nmax
-    bw = slot * 0.70
+    bw = C.CS.bar_width(slot) if C.CS.ACTIVE['scale'] else slot * 0.70
     lab_lines = max(len(U.rich_wrap(U.runs_from_marks(s['label'], s_lab, s_key), slot - 2))
                     for g in groups for s in g['steps'])
     leg_h = 18 if spec.get('legend') else 0
@@ -163,11 +163,14 @@ def draw_funnel_steps(job, spec):
     fh = 11.0
     name_y = fh + 6 + C.line_pitch(s_name) * 0.8
     top_bar = name_y + 14
+    if C.CS.ACTIVE['scale']:      # room over the tallest column for its elbow and step ratio, under the group name
+        top_bar = name_y + 10 + spec.get('elbow_rise', 14.0) + C.line_pitch(s_ratio) + 4
     vmax = spec.get('max', 100.0)
     sc = lambda v: (base - top_bar) * v / vmax
     for gi, g in enumerate(groups):
         x0 = gi * (pw + pgap)
-        U.flag(job, g.get('flag', 'globe'), x0, 0, fh * 1.5, fh, key='flag')
+        if g.get('flag'):
+            U.flag(job, g['flag'], x0, 0, fh * 1.5, fh, key='flag')
         C.text(job, g['name'], x0, name_y, s_name, align='l', valign='baseline', key='gname')
         steps = g['steps']
         tops = []
@@ -183,7 +186,7 @@ def draw_funnel_steps(job, spec):
             U.rich(job, s['label'], bx + bw / 2, base + 4, slot - 2, s_lab, s_key, align='c', valign='top', key='lab')
         # the 'no' cap and its dark tag, drawn after the bars so the tag sits on top
         s0 = steps[0]
-        if g.get('no') is not None or spec.get('no_cap', True):
+        if g.get('no') is not None or (spec.get('no_cap', True) and vmax - s0['value'] > 0):
             bx, by, h = tops[0]
             no = g.get('no', vmax - s0['value'])
             hc = sc(no)
@@ -198,18 +201,21 @@ def draw_funnel_steps(job, spec):
             C.text(job, lbl, bx + bw / 2, cy, s_tag, align='c', valign='middle', key='captag')
         for k in range(len(steps) - 1):
             (ax, ay, ah), (bx2, by2, bh2) = tops[k], tops[k + 1]
-            yh = by2 - spec.get('elbow_rise', 11.0)
+            # the elbow leaves the top of one column and lands on the top of the next: it never runs inside a bar
+            yh = min(ay, by2) - spec.get('elbow_rise', 14.0)
             sx, ex = ax + bw * 0.5, bx2 + bw * 0.5
-            U.elbow_arrow(job, [(sx, by2 + 1), (sx, yh), (ex, yh), (ex, by2 - 0.5)], arr_c, lw=1.9, hl=5.5, hw=4.0,
+            U.elbow_arrow(job, [(sx, ay - 1), (sx, yh), (ex, yh), (ex, by2 - 0.5)], arr_c, lw=1.9, hl=5.5, hw=4.0,
                           key='elbow')
-            C.text(job, spec.get('yes_word', 'Yes'), (ax + bw + ex) / 2, yh - 3.5, s9, align='c', valign='baseline',
-                   key='yes')
+            if spec.get('yes_word', 'Yes'):
+                C.text(job, spec.get('yes_word', 'Yes'), (sx + ex) / 2, yh - 3.5, s9, align='c', valign='baseline',
+                       key='yes')
             ratio = steps[k + 1].get('ratio', round(100.0 * steps[k + 1]['value'] / steps[k]['value']))
-            C.text(job, '%g%%' % ratio, ex + 6, yh + (by2 - yh) * 0.35, s_ratio, align='l', valign='middle', key='ratio')
+            C.text(job, '%g%%' % ratio, ex + 6, yh - 1, s_ratio, align='l', valign='bottom' if False else 'baseline',
+                   key='ratio')
     lg = spec.get('legend')
     if lg:
         y = H - 7
-        items = [(bar_c, lg.get('yes', 'Yes')), (cap_c, lg.get('no', 'No'))]
+        items = [(bar_c, lg.get('yes', 'Yes'))] + ([(cap_c, lg.get('no', 'No'))] if spec.get('no_cap', True) else [])
         tw = sum(14 + C.text_width(t, s9) + 10 for _, t in items) + C.text_width('xx %', s_ratio) + 6 + \
             C.text_width(lg.get('ratio', ''), s9)
         x = W * 0.5 - tw / 2

@@ -11,6 +11,12 @@ r"""src/gen/extra_make.py - the added chart kinds and the 72 chart forms copied 
 
 spec.json = {"type": <kind>, "title", "subtitle", "source", ...data} or {"slides": [spec, ...]}.
 Slides are 16:9 (13.33 x 7.5 in); add --narrow for the 4:3 gallery page.
+
+Every form is drawn on the one type scale and bar rule of chart_style.py, for the box it sits in:
+    --box x0,y0,x1,y1      the chart box in inches on the 13.33 x 7.5 slide (deck.py passes its content band), so
+                           the chart is drawn at its final size and never stretched later
+    --brand-colors MAIN[,ACCENT[,DARK]]   hex colours: every hue of the form becomes a shade of the brand
+    --check                run the geometry checker (presentation-slides/tool/geocheck.py) on the result
 Sample numbers and words are made up to show the form; never put them on a deal slide.
 """
 import json
@@ -113,7 +119,115 @@ def page_for(spec):
 WIDE_X = 12192000 / 9144000                    # 16:9 slide (13.33 x 7.5 in) against the gallery's 4:3 (10 x 7.5 in)
 
 
-def build_deck(specs, out, wide=False):
+def recolour(slide, kind=''):
+    """every colour the form drew, in the brand (chart_style.colour): greys stay, hues become brand shades. The main
+    data colour becomes the brand colour itself. When the data marks carry three or more colours (a stack, a scale),
+    they are spread over the brand's shades in the order of their brightness, so every series stays apart."""
+    from pptx.oxml.ns import qn
+    import re as _re
+    H = slide.part.package.presentation_part.presentation.slide_height
+    area, order = {}, []
+    for sh in slide.shapes:                     # the main data colour: the most ink on bars, columns and other marks
+        if _re.match(r'gen_(seg|fill)_(seg|bar|col|stack|bub|area|s\d|circle|step|cost|cell|tile)', sh.name or '')                 and sh.height < H * 0.8:
+            sf = sh._element.find(qn('p:spPr') + '/' + qn('a:solidFill') + '/' + qn('a:srgbClr'))
+            if sf is not None and not C.CS.is_neutral(sf.get('val')):
+                v = sf.get('val').upper()
+                area[v] = area.get(v, 0) + sh.width * sh.height
+                if v not in order:
+                    order.append(v)
+    C.CS.anchor(max(area, key=area.get) if area else None)
+    big = [h for h in order if area[h] > 0.004 * max(area.values())] if area else []
+    if len(big) >= 3:
+        # series stacked bottom to top go dark to light in drawing order; any other scale keeps its brightness order
+        C.CS.spread(big, by_order=any(k in kind for k in ('stack', 'column', 'braces', 'area', 'breakout')))
+    for sh in slide.shapes:
+        if not (sh.name or '').startswith('gen_'):
+            continue
+        for c in sh._element.iter(qn('a:srgbClr')):
+            c.set('val', C.CS.colour(c.get('val')))
+
+
+def fit_labels(slide):
+    """value labels that do not fit inside their bar or segment: moved just beside it (right, then left) when that
+    room is free, else left out, the way a consulting chart drops the label of a sliver. Returns the labels moved
+    and dropped."""
+    import re as _re
+    from pptx.oxml.ns import qn
+    E = 12700.0
+
+    def box(sh):
+        return [sh.left / E, sh.top / E, (sh.left + sh.width) / E, (sh.top + sh.height) / E]
+
+    def ink(sh):
+        x0, y0, x1, y1 = box(sh)
+        szs = [int(r.get('sz')) / 100 for r in sh._element.iter(qn('a:rPr')) if r.get('sz')]
+        z = max(szs) if szs else 10
+        return [x0 + 0.3 * z, y0 + 0.15 * z, x1 - 0.3 * z, y1 - 0.15 * z]
+
+    def hit(a, b, pad=1.0):
+        return min(a[2], b[2]) - max(a[0], b[0]) > pad and min(a[3], b[3]) - max(a[1], b[1]) > pad
+    marks, texts = [], []
+    for sh in slide.shapes:
+        nm = sh.name or ''
+        if _re.match(r'gen_(seg|fill)_(seg|bar|col|stack|step|cost|s\d)', nm) and                 sh._element.find(qn('p:spPr') + '/' + qn('a:solidFill')) is not None:
+            marks.append((box(sh), sh))
+        elif nm.startswith('gen_text') and sh.has_text_frame and sh.rotation == 0:
+            texts.append(sh)
+    moved, dropped = [], []
+    for t in texts:
+        if not C.CS.is_value(C.CS.key_of(t.name), t.text_frame.text):
+            continue
+        b = ink(t)
+        cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+        own = [m for m, sh in marks if m[0] <= cx <= m[2] and m[1] <= cy <= m[3]]
+        if not own:
+            continue
+        m = own[-1]
+        if b[0] >= m[0] - 0.5 and b[2] <= m[2] + 0.5 and b[1] >= m[1] - 0.5 and b[3] <= m[3] + 0.5:
+            continue                                  # it fits
+        w, h = b[2] - b[0], b[3] - b[1]
+        others = [ink(o) for o in texts if o is not t] + [mm for mm, _ in marks]
+        placed = False
+        for nx in (m[2] + 3, m[0] - 3 - w):
+            cand = [nx, cy - h / 2, nx + w, cy + h / 2]
+            if not any(hit(cand, o) for o in others):
+                t.left = int(t.left + (nx - b[0]) * E)
+                for c in t._element.iter(qn('a:srgbClr')):
+                    if c.getparent().getparent().tag == qn('a:rPr'):
+                        c.set('val', '262626')
+                moved.append(t.text_frame.text)
+                placed = True
+                break
+        if not placed:
+            dropped.append(t.text_frame.text)
+            t._element.getparent().remove(t._element)
+            texts = [o for o in texts if o is not t]
+    return moved, dropped
+
+
+def fix_contrast(slide):
+    """text that sits on a filled shape takes white or near-black when its own colour does not read on that fill
+    (after recolouring, a dark bar can carry text drawn for a pale one)."""
+    from pptx.oxml.ns import qn
+    filled = []
+    for sh in slide.shapes:
+        nm = sh.name or ''
+        if nm.startswith('gen_') and not nm.startswith('gen_text'):
+            sf = sh._element.find(qn('p:spPr') + '/' + qn('a:solidFill') + '/' + qn('a:srgbClr'))
+            if sf is not None:
+                filled.append((sh.left, sh.top, sh.left + sh.width, sh.top + sh.height, sf.get('val'), sh))
+        elif nm.startswith('gen_text') and sh.has_text_frame:
+            cx, cy = sh.left + sh.width / 2, sh.top + sh.height / 2
+            under = [f for f in filled if f[0] <= cx <= f[2] and f[1] <= cy <= f[3]]
+            if not under:
+                continue
+            fill = under[-1][4]
+            for c in sh._element.iter(qn('a:srgbClr')):
+                if c.getparent().tag == qn('a:solidFill') and c.getparent().getparent().tag == qn('a:rPr'):
+                    c.set('val', C.CS.ink_for(fill, c.get('val')))
+
+
+def build_deck(specs, out, wide=False, box_in=None):
     """wide=True: a 16:9 slide. The gallery template is 4:3, so the slide is made wider and the title, subtitle,
     source and chart box are stretched across; the chart box becomes 864 x 384 pt (job.w_pt = 864)."""
     _guard(out)
@@ -127,6 +241,9 @@ def build_deck(specs, out, wide=False):
         if wide:
             x, y, w, h = chart['placement_emu']
             chart['placement_emu'] = [int(x * WIDE_X), y, int(w * WIDE_X), h]
+        if box_in:                             # drawn for the box it will sit in: no stretching later
+            x0, y0, x1, y1 = box_in
+            chart['placement_emu'] = [int(x0 * 914400), int(y0 * 914400), int((x1 - x0) * 914400), int((y1 - y0) * 914400)]
         sl = C.add_slide(prs, page['layout'])
         C.furniture(sl, page)
         if wide:
@@ -134,7 +251,30 @@ def build_deck(specs, out, wide=False):
                 l, t, w_, h_ = shp.left, shp.top, shp.width, shp.height
                 if None not in (l, t, w_, h_):
                     shp.left, shp.top, shp.width, shp.height = int(l * WIDE_X), t, int(w_ * WIDE_X), h_
+        if box_in:                             # the page around the box as a deck page has it: title above, source below
+            from pptx.util import Inches, Pt
+            for shp in list(sl.shapes):
+                if not shp.is_placeholder:
+                    continue
+                t = shp.text_frame.text.strip() if shp.has_text_frame else ''
+                if shp.placeholder_format.type == 1:
+                    shp.left, shp.top, shp.width, shp.height = Inches(0.29), Inches(0.22), Inches(12.8), Inches(0.9)
+                    for para in shp.text_frame.paragraphs:
+                        for r in para.runs:
+                            r.font.size = Pt(26)
+                elif t.lower().startswith('source'):
+                    shp.left, shp.top, shp.width, shp.height = Inches(0.29), Inches(box_in[3] + 0.08), Inches(12.8), Inches(0.3)
+                else:
+                    shp._element.getparent().remove(shp._element)
         K.DRAW[spec['type']](C.Job(slide=sl, box_emu=C.chart_box(chart), chart=chart, page=page), spec)
+        if C.CS.ACTIVE['scale']:
+            mv, dr = fit_labels(sl)
+            if dr:
+                print('note: %s: %d value label(s) too big for their sliver were left out: %s'
+                      % (spec['type'], len(dr), ', '.join(dr[:6])))
+        if C.CS.ACTIVE['brand']:
+            recolour(sl, spec['type'])
+        fix_contrast(sl)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     prs.save(out)
 
@@ -174,6 +314,16 @@ def load_kinds(path):
 
 
 def main(argv):
+    C.CS.ACTIVE['scale'] = True                  # every chart form is drawn on the one type scale and bar rule
+    box_in = None
+    if '--box' in argv:
+        i = argv.index('--box')
+        box_in = [float(v) for v in argv[i + 1].split(',')]
+        argv = argv[:i] + argv[i + 2:]
+    if '--brand-colors' in argv:
+        i = argv.index('--brand-colors')
+        C.CS.set_brand(*argv[i + 1].split(','))
+        argv = argv[:i] + argv[i + 2:]
     while '--kinds' in argv:                     # --kinds my_chart.py [--kinds other.py]: load new kinds first
         i = argv.index('--kinds')
         print('kinds loaded:', ', '.join(load_kinds(argv[i + 1])))
@@ -206,8 +356,15 @@ def main(argv):
         specs = sp['slides'] if isinstance(sp, dict) and 'slides' in sp else (sp if isinstance(sp, list) else [sp])
     else:
         print(__doc__); return 2
-    build_deck(specs, out, wide='--narrow' not in argv)
+    build_deck(specs, out, wide='--narrow' not in argv, box_in=box_in)
     print('wrote', out, '|', len(specs), 'slides')
+    if '--check' in argv:
+        gc = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), 'presentation-slides', 'tool')
+        sys.path.insert(0, gc)
+        import geocheck
+        bad = geocheck.report(out, box_in=box_in, brand=C.CS.ACTIVE['brand'])
+        if bad:
+            return 3
     if '--render' in argv:
         pngs = render_any(out, os.path.splitext(out)[0], wide='--narrow' not in argv)
         print('rendered %d png -> %s' % (len(pngs), os.path.splitext(out)[0]))

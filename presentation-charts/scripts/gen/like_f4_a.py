@@ -1,5 +1,6 @@
 """F4 kinds, part A: bump_chart (like 5), trend_line_table (like 6), check_table (like 12),
 quartile_heat_table (like 13), rank_table (like 23)."""
+import common as C
 import like_f4_util as U
 from like_f4_util import T, TL, tw, wrap, pitch
 
@@ -231,9 +232,26 @@ def draw_trend_line_table(job, spec):
 
 
 # ================================================================================================= like 12
+def _harvey(job, cx, cy, r, frac, col):
+    """a Harvey ball: a ring, filled clockwise from 12 o'clock by frac (0 to 1)."""
+    import math as _m
+    C.oval(job, (cx - r, cy - r, 2 * r, 2 * r), 'FFFFFF', 'ring', kind='line', pen=dict(color=col, width_pt=1.25))
+    if frac >= 0.999:
+        C.oval(job, (cx - r, cy - r, 2 * r, 2 * r), col, 'ball')
+    elif frac > 0.001:
+        n = max(6, int(48 * frac))
+        pts = [(cx, cy)] + [(cx + r * _m.sin(2 * _m.pi * frac * k / n), cy - r * _m.cos(2 * _m.pi * frac * k / n))
+                            for k in range(n + 1)]
+        C.path(job, [dict(pts=pts, closed=True)], col, None, 'ball')
+
+
 def draw_check_table(job, spec):
-    """band (header over the columns), row_header, cols, rows, checks [[0/1]], footer (banner text)."""
+    """band (header over the columns), row_header, cols, rows, checks [[0/1]], footer (banner text).
+    Scored version: scores [[0..max]] (one Harvey ball per cell, max = len(levels) - 1), levels [names, low to high]
+    (a legend of balls), info_rows [{name, values}] (plain text rows above the scored rows)."""
     W, H = job.w_pt, job.h_pt
+    if spec.get('scores'):
+        return _score_table(job, spec)
     cols, rows, ck = spec['cols'], spec['rows'], spec['checks']
     nc, nr = len(cols), len(rows)
     GREEN, TICK = '177A55', '1EC24B'
@@ -281,6 +299,64 @@ def draw_check_table(job, spec):
         fx1 = gx + (W - gx) * 0.79
         U.rect(job, (fx0, H - fh, fx1 - fx0, fh), GREEN, 'footer')
         T(job, spec['footer'], (fx0 + fx1) / 2, H - fh / 2, 14, True, 'FFFFFF', 'c', key='footer')
+
+
+def _score_table(job, spec):
+    """the scored check table: column heads, info rows of text, scored rows of Harvey balls, a level legend and an
+    optional banner. Everything sits on one grid; text never touches a ball."""
+    W, H = job.w_pt, job.h_pt
+    cols, rows, sc = spec['cols'], spec['rows'], spec['scores']
+    levels = spec.get('levels', ['0', '1', '2', '3'])
+    top = len(levels) - 1
+    nc, nr = len(cols), len(rows)
+    DARK, MIDC, RULE = '177A55', '5BAD84', 'BFBFBF'
+    lw = W * 0.17
+    cwid = (W - lw) / nc
+    hs, cs, bs = 12, 12, 11
+    hl = [wrap(c, cs, cwid - 14, True) for c in cols]
+    hbot = max(len(l) for l in hl) * pitch(cs) + 8
+    for j, ls in enumerate(hl):
+        x = lw + j * cwid
+        TL(job, ls, x + cwid / 2, hbot - 6, cs, True, '111111', 'c', 'bottom', key='chead')
+        U.line(job, [(x + 6, hbot), (x + cwid - 6, hbot)], DARK, 1.6, key='under')
+    if spec.get('row_header'):
+        T(job, spec['row_header'], 0, hbot - 6 - pitch(cs) / 2, hs, True, '595959', 'l', key='rhead')
+    info = spec.get('info_rows', [])
+    ilines = [[wrap(v, bs, cwid - 14) for v in r['values']] for r in info]
+    ih = [max(len(l) for l in ls) * pitch(bs) + 12 for ls in ilines]
+    banner = spec.get('banner')
+    fh = 34 if banner else 0
+    leg_h = 26
+    y = hbot + 4
+    for r, ls, h in zip(info, ilines, ih):
+        TL(job, wrap(r['name'], bs, lw - 10), 0, y + h / 2, bs, False, '595959', 'l', 'middle', key='iname')
+        for j, l in enumerate(ls):
+            TL(job, l, lw + j * cwid + cwid / 2, y + h / 2, bs, False, '262626', 'c', 'middle', key='info')
+        y += h
+        U.line(job, [(0, y), (W, y)], RULE, 0.75, key='sep')
+    y1 = H - fh - leg_h - (10 if fh else 4)
+    rh = (y1 - y) / max(nr, 1)
+    r_ball = min(rh * 0.3, 17)
+    for i, name in enumerate(rows):
+        cy = y + rh / 2
+        TL(job, wrap(name, hs, lw - 10, True), 0, cy, hs, True, '111111', 'l', 'middle', key='rname')
+        for j in range(nc):
+            _harvey(job, lw + j * cwid + cwid / 2, cy, r_ball, sc[i][j] / float(top or 1), DARK)
+        y += rh
+        if i < nr - 1:
+            U.line(job, [(0, y), (W, y)], RULE, 0.75, key='sep')
+    ly = y1 + 6 + leg_h / 2
+    x = lw
+    for k, lab in enumerate(levels):
+        _harvey(job, x + 8, ly, 7.5, k / float(top or 1), DARK)
+        T(job, lab, x + 20, ly, 11, False, '262626', 'l', key='lg')
+        x += 20 + tw(lab, 11) + 22
+    if spec.get('legend_note'):
+        T(job, spec['legend_note'], x + 6, ly, 11, False, '595959', 'l', key='lg')
+    if banner:
+        fx0, fx1 = lw, W
+        U.rect(job, (fx0, H - fh, fx1 - fx0, fh), DARK, 'footer')
+        T(job, banner, (fx0 + fx1) / 2, H - fh / 2, 13, True, 'FFFFFF', 'c', key='footer')
 
 
 # ================================================================================================= like 13
