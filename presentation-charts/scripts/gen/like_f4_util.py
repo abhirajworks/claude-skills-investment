@@ -307,20 +307,31 @@ def landscape(job, cx, cy, s, color, w=1.5, key='pic'):
     circle(job, cx + s * 0.22, cy - h * 0.24, s * 0.07, None, color, w, key)
 
 
+def _gring(job, cx, cy, r, fill, color=None, w=0.75, key='glyph'):
+    """a glyph's circle drawn as a closed line (an outline ring, or a small dot as a ring as thick as its radius),
+    so an icon set inside a tile is ink lines like the liked pages' line icons, not a filled shape over the tile."""
+    if fill:
+        rr, ww, col = r / 2.0, r, fill
+    else:
+        rr, ww, col = r, w, color
+    pts = [(cx + rr * math.cos(2 * math.pi * k / 36), cy + rr * math.sin(2 * math.pi * k / 36)) for k in range(37)]
+    return C.line(job, pts, dict(color=col, width_pt=ww), key)
+
+
 def glyph(job, kind, cx, cy, s, color, w=0.9, key='glyph'):
     """small outline icons (s = icon size): smile, clock, truck, star, hand, grid, battery, turbine, bag, shirt,
     shoe, ring, hat."""
     pen = dict(color=color, width_pt=w)
     h = s / 2
     if kind == 'smile':
-        circle(job, cx, cy, h, None, color, w, key)
-        circle(job, cx - h * 0.35, cy - h * 0.2, h * 0.09, color, None, key=key)
-        circle(job, cx + h * 0.35, cy - h * 0.2, h * 0.09, color, None, key=key)
+        _gring(job, cx, cy, h, None, color, w, key)
+        _gring(job, cx - h * 0.35, cy - h * 0.2, h * 0.09, color, None, key=key)
+        _gring(job, cx + h * 0.35, cy - h * 0.2, h * 0.09, color, None, key=key)
         arc = [(cx + h * 0.5 * math.cos(a), cy + h * 0.12 + h * 0.4 * math.sin(a)) for a in
                [math.pi * (0.1 + 0.8 * k / 8) for k in range(9)]]
         line(job, arc, color, w, key=key)
     elif kind == 'clock':
-        circle(job, cx, cy + h * 0.1, h * 0.85, None, color, w, key)
+        _gring(job, cx, cy + h * 0.1, h * 0.85, None, color, w, key)
         line(job, [(cx, cy - h * 0.45), (cx, cy + h * 0.1), (cx + h * 0.4, cy + h * 0.1)], color, w, key=key)
         line(job, [(cx - h * 0.25, cy - h * 0.95), (cx + h * 0.25, cy - h * 0.95)], color, w, key=key)
     elif kind == 'truck':
@@ -328,8 +339,8 @@ def glyph(job, kind, cx, cy, s, color, w=0.9, key='glyph'):
                    (cx - h, cy + h * 0.35)], None, pen, key)
         poly(job, [(cx + h * 0.2, cy - h * 0.2), (cx + h * 0.65, cy - h * 0.2), (cx + h, cy + h * 0.1),
                    (cx + h, cy + h * 0.35), (cx + h * 0.2, cy + h * 0.35)], None, pen, key)
-        circle(job, cx - h * 0.55, cy + h * 0.5, h * 0.2, None, color, w, key)
-        circle(job, cx + h * 0.6, cy + h * 0.5, h * 0.2, None, color, w, key)
+        _gring(job, cx - h * 0.55, cy + h * 0.5, h * 0.2, None, color, w, key)
+        _gring(job, cx + h * 0.6, cy + h * 0.5, h * 0.2, None, color, w, key)
         for k in range(3):
             line(job, [(cx - h * 1.45, cy - h * 0.3 + k * h * 0.28), (cx - h * 1.15, cy - h * 0.3 + k * h * 0.28)],
                  color, w, key=key)

@@ -174,11 +174,15 @@ def draw_icon_matrix(job, spec):
     nr, nc = len(rows), max(len(r) for r in cells)
     pic = spec.get('picture_panel')
     MW = W
+    if pic:                                            # the matrix's own width at the liked tile shape (2.6 : 1)
+        _pit = (H - 40) / nr
+        _th = _pit * 0.76
+        _mw = 50.0 + nc * _th * 2.6 + (nc - 1) * 8.0
     if pic:
         # picture panel: a plain tone block that bleeds off the top, right and bottom of the slide from a fraction
         # of the slide width (no glyph); the page title stays short enough to sit left of it
         l_, t_, r_, b_ = U.edges(job)
-        px0 = U.slide_x(job, pic.get('from', 0.52))
+        px0 = min(U.slide_x(job, pic.get('from', 0.52)), _mw + 40)   # no wide gap between matrix and picture
         sh = U.rect(job, (px0, t_, r_ - px0, b_ - t_), pic.get('color', 'B7C4CC'), 'picture')
         if pic.get('color2'):
             U.grad(sh, [(0, pic['color']), (1, pic['color2'])], 90)

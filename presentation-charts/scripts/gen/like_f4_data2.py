@@ -28,22 +28,22 @@ L24 = dict(
 
 # ------------------------------------------------------------------------------------------------- like 42
 L42 = dict(
-    title='Why people go in', subtitle='Top 3 reasons to use a bank branch', source=S,
+    title='Face-to-face help tops branch visits', subtitle='Top 3 reasons to use a bank branch', source=S,
     panel_title='Top 3 reasons for visiting a branch',
     categories=[dict(name='Service', color='1F73E8'), dict(name='Product', color='18262E'),
                 dict(name='Other', color='C8D3EE'), dict(name='Cost', color='02708F')],
     rows=['ALL-6', 'KA', 'LB', 'MC', 'ND', 'PE', 'QF'],
-    cells=[['Feels safer', 'Face-to-face help', 'Home visits'],
-           ['Face-to-face help', 'Fast answers', 'Feels safer'],
-           ['Feels safer', 'Home visits', 'Face-to-face help'],
-           ['Face-to-face help', 'Feels safer', 'Fast answers'],
-           ['Better loan terms', 'Face-to-face help', 'Feels safer'],
-           ['Feels safer', 'Face-to-face help', 'Better loan terms'],
-           ['Fast answers', 'Feels safer', 'Home visits']],
+    cells=[['Face-to-face help', 'Feels safer', 'Home visits'],
+           ['Feels safer', 'Fast answers', 'Face-to-face help'],
+           ['Face-to-face help', 'Home visits', 'Feels safer'],
+           ['Feels safer', 'Face-to-face help', 'Fast answers'],
+           ['Better loan terms', 'Feels safer', 'Face-to-face help'],
+           ['Face-to-face help', 'Feels safer', 'Better loan terms'],
+           ['Fast answers', 'Face-to-face help', 'Home visits']],
     reasons={'Face-to-face help': dict(cat='Service', icon='hand'), 'Feels safer': dict(cat='Other', icon='smile'),
              'Fast answers': dict(cat='Cost', icon='clock'), 'Home visits': dict(cat='Cost', icon='truck'),
              'Better loan terms': dict(cat='Product', icon='star')},
-    picture_panel={'from': 0.52, 'color': 'B9C6CE'},
+    picture_panel={'from': 0.52, 'color': 'E3E3E3'},
     type='icon_matrix')
 
 # ------------------------------------------------------------------------------------------------- like 46
