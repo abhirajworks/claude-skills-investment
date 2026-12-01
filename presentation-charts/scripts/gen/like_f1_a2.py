@@ -91,7 +91,7 @@ def draw_share_braces_columns(job, spec):
     TL(job, ['CAGR', spec.get('since', 'since start')], hx, 20, sz + 1.5, True, INK_, valign='top', key='cagrh')
     ln(job, [(hx - 38, 50), (hx + 38, 50)], '1A7A55', 2.0, key='cagrh')
     if spec.get('total_cagr') is not None and not full:
-        T(job, 'Total: %+.1f%%' % spec['total_cagr'], W_ - 4, sc(tots[-1]) - 3, sz, False, INK_, align='r', valign='baseline',
+        T(job, 'Total: %+.1f%%' % spec['total_cagr'], W_ - 4, sc(tots[-1]) - 6, sz, False, INK_, align='r', valign='baseline',
           key='tcagr')
     li = n - 1
     xr = xs[li] + bw

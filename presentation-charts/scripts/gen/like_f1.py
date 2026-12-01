@@ -54,7 +54,7 @@ EXAMPLES = {
                'Mixed routes gain a little this year; more growth is expected as Gen Y habits spread',
                'Web-only climbs fastest, led by older groups in mature markets']),
     'share_braces_columns': dict(
-        title='Visits flat as booked offsets walk-in',
+        title='Booked visits grow while walk-in visits fall',
         subtitle='Clinic visits by type, number of visits', source=S,
         heading='Clinic Visits by Type', axis_title='All visits', since='since 2017',
         categories=['2017', '2018', '2019', '2020', '2021', 'Last 12 months to Mar 2023'],
