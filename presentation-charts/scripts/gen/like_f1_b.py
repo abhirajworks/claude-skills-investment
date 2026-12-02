@@ -509,7 +509,7 @@ def draw_pie_breakout_columns(job, spec):
         B.pie_slice(job, pcx, pcy, pr, a, a + sweep, pc[k % len(pc)], 'FFFFFF', 1.5)
         mids.append((a, a + sweep))
         a += sweep
-    side = []
+    side, thin = [], set()
     for k, p in enumerate(pie):
         a0, a1 = mids[k]
         am = (a0 + a1) / 2
@@ -521,7 +521,10 @@ def draw_pie_breakout_columns(job, spec):
             TL(job, nl, px_, py_ - 10, sz + 1.5, False, 'FFFFFF', valign='bottom', key='pl')
             T(job, B.fmtv(p['value'], {'suffix': '%'}), px_, py_ + 5, sz + 12, True, 'FFFFFF', key='pv')
         else:
-            T(job, B.fmtv(p['value'], {'suffix': '%'}), px_, py_, sz + 3, True, 'FFFFFF', key='pv')
+            if (a1 - a0) >= 14:
+                T(job, B.fmtv(p['value'], {'suffix': '%'}), px_, py_, sz + 3, True, 'FFFFFF', key='pv')
+            else:
+                thin.add(k)                    # a sliver's value goes out with its name, never squeezed inside
             side.append((k, am))
     # elbow leaders as on the page: each label sits right aligned just left of its slice, a short level rule runs to
     # the pie and turns into the slice; a slice at the bottom gets its label under the pie with a rule that turns up.
@@ -529,7 +532,8 @@ def draw_pie_breakout_columns(job, spec):
     for k, am in sorted(side, key=lambda q: B.arc_pts(pcx, pcy, pr, q[1], q[1], 1)[0][1]):
         ex, ey = B.arc_pts(pcx, pcy, pr, am, am, 1)[0]
         ix, iy = B.arc_pts(pcx, pcy, pr - 6, am, am, 1)[0]
-        lines = W(job, pie[k]['name'], 78, sz + 0.5)
+        nm_ = pie[k]['name'] + ((' ' + B.fmtv(pie[k]['value'], {'suffix': '%'})) if k in thin else '')
+        lines = W(job, nm_, 78, sz + 0.5)
         hgt = _lines_h(job, lines, sz + 0.5)
         if 160 <= am % 360 <= 200:            # bottom slice: label below the pie
             ly = max(pcy + pr + 8 + hgt / 2, prev_b + 6 + hgt / 2)
