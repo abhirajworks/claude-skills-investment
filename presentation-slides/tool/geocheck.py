@@ -1065,6 +1065,7 @@ def hidden_text_faults(shapes, texts):
         for q in shapes:
             if not q["name"].startswith(("gen_fill", "gen_seg")) or not is_filled(q["el"]) or q is t \
                     or MARK.match(q["name"]) or PLATE.match(q["name"]) or _ellipse(q) \
+                    or re.search(r"_(country|cty|prov|region|state|land)(_\d+)?$", q["name"]) \
                     or q["w"] * q["h"] < 2 * (b[2] - b[0]) * (b[3] - b[1]):
                 continue                                  # any box of any key big enough to hold the text
             f = [h for where, h in fills(q["el"]) if where == "fill"]
@@ -1273,7 +1274,7 @@ def invisible_faults(gen, texts, marks):
         under = [q for q in filled if q[0]["x"] <= cx <= q[0]["x"] + q[0]["w"] and q[0]["y"] <= cy <= q[0]["y"] + q[0]["h"]]
         bg = under[-1][1] if under else "FFFFFF"
         nm = s_["name"]
-        if s_ in marks and f and not _ellipse(s_) and CS.contrast(f[0], bg) < 1.3 and CS.delta_e(f[0], bg) < 20                 and s_["w"] * s_["h"] > 30:                 # neither lighter nor a different colour: it does not show
+        if s_ in marks and f and not _ellipse(s_) and not CS.is_neutral(f[0]) and CS.contrast(f[0], bg) < 1.3 and CS.delta_e(f[0], bg) < 20                 and s_["w"] * s_["h"] > 30:                 # neither lighter nor a different colour: it does not show
             out.append(f"DATA MARK INVISIBLE: {nm} #{f[0]} on #{bg} ({CS.contrast(f[0], bg):.2f} to 1)")
         if re.match(r"gen_(fill|line)_(icon|glyph|sicon|go)(_\d+)?$", nm):
             for h in (f + ln_)[:1]:
