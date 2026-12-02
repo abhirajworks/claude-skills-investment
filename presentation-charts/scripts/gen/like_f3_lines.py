@@ -1,6 +1,7 @@
 """F3 line, area and scatter kinds: twin_line_panels, indexed_line, trend_arrow_panels, peak_stacked_area,
 scenario_lines, stacked_area_legend, labelled_scatter. Each copies the form of one liked page. Native shapes only."""
 import math
+import re
 
 import common as C
 import like_f3_util as U
@@ -199,7 +200,6 @@ def draw_indexed_line(job, spec):
         tb = dict(headers=[['CAGR', '%s-%s' % (yy_(D[0]), yy_(D[e]))], ['YOY', '%s-%s' % (yy_(D[-2]), yy_(D[-1]))]],
                   values=[['%.0f%%' % rate(s_, 0, e) for s_ in ser], ['%.0f%%' % rate(s_, n_ - 2, n_ - 1) for s_ in ser]])
     bn = spec.get('banner')
-    hd = U.wrap(job, spec.get('heading', ''), spec.get('heading_w', 250), 13, True)
     if bn:
         # the banner is written from the lines too: the fastest last step, and the largest gain since the start
         fast = max(ser, key=lambda s_: rate(s_, n_ - 2, n_ - 1))['name']
@@ -209,6 +209,7 @@ def draw_indexed_line(job, spec):
         else:
             bn = '%s lead %s growth, while %s keep the largest gain since %s' % (fast, D[-1], gain, D[0])
         bn = bn.upper()
+    hd = U.wrap(job, spec.get('heading', ''), spec.get('heading_w', 250), 13, True)
     lines(job, hd, cw / 2 + 24, 0, 13, INK, True, align='c', key='head')
     rule_y = 4 + len(hd) * U.pitch(job, 13)
     C.line(job, [(30, rule_y), (cw + 10, rule_y)], pen(INK, 0.75), 'rule')
