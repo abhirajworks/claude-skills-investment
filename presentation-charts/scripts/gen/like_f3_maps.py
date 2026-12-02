@@ -27,6 +27,8 @@ def draw_shaded_map(job, spec):
     pts = spec.get('points', {})
     f = spec.get('format', {})
     lo_c, hi_c = spec.get('low', 'DCE05A'), spec.get('high', '3DBE8C')
+    if C.CS.ACTIVE.get('brand'):                  # the ramp runs from a light tint to the brand's dark end
+        lo_c, hi_c = C.CS.ordinal_colours(2)
     allv = list(spec['values'].values())
     vmin, vmax = min(allv), max(allv)
     gam = spec.get('gamma', 0.35)
@@ -68,7 +70,11 @@ def draw_shaded_map(job, spec):
         if r[0] < 0 or r[2] > mapw or r[3] > clip[3]:
             continue
         placed.append(r)
-        lines(job, [_fmt(v, f), nm], x, y, ls, '3A3A3A', align='c', valign='middle', key='lab')
+        fc_ = fills.get(n) if n not in pts else None   # the label reads on its own country's shade
+        ink_ = '3A3A3A'
+        if fc_ and C.CS.contrast('FFFFFF', fc_) > C.CS.contrast('262626', fc_):
+            ink_ = 'FFFFFF'
+        lines(job, [_fmt(v, f), nm], x, y, ls, ink_, align='c', valign='middle', key='lab')
     # legend under the map, left: caption with a drop arrow, a ramp bar, min and max; the note beside and below
     ly = min(P.box[1] + P.box[3] + 6, H - 52)
     lw_ = 112
@@ -85,8 +91,12 @@ def draw_shaded_map(job, spec):
         lines(job, nl, 0, ly + 38, 7, INK, key='note')
     if panel:
         top = U.band_top(job, px0)
-        C.rect(job, (px0, top, r_ - px0, b_ - top), spec.get('panel_fill', 'DADADA'), 'panel', kind='fill')
         Y = lambda fr: max(top + 12, t_ + fr * (b_ - t_))
+        n_it = min(len(spec['values']), spec.get('list_n', 27))
+        y0_, y1_ = max(Y(0.17), (Y(0.045) + 12) if spec.get('tag') else 0), Y(0.88)
+        p_ = min(22.0, (y1_ - y0_) / max(1, n_it))
+        pb_ = min(b_, y0_ + n_it * p_ + 16)       # the band ends under its last row, never two-thirds empty
+        C.rect(job, (px0, top, r_ - px0, pb_ - top), spec.get('panel_fill', 'DADADA'), 'panel', kind='fill')
         if spec.get('tag'):
             tx(job, spec['tag'], r_ - (r_ - px0) * 0.3, Y(0.045), 7, '404040', align='r', key='tag')
         items = sorted(spec['values'].items(), key=lambda kv: -kv[1])[:spec.get('list_n', 27)]
