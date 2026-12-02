@@ -146,13 +146,14 @@ def draw_heat_grid(job, spec):
            pitch=pitch(hs) * 0.95)
     T(job, spec.get('row_header', ''), 2, ry0 - 3, 11, True, ORANGE, 'l', 'baseline', key='rhead')
     U.line(job, [(0, ry0), (gx1, ry0)], '7F7F7F', 0.75)
-    rs = min(8.5, rp * 0.6)
-    while rs > 5 and max(tw(r, rs) for r in rows) > labw - 6:
-        rs -= 0.2
+    rs = 7.5                         # drawn at the type floor; a long name wraps to two lines in its row
     g = 0.9
     for i, r in enumerate(rows):
         y = ry0 + i * rp
-        T(job, r, 2, y + rp / 2, rs, False, '111111', key='row')
+        rl = wrap(r, rs, labw - 6)
+        if len(rl) > 2:
+            rl = rl[:1] + [' '.join(rl[1:])]
+        TL(job, rl, 2, y + rp / 2, rs, False, '111111', 'l', key='row', pitch=min(pitch(rs), rp / max(len(rl), 1)))
         U.line(job, [(0, y + rp), (gx0 - 1, y + rp)], 'BFBFBF', 0.5, key='rsep')
         for j in range(nc):
             v = max(0.0, min(0.999, vals[i][j]))
@@ -162,10 +163,14 @@ def draw_heat_grid(job, spec):
             U.circle(job, gx0 + cwid / 2, y + rp / 2, min(2.6, rp * 0.2), '000000', key='dot')
     for z in spec.get('zones', []):
         (ra, rb), (ca, cb) = z['rows'], z['cols']
+        ra, rb, ca, cb = max(ra, 0), min(rb, nr - 1), max(ca, 0), min(cb, nc - 1)    # clipped to the grid
+        if ra > rb or ca > cb:
+            continue
         x, y = gx0 + ca * cwid, ry0 + ra * rp
         U.outline(job, (x, y, (cb - ca + 1) * cwid, (rb - ra + 1) * rp), '00AEEF', 1.75, key='zone')
         at = z.get('at')
         if at:
+            at = (min(max(at[0], ra), rb), min(max(at[1], ca), cb))
             zx, zy = gx0 + (at[1] + 0.5) * cwid, ry0 + (at[0] + 0.5) * rp
         else:
             zx, zy = x + min(cwid, (cb - ca + 1) * cwid / 2), y + min(rp * 2, (rb - ra + 1) * rp / 2)
@@ -190,8 +195,14 @@ def draw_heat_grid(job, spec):
         bx0, bx1 = W * 0.805, W * 0.91
         sh = U.rect(job, (bx0, 2, bx1 - bx0, 20), _HEAT[0], 'lgbar')
         U.grad(sh, [(0, 'F8696B'), (0.5, 'FFEB84'), (1, '3FA35A')], 0)
-        TL(job, wrap(lg.get('low', ''), 7.5, 60), bx0 - 4, 12, 7.5, False, '111111', 'r', key='lg')
-        TL(job, wrap(lg.get('high', ''), 7.5, 60), bx1 + 4, 12, 7.5, False, '111111', 'l', key='lg')
+        def _even(t_):                   # the legend ends wrap without a lone short last word
+            for w_ in range(60, 104, 4):
+                ls_ = wrap(t_, 7.5, w_)
+                if len(ls_) < 2 or len(ls_[-1].split()) > 1 or len(ls_[-1]) > 8:
+                    return ls_
+            return [t_]
+        TL(job, _even(lg.get('low', '')), bx0 - 4, 12, 7.5, False, '111111', 'r', key='lg')
+        TL(job, _even(lg.get('high', '')), bx1 + 4, 12, 7.5, False, '111111', 'l', key='lg')
         if lg.get('dot'):
             dx_ = min(W * 0.732, W - tw(lg['dot'], 7.5) - 9)
             U.circle(job, dx_, 33, 2.8, '000000', key='lg')

@@ -222,18 +222,27 @@ def draw_trend_arrow_panels(job, spec):
     B0 = spec.get('block_top', 22)
     BH = H - B0 - spec.get('block_bottom', 14)
     if sd:
+        # the side panel is as wide as its words need (118 pt at least, a fifth of the box at most), the bullets
+        # are centred in its height and step down from 10 pt only when they would not fit
         sw = 118
+        bs_ = 10
+        def _bh(w_, z_):
+            return sum(len(U.wrap(job, b, w_ - 28, z_)) * U.pitch(job, z_) + 6 for b in sd['bullets']) - 6
+        while _bh(sw, bs_) > BH - 20 and sw < W * 0.2:
+            sw += 6
+        while _bh(sw, bs_) > BH - 20 and bs_ > 7.5:
+            bs_ -= 0.5
         U.grad_rect(job, (0, B0, sw + 4, BH), [(0, '35C2F0'), (0.5, '1FA2DD'), (1, '157CBE')], 75, key='side')
         poly(job, [(sw - 2, B0), (sw + 10, B0), (sw + 22, B0 + BH / 2), (sw + 10, B0 + BH), (sw - 2, B0 + BH),
                    (sw + 10, B0 + BH / 2)], 'FFFFFF', key='chev')
         poly(job, [(sw + 4, B0), (sw + 10, B0), (sw + 22, B0 + BH / 2), (sw + 10, B0 + BH), (sw + 4, B0 + BH),
                    (sw + 16, B0 + BH / 2)], '0A72C4', key='chev')
-        y = B0 + BH * 0.24
+        y = B0 + max(10, (BH - _bh(sw, bs_)) / 2)
         for b in sd['bullets']:
-            ls = U.wrap(job, b, sw - 28, 10)
+            ls = U.wrap(job, b, sw - 28, bs_)
             C.rect(job, (10, y + 3.5, 3.2, 3.2), 'FFFFFF', 'bul', kind='fill')
-            lines(job, ls, 20, y, 10, 'FFFFFF', key='side')
-            y += len(ls) * U.pitch(job, 10) + 6
+            lines(job, ls, 20, y, bs_, 'FFFFFF', key='side')
+            y += len(ls) * U.pitch(job, bs_) + 6
         x0 = sw + 34
     ps = spec['panels']
     if not sd:
@@ -266,7 +275,7 @@ def draw_trend_arrow_panels(job, spec):
             yr = st0 + i
             if i == 0 or i == n - 1 or (yr % 5 == 0 and n - 1 - i >= 3 and i >= 3):     # no round year crowding the ends
                 lab = str(yr) if (i == 0 or i == n - 1 or yr % 100 == 0) else '%02d' % (yr % 100)
-                tx(job, lab, sx(i), bot + 9, 9, INK, align='c', key='xl')
+                tx(job, lab, sx(i), bot + 13, 9, INK, align='c', key='xl')     # clear of the 0 tick
         C.line(job, [(sx(i), sy(v)) for i, v in enumerate(vals)], pen(navy, 1.75), 'ser')
         ev = p.get('event')
         if ev:
@@ -281,7 +290,7 @@ def draw_trend_arrow_panels(job, spec):
             if tr.get('label'):
                 q = tr.get('at', 0.45)
                 mx, my = a[0] + (b[0] - a[0]) * q, a[1] + (b[1] - a[1]) * q
-                lw_ = tw(job, tr['label'], 9) + 16
+                lw_ = tw(job, tr['label'], 9.5, True) + 16      # the rate is a value label: drawn bold at 11 pt
                 # the arrow stops at the pill and goes on after it: the pill sits in the arrow, the label is never
                 # crossed
                 dt = ((lw_ - 16) / 2 + 3) / max(abs(b[0] - a[0]), 1.0)
@@ -291,7 +300,7 @@ def draw_trend_arrow_panels(job, spec):
                     polyline(job, [a, p0], navy, 2.6, key='trend')
                 if q + dt < 0.95:
                     arrow(job, p1, b, navy, 2.6, 8, 'trend', hw=0.55)
-                ellipse(job, (mx - lw_ / 2, my - 7.5, lw_, 15), 'D9D9D9', key='rate')
+                ellipse(job, (mx - lw_ / 2, my - 9, lw_, 18), 'D9D9D9', key='rate')
                 tx(job, tr['label'], mx, my, 9, blue, align='c', key='rate')
     C.line(job, [(x0, B0 + BH), (W, B0 + BH)], pen(blue, 0.75), 'rule')
 
