@@ -132,10 +132,10 @@ def draw_pyramid_table(job, spec):
     for bd in spec.get('badges', []):
         yc = by[bd['band']] + (bd['row'] + 0.5) * rh
         x = cx(bd['col']) + cwd * 0.52
-        U.ellipse(job, x, yc, 17, 13, 'C3E6C6', '22B14C', 1.6, 'badge')
+        U.ellipse(job, x, yc, max(17, tw(badge_text(bd), 10.5, True) / 2 + 6), 13, 'C3E6C6', '22B14C', 1.6, 'badge')
         T(job, badge_text(bd), x, yc, 10.5, True, '333333', 'c', key='badge')
     for x, yb, t in circles:
-        U.ellipse(job, x, yb, 16, 12, 'FFFFFF', '22B14C', 1.6, 'delta')
+        U.ellipse(job, x, yb, max(16, tw(t, 10, True) / 2 + 5), 12, 'FFFFFF', '22B14C', 1.6, 'delta')   # sized to its number
         T(job, t, x, yb, 10, True, '333333', 'c', key='delta')
     if tot:
         U.line(job, [(tx0 + (tx1 - tx0) * 0.04, dash_y), (tx1, dash_y)], '7FA9D6', 0.9, 'dash')
@@ -144,7 +144,7 @@ def draw_pyramid_table(job, spec):
         TL(job, ls, nx, ty, 10.5, True, GREEN_T, key='total')
         for j, v in enumerate(tot_cells):
             if v is not None:
-                U.ellipse(job, cx(j), ty - 2, 19, 16, None, 'EEE21A', 1.8, 'tot')
+                U.ellipse(job, cx(j), ty - 2, max(19, tw(v, 10.5) / 2 + 6), 16, None, 'EEE21A', 1.8, 'tot')
                 T(job, v, cx(j), ty - 2, 10.5, False, '333333', 'c', key='total')
         for br in spec.get('brackets', []):
             if br['band'] != 'total':
@@ -155,7 +155,8 @@ def draw_pyramid_table(job, spec):
             hseg(xa, xb, yb, bracket_text(br))
             U.line(job, [(xb, yb), (xb, ty + 24)], LC, 0.9, key='brk')
             U.arrow(job, (xb, ty + 24), (xb, ty + 16), LC, 0.9, 4)
-            U.ellipse(job, (xa + xb) / 2, yb, 16, 12, 'FFFFFF', '22B14C', 1.6, 'delta')
+            U.ellipse(job, (xa + xb) / 2, yb, max(16, tw(bracket_text(br), 10, True) / 2 + 5), 12, 'FFFFFF', '22B14C', 1.6,
+                      'delta')
             T(job, bracket_text(br), (xa + xb) / 2, yb, 10, True, '333333', 'c', key='delta')
     # pyramid
     pyr = spec.get('pyramid', [])

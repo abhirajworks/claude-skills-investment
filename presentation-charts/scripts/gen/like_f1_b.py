@@ -196,6 +196,8 @@ def draw_breakout_reasons(job, spec):
         fill = seg_c[k % len(seg_c)]
         rect(job, (cbx, y0, cbw, hh), fill)
         lines = W(job, s_['name'], cbw - 4, sz - 0.5) + [B.fmtv(s_['value'], {'suffix': '%'})]
+        if len(lines) * B.pitch(job, sz - 0.5) > hh - 3:
+            lines = lines[-1:]                    # a segment too thin for its name shows its share only
         TL(job, lines, cbx + cbw / 2, y0 + hh / 2, sz - 0.5, False, 'FFFFFF', key='seg')
     ln(job, [(cbx - 18, cbase), (cbx + cbw + 22, cbase)], BL, 0.75, key='base')
     tl2 = W(job, spec.get('total_label', ''), cbw + 50, sz + 1.5, True)
@@ -279,7 +281,13 @@ def draw_breakout_split_bars(job, spec):
         nb = len(bars)
         by0, by1 = y0 + th + 14, y0 + ph - 8
         bp = (by1 - by0) / nb
-        labw = max(tw(job, l_, sz - 0.5) for b in bars for l_ in W(job, b['name'], 62, sz - 0.5)) + 4
+        # bar names wrap at 62 pt, wider when a name would need more lines than its row holds (or start on one word)
+        lw_ = 62.0
+        while lw_ < 150 and any(len(W(job, b['name'], lw_, sz - 0.5)) * B.pitch(job, sz - 0.5) > bp - 2 or
+                                (len(W(job, b['name'], lw_, sz - 0.5)) > 1 and ' ' not in W(job, b['name'], lw_, sz - 0.5)[0])
+                                for b in bars):
+            lw_ += 8
+        labw = max(tw(job, l_, sz - 0.5) for b in bars for l_ in W(job, b['name'], lw_, sz - 0.5)) + 4
         bx0 = px + 16 + labw
         bmax = (W_ - px) * 0.48 - labw
         vmax = max(b['value'] for b in bars) or 1
@@ -289,7 +297,7 @@ def draw_breakout_split_bars(job, spec):
             bh = min(bp * 0.5, 22.0)                  # half the row, as on the liked page (0.3 in at most)
             wv = bmax * b['value'] / vmax
             rect(job, (bx0, cy - bh / 2, max(wv, 1.5), bh), bar_c[k % len(bar_c)])
-            TL(job, W(job, b['name'], 62, sz - 0.5), bx0 - 5, cy, sz - 0.5, False, '7F7F7F', align='r', key='blab')
+            TL(job, W(job, b['name'], lw_, sz - 0.5), bx0 - 5, cy, sz - 0.5, False, '7F7F7F', align='r', key='blab')
             vt = B.fmtv(b['value'], {'suffix': '%'})
             T(job, vt, bx0 + wv + 5, cy, sz + 0.5, True, BL, align='l', key='bval')
             ends.append((cy, bx0 + wv + 5 + tw(job, vt, sz + 0.5, True)))
@@ -599,10 +607,10 @@ EXAMPLES = {
         takeaways=['Web routes are used often but for smaller tickets, now near 1/3 of all orders',
                    'Stores at home stay the main route and bring the biggest share of value']),
     'pie_breakout_columns': dict(
-        title='Chat apps lead other web shopping', subtitle='Share of web spend by platform and player type, %', source=S,
+        title='Chat apps lead alternative shopping', subtitle='Share of web spend by platform and player type, %', source=S,
         heading='Chat and social apps take most of the other web spend',
         note='% of web spend by platform (left) and by player type (right)',
-        pie=[dict(name='Web market-places', value=47), dict(name='Other web shopping', value=25),
+        pie=[dict(name='Web market-places', value=47), dict(name='Alternative shopping', value=25),
              dict(name='Food apps + super apps', value=9), dict(name='Big label own sites', value=8),
              dict(name='Big store own sites', value=5), dict(name='Small web shops', value=6)],
         broken=1,

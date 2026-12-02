@@ -377,6 +377,7 @@ def draw_wheel(job, spec):
                 continue
             U.line(job, [ept(ccy, r - 1, a), ept(ccy, R + 1, a)], WHITE, seg_gap, key='gap')
     isz = spec.get('icon_pt', min(R * 0.31, (R - r) * 0.62))
+    slabs = []                                   # the segment labels' boxes (callout leaders keep clear of them)
     for k, (sg, ccy, b0, b1, col) in enumerate(segs):
         mid, span = (b0 + b1) / 2, b1 - b0
         lines = U.wrap_lines(sg['name'], s_seg, (R - r) * 0.95)
@@ -407,7 +408,39 @@ def draw_wheel(job, spec):
             else:
                 lx, al = cx - seg_gap - 5, 'r'
             iy = min(iy, ly - lh / 2 - isz * 0.6)
-        U.icon2(job, sg.get('icon', 'plus'), ix, iy, isz, WHITE, col, key='sicon')
+        # the icon never sits on its label: it steps away from the label (and shrinks a little) until 3 pt clear
+        lw_ = max(C.text_width(l_, s_seg) for l_ in lines) if lines else 0
+        lx0 = lx - lw_ / 2 if al == 'c' else (lx if al == 'l' else lx - lw_)
+        lrect = (lx0 - 3, ly - lh / 2 - 3, lx0 + lw_ + 3, ly + lh / 2 + 3)
+        slabs.append(lrect)
+        dx_, dy_ = ix - (lrect[0] + lrect[2]) / 2, iy - (lrect[1] + lrect[3]) / 2
+        dn = (dx_ * dx_ + dy_ * dy_) ** 0.5 or 1.0
+        dx_, dy_ = dx_ / dn, dy_ / dn
+        best = None
+        for f_ in (1.0, 0.85, 0.7, 0.6):
+            sz_ = isz * f_
+            for st in range(0, 16):
+                qx, qy = ix + dx_ * 3 * st, iy + dy_ * 3 * st
+                if not (qx + sz_ / 2 < lrect[0] or qx - sz_ / 2 > lrect[2] or qy + sz_ / 2 < lrect[1] or qy - sz_ / 2 > lrect[3]):
+                    continue
+                rr_ = ((qx - cx) ** 2 + (qy - ccy) ** 2) ** 0.5
+                if r + sz_ * 0.45 <= rr_ <= R - sz_ * 0.45:
+                    best = (qx, qy, sz_)
+                    break
+            if best:
+                break
+        if not best:                              # else the free outer part of the segment, along its arc
+            for f_ in (0.8, 0.65, 0.5):
+                sz_ = isz * f_
+                for fa in (0.5, 0.3, 0.7, 0.2, 0.8):
+                    qx, qy = ept(ccy, R - sz_ * 0.6, b0 + (b1 - b0) * fa)
+                    if (qx + sz_ / 2 < lrect[0] or qx - sz_ / 2 > lrect[2] or qy + sz_ / 2 < lrect[1] or qy - sz_ / 2 > lrect[3]):
+                        best = (qx, qy, sz_)
+                        break
+                if best:
+                    break
+        if best:
+            U.icon2(job, sg.get('icon', 'plus'), best[0], best[1], best[2], WHITE, col, key='sicon')
         C.text_lines(job, lines, lx, ly, s_seg, align=al, valign='middle', key='slab')
     _hub(job, spec.get('hub', 'drop'), cx + R * 0.02, cy_t - r * 0.62, cy_b + r * 0.72, 'B1B2B1')
     # callouts
@@ -448,6 +481,23 @@ def draw_wheel(job, spec):
         ey = min(max(py, sy + 6), sy + bh2 - 6)
         if ex == px:
             ey = sy + bh2 if sy + bh2 < py else sy
+        def _cross(px_, py_):
+            for q in slabs:
+                for k in range(11):
+                    t = k / 10.0
+                    qx, qy = ex + (px_ - ex) * t, ey + (py_ - ey) * t
+                    if q[0] <= qx <= q[2] and q[1] <= qy <= q[3]:
+                        return True
+            return False
+        if _cross(px, py):                        # the leader lands further round the segment, clear of its label
+            for tn in (8, -8, 16, -16, 24, -24):
+                a_ = (b0 + b1) / 2 + co.get('turn', 0) + tn
+                if not (min(b0, b1) + 3 < a_ < max(b0, b1) - 3):
+                    continue
+                qx, qy = ept(ccy, R + 3, a_)
+                if not _cross(qx, qy):
+                    px, py = qx, qy
+                    break
         U.line(job, [(ex, ey), (px, py)], '7F7F7F', 0.75, 'dash', key='leader')
 
 
