@@ -587,7 +587,7 @@ def draw_strip_columns(job, spec):
     tag = spec.get('tag')
     tag_h = 0
     if tag:                                  # small grey caps note at the top right with a rule left of and under it
-        stg = sty(job, 8.5, color='8C8C8C')
+        stg = sty(job, 8.5, color='6E6E6E')
         tl_ = [t.upper() for t in (tag if isinstance(tag, list) else W(job, tag, 70, stg))]
         tw_ = max(tw(t, stg) for t in tl_) + 6
         th_ = len(tl_) * lh(stg) + 3
