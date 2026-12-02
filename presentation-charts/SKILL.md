@@ -36,6 +36,86 @@ output faster is the failure they exist to stop.
 5. **The user chooses the frame style.** Before building the cover and dividers of a deck, show the frame
    options picture (`deck.py --plan deck.json --frames`) and wait for the user's pick.
 
+## Never do these (hard rules, every slide, every chart, every deck)
+
+These come from the user's own corrections on real decks. Each one is a hard rule. Check every slide against
+this list before you show it. An earlier correction still applies in every later version.
+
+**Cover, section openers and closing page**
+1. Never split a cover or opener into a half colour panel and a half photo. The photo fills the whole slide.
+2. Never put a black, navy or coloured box behind text on a photo. No caption cards.
+3. Never fade, tint, wash, darken or put a see-through layer on a cover photo. It stays sharp and in full colour.
+4. Never use a photo under 4K (3840 px on the long edge). Never upscale, blur or soften a photo. No soft-focus shots.
+5. Never set text over a busy part of a photo (city lights, cables, buildings, birds). Put text only on a plain
+   area (sky, sea, a dark wall). If the subject is on that side, move the text to the other side. Every letter
+   must stay readable.
+6. Never pick a photo with no plain area for the text. Choose the photo for its empty space first.
+7. Never use blue for text or numbers on photo slides. Use white on dark photos and near-black on light ones.
+8. Never show private people who can be recognised. Never let a brand logo or a shop sign show in a photo.
+9. Never use a photo that is not tied to the topic of its section.
+10. Never put photo credits or photo attributions anywhere in the deck.
+11. Never put a small name or date line at the very top of the cover. The name and date sit with the subtitle.
+12. Never keep "PART 01" style labels when the big section number is already on the slide.
+
+**Colour**
+13. Never colour large panels or backgrounds blue on content slides. Blue stays on shapes, charts and small marks.
+14. Never use more than one bright focus colour on a slide. Everything else is navy or grey.
+15. Never leave striped or banded gradients. Use one smooth gradient or one solid colour.
+16. Never make muddy in-between tints when you recolour. Every colour comes from the palette.
+
+**Type**
+17. Never shrink fonts to make content fit. Fix the layout. Body text stays at full size (about 12 pt or more).
+18. Never use a serif font for body text or for bold labels inside a sentence. Serif is for titles, subheads and
+    big numbers only.
+19. Never fake bold on a font that has no bold.
+20. Never add letter spacing. Never write more than two words in capitals.
+21. Never use em dashes, tildes or semicolons on a slide.
+22. Never let "Rs" (or any currency sign) separate from its number at a line break.
+
+**Layout and space**
+23. Never crowd the top of the slide. The title has clear space above it, at the same height on every slide.
+24. Never shrink a whole slide to make margins. Content stays at 98% of its size or more.
+25. Never vary the left margin. The cover, the openers and the content slides share one left edge.
+26. Never let text touch or cross a box edge, a column divider or another text box. Leave a clear gap between columns.
+27. Never leave an empty band under a one-line title while the body is crammed. Share the spare space evenly.
+28. Never let a shape cover the page number. The source line and the page number sit on one baseline at the foot.
+29. Never send a slide with overlapping text or labels.
+30. Never let rewritten text overflow its box, run into a neighbouring label, or end up smaller than the rest of
+    the slide. Keep the original font, size and alignment.
+
+**Clutter**
+31. Never put small header labels above titles ("EXECUTIVE SUMMARY", "THE LENS", "CONSUMER").
+32. Never add shadows, glows or outlined cards.
+33. Never use "Main risk", "What I take from it" or "So what" boxes or bands. Write them as plain text with a thin
+    rule above.
+34. Always put a thin line, with no shadow, under every slide title.
+
+**Words**
+35. Never write a long or AI-sounding cover subtitle. One short, relevant line.
+36. Never write robotic fragments such as "Why wait volumes are back" or "Read infrastructure, not shoppers".
+    Short sentences are fine, but every sentence is complete and clear on one read.
+37. Never use a phrase a reader cannot decode, such as "pays a fraction of private prices". Say who pays whom,
+    how much and why it matters, with the numbers next to it.
+38. Never show a number without a sentence that says what it means for the reader.
+39. Never use jargon without one plain sentence that explains it.
+40. Never repeat a conclusion on more than two slides in the whole deck. Every other slide needs a new point or
+    new wording.
+41. Never remove real content to make space.
+
+**Dates and facts**
+42. Never use the wrong month or year. Check today's date and use the right tense: an event whose date has passed
+    is past tense ("capped since 9 Nov", not "cap starts 9 Nov").
+43. Never keep a forecast for a past period without saying whether it happened.
+44. Before you change a line that states a fact, search for its current status first.
+
+**Process**
+45. Never restructure, remake or change the design language when asked for refinements. Change only what was asked.
+46. Never edit a PDF directly when the user wants changes. Convert it to an editable PowerPoint first.
+47. Never send a slide or a file without opening every changed slide as an image and checking it yourself:
+    alignment, overlap, margins, photos and dates.
+48. Never guess when a short request is unclear (for example "compactness"). Ask one quick question first.
+49. Never ignore a correction the user already gave. Earlier fixes apply in every later version.
+
 ## Setup (once per PC)
 - Windows with Python 3.10 or newer: `pip install python-pptx lxml Pillow PyMuPDF`.
 - Optional, for a PNG preview (`--render`): Microsoft PowerPoint installed. The render runs PowerPoint without a window.
@@ -101,7 +181,9 @@ LINE ON MARK (an arrow, bracket or icon on a bar), LINE ON TEXT, SMALL TEXT (und
 OFF PALETTE, LOW CONTRAST, SMALL CHART (the chart uses under 70% of its box, or its data under 20%), FAT BAR,
 THIN BAR, OFF PAGE, VALUE TAGS NOT ALIGNED (tags in one column of bars must share one x), ORPHAN WRAP (a label
 ending on one word), TITLE NUMBER NOT ON SLIDE (every number in the action title must be shown, roundings allowed)
-and LABEL TOUCHES LINE (a bracket, arrow or pointer closer than 4 pt to a label), TITLE WORD NOT ON SLIDE (a content word of the title that no text on the slide carries, such as crypto over a chart of gold), NO HEADING (every chart needs a heading or unit line saying what it measures) and NO FORM TAG (chart shapes not drawn by extra_make.py), MARKS OVERLAP (bubbles or dots of one kind cutting into each other), VALUE SCALE (a printed value that does not match its bar's length within 3%) and PAST AXIS (a bar beyond the top of its axis), BASELINE (bars of one series on one base line), ROW RHYTHM (one pitch for the bars of a group), VALUE DETACHED (a value label within 6 pt of its bar), MARK SCALE (bubble areas in proportion to their values), LEGEND MATCH (a swatch in a colour its marks use), PANEL EDGES (side-by-side panels share top and bottom) and TITLE SIZE (the action title at least 1.5 times the largest chart label). A one-word first or last line of a label is an ORPHAN WRAP. Text on a fill needs 4.5 to 1 contrast, or 3 to 1 at 18 pt or 14 pt bold. Run alone, `geocheck.py` needs `--brand` or `--colors`; without them it prints PALETTE NOT CHECKED and fails. Bar caps can be set per form
+and LABEL TOUCHES LINE (a bracket, arrow or pointer closer than 4 pt to a label), TITLE WORD NOT ON SLIDE (a content word of the title that no text on the slide carries, such as crypto over a chart of gold), NO HEADING (every chart needs a heading or unit line saying what it measures) and NO FORM TAG (chart shapes not drawn by extra_make.py), MARKS OVERLAP (bubbles or dots of one kind cutting into each other), VALUE SCALE (a printed value that does not match its bar's length within 3%) and PAST AXIS (a bar beyond the top of its axis), BASELINE (bars of one series on one base line), ROW RHYTHM (one pitch for the bars of a group), VALUE DETACHED (a value label within 6 pt of its bar), MARK SCALE (bubble areas in proportion to their values), LEGEND MATCH (a swatch in a colour its marks use), PANEL EDGES (side-by-side panels share top and bottom) and TITLE SIZE (the action title at least 1.5 times the largest chart label). A one-word first or last line of a label is an ORPHAN WRAP. It also blocks TEXT CLIPPED (a text covered by a shape drawn over it, or running out of its box, whatever the key), TICK COLLISION, SERIES TOO CLOSE (delta E under 10), LINE LOW CONTRAST (under 3 to 1), EMPTY PANEL, ORDINAL NOT MONOTONIC and CATEGORIES TOO CLOSE. A slide the check cannot finish in 90 s reports CHECK STOPPED.
+
+**Colours by kind.** A form says what its colours are with `chart_style.declare(colours, kind, key)`: kind `series` (categories: brand main for the key series, then dark, grey, the accent, light and dark in turn), `ordinal` (levels, lightest for the lowest) or `diverging` (two sides and a grey middle). When a form does not say, the legend's words decide (order words or numbers read ordinal; against and in favour read diverging). No two data colours are left within delta E 12 of each other, coloured text keeps 4.5 to 1 and lines 3 to 1. Text on a fill needs 4.5 to 1 contrast, or 3 to 1 at 18 pt or 14 pt bold. Run alone, `geocheck.py` needs `--brand` or `--colors`; without them it prints PALETTE NOT CHECKED and fails. Bar caps can be set per form
 from its liked page (`FORM_CAPS` in chart_style.py); every shape carries its form's name so the check uses them.
 Fix the spec or pick another form until it is clean.
 

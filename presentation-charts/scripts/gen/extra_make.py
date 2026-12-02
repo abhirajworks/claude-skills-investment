@@ -188,6 +188,38 @@ def recolour(slide, kind=''):
             continue
         for c in sh._element.iter(qn('a:srgbClr')):
             c.set('val', C.CS.colour(c.get('val')))
+    # no two data colours may read as one (delta E under 12): the one with less ink moves lighter or darker
+    ink = {}
+    for sh in slide.shapes:
+        nm = sh.name or ''
+        if _re.match(r'gen_(seg|fill)_(seg|bar|col|stack|bub|area|s\d|circle|step|cost|slice|wedge|pie|band|gap)', nm)                 or _re.match(r'gen_line_(line|ser|series|s\d+|trend|curve|smooth|spline|data)', nm):
+            for c in sh._element.iter(qn('a:srgbClr')):
+                v = c.get('val').upper()
+                if not C.CS.is_neutral(v):
+                    ink[v] = ink.get(v, 0) + max(sh.width * sh.height, sh.width + sh.height)
+    cols = sorted(ink, key=ink.get, reverse=True)
+    moved = {}
+    for i, a_ in enumerate(cols):
+        for b_ in cols[:i]:
+            b2 = moved.get(b_, b_)
+            if C.CS.delta_e(moved.get(a_, a_), b2) < 12:
+                base = moved.get(a_, a_)
+                best, best_d = None, -1
+                for d in (-0.10, 0.18, -0.16, 0.30, 0.45, 0.60):
+                    lv = max(0.01, min(0.9, C.CS.lum(base) + d))
+                    cand = C.CS.shift_to_lum(base, lv)
+                    dmin = min(C.CS.delta_e(cand, moved.get(o, o)) for o in cols if o != a_)
+                    if dmin > best_d:
+                        best, best_d = cand, dmin
+                    if dmin >= 15:
+                        break
+                moved[a_] = best                           # the farthest shade when none clears 15
+    if moved:
+        for sh in slide.shapes:
+            if (sh.name or '').startswith('gen_'):
+                for c in sh._element.iter(qn('a:srgbClr')):
+                    if c.get('val').upper() in moved:
+                        c.set('val', moved[c.get('val').upper()])
 
 
 def fit_labels(slide):
@@ -255,8 +287,10 @@ def fix_contrast(slide):
     filled = []
     for sh in slide.shapes:
         nm = sh.name or ''
-        if nm.startswith('gen_') and not nm.startswith('gen_text'):
+        if nm.startswith('gen_') and not nm.startswith(('gen_text', 'gen_line')):
             sf = sh._element.find(qn('p:spPr') + '/' + qn('a:solidFill') + '/' + qn('a:srgbClr'))
+            if sf is None:                          # a gradient panel: its first stop is what lines sit on
+                sf = sh._element.find(qn('p:spPr') + '/' + qn('a:gradFill') + '//' + qn('a:srgbClr'))
             if sf is not None:
                 filled.append((sh.left, sh.top, sh.left + sh.width, sh.top + sh.height, sf.get('val'), sh))
         elif nm.startswith('gen_line') and C.CS.ACTIVE['scale']:

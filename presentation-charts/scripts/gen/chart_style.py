@@ -114,6 +114,7 @@ FORM_CAPS = {
     'nested_circles': dict(row=dict(share=0.45, min_in=0.18, max_in=0.36), check=dict(row_in=(0.14, 0.38),
                                                                                       row_share=(0.30, 0.80))),
     'impact_chain': dict(check=dict(col_in=(0.08, 1.50))),  # the liked page: panels of 9 to 14 columns about 0.1 in wide
+    'bubble_grid': dict(check=dict(overlap_ok=True)),       # the liked page's bubbles cross the rows
     'dot_timeline': dict(check=dict(data_min=0.06)),       # the liked page's dots cover about 8% of its chart
     'peer_multiples': dict(row=dict(share=0.45, min_in=0.18, max_in=0.45), check=dict(row_in=(0.14, 0.48))),
     'total_breakout_column': dict(col=dict(share=0.62, min_in=0.5, max_in=3.0), check=dict(col_in=(0.5, 3.1))),
@@ -320,7 +321,7 @@ def ink_for(fill, want='000000', size=10.0, bold=False):
     """the text colour to use on fill: the drawn one when it reads (4.5:1, or 3:1 for 18 pt, or 14 pt bold, and up),
     else white or near-black."""
     need = 3.0 if (size >= 18 or (size >= 14 and bold)) else 4.5
-    if contrast(want, fill) >= need:
+    if contrast(want, fill) >= need + 0.15:          # the checker's rule, with the same small margin
         return want
     return 'FFFFFF' if contrast('FFFFFF', fill) >= contrast('000000', fill) else '000000'
 
@@ -445,6 +446,10 @@ def diverging_colours(n):
     odd. Registered, so the recolour pass keeps them."""
     b = _brand()
     acc = b['accent'] if b['accent'] != b['main'] else '595959'
+    hm = colorsys.rgb_to_hls(*_rgb(b['main']))[0] * 360
+    ha = colorsys.rgb_to_hls(*_rgb(acc))[0] * 360
+    if acc != '595959' and min(abs(hm - ha), 360 - abs(hm - ha)) < 30:
+        acc = '595959'                                # an accent of the same hue cannot be the other side: grey is
     half = n // 2
     steps = [0.06 + (0.55 - 0.06) * (i / max(half - 1, 1)) for i in range(half)]       # dark at the end -> light
     low = [shift_to_lum(acc, v) if acc != '595959' else shift_to_lum('7F7F7F', v) for v in steps]

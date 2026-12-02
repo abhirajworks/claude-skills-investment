@@ -142,7 +142,11 @@ def flatten(tree):
                     return x + (a - cx) / EMU_PT * sx, y + (b - cy) / EMU_PT * sy, c / EMU_PT * sx, d / EMU_PT * sy
                 walk(el, lambda a, b, c, d, f=tf2: f(a, b, c, d))
                 continue
-            out.append(dict(el=el, name=name, x=x, y=y, w=w, h=h, rot=float(xf.get("rot", "0")) / 60000,
+            rot = float(xf.get("rot", "0")) / 60000
+            if el.find(qn("p:txBody")) is None and 45 < rot % 180 < 135:
+                cx_, cy_ = x + w / 2, y + h / 2                # turned a quarter: width and height swap about the centre
+                x, y, w, h = cx_ - h / 2, cy_ - w / 2, h, w
+            out.append(dict(el=el, name=name, x=x, y=y, w=w, h=h, rot=rot,
                             flipH=xf.get("flipH") == "1", flipV=xf.get("flipV") == "1"))
     walk(tree, lambda a, b, c, d: (a / EMU_PT, b / EMU_PT, c / EMU_PT, d / EMU_PT))
     return out
@@ -514,7 +518,7 @@ def title_number_faults(slide, texts):
     return out
 
 
-HEADING_KEYS = {'head', 'heading', 'unit', 'axt', 'ytitle', 'axlab', 'yt', 'bhead', 'hdr', 'leg', 'legend', 'lg',
+HEADING_KEYS = {'rh', 'head', 'heading', 'unit', 'axt', 'ytitle', 'axlab', 'yt', 'bhead', 'hdr', 'leg', 'legend', 'lg',
                 'ptitle', 'subtitle', 'units', 'mh', 'ct', 'cu', 'th', 'colhead', 'xt', 'xtitle', 'yaxis_t'}
 # words an action title may use without the slide showing them: verbs, comparisons, links and common nouns of a claim
 TITLE_FREE = set("""
@@ -554,7 +558,7 @@ TITLE_SYNONYMS = {
 def _stem(w):
     w = re.sub(r"['\u2019]s$", "", w.lower()).strip("'\u2019")
     for suf in ("ies", "es", "s", "ed", "ing", "ly"):
-        if len(w) > len(suf) + 3 and w.endswith(suf):
+        if len(w) > len(suf) + 2 and w.endswith(suf):       # hubs -> hub, fans -> fan
             return w[:-len(suf)][:5]
     return w[:5]
 
@@ -600,6 +604,8 @@ def overlap_mark_faults(gen):
         m = re.match(r"gen_fill_(bub|bubble|dot|marker|pt|point|circle|disc)(_\d+)?$", s["name"])
         if m and _ellipse(s) and s["w"] > 6:
             groups.setdefault(m.group(1), []).append(s)
+    if CS.check_caps(FORM_NOW[0]).get("overlap_ok"):
+        return out                                         # the liked page lets these marks cross (a bubble grid)
     for k, g in groups.items():
         hit = 0
         for i in range(len(g)):
@@ -716,7 +722,7 @@ def past_axis_faults(gen, marks):
 
 
 def _rect_marks(marks):
-    return [m for m in marks if not _ellipse(m) and not re.search(r"circle|bub|wedge|slice|pie|area|curve|cost|tile|flag|stripe|icon", m["name"])
+    return [m for m in marks if not _ellipse(m) and not re.search(r"circle|bub|wedge|slice|pie|area|curve|cost|tile|flag|stripe|icon|strip|cell", m["name"])
             and (m["el"].find(".//" + qn("a:prstGeom")) is None
                  or m["el"].find(".//" + qn("a:prstGeom")).get("prst") == "rect")]
 
@@ -726,12 +732,17 @@ def _columns(marks):
     stacked bar are not columns."""
     cols = {}
     rowseg = _row_members(marks)
-    for m in _rect_marks(marks):
+    for m in sorted(_rect_marks(marks), key=lambda q: q["y"]):
         if id(m["el"]) in rowseg:
             continue
         if m["h"] >= 2 and m["w"] >= 4:
             k = (round(m["x"]), round(m["w"]))
-            c = cols.setdefault(k, [m["x"], m["w"], m["y"], m["y"] + m["h"], 0])
+            c = cols.get(k)
+            if c is not None and m["y"] - c[3] > 2.0:     # not touching: a new bar at the same x, not a stack
+                k = (k[0], k[1], round(m["y"]))
+                c = None
+            if c is None:
+                c = cols.setdefault(k, [m["x"], m["w"], m["y"], m["y"] + m["h"], 0])
             c[2], c[3], c[4] = min(c[2], m["y"]), max(c[3], m["y"] + m["h"]), c[4] + 1
     # a single flat bar is a row (sideways bar), not a column
     return [c for c in cols.values() if not (c[4] == 1 and c[1] > 1.5 * (c[3] - c[2]))]
@@ -828,8 +839,8 @@ def baseline_faults(marks):
             continue
         lefts = sorted(m["x"] for m in g)
         base = lefts[len(lefts) // 2]
-        on = [m for m in g if abs(m["x"] - base) <= 1.0]
-        off = [m for m in g if 1.0 < abs(m["x"] - base) <= 14]
+        on = [m for m in g if abs(m["x"] - base) <= 1.0 or abs(m["x"] + m["w"] - base) <= 1.0]
+        off = [m for m in g if 1.0 < abs(m["x"] - base) <= 14 and abs(m["x"] + m["w"] - base) > 1.0]
         if len(on) >= 2 and off:
             out.append(f"BASELINE: a bar starts {abs(off[0]['x'] - base):.0f} pt off the base line of its series")
     return out
@@ -912,7 +923,9 @@ def detached_faults(texts, marks, gen_all=()):
             continue
         on_line = any(o["x"] - 4 <= cx <= o["x"] + o["w"] + 4 and o["y"] - 4 <= cy + gap and o["y"] + o["h"] + 4 >= b[1]
                       for o in datal)
-        hatched = any(re.match(r"gen_line_hatch", o["name"]) and o["x"] - 2 <= cx <= o["x"] + o["w"] + 2
+        hatched = any((re.match(r"gen_line_hatch", o["name"]) or not o["name"].startswith(("gen_text", "gen_line"))
+                       and o["el"].find(".//" + qn("a:ln")) is not None and not is_filled(o["el"]) and o["h"] > 4)
+                      and o["x"] - 2 <= cx <= o["x"] + o["w"] + 2
                       and o["y"] <= b[3] + 6 and o["y"] + o["h"] >= b[3] for o in gen_all)
         if on_line or hatched:                            # a hatched part is part of the bar
             continue                                      # the label belongs to a line or marker near it
@@ -1018,6 +1031,7 @@ def mark_off_page_faults(gen, sw, sh):
 
 
 _PANELS = {}
+FORM_NOW = [""]
 TICK_KEYS = {'axis', 'axis2', 'tick', 'xl', 'xtick', 'xnum', 'yaxis', 'icat', 'bin', 'year', 'date', 'ival', 'ilv'}
 
 
@@ -1201,7 +1215,7 @@ def title_size_faults(slide, texts):
         t = text_of(s["el"])
         if CS.is_value(k, t):
             continue
-        big = max([big] + [pt for _, pt, _, _ in runs(s["el"]) if pt])
+        big = max([big] + [pt for _, pt, _, _ in runs(s["el"]) if pt and pt < 20])   # 20 pt and up: display figures
     if big and min(ts) < 1.5 * big - 0.05:
         return [f"TITLE SIZE: the title is {min(ts):g} pt, under 1.5 times the largest chart text ({big:g} pt)"]
     return []
@@ -1356,8 +1370,12 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         faults.append("NO FORM TAG: the chart's shapes do not say which form drew them, so its own bar caps cannot be "
                       "checked; draw it with extra_make.py (deck.py \"spec\")")
     has_values = any(s["name"].startswith("gen_text") and any(ch.isdigit() for ch in text_of(s["el"])) for s in gen)
+    if any(sh.is_placeholder and sh.placeholder_format.type in (4, 2) and sh.has_text_frame and sh.text_frame.text.strip()
+           and sh.top > 0 for sh in slide.shapes if sh.is_placeholder and sh.placeholder_format.type != 1):
+        has_values = False                                  # the page's subtitle line names the measure
     if has_values and not any(CS.key_of(s["name"]) in HEADING_KEYS and text_of(s["el"]) for s in gen):
         faults.append("NO HEADING: the chart has no heading or unit line saying what its numbers measure")
+    FORM_NOW[0] = form
     marks = [s for s in gen if MARK.match(s["name"]) and s["w"] > 0.5 and s["h"] > 0.5 and is_filled(s["el"])]
     x0b, y0b, x1b, y1b = (v * 72 for v in band)
     solid = marks + [s for s in gen if s not in marks and not s["name"].startswith(("gen_text", "gen_line")) and is_filled(s["el"])
@@ -1365,6 +1383,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
                      and not re.search(r"_(leg|legend|lg|key|icon|glyph|dot|ldot|head|arrow|tri|funnel|hatch)(_\d+)?$", s["name"])
                      and s["w"] * s["h"] < 0.20 * (x1b - x0b) * (y1b - y0b)]
     mrect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in solid]
+    drect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in marks
+             if not re.search(r"_(tile|block|cell)(_\d+)?$", m["name"])]
     # LOW CONTRAST: text on a filled chart shape
     filled = []
     for s in gen:
@@ -1414,6 +1434,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
             if ox < 1.5 or oy < 1.5:
                 continue
             g_ = m["el"].find(".//" + qn("a:prstGeom"))
+            if g_ is not None and g_.get("prst") in ("pie", "blockArc", "chord", "arc", "donut"):
+                continue                                  # a slice: its label sits inside it, the box is not its shape
             if (g_ is not None and g_.get("prst") == "ellipse") or (g_ is None and _poly(m)):
                 # a round or freeform mark: count how much of the label really sits on it
                 pts = [(b[0] + (b[2] - b[0]) * i / 4, b[1] + (b[3] - b[1]) * j / 2) for i in range(5) for j in range(3)]
@@ -1447,7 +1469,7 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
                                   r"outline|edge|cap|whisker|range|line|trend|series|s\d+|ser|area|band|bar|step|stem|"
                                   r"ln|l\d*|leader|lead|row|col|cell|ring|wire|route|link\d*)", nm) and not ANNOT_LINE.match(nm)
             if not structural:
-                for m, r in mrect:
+                for m, r in drect:          # data marks only: a box, tile or panel is a container
                     if any(seg_hits_mark(a, b, m) for a, b in segs):
                         faults.append(f"LINE ON MARK: {nm} crosses {m['name']}")
                         break
@@ -1463,7 +1485,7 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         elif ANNOT_FILL.match(nm):
             r0 = shrink([s["x"], s["y"], s["x"] + s["w"], s["y"] + s["h"]], 1.5)
             r1 = [s["x"] - 2, s["y"] - 2, s["x"] + s["w"] + 2, s["y"] + s["h"] + 2]
-            for m, r in mrect:
+            for m, r in drect:          # data marks only: a box, tile or panel is a container
                 if m is s or PLATE.match(nm):
                     continue
                 ox, oy = overlap(r0, shrink(r, 1.5))
@@ -1504,7 +1526,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         use = max(0, bx1 - bx0) * max(0, by1 - by0) / area
         if use < 0.70:
             faults.append(f"SMALL CHART: the chart uses {use:.0%} of its box (at least 70%)")
-    dm = [s for s in marks if s not in bleed and s["x"] < x1]
+    dm = [s for s in marks if s not in bleed and s["x"] < x1] + \
+        [s for s in gen if re.match(r"gen_fill_(country|cty|prov|region|state|land)(_\d+)?$", s["name"]) and s["x"] < x1]
     if dm:
         mx0, my0 = min(s["x"] for s in dm), min(s["y"] for s in dm)
         mx1, my1 = max(s["x"] + s["w"] for s in dm), max(s["y"] + s["h"] for s in dm)
