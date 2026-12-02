@@ -121,7 +121,8 @@ def draw_share_braces_columns(job, spec):
           key='tcagr')
     li = n - 1
     xr = xs[li] + bw
-    for b in ([] if full else [len(S) - 1]) + bounds:
+    for b in ([] if full else [len(S) - 1]) + ([] if C.CS.ACTIVE['scale'] else bounds):
+        # drawn for the slide: the braces mark the group bounds, so no guide line runs on into the call-outs
         yb_ = segy[li][b][0]
         ln(job, [(xr + 2, yb_), (W_ - 4, yb_)], 'A6A6A6', 0.75, 'dash', key='guide')
     for g in groups:

@@ -1414,6 +1414,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
             continue
         sp = s["el"].find(qn("p:spPr"))
         v = sp.find(qn("a:solidFill") + "/" + qn("a:srgbClr")) if sp is not None else None
+        if v is None and sp is not None:                  # a gradient panel: the text sits on its tint
+            v = sp.find(qn("a:gradFill") + "//" + qn("a:srgbClr"))
         if v is not None and s["w"] > 2 and s["h"] > 2:
             filled.append((s["x"], s["y"], s["x"] + s["w"], s["y"] + s["h"], v.get("val")))
     # TEXT ON EDGE: a string half on a data mark or a box. A pale background ground (a light disk or field behind a
