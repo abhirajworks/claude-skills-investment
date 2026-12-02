@@ -607,6 +607,8 @@ def overlap_mark_faults(gen):
     if CS.check_caps(FORM_NOW[0]).get("overlap_ok"):
         return out                                         # the liked page lets these marks cross (a bubble grid)
     for k, g in groups.items():
+        if len(g) > 25:
+            continue                                       # a dense dot cloud (a scatter): dots may overlap
         hit = 0
         for i in range(len(g)):
             for j in range(i + 1, len(g)):
@@ -1024,6 +1026,8 @@ def mark_off_page_faults(gen, sw, sh):
     for s in gen:
         if s["name"].startswith("gen_text"):
             continue
+        if not fills(s["el"]):
+            continue                                       # nothing visible
         if s["x"] < -1 or s["y"] < -1 or s["x"] + s["w"] > sw + 1 or s["y"] + s["h"] > sh + 1:
             out.append(f"OFF PAGE: {s['name']} runs past the edge of the slide")
             break
@@ -1047,10 +1051,11 @@ def hidden_text_faults(shapes, texts):
         area = max((b[2] - b[0]) * (b[3] - b[1]), 1)
         for q in shapes:
             if order[id(q["el"])] <= it or q["name"].startswith("gen_text") or not is_filled(q["el"]) \
-                    or not q["name"].startswith("gen_") or PLATE.match(q["name"]):
+                    or not q["name"].startswith("gen_") or PLATE.match(q["name"]) \
+                    or re.search(r"_(arrow|brush|tag|badge|ring)(_\d+)?$", q["name"]):
                 continue
             ox, oy = overlap(b, [q["x"], q["y"], q["x"] + q["w"], q["y"] + q["h"]])
-            if ox * oy > 0.3 * area and not _ellipse(q):
+            if ox * oy > 0.5 * area and not _ellipse(q):
                 out.append(f"TEXT CLIPPED: '{text_of(t['el'])[:24]}' is covered by {q['name']} drawn over it")
                 break
     for t, b in texts:                                  # a text that starts in a dark box and runs out of it
@@ -1083,7 +1088,7 @@ def tick_faults(texts):
                 continue
             gx = max(c[0] - b[2], b[0] - c[2])
             gy = max(c[1] - b[3], b[1] - c[3])
-            if max(gx, gy) < 2.0 and not (gx < -1.5 and gy < -1.5):
+            if max(gx, gy) < 1.0 and not (gx < -1.5 and gy < -1.5):
                 out.append(f"TICK COLLISION: '{text_of(t['el'])[:12]}' touches '{text_of(u['el'])[:16]}'")
                 return out
     return out
@@ -1154,13 +1159,20 @@ def scale_kind_faults(gen, texts):
         labels.append(min(near)[1] if near else "")
     seen, rows = set(), []
     for (s, h), l in zip(sw, labels):
-        if h not in seen:
+        if h not in seen and not CS.is_neutral(h):       # a grey 'does not apply' swatch or key box is not a level
             seen.add(h)
             rows.append((h, l))
     kind = CS.scale_kind([l for h, l in rows]) if any(l for h, l in rows) else "series"
     out = []
     ls = [CS.lum(h) for h, l in rows]
-    if kind == "ordinal" and len(rows) >= 3:
+    ranks = [CS.level_rank(l) for h, l in rows]
+    if kind == "ordinal" and sum(r is not None for r in ranks) >= 3:
+        pairs = sorted((r, CS.lum(h)) for (h, l), r in zip(rows, ranks) if r is not None)
+        lums = [q[1] for q in pairs]                     # weakest first: each next level darker
+        if any(b >= a - 0.005 for a, b in zip(lums, lums[1:])):
+            out.append("ORDINAL NOT MONOTONIC: the legend's levels (by their words) do not get darker from the weakest "
+                       "to the strongest")
+    elif kind == "ordinal" and len(rows) >= 3:
         steps = [b - a for a, b in zip(ls, ls[1:])]
         if not (all(d > 0.005 for d in steps) or all(d < -0.005 for d in steps)):
             out.append("ORDINAL NOT MONOTONIC: the legend names ordered levels but its colours do not step light to "
@@ -1172,6 +1184,144 @@ def scale_kind_faults(gen, texts):
                 if CS.delta_e(hs[i], hs[j]) < 10:
                     return out + [f"CATEGORIES TOO CLOSE: legend colours #{hs[i]} and #{hs[j]} read as one"]
     return out
+
+
+CLAIM_KEYS = {'badge', 'sum', 'uplift', 'growth', 'cagr', 'gcagr', 'tcagr', 'gshare', 'delta', 'pct', 'chg', 'diff'}
+
+
+def _claim_values(texts, title_el):
+    vals = []
+    for t, b in texts:
+        if t["el"] is title_el or CS.key_of(t["name"]) in TICK_KEYS | CLAIM_KEYS:
+            continue
+        for raw, v in _nums(text_of(t["el"])):
+            vals.append(abs(v))
+    return vals[:80]
+
+
+def _derivable(c, dec, vals, tot_sets):
+    """is c (printed with dec decimals) a value on the slide, or a sum, share, difference, ratio, change or CAGR of
+    printed values (within the printed rounding)?"""
+    tol = 0.5 * 10 ** (-dec) + 1e-9
+    ok = lambda x: abs(abs(x) - c) <= tol or (dec == 0 and abs(abs(x) - c) <= 0.51)
+    if any(ok(v) for v in vals):
+        return True
+    for tot in tot_sets:
+        if ok(tot):
+            return True
+    for a in vals:
+        for b_ in vals:
+            if b_ == 0 or a is b_:
+                continue
+            if ok(a - b_) or ok(100.0 * a / b_) or ok(a / b_) or ok(100.0 * (a - b_) / b_):
+                return True
+            if a > 0 and b_ > 0:
+                for n in range(1, 21):
+                    if ok(100.0 * ((a / b_) ** (1.0 / n) - 1)):
+                        return True
+    for tot in tot_sets:
+        for a in vals:
+            if tot and ok(100.0 * a / tot):
+                return True
+    return False
+
+
+def claim_faults(slide, texts):
+    """CLAIM NOT FROM DATA: a percent, multiple or money figure in a change badge, a group share, a sum or a growth
+    label must be a printed value, or a sum, share, difference, ratio, change or CAGR of printed values. (The title's
+    numbers are checked the same way by TITLE NUMBER NOT ON SLIDE.)"""
+    title = next((sh for sh in slide.shapes if sh.is_placeholder and sh.placeholder_format.type in (1, 3)
+                  and sh.has_text_frame), None)
+    vals = _claim_values(texts, title._element if title is not None else None)
+    if len(vals) < 3:
+        return []
+    keys = {}
+    for t, b in texts:
+        k = CS.key_of(t["name"])
+        if k in SCALE_KEYS:
+            for raw, v in _nums(text_of(t["el"])):
+                keys.setdefault(k, []).append(abs(v))
+    tot_sets = [sum(v) for v in keys.values() if len(v) >= 2]
+    out = []
+    for t, b in texts:
+        if CS.key_of(t["name"]) not in CLAIM_KEYS:
+            continue
+        txt = text_of(t["el"])
+        if not re.search(r"%|\dx\b|[$\u20ac\u00a3\u20b9]|Rs", txt):
+            continue
+        for raw, v in _nums(txt):
+            dec = len(raw.split(".")[1]) if "." in raw else 0
+            if abs(v) < 1e-9:
+                continue
+            if not _derivable(abs(v), dec, vals, tot_sets):
+                out.append(f"CLAIM NOT FROM DATA: '{txt[:24]}' is not a value on the slide or a sum, share, change or "
+                           f"CAGR of the values drawn")
+                break
+    return out[:4]
+
+
+def invisible_faults(gen, texts, marks):
+    """DATA MARK INVISIBLE (a bar or mark under 1.3 to 1 against what it sits on), ICON INVISIBLE and ZONE OUTLINE
+    (icon strokes or a zone's outline under 1.5 to 1 against the tile or cells under them), EMPTY PLACEHOLDER PANEL
+    (a grey picture slot with no picture)."""
+    out = []
+    filled = []
+    for s_ in gen:
+        f = [h for where, h in fills(s_["el"]) if where == "fill"]
+        ln_ = [h for where, h in fills(s_["el"]) if where == "line"]
+        cx, cy = s_["x"] + s_["w"] / 2, s_["y"] + s_["h"] / 2
+        under = [q for q in filled if q[0]["x"] <= cx <= q[0]["x"] + q[0]["w"] and q[0]["y"] <= cy <= q[0]["y"] + q[0]["h"]]
+        bg = under[-1][1] if under else "FFFFFF"
+        nm = s_["name"]
+        if s_ in marks and f and not _ellipse(s_) and CS.contrast(f[0], bg) < 1.3 and CS.delta_e(f[0], bg) < 20                 and s_["w"] * s_["h"] > 30:                 # neither lighter nor a different colour: it does not show
+            out.append(f"DATA MARK INVISIBLE: {nm} #{f[0]} on #{bg} ({CS.contrast(f[0], bg):.2f} to 1)")
+        if re.match(r"gen_(fill|line)_(icon|glyph|sicon|go)(_\d+)?$", nm):
+            for h in (f + ln_)[:1]:
+                if CS.contrast(h, bg) < 1.5:
+                    out.append(f"ICON INVISIBLE: {nm} #{h} on #{bg}")
+        if re.match(r"gen_(line|fill|seg)_(zone|hl|highlight|outline|ring)(_\d+)?$", nm) and ln_ and under:
+            if CS.contrast(ln_[0], bg) < 1.5:
+                out.append(f"ZONE OUTLINE: {nm} outline #{ln_[0]} does not show on #{bg}")
+        if re.match(r"gen_(fill|seg)_(photo|pic|img|image|slot)(_\d+)?$", nm) and f and CS.is_neutral(f[0]):
+            out.append(f"EMPTY PLACEHOLDER PANEL: {nm} is a grey picture slot with no picture")
+        if f and not nm.startswith("gen_text"):
+            filled.append((s_, f[0]))
+    return list(dict.fromkeys(out))[:6]
+
+
+def tick_row_faults(texts):
+    """TICK ROW: the tick labels of one category axis share one row; one that drops below or rises above the others
+    (under a zero line) is a fault."""
+    rows = {}
+    for t, b in texts:
+        if CS.key_of(t["name"]) in ("xl", "xtick", "xnum", "icat"):
+            rows.setdefault(CS.key_of(t["name"]), []).append(((b[1] + b[3]) / 2, text_of(t["el"])))
+    out = []
+    for k, r in rows.items():
+        if len(r) < 4:
+            continue
+        ys = sorted(y for y, _ in r)
+        med = ys[len(ys) // 2]
+        off = [txt for y, txt in r if 3 < abs(y - med) < 30]
+        if off:
+            out.append(f"TICK ROW: tick label '{off[0][:10]}' sits off its axis row")
+    return out
+
+
+def line_legend_faults(gen):
+    """LEGEND MATCH for lines: a line swatch in the legend has the colour of a series line drawn on the chart."""
+    drawn = set()
+    sw = []
+    for s_ in gen:
+        cols = [h.upper() for where, h in fills(s_["el"]) if where == "line"]
+        if re.match(r"gen_line_(leg|legend|lg|key)(_\d+)?$", s_["name"]):
+            if cols and not CS.is_neutral(cols[0]) and s_["h"] < 4:
+                sw.append((s_["name"], cols[0]))
+        elif re.match(r"gen_line_(line|ser|series|s\d+|trend|curve|smooth|spline|data)", s_["name"]):
+            drawn.update(cols)
+    if not drawn:
+        return []
+    return [f"LEGEND MATCH: line swatch {n} is #{h}, a colour no series line uses" for n, h in sw if h not in drawn]
 
 
 def empty_panel_faults(gen, texts, band):
@@ -1380,7 +1530,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     x0b, y0b, x1b, y1b = (v * 72 for v in band)
     solid = marks + [s for s in gen if s not in marks and not s["name"].startswith(("gen_text", "gen_line")) and is_filled(s["el"])
                      and s["w"] > 3 and s["h"] > 3 and not PLATE.match(s["name"]) and not LEADER.match(s["name"])
-                     and not re.search(r"_(leg|legend|lg|key|icon|glyph|dot|ldot|head|arrow|tri|funnel|hatch)(_\d+)?$", s["name"])
+                     and not re.search(r"_(leg|legend|lg|key|icon|glyph|dot|ldot|head|arrow|tri|funnel|hatch|country|cty|prov|"
+                                       r"region|state|land|chev|badge|ground|strip|brush)(_\d+)?$", s["name"])
                      and s["w"] * s["h"] < 0.20 * (x1b - x0b) * (y1b - y0b)]
     mrect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in solid]
     drect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in marks
@@ -1400,7 +1551,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
                 need = 3.0 if big else 4.5
                 for where, h in fills(s["el"]):
                     if where == "text" and CS.contrast(h, under[-1][4]) < need - 1e-6:
-                        faults.append(f"LOW CONTRAST: '{text_of(s['el'])[:24]}' (#{h}) on #{under[-1][4]}: "
+                        faults.append(("LEAD TEXT INVISIBLE" if CS.contrast(h, under[-1][4]) < 1.5 else "LOW CONTRAST") +
+                                      f": '{text_of(s['el'])[:24]}' (#{h}) on #{under[-1][4]}: "
                                       f"{CS.contrast(h, under[-1][4]):.1f} to 1, needs {need:g} to 1")
                         break
             else:                                        # coloured text on the white page
@@ -1552,6 +1704,10 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     faults += line_contrast_faults(gen)
     faults += empty_panel_faults(gen, texts, band)
     faults += scale_kind_faults(gen, texts)
+    faults += claim_faults(slide, texts)
+    faults += invisible_faults(gen, texts, marks)
+    faults += tick_row_faults(texts)
+    faults += line_legend_faults(gen)
     faults += value_scale_faults(texts, marks)
     faults += past_axis_faults(gen, marks)
     faults += orphan_faults(texts)

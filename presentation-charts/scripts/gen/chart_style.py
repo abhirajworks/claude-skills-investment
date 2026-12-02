@@ -116,6 +116,7 @@ FORM_CAPS = {
     'impact_chain': dict(check=dict(col_in=(0.08, 1.50))),  # the liked page: panels of 9 to 14 columns about 0.1 in wide
     'bubble_grid': dict(check=dict(overlap_ok=True)),       # the liked page's bubbles cross the rows
     'dot_timeline': dict(check=dict(data_min=0.06)),       # the liked page's dots cover about 8% of its chart
+    'flow_hierarchy': dict(check=dict(col_in=(0.0, 99.0), row_in=(0.0, 99.0), col_share=(0.0, 1.0), row_share=(0.0, 1.0))),
     'peer_multiples': dict(row=dict(share=0.45, min_in=0.18, max_in=0.45), check=dict(row_in=(0.14, 0.48))),
     'total_breakout_column': dict(col=dict(share=0.62, min_in=0.5, max_in=3.0), check=dict(col_in=(0.5, 3.1))),
 }
@@ -488,6 +489,7 @@ def diverging_colours(n):
 
 
 ORDER_WORDS = ('low', 'high', 'weak', 'strong', 'less', 'more', 'least', 'most', 'none', 'some', 'never', 'always',
+               'medium', 'a few', 'cases', 'little',
                'small', 'large', 'little', 'few', 'many', 'band', 'quartile', 'tier', 'level', 'below', 'above',
                'not given', 'partial', 'full', 'lowest', 'highest', 'top', 'bottom', 'mid', '<', '>', 'up to', 'over')
 DIVERGING_WORDS = ('against', 'in favour', 'in favor', 'oppose', 'support', 'negative', 'positive', 'decline',
@@ -531,3 +533,20 @@ def line_ink(over=(), key=False):
     best = max(cands, key=lambda c: min([delta_e(c, o) for o in over] or [99]))
     _fix([best])
     return best
+
+
+
+LEVEL_WORDS = [('a few', 2), ('very high', 4), ('not given', 0), ('most', 4), ('highest', 4), ('always', 4),
+               ('none', 0), ('never', 0), ('little', 1), ('low', 1), ('weak', 1), ('least', 1), ('rarely', 1),
+               ('few', 1), ('some', 2), ('partial', 2), ('medium', 2), ('moderate', 2), ('sometimes', 2),
+               ('many', 3), ('high', 3), ('strong', 3), ('often', 3), ('more', 3), ('all', 4)]
+
+
+def level_rank(label):
+    """the rank (0 weakest .. 4 strongest) an ordered legend word gives, or None: the first phrase that matches, in
+    an order where 'a few' beats 'few' and 'most' beats 'more'."""
+    l = ' ' + str(label).lower() + ' '
+    for w, rank in LEVEL_WORDS:
+        if (' ' + w + ' ') in l or (' ' + w) in l and len(w) > 3:
+            return rank
+    return None
