@@ -1,5 +1,7 @@
 """F3 cost_curve: a marginal cost curve whose bars hang from the zero line, every bar named by a leader line
 running to a staircase of small labels (the form of likes 68 and 71). Native shapes only."""
+import math
+
 import common as C
 import like_f3_util as U
 from like_f3_util import tx, lines, para, tw, box, polyline, circle, pen
@@ -64,21 +66,41 @@ def draw_cost_curve(job, spec):
     # ---------------------------------------------------------------- scales
     vals = [i['cost'] for i in items]
     ticks = spec.get('ticks') or C.nice_ticks(min(vals), max(max(vals), 0), 10)
+    span_ = max(max(vals), 0) - min(min(vals), 0)
+    if len(ticks) > 1 and ticks[-1] - ticks[0] > 2.5 * span_:            # given ticks far wider than the data
+        ticks = C.nice_ticks(min(vals), max(max(vals), 0), 10)
+    if len(ticks) > 1 and (min(vals) < ticks[0] or max(vals) > ticks[-1]):     # given ticks never cut the data off
+        st_ = ticks[1] - ticks[0]
+        lo_t = min(ticks[0], math.floor(min(vals) / st_) * st_)
+        hi_t = max(ticks[-1], math.ceil(max(max(vals), 0) / st_) * st_)
+        ticks = [lo_t + st_ * k for k in range(int(round((hi_t - lo_t) / st_)) + 1)]
+        if len(ticks) > 14:
+            ticks = C.nice_ticks(min(vals), max(max(vals), 0), 10)
     ax = max(30, max(tw(job, _f(t), 9.5) for t in ticks) + 8)   # room for the widest tick (drawn at the axis label size)
     xe = W - spec.get('right_room', 92)
     ptop = frame_top + spec.get('plot_top', 28)
     pbot = frame_top + spec.get('plot_bottom', 186)
     sy = C.Scale(ticks[0], ticks[-1], pbot, ptop)
     tot = sum(i['volume'] for i in items)
-    xmax = spec.get('x_max') or tot
+    # the axis reaches the last step and no further than the next round number: a given x_max far past the data
+    # (or short of it) gives way, and the x number step keeps about 16 numbers at most
+    xs_ = spec.get('x_step', 5)
+    xmax = spec.get('x_max') or 0
+    if not (tot <= xmax <= tot * 1.25 + xs_):
+        xs_ = next(v for v in (0.5, 1, 2, 2.5, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000) if tot / v <= 16)
+        xmax = math.ceil(tot / xs_) * xs_
     sx = C.Scale(0, xmax, ax + 1, xe)
     y0 = sy(0)
     tx(job, spec.get('y_title', ''), 4, frame_top + 9, 6.5, blue, True, key='yt')
     tx(job, spec.get('y_unit', ''), 4, frame_top + 17, 6.5, '7F7F7F', key='yt')
     C.line(job, [(ax, sy(ticks[0])), (ax, sy(ticks[-1]))], pen('404040', 0.6), 'axis')
-    for t in ticks:
+    every = 1
+    while abs(sy(ticks[0]) - sy(ticks[min(every, len(ticks) - 1)])) < U.pitch(job, 9.5) + 2 and every < len(ticks):
+        every += 1                         # ticks too close for their numbers: number every second (third) one
+    for k_, t in enumerate(ticks):
         C.line(job, [(ax - 2.5, sy(t)), (ax, sy(t))], pen('404040', 0.6), 'axis')
-        tx(job, _f(t), ax - 4, sy(t), 6, INK, align='r', key='tick')
+        if (k_ - ticks.index(0) if 0 in ticks else k_) % every == 0:
+            tx(job, _f(t), ax - 4, sy(t), 6, INK, align='r', key='tick')
     C.line(job, [(ax, y0), (sx(xmax), y0)], pen('404040', 0.6), 'zero')
     # ---------------------------------------------------------------- bars
     bars = []
@@ -136,6 +158,8 @@ def draw_cost_curve(job, spec):
     def ok_box(r, lx_, ly0, ly1):
         if r[0] < 2 or r[2] > W - 2 or r[1] < frame_top + 2 or r[3] > H - 2:
             return False
+        if r[0] < ax + 2 and r[1] < sy(ticks[0]) + 8 and r[3] > sy(ticks[-1]) - 8:
+            return False                   # the y tick column stays clear
         if any(_hit(r, q) for q in labs) or any(_hit(r, q, 0.2, 0.5) for q in obst):
             return False
         if any(_vcross(L[0], L[1], L[2], r) for L in leads if L[3] == 'v'):
@@ -241,7 +265,7 @@ def draw_cost_curve(job, spec):
     job.f3_unplaced = sum(1 for b in bars) - len(labs)
     # x numbers ride on top of the zero line; a number that would sit on a step, a leader or a label drops below
     # the line, and is left out when both spots are taken (the liked pages lose numbers the same way)
-    step = spec.get('x_step', 5)
+    step = xs_
     t = 0
     while t <= xmax + 1e-9:
         xx = sx(t)
