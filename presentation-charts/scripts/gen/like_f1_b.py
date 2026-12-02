@@ -517,7 +517,9 @@ def draw_pie_breakout_columns(job, spec):
         rr = pr * ((0.45 if (a1 - a0) > 120 else 0.6) if big else (0.8 if (a1 - a0) < 22 else 0.72))
         px_, py_ = B.arc_pts(pcx, pcy, rr, am, am, 1)[0]
         if big:
-            nl = W(job, p['name'], pr * 0.8, sz + 1.5)
+            import math as _m
+            chord = 2 * rr * _m.sin(_m.radians(min(a1 - a0, 180) / 2)) * 0.85   # the slice's width at the label
+            nl = W(job, p['name'], min(pr * 0.8, max(chord, pr * 0.4)), sz + 1.5)
             TL(job, nl, px_, py_ - 10, sz + 1.5, False, 'FFFFFF', valign='bottom', key='pl')
             T(job, B.fmtv(p['value'], {'suffix': '%'}), px_, py_ + 5, sz + 12, True, 'FFFFFF', key='pv')
         else:
