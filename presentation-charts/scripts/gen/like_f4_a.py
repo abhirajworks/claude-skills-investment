@@ -146,6 +146,11 @@ def draw_trend_line_table(job, spec):
     suf = spec.get('format', {}).get('suffix', '%')
     notes = spec.get('notes')
     U.page_band(job, -8, None, 'EDEDED')
+    # the uplift marks stand out from the shaded cells: brand dark when a brand is set (not a tint of the cell shade)
+    up_c = 'F08A24'
+    if C.CS.ACTIVE.get('brand'):
+        up_c = C.CS.ACTIVE['brand']['dark']
+        C.CS._fix([up_c])
     tx0 = W * 0.168
     tx1 = W * (0.622 if notes else 0.985)
     cwid = (tx1 - tx0) / nc
@@ -209,8 +214,7 @@ def draw_trend_line_table(job, spec):
         span_ = (hi_ - lo_) or 1
         labs_ = [ry0 + i_ * rp + rp * max(0.36, min(0.84, 0.6 + (mean_ - vals_[j] ) / span_ * 0.42)) - 9
                  for j in range(a_, min(b_ + 1, len(vals_)))]
-        cands_ = [y_, ry0 + i_ * rp + 10]
-        y_ = max(cands_, key=lambda c_: min([abs(ly_ - c_) for ly_ in labs_] or [99]))
+        y_ = ry0 + (i_ + 1) * rp + 10         # the pill sits just under the row's bottom line, clear of its values
         co_y = y_
         co_box = (cx_ - w_ / 2 - 2, y_ - 9, cx_ + w_ / 2 + 2, y_ + 10)
     for j in range(1, nc):
@@ -232,10 +236,10 @@ def draw_trend_line_table(job, spec):
         U.smooth(job, ext, '2D4FE0', 1.6, 'trend')
         for j, (px, py) in enumerate(pts):
             up = j in r.get('up', [])
-            col = 'F08A24' if up else '2541B2'
+            col = up_c if up else '2541B2'
             T(job, '%g%s' % (vals[j], suf), px, py - 9, 9.5, color=col, align='c', key='val')
             if up:
-                U.swoosh(job, px - 7, py + 18, 14, 'F5A623')
+                U.swoosh(job, px - 7, py + 18, 14, up_c)
         # icon and label
         cy = y + rp / 2
         U.circle(job, 19, cy, 13.5, BLUE, key='icon')
@@ -281,7 +285,7 @@ def draw_trend_line_table(job, spec):
                 U.rect(job, (x, 3, 30, 15), 'D5DCF8', 'lg', line='9AAAF0', lw=0.5)
                 T(job, lg['shade'], x + 38, 10.5, 9, color='333333', key='lg')
             if lg.get('up'):
-                U.swoosh(job, x + 8, 38, 14, 'F5A623')
+                U.swoosh(job, x + 8, 38, 14, up_c)
                 T(job, lg['up'], x + 38, 32, 9, color='333333', key='lg')
 
 
