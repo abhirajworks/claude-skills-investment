@@ -34,6 +34,9 @@ def _side_rules(job, cx, y, text_w, half, color, key='rule'):
 
 
 def _section_title(job, text, cx, y_top, width, size, color, half=None):
+    if C.CS.ACTIVE.get('brand'):                  # headings in the brand's main colour, never a pale tint
+        color = C.CS.ACTIVE['brand']['main']
+        C.CS._fix([color])
     lines = W(job, text, width, size, True)
     TL(job, lines, cx, y_top, size, True, color, valign='top', key='ptitle')     # the panel's heading
     w0 = tw(job, lines[0], size, True)
@@ -268,6 +271,7 @@ def draw_breakout_split_bars(job, spec):
             ln(job, [(xs[i] + bw, tops[i][k][0] + tops[i][k][1]), (xs[i + 1], tops[i + 1][k][0] + tops[i + 1][k][1])], BL, 0.6,
                'dash', key='link')
     ln(job, [(xs[0] - 16, y_base), (xs[-1] + bw + 16, y_base)], BL_L, 0.75, key='base')
+    prev_top = None
     for k, lb in enumerate(labels):
         yy, hh = tops[0][k]
         room = xs[0] - 9                          # name and note wrap inside the space left of the column
@@ -275,7 +279,10 @@ def draw_breakout_split_bars(job, spec):
         note = W(job, lb.get('note', ''), room, sz)
         bh = _lines_h(job, nm, sz + 0.5) + _lines_h(job, note, sz)
         yc = yy + hh / 2 if k else yy + hh - bh / 2 - 2
+        if k and prev_top is not None:            # labels of thin segments keep a gap from the one below
+            yc = min(yc, prev_top - 6 - bh / 2)
         y0 = yc - bh / 2
+        prev_top = y0
         TL(job, nm, xs[0] - 7, y0, sz + 0.5, False, BL, align='r', valign='top', key='lab')
         TL(job, note, xs[0] - 7, y0 + _lines_h(job, nm, sz + 0.5), sz, False, DG, align='r', valign='top', key='lab')
     px = W_ * 0.525
@@ -311,7 +318,7 @@ def draw_breakout_split_bars(job, spec):
             bh = min(bp * 0.5, 22.0)                  # half the row, as on the liked page (0.3 in at most)
             wv = bmax * b['value'] / vmax
             rect(job, (bx0, cy - bh / 2, max(wv, 1.5), bh), bar_c[k % len(bar_c)])
-            TL(job, W(job, b['name'], lw_, sz - 0.5), bx0 - 5, cy, sz - 0.5, False, '7F7F7F', align='r', key='blab')
+            TL(job, W(job, b['name'], lw_, sz - 0.5), bx0 - 5, cy, sz - 0.5, False, '404040', align='r', key='blab')
             vt = B.fmtv(b['value'], {'suffix': '%'})
             T(job, vt, bx0 + wv + 5, cy, sz + 0.5, True, BL, align='l', key='bval')
             ends.append((cy, bx0 + wv + 5 + tw(job, vt, sz + 0.5, True)))
