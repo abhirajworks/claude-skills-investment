@@ -901,7 +901,7 @@ def draw_bars_and_map(job, spec):
     rules and chevrons, then a province map and a speckled district map of the same archipelago."""
     W, H = job.w_pt, job.h_pt
     bars = spec['bars']
-    mw = spec.get('map_w', 282)
+    mw = spec.get('map_w', W * 0.36)                   # the maps take about a third of the box, not thumbnails
     bw_ = (W - mw - 12 * len(bars)) / len(bars)
     blue = spec.get('color', '2F7BF5')
     for i, b in enumerate(bars):
@@ -916,7 +916,7 @@ def draw_bars_and_map(job, spec):
         vw = max(tw(job, _fmt(v, f), 8) for n, v in its) + 4
         span = x0 + bw_ - ax - vw - 2
         top = 54
-        p_ = (H - top) / len(its)
+        p_ = min((H - top) / len(its), 30.0)           # few rows keep a bar pitch; they do not spread over the box
         bh = min(p_ * 0.58, 21.6)                       # bars 58% of the row, as the liked page
         polyline(job, [(ax, top), (ax, H)], 'BFBFBF', 0.6, key='axis')
         for k, (n, v) in enumerate(its):
@@ -928,18 +928,19 @@ def draw_bars_and_map(job, spec):
         sx = x0 + bw_ + 6
         polyline(job, [(sx, 22), (sx, H)], 'BFBFBF', 0.75, key='sep')
         if spec.get('chevrons', True):
-            _chev(job, sx, top + (H - top) * 0.34, blue)
+            _chev(job, sx, top + min(H - top, p_ * len(its)) * 0.5, blue)   # level with the middle of the bars
     m = spec['map']
     mx = W - mw + 6 + (12 if spec.get('chevrons', True) else 0)   # clear of the last chevron
     c, (lo0, lo1, la0, la1) = _arch(m)
     geo = _geo(c, m.get('seed', 3))
-    para(job, m.get('header', ''), mx, 0, W - mx - 8, 11, blue, key='head')
-    tx(job, m['title1'], mx, 40, 8, '7F7F7F', key='unit')
+    para(job, m.get('header', ''), mx, 0, W - mx - 24, 11, blue, key='head')
+    tx(job, m['title1'], mx, 40, 8, '595959', key='unit')
     clip1 = (mx + 40, 48, W - mx - 40, 128)
     P1 = U.proj(clip1, lo0, lo1, la0, la1, align='r', ys=1.12, valign='t')
     _neighbours(job, P1, m, clip1, fill='FFFFFF')
     regs = m.get('regions', [])
     l1 = m['legend1']
+    C.CS.declare([c_ for _, c_ in l1], 'ordinal')     # the bins are levels, lowest first
     for k, cell in enumerate(geo['prov']):
         b = regs[k % len(regs)] if regs else None
         G.fill(job, cell, P1, clip1, '9A9A9A' if b is None else l1[b][1], key='prov', min_area=0.05)
@@ -950,14 +951,16 @@ def draw_bars_and_map(job, spec):
         C.rect(job, (mx - 6, y - 4, 15, 8), col, 'leg', kind='fill')
         tx(job, lab, mx + 12, y, 6, '595959', key='leg')
     t2 = max(P1.box[1] + P1.box[3], ly0 + 14 * len(l1)) + 10
-    tx(job, m['title2'], mx, t2, 8, '7F7F7F', key='unit')
+    tx(job, m['title2'], mx, t2, 8, '595959', key='unit')
     lines(job, U.wrap(job, m.get('legend2_title', ''), 56, 6.5), mx - 6, t2 + 12, 6.5, blue, key='leg')
     l2 = m['legend2']
+    C.CS.declare([c_ for _, c_ in l2], 'diverging')   # link score: one side, the middle, the other side
     for k, (lab, col) in enumerate(l2):
         y = t2 + 40 + 16 * k
         C.rect(job, (mx - 6, y - 6, 16, 12), col, 'leg', kind='fill')
         tx(job, lab, mx + 14, y, 6, '262626', key='leg')
-    clip2 = (mx + 40, t2 + 10, W - mx - 40, H - t2 - 10)
+    lg2w = max(tw(job, lab, 6, False) for lab, _ in l2) + 26   # the district map starts after its legend
+    clip2 = (mx + lg2w, t2 + 10, W - mx - lg2w, H - t2 - 10)
     P2 = U.proj(clip2, lo0, lo1, la0, la1, align='r', ys=1.12, valign='c')
     G.fill(job, geo['land'], P2, clip2, 'A6A6A6', key='land')
     # district cells, coloured by a smooth west to east field with noise; some left grey (no schools)
