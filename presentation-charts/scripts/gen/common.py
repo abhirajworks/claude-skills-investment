@@ -527,8 +527,14 @@ def wrap(s, st, width_pt):
     if CS.ACTIVE['scale'] and len(out) >= 2 and ' ' not in out[-1] and ' ' in out[-2]:
         # no orphan: a last line of one word takes the word before it, when that still fits
         head, last = out[-2].rsplit(' ', 1)
-        if text_width(last + ' ' + out[-1], st) <= width_pt:
+        # balance both ends in one place: the line above keeps two words or more, so no lone first word appears
+        if (' ' in head or len(out) > 2) and text_width(last + ' ' + out[-1], st) <= width_pt:
             out[-2], out[-1] = head, last + ' ' + out[-1]
+    if CS.ACTIVE['scale'] and len(out) >= 2 and ' ' not in out[0] and len(out[0]) <= 3 and ' ' in out[1]:
+        # no lone first word ('%' over 'of portfolio'): it takes the next word when that fits, else the width grows
+        nxt, rest = out[1].split(' ', 1)
+        if text_width(out[0] + ' ' + nxt, st) <= width_pt * 1.25:
+            out[0], out[1] = out[0] + ' ' + nxt, rest
     return out
 
 

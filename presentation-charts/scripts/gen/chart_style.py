@@ -113,6 +113,8 @@ CHECK = dict(col_share=(0.35, 0.75), col_in=(0.25, 1.50), row_share=(0.40, 0.80)
 FORM_CAPS = {
     'nested_circles': dict(row=dict(share=0.45, min_in=0.18, max_in=0.36), check=dict(row_in=(0.14, 0.38),
                                                                                       row_share=(0.30, 0.80))),
+    'impact_chain': dict(check=dict(col_in=(0.08, 1.50))),  # the liked page: panels of 9 to 14 columns about 0.1 in wide
+    'dot_timeline': dict(check=dict(data_min=0.06)),       # the liked page's dots cover about 8% of its chart
     'peer_multiples': dict(row=dict(share=0.45, min_in=0.18, max_in=0.45), check=dict(row_in=(0.14, 0.48))),
     'total_breakout_column': dict(col=dict(share=0.62, min_in=0.5, max_in=3.0), check=dict(col_in=(0.5, 3.1))),
 }
@@ -231,6 +233,12 @@ def spread(cols, by_order=False):
         b['cache'][c] = shift_to_lum(b['main'], want)
     a = b.get('anchor')
     if a in b['cache']:                     # the main data colour is the brand colour itself; its neighbours move off it
+        i = cols.index(a)
+        lm = lum(b['main'])
+        lo_n = lum(b['cache'][cols[i - 1]]) if i > 0 else -1
+        hi_n = lum(b['cache'][cols[i + 1]]) if i + 1 < len(cols) else 2
+        if not (lo_n < lm < hi_n):          # forcing it would break the order of an ordered scale: keep the ramp
+            return
         b['cache'][a] = b['main']
         lm = lum(b['main'])
         for c in cols:
@@ -266,7 +274,9 @@ def colour(h):
         if h == b.get('anchor'):
             out = b['main']
         elif warm and b['accent'] != b['main']:
-            out = b['accent'] if lum(h) < 0.45 else shift_to_lum(b['accent'], max(lum(h), 0.6))
+            # a pale warm tint stays a tint; any other warm mark stays visible on white (3 to 1 at least)
+            out = b['accent'] if lum(h) < 0.30 else (shift_to_lum(b['accent'], max(lum(h), 0.6)) if lum(h) > 0.75
+                                                     else shift_to_lum(b['accent'], 0.30))
         else:
             out = shift_to_lum(b['main'], _target_lum(h, b))
     b['cache'][h] = out

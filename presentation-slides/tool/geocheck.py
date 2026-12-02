@@ -26,6 +26,13 @@ It prints the exact faults of each slide and DECK CLEAN only when there are none
   MARKS OVERLAP    bubbles, dots or markers of one kind that cut into each other
   VALUE SCALE      a printed value that does not match its bar's length (3% after rounding)
   PAST AXIS        a bar or mark that runs past the top of its value axis
+  BASELINE         bars of one series not on one base line (within 1 pt)
+  ROW RHYTHM       bars of one group at uneven pitch (within 2 pt; bars in groups may have a second, wider gap)
+  VALUE DETACHED   a value label more than 6 pt from its bar's end
+  MARK SCALE       bubble areas not in proportion to their values (5%)
+  LEGEND MATCH     a legend swatch in a colour no mark uses
+  PANEL EDGES      panels side by side whose tops or bottoms differ by more than 1 pt
+  TITLE SIZE       an action title under 1.5 times the largest chart label
 Low contrast needs 4.5 to 1 for text under 14 pt bold or 18 pt; 3 to 1 for larger text.
 Without --brand or --colors the colours cannot be checked: the run ends PALETTE NOT CHECKED and exits non-zero.
 The caps and the type scale come from chart_style.py, so the drawing rule and the check are the same numbers.
@@ -283,6 +290,45 @@ def seg_hits_rect(a, b, r):
     return t1 - t0 > 1e-6
 
 
+def _poly(m):
+    """the outline of a freeform mark (an area) as points, or None."""
+    segs = segments(m) if m["el"].find(".//" + qn("a:custGeom")) is not None else []
+    return [a for a, b in segs] if len(segs) >= 3 else None
+
+
+def _inside_poly(pt, poly):
+    x, y = pt
+    c = False
+    for (x1, y1), (x2, y2) in zip(poly, poly[1:] + poly[:1]):
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1 + 1e-12) + x1:
+            c = not c
+    return c
+
+
+def mark_has(pt, m, pad=2.0):
+    """is the point inside the mark's real shape (by at least pad pt)? Circles and freeform areas use their outline."""
+    x, y = pt
+    g = m["el"].find(".//" + qn("a:prstGeom"))
+    if g is not None and g.get("prst") == "ellipse":
+        rx, ry = m["w"] / 2, m["h"] / 2
+        if rx <= pad or ry <= pad:
+            return False
+        return ((x - m["x"] - rx) / (rx - pad)) ** 2 + ((y - m["y"] - ry) / (ry - pad)) ** 2 < 1
+    poly = _poly(m)
+    if poly:
+        return all(_inside_poly((x + dx, y + dy), poly) for dx, dy in ((pad, 0), (-pad, 0), (0, pad), (0, -pad)))
+    return m["x"] + pad < x < m["x"] + m["w"] - pad and m["y"] + pad < y < m["y"] + m["h"] - pad
+
+
+def seg_hits_mark(a, b, m, pad=2.0):
+    """does the segment a-b run into the mark's real shape?"""
+    g = m["el"].find(".//" + qn("a:prstGeom"))
+    if (g is not None and g.get("prst") == "rect") or (g is None and not _poly(m)):
+        return seg_hits_rect(a, b, shrink([m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]], pad))
+    n = max(4, int(((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2) ** 0.5 / 2))
+    return any(mark_has((a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n), m, pad) for k in range(n + 1))
+
+
 def shrink(r, d):
     return [r[0] + d, r[1] + d, r[2] - d, r[3] - d]
 
@@ -347,8 +393,16 @@ def bar_faults(marks, slide_w, form=""):
     groups = {}
     for m in upright:
         groups.setdefault(round((m[1] - m[0]) / 4), []).append(m)
+    for m in merged:                                    # short steps of a bridge stand in the same slots: count them
+        k = round((m[1] - m[0]) / 4)
+        if m not in upright and k in groups and len(groups[k]) >= 2:
+            groups[k].append(m)
     seen_up = False
-    for _, g in groups.items():
+    split = []
+    for _, g0 in groups.items():
+        for pnl in _panels([(q[0], q[1] - q[0], q) for q in g0]):
+            split.append([q[2] for q in pnl])
+    for g in split:
         g.sort(key=lambda q: q[0])
         if len(g) < 2:
             continue
@@ -377,7 +431,7 @@ def bar_faults(marks, slide_w, form=""):
             break
     # sideways: bars of one height that start at one left edge
     rows = {}
-    for r in rects:
+    for r in _row_units(rects):
         if r["w"] > r["h"] * 1.5:
             rows.setdefault((round(r["x"] / 3), round(r["h"])), []).append(r)
     rlo, rhi = CK["row_share"], CK["row_in"]
@@ -467,6 +521,8 @@ share shares part parts amount amounts number numbers level levels rate rates si
 case cases way ways kind kinds point points pt pts percent bn billion million crore lakh trillion
 interest money cash plan plans planned planning count counts list lists range ranges average averages
 very them they among below above across within split manager managers matter matters asset assets class classes
+now can could may might will would should different difference pattern patterns full long short most some such
+own whole kind lot lots less more able need needs every each part parts other others
 """.split())
 # a title word the slide shows under another name
 TITLE_SYNONYMS = {
@@ -564,19 +620,26 @@ def value_scale_faults(texts, marks):
              and (m["el"].find(".//" + qn("a:prstGeom")) is None
                   or m["el"].find(".//" + qn("a:prstGeom")).get("prst") == "rect")]
     # columns: one segment per x, bottoms on one line
+    rowseg = _row_members(marks)
     xs = {}
     for r in rects:
-        xs.setdefault(round(r["x"]), []).append(r)
+        if id(r["el"]) not in rowseg:
+            xs.setdefault(round(r["x"]), []).append(r)
     single = [g[0] for g in xs.values() if len(g) == 1]
     bases = {}
     for r in single:
         bases.setdefault(round(r["y"] + r["h"]), []).append(r)
-    sets = [(g, "col") for g in bases.values() if len(g) >= 3]
+    sets = []
+    for g in bases.values():                              # one panel at a time: panels have their own axes
+        for pnl in _panels([(r["x"], r["w"], r) for r in g]):
+            if len(pnl) >= 3:
+                sets.append(([q[2] for q in pnl], "col"))
     lefts = {}
     for r in rects:
         if r["w"] > r["h"]:
             lefts.setdefault(round(r["x"]), []).append(r)
     for g in lefts.values():
+        g = [r for r in g if id(r["el"]) not in rowseg]
         ys = {}
         for r in g:
             ys.setdefault(round(r["y"]), []).append(r)
@@ -634,6 +697,334 @@ def past_axis_faults(gen, marks):
     return out
 
 
+def _rect_marks(marks):
+    return [m for m in marks if not _ellipse(m) and not re.search(r"circle|bub|wedge|slice|pie|area|curve|cost|tile", m["name"])
+            and (m["el"].find(".//" + qn("a:prstGeom")) is None
+                 or m["el"].find(".//" + qn("a:prstGeom")).get("prst") == "rect")]
+
+
+def _columns(marks):
+    """upright bars as (left, width, top, bottom), one per column (stacked segments joined). Segments of a sideways
+    stacked bar are not columns."""
+    cols = {}
+    rowseg = _row_members(marks)
+    for m in _rect_marks(marks):
+        if id(m["el"]) in rowseg:
+            continue
+        if m["h"] >= 2 and m["w"] >= 4:
+            k = (round(m["x"]), round(m["w"]))
+            c = cols.setdefault(k, [m["x"], m["w"], m["y"], m["y"] + m["h"], 0])
+            c[2], c[3], c[4] = min(c[2], m["y"]), max(c[3], m["y"] + m["h"]), c[4] + 1
+    # a single flat bar is a row (sideways bar), not a column
+    return [c for c in cols.values() if not (c[4] == 1 and c[1] > 1.5 * (c[3] - c[2]))]
+
+
+def _row_units(rects):
+    """sideways bars as whole rows: segments of one row (one top, one height, end to end) joined into one bar."""
+    rows = {}
+    for r in rects:
+        rows.setdefault((round(r["y"]), round(r["h"])), []).append(r)
+    out = []
+    for g in rows.values():
+        g.sort(key=lambda q: q["x"])
+        cur = None
+        for r in g:
+            if cur and r["x"] - (cur["x"] + cur["w"]) < 2.0:
+                cur["w"] = max(cur["w"], r["x"] + r["w"] - cur["x"])
+                cur["n"] += 1
+            else:
+                cur = dict(r, n=1)
+                out.append(cur)
+    return out
+
+
+def _rows(marks):
+    """sideways bars: whole rows (stacked segments joined) that are not segments of a stacked column."""
+    rm = _rect_marks(marks)
+    key = {}
+    for m in rm:
+        key.setdefault((round(m["x"]), round(m["w"])), []).append(m)
+    flat = [m for m in rm if len(key[(round(m["x"]), round(m["w"]))]) == 1]
+    return [u for u in _row_units(flat) if u["w"] > u["h"] * 1.5]
+
+
+def _panels(cols):
+    """columns (left, width, ...) split into panels where the gap between two columns is far wider than usual."""
+    cols = sorted(cols, key=lambda c: c[0])
+    if len(cols) < 3:
+        return [cols]
+    gaps = [b[0] - (a[0] + a[1]) for a, b in zip(cols, cols[1:])]
+    med = sorted(gaps)[len(gaps) // 2]
+    out, cur = [], [cols[0]]
+    for g, c in zip(gaps, cols[1:]):
+        if g > max(2.5 * med, med + 40):
+            out.append(cur)
+            cur = []
+        cur.append(c)
+    out.append(cur)
+    return out
+
+
+def _row_members(marks):
+    """ids of rects that are segments of a sideways stacked bar (a 100% bar): they are not columns."""
+    ids = set()
+    rows = {}
+    for r in _rect_marks(marks):
+        rows.setdefault((round(r["y"]), round(r["h"])), []).append(r)
+    for g in rows.values():
+        g.sort(key=lambda q: q["x"])
+        for a, b in zip(g, g[1:]):
+            if 0 <= b["x"] - (a["x"] + a["w"]) < 2.0:
+                ids.add(id(a["el"]))
+                ids.add(id(b["el"]))
+    return ids
+
+
+def _series(items, key_w, tol=0.05):
+    """group bars of one width (within tol) into series."""
+    groups = []
+    for it in sorted(items, key=lambda q: q[key_w]):
+        if groups and abs(it[key_w] - groups[-1][0][key_w]) <= tol * groups[-1][0][key_w]:
+            groups[-1].append(it)
+        else:
+            groups.append([it])
+    return groups
+
+
+def baseline_faults(marks):
+    """BASELINE: bars of one series stand on one base line (within 1 pt). A bar a few points off its neighbours'
+    base reads as an error; a waterfall's floating steps are far off and are not tested."""
+    out = []
+    for g in [p_ for g0 in _series(_columns(marks), 1) for p_ in _panels(g0)]:
+        if len(g) < 3:
+            continue
+        bots = sorted(c[3] for c in g)
+        base = bots[len(bots) // 2]
+        on = [c for c in g if abs(c[3] - base) <= 1.0]
+        off = [c for c in g if 1.0 < abs(c[3] - base) <= 14]
+        if len(on) >= 2 and off:
+            out.append(f"BASELINE: a column stands {abs(off[0][3] - base):.0f} pt off the base line of its series")
+    rows = _rows(marks)
+    for g in _series(rows, "h"):
+        if len(g) < 3:
+            continue
+        lefts = sorted(m["x"] for m in g)
+        base = lefts[len(lefts) // 2]
+        on = [m for m in g if abs(m["x"] - base) <= 1.0]
+        off = [m for m in g if 1.0 < abs(m["x"] - base) <= 14]
+        if len(on) >= 2 and off:
+            out.append(f"BASELINE: a bar starts {abs(off[0]['x'] - base):.0f} pt off the base line of its series")
+    return out
+
+
+def _rhythm(centres):
+    """None when the gaps are even, or form two even sizes (bars in groups); else the odd gap."""
+    c = sorted(centres)
+    gaps = [b - a for a, b in zip(c, c[1:])]
+    if len(gaps) < 2:
+        return None
+    clusters = []
+    for g in sorted(gaps):
+        if clusters and g - clusters[-1][-1] <= 2.0:
+            clusters[-1].append(g)
+        else:
+            clusters.append([g])
+    if len(clusters) == 1:
+        return None
+    if len(clusters) == 2 and min(clusters[1]) >= 1.1 * max(clusters[0]) and len(clusters[0]) >= len(clusters[1]):
+        return None                                    # bars in groups: one gap inside a group, one between
+    return max(gaps) - min(gaps)
+
+
+def rhythm_faults(marks):
+    """ROW RHYTHM: the bars of one group sit at an even pitch (within 2 pt)."""
+    out = []
+    rows = _rows(marks)
+    for g in _series(rows, "h"):
+        lefts = {}
+        for m in g:
+            lefts.setdefault(round(m["x"] / 2), []).append(m)
+        for gg in lefts.values():
+            ys = sorted({round(m["y"] + m["h"] / 2, 1) for m in gg})
+            if len(ys) >= 3:
+                d = _rhythm(ys)
+                if d is not None:
+                    out.append(f"ROW RHYTHM: rows of one group sit at uneven gaps ({d:.0f} pt apart); keep one pitch")
+                    break
+    for g in [p_ for g0 in _series(_columns(marks), 1) for p_ in _panels(g0)]:
+        bots = {}
+        for c in g:
+            bots.setdefault(round(c[3]), []).append(c)
+        for gg in bots.values():
+            if len(gg) >= 3:
+                d = _rhythm([c[0] + c[1] / 2 for c in gg])
+                if d is not None:
+                    out.append(f"ROW RHYTHM: columns of one group sit at uneven gaps ({d:.0f} pt apart); keep one pitch")
+                    break
+    return out
+
+
+def detached_faults(texts, marks, gen_all=()):
+    """VALUE DETACHED: a value label sits inside its bar or within 6 pt of it. The label's bar is the nearest bar
+    below it or to its left; a label that belongs to a line (a data line or marker between) is not a bar's label."""
+    out = []
+    rects = [m for m in _rect_marks(marks) if m["w"] >= 2 and m["h"] >= 2]
+    datal = [o for o in gen_all if re.match(r"gen_line_(line|ser|series|s\d+|trend|curve|path|smooth|spline|l\d*|data)"
+                                             r"(_\d+)?$", o["name"]) or _ellipse(o)]
+    for s, b in texts:
+        if CS.key_of(s["name"]) not in SCALE_KEYS or not CS.is_number(text_of(s["el"])):
+            continue
+        cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+        if any(m["x"] - 1 <= cx <= m["x"] + m["w"] + 1 and m["y"] - 1 <= cy <= m["y"] + m["h"] + 1
+               for m in rects + _row_units(rects)):
+            continue                                      # inside a bar or a stacked row
+        below = [(m["y"] - b[3], m) for m in rects if m["x"] - 1 <= cx <= m["x"] + m["w"] + 1 and m["y"] >= b[3] - 2]
+        left = [(b[0] - (m["x"] + m["w"]), m) for m in rects
+                if m["y"] - 1 <= cy <= m["y"] + m["h"] + 1 and m["x"] + m["w"] <= b[0] + 2]
+        cand = [q for q in below + left if q[0] < 120]
+        if not cand:
+            continue
+        gap, m = min(cand, key=lambda q: q[0])
+        if gap <= 6:
+            continue
+        on_line = any(o["x"] - 4 <= cx <= o["x"] + o["w"] + 4 and o["y"] - 4 <= cy + gap and o["y"] + o["h"] + 4 >= b[1]
+                      for o in datal)
+        hatched = any(re.match(r"gen_line_hatch", o["name"]) and o["x"] - 2 <= cx <= o["x"] + o["w"] + 2
+                      and o["y"] <= b[3] + 6 and o["y"] + o["h"] >= b[3] for o in gen_all)
+        if on_line or hatched:                            # a hatched part is part of the bar
+            continue                                      # the label belongs to a line or marker near it
+        where = "above" if (gap, m) in below else "past the end of"
+        out.append(f"VALUE DETACHED: '{text_of(s['el'])}' sits {gap:.0f} pt {where} its bar (keep within 6 pt)")
+    return out
+
+
+def mark_scale_faults(gen, texts):
+    """MARK SCALE: round marks of one series (bubbles) have areas in proportion to the values they carry, within
+    5% after the printed rounding."""
+    out = []
+    groups = {}
+    for s in gen:
+        m = re.match(r"gen_fill_(bub|bubble|circle|disc|dot)(_\d+)?$", s["name"])
+        if m and _ellipse(s) and s["w"] > 10:
+            groups.setdefault(m.group(1), []).append(s)
+    for k, g in groups.items():
+        pairs = []
+        for c in g:
+            r = c["w"] / 2
+            cx, cy = c["x"] + r, c["y"] + r
+            inside = [(t, b) for t, b in texts if ((b[0] + b[2]) / 2 - cx) ** 2 + ((b[1] + b[3]) / 2 - cy) ** 2 < (r * 0.8) ** 2
+                      and _value_of(text_of(t["el"]))]
+            if len(inside) == 1:
+                v, u = _value_of(text_of(inside[0][0]["el"]))
+                inner = [o for o in g if o is not c and o["x"] >= c["x"] and o["x"] + o["w"] <= c["x"] + c["w"]]
+                if v > u and not inner:
+                    pairs.append((r * r, v, u, text_of(inside[0][0]["el"])))
+        if len(pairs) < 3:
+            continue
+        hi = min(a / (v - u / 2) for a, v, u, t in pairs)
+        lo = max(a / (v + u / 2) for a, v, u, t in pairs)
+        if lo > hi * 1.05:
+            med = sorted(a / v for a, v, u, t in pairs)[len(pairs) // 2]
+            w = max(pairs, key=lambda q: abs(q[0] / q[1] / med - 1))
+            out.append(f"MARK SCALE: the bubble for '{w[3]}' is not drawn to the same area scale as the others")
+    return out
+
+
+def legend_faults(gen):
+    """LEGEND MATCH: every legend swatch has a fill that marks of its own shape use (a square swatch names bars,
+    segments, cells or areas; a round swatch names bubbles or dots). A swatch recoloured to a colour that only some
+    other kind of shape carries is caught."""
+    sw, used = [], {True: set(), False: set()}
+    for s in gen:
+        if re.match(r"gen_(fill|seg)_(leg|legend|lg|key)(_\d+)?$", s["name"]):
+            f = [h.upper() for where, h in fills(s["el"]) if where == "fill"]
+            if f:
+                sw.append((s, f[0]))
+        elif not s["name"].startswith("gen_text") and not re.search(r"_(leg|legend|lg|key)(_\d+)?$", s["name"]) \
+                and s["w"] * s["h"] > 4:
+            g = s["el"].find(".//" + qn("a:prstGeom"))
+            round_ = g is not None and g.get("prst") == "ellipse"
+            for where, h in fills(s["el"]):
+                if where == "fill" or where == "line" and not round_:
+                    used[round_].add(h.upper())
+                    if round_ and s["w"] <= 40:              # a small dot or marker: a square swatch may name it
+                        used[False].add(h.upper())
+    out = []
+    for s, h in sw:
+        g = s["el"].find(".//" + qn("a:prstGeom"))
+        round_ = g is not None and g.get("prst") == "ellipse"
+        if CS.is_neutral(h):
+            continue                                       # a grey no-data key, a white frame: not a series colour
+        if h not in used[round_]:
+            out.append(f"LEGEND MATCH: swatch {s['name']} is #{h}, a colour no {'round mark' if round_ else 'bar, cell or area'} "
+                       f"on the chart uses")
+    return out
+
+
+def panel_edge_faults(gen, band):
+    """PANEL EDGES: panels that stand side by side share their top and bottom edges (within 1 pt)."""
+    out = []
+    bh = (band[3] - band[1]) * 72
+    ps = [s for s in gen if re.match(r"gen_(fill|seg)_(panel|field|side|band)(_\d+)?$", s["name"]) and s["h"] > 0.4 * bh]
+    for i in range(len(ps)):
+        for j in range(i + 1, len(ps)):
+            a, b = ps[i], ps[j]
+            xo = min(a["x"] + a["w"], b["x"] + b["w"]) - max(a["x"], b["x"])      # > 0 overlap, < 0 a gap
+            yo = min(a["y"] + a["h"], b["y"] + b["h"]) - max(a["y"], b["y"])
+            if xo > 0.5 * min(a["w"], b["w"]) or xo < -60 or yo < 0.5 * min(a["h"], b["h"]):
+                continue                                   # one on top of the other, far apart, or not level
+            dt, db = abs(a["y"] - b["y"]), abs((a["y"] + a["h"]) - (b["y"] + b["h"]))
+            if dt > 1.0 or db > 1.0:
+                out.append(f"PANEL EDGES: {a['name']} and {b['name']} stand side by side but their edges are "
+                           f"{max(dt, db):.0f} pt apart")
+    return out
+
+
+def mark_off_page_faults(gen, sw, sh):
+    """OFF PAGE for marks: no bar, panel or line runs past the slide's edge."""
+    out = []
+    for s in gen:
+        if s["name"].startswith("gen_text"):
+            continue
+        if s["x"] < -1 or s["y"] < -1 or s["x"] + s["w"] > sw + 1 or s["y"] + s["h"] > sh + 1:
+            out.append(f"OFF PAGE: {s['name']} runs past the edge of the slide")
+            break
+    return out
+
+
+_PANELS = {}
+
+
+def title_size_faults(slide, texts):
+    """TITLE SIZE: the action title is at least 1.5 times the largest chart label or heading (values, big
+    call-out figures and statement panels are left out)."""
+    title = None
+    for sh in slide.shapes:
+        if sh.is_placeholder and sh.placeholder_format.type in (1, 3) and sh.has_text_frame:
+            title = sh
+    if title is None:
+        return []
+    ts = [r.font.size.pt for p in title.text_frame.paragraphs for r in p.runs if r.font.size]
+    if not ts:
+        return []
+    big = 0.0
+    for s, b in texts:
+        k = CS.key_of(s["name"])
+        cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+        if any(p_["x"] <= cx <= p_["x"] + p_["w"] and p_["y"] <= cy <= p_["y"] + p_["h"] for p_ in _PANELS.get(id(slide), [])):
+            continue                                       # a figure in a side panel, drawn at title size as on the page
+        if not s["name"].startswith("gen_text") or k in ("paneltext", "ptext", "sum", "cbig", "kpi", "sbig", "win",
+                                                          "badge", "uplift", "phead", "pbul", "bub", "corner"):
+            continue
+        t = text_of(s["el"])
+        if CS.is_value(k, t):
+            continue
+        big = max([big] + [pt for _, pt, _, _ in runs(s["el"]) if pt])
+    if big and min(ts) < 1.5 * big - 0.05:
+        return [f"TITLE SIZE: the title is {min(ts):g} pt, under 1.5 times the largest chart text ({big:g} pt)"]
+    return []
+
+
 def tag_faults(texts, marks):
     """VALUE TAGS NOT ALIGNED: value labels inside a column of sideways bars must share one x (the bar start, or
     one centre), not wander with each bar's length."""
@@ -683,10 +1074,16 @@ def orphan_faults(texts):
                 continue
             pitch = b[1] - b2[1]
             if 0.9 * z < pitch < 1.6 * z and same_col(b, b2) and len(t2.split()) >= 2 \
-                    and (b2[2] - b2[0]) > 2.2 * (b[2] - b[0]):
+                    and (b2[2] - b2[0]) > 2.2 * (b[2] - b[0]) and (len(t2.split()) >= 3 or len(t.strip()) < 4):
                 below = [x for x in lines if x[0] == k and 0.9 * z < x[1][1] - b[1] < 1.6 * z and same_col(x[1], b)]
                 if not below:
                     out.append(f"ORPHAN WRAP: '{t2[-20:]} / {t}' ends on one word; rewrap the label")
+                break
+            if len(t.strip()) <= 3 and 0.9 * z < -pitch < 1.6 * z and same_col(b, b2) and len(t2.split()) >= 2 \
+                    and (b2[2] - b2[0]) > 2.2 * (b[2] - b[0]):
+                above = [x for x in lines if x[0] == k and 0.9 * z < b[1] - x[1][1] < 1.6 * z and same_col(x[1], b)]
+                if not above:
+                    out.append(f"ORPHAN WRAP: '{t} / {t2[:20]}' starts on one word; rewrap the label")
                 break
     return out
 
@@ -755,6 +1152,9 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
             if ox > 1.5 and oy > 1.5:
                 faults.append(f"TEXT OVERLAP: '{text_of(a['el'])[:24]}' and '{text_of(c['el'])[:24]}'")
     if chart:
+        _PANELS[id(slide)] = [q for q in shapes if re.match(r"gen_(fill|seg)_(panel|side|kpanel|navy)(_\d+)?$", q["name"])
+                              and q["w"] * q["h"] > 20000]
+        faults += title_size_faults(slide, texts)
         faults += title_number_faults(slide, texts)
         faults += title_word_faults(slide, texts)
     if not chart or not gen:
@@ -768,10 +1168,16 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     if not form:
         faults.append("NO FORM TAG: the chart's shapes do not say which form drew them, so its own bar caps cannot be "
                       "checked; draw it with extra_make.py (deck.py \"spec\")")
-    if not any(CS.key_of(s["name"]) in HEADING_KEYS and text_of(s["el"]) for s in gen):
+    has_values = any(s["name"].startswith("gen_text") and any(ch.isdigit() for ch in text_of(s["el"])) for s in gen)
+    if has_values and not any(CS.key_of(s["name"]) in HEADING_KEYS and text_of(s["el"]) for s in gen):
         faults.append("NO HEADING: the chart has no heading or unit line saying what its numbers measure")
     marks = [s for s in gen if MARK.match(s["name"]) and s["w"] > 0.5 and s["h"] > 0.5 and is_filled(s["el"])]
-    mrect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in marks]
+    x0b, y0b, x1b, y1b = (v * 72 for v in band)
+    solid = marks + [s for s in gen if s not in marks and not s["name"].startswith(("gen_text", "gen_line")) and is_filled(s["el"])
+                     and s["w"] > 3 and s["h"] > 3 and not PLATE.match(s["name"]) and not LEADER.match(s["name"])
+                     and not re.search(r"_(leg|legend|lg|key|icon|glyph|dot|ldot|head|arrow|tri|funnel|hatch)(_\d+)?$", s["name"])
+                     and s["w"] * s["h"] < 0.20 * (x1b - x0b) * (y1b - y0b)]
+    mrect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in solid]
     # LOW CONTRAST: text on a filled chart shape
     filled = []
     for s in gen:
@@ -795,13 +1201,28 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         v = sp.find(qn("a:solidFill") + "/" + qn("a:srgbClr")) if sp is not None else None
         if v is not None and s["w"] > 2 and s["h"] > 2:
             filled.append((s["x"], s["y"], s["x"] + s["w"], s["y"] + s["h"], v.get("val")))
-    # TEXT ON EDGE: a string half on a data mark
+    # TEXT ON EDGE: a string half on a data mark or a box. A pale background ground (a light disk or field behind a
+    # call-out) may run under part of a text, as on the liked pages; a dark or coloured box may not.
+    def _pale_ground(m):
+        f = [h for where, h in fills(m["el"]) if where == "fill"]
+        return BACKGROUND.match(m["name"]) and f and CS.lum(f[0]) > 0.6
     for s, b in texts:
         if not s["name"].startswith("gen_text"):
             continue
         for m, r in mrect:
+            if _pale_ground(m):
+                continue
             ox, oy = overlap(b, r)
             if ox < 1.5 or oy < 1.5:
+                continue
+            g_ = m["el"].find(".//" + qn("a:prstGeom"))
+            if (g_ is not None and g_.get("prst") == "ellipse") or (g_ is None and _poly(m)):
+                # a round or freeform mark: count how much of the label really sits on it
+                pts = [(b[0] + (b[2] - b[0]) * i / 4, b[1] + (b[3] - b[1]) * j / 2) for i in range(5) for j in range(3)]
+                share = sum(mark_has(q, m, 0.5) for q in pts) / len(pts)
+                if 0.2 <= share <= 0.8:
+                    faults.append(f"TEXT ON EDGE: '{text_of(s['el'])[:24]}' half covers {m['name']}")
+                    break
                 continue
             inside = b[0] >= r[0] - 1 and b[2] <= r[2] + 1 and b[1] >= r[1] - 1 and b[3] <= r[3] + 1
             if not inside and ox * oy > 0.15 * (b[2] - b[0]) * (b[3] - b[1]):
@@ -825,8 +1246,7 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
                                   r"ln|l\d*|leader|lead|row|col|cell|ring|wire|route|link\d*)", nm) and not ANNOT_LINE.match(nm)
             if not structural:
                 for m, r in mrect:
-                    rr = shrink(r, 2.0)
-                    if any(seg_hits_rect(a, b, rr) for a, b in segs):
+                    if any(seg_hits_mark(a, b, m) for a, b in segs):
                         faults.append(f"LINE ON MARK: {nm} crosses {m['name']}")
                         break
             for t, b in texts:
@@ -887,11 +1307,18 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         mx0, my0 = min(s["x"] for s in dm), min(s["y"] for s in dm)
         mx1, my1 = max(s["x"] + s["w"] for s in dm), max(s["y"] + s["h"] for s in dm)
         duse = (mx1 - mx0) * (my1 - my0) / area
-        if duse < 0.20:
+        if duse < CS.check_caps(form).get("data_min", 0.20):
             faults.append(f"SMALL CHART: the data marks use {duse:.0%} of the box (at least 20%); the chart is lost in its page")
     faults += bar_faults([m for m in marks if m["x"] < x1], sw, form)
     faults += tag_faults(texts, marks)
     faults += overlap_mark_faults(gen)
+    faults += baseline_faults(marks)
+    faults += rhythm_faults(marks)
+    faults += detached_faults(texts, marks, gen)
+    faults += mark_scale_faults(gen, texts)
+    faults += legend_faults(gen)
+    faults += panel_edge_faults(gen, band)
+    faults += mark_off_page_faults(gen, sw, sh)
     faults += value_scale_faults(texts, marks)
     faults += past_axis_faults(gen, marks)
     faults += orphan_faults(texts)
