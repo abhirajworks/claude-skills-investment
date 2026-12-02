@@ -283,7 +283,7 @@ def draw_breakout_split_bars(job, spec):
             yc = min(yc, prev_top - 6 - bh / 2)
         y0 = yc - bh / 2
         prev_top = y0
-        TL(job, nm, xs[0] - 7, y0, sz + 0.5, False, BL, align='r', valign='top', key='lab')
+        TL(job, nm, xs[0] - 7, y0, sz + 0.5, False, DG, align='r', valign='top', key='lab')
         TL(job, note, xs[0] - 7, y0 + _lines_h(job, nm, sz + 0.5), sz, False, DG, align='r', valign='top', key='lab')
     px = W_ * 0.525
     rect(job, (px, 0, W_ - px - 1, H_ - 1), 'FAFBFF', line=BL, lw=1.0, key='frame')
