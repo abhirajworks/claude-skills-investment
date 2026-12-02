@@ -270,10 +270,12 @@ def cable_network(geom, provs, seed=7):
         if abs(a[0] - b[0]) < 9:
             fibre.append([a, ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + g.uniform(-1, 1)), b])
     # thin sea cables: a fan through the west strait and lines out to the south
-    for k in range(26):
+    for k in range(26):                                  # (the stream of draws stays the same; only short ones are kept)
         a = (g.uniform(103.0, 105.5), g.uniform(0.2, 2.2))
         ang = g.uniform(-60, 240)
         L = g.uniform(3, 9)
+        if L > 4.5:
+            continue                                     # a cable that runs out to nowhere is left out
         sea.append([a, (a[0] + L * math.cos(math.radians(ang)), a[1] + L * math.sin(math.radians(ang)))])
     for k in range(18):
         x = g.uniform(104.5, 112)

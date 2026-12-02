@@ -834,9 +834,10 @@ def draw_route_map(job, spec):
     bt = max(len(U.wrap(job, p['body'], pw - 12, 11.5)) for p in spec['panels']) * U.pitch(job, 11.5)
     ys = spec.get('ys', 1.4)
     Pz = U.proj((0, 0, pw - 2, 1000), lo0, lo1, la0, la1, ys=ys, valign='t')
-    mh = Pz.box[3]
     legend_h = 64
-    fb = min(H, hh + 8 + bt + 6 + mh - 22 + legend_h + 4)
+    # the legend sits under the map, never on it: the map takes the height left after the words and the legend
+    mh = min(Pz.box[3], H - (hh + 8 + bt + 6) - 4 - legend_h - 6)
+    fb = min(H, hh + 8 + bt + 6 + 4 + mh + legend_h + 6)
     for i, p in enumerate(spec['panels']):
         x0 = i * (pw + gap)
         para(job, p['header'], x0, 0, pw, 12, '2F7BF5', key='head')
@@ -844,7 +845,7 @@ def draw_route_map(job, spec):
         box(job, (x0, by, pw, fb - by), None, 'A6A6A6', 0.75, key='frame')
         para(job, p['body'], x0 + 6, by + 4, pw - 12, 11.5, '262626', key='body')
         my = by + 8 + bt
-        clip = (x0 + 1, my, pw - 2, fb - my - 1)
+        clip = (x0 + 1, my, pw - 2, mh + 6)              # the map ends above the legend
         P = U.proj((x0 + 1, my + 4, pw - 2, mh), lo0, lo1, la0, la1, ys=ys, valign='t')
         _neighbours(job, P, spec, clip)
         if p.get('mode', 'bands') == 'bands':
@@ -852,12 +853,15 @@ def draw_route_map(job, spec):
         else:
             lg_ = p['legend']
             lw_ = (4 + len(lg_['swatches']) * 26 + 40) if 'swatches' in lg_ else min(pw - 8, 214)
-            _network_map(job, P, geo, clip, hole=(x0 + 4, fb - legend_h - 2, lw_, legend_h - 2))
+            _network_map(job, P, geo, clip)
         if p.get('marker'):
             mk = p['marker']
             mx, my_ = P(mk['lon'], mk['lat'])
             circle(job, mx, my_, 2.2, '8DB9F5', '1F3F66', 0.6, key='mark')
-            tx(job, mk['name'], mx - 4, my_ - 7, 6.5, '404040', True, key='mark')
+            # the marker's name on a small white plate, so it reads over any relief colour
+            mw_ = tw(job, mk['name'], 9, True) + 6
+            rrect(job, (mx - 4 - mw_ / 2, my_ - 7 - 6.5, mw_, 13), 'FFFFFF', None, key='plate')
+            tx(job, mk['name'], mx - 4, my_ - 7, 9, '262626', True, align='c', key='mark')
         lg = p['legend']
         lx, ly = x0 + 4, fb - legend_h - 2
         if 'swatches' in lg:
