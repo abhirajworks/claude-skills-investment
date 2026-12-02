@@ -93,6 +93,19 @@ def draw_journey_matrix(job, spec):
     cw = (W - x0) / ns
     grid_top = H * 0.2
     lp = (H - grid_top) / nl
+    # lane heights follow their words: a lane whose box text needs more lines at the box type size gets more room
+    # (each lane keeps at least 70% of an even share); a badge's corner is kept out of the text width
+    lane_ix = {ln: i for i, ln in enumerate(lanes)}
+    need = [0.0] * nl
+    for it in spec['items']:
+        i = lane_ix[it['lane']] if it['lane'] in lane_ix else int(it['lane'])
+        bw_ = cw * (it['to'] - it['from'] + 1) - 8 - (lp * 0.72 if it.get('badge') not in (None, False) else 0)
+        nlines = len(_wrap_even(U.runs_from_marks(it['text'], s_box, s_lead), bw_ - 10))
+        need[i] = max(need[i], nlines * C.line_pitch(s_box) + 8)
+    base = [max(n_, lp * 0.7) for n_ in need]
+    k_ = (H - grid_top) / sum(base)
+    LH = [b_ * k_ for b_ in base]
+    LT = [grid_top + sum(LH[:i]) for i in range(nl)]
     two = {'megaphone': ('megaphone2', green, ink), 'person': ('person_bag', ink, green),
            'head': ('head_gear', green, ink), 'cart': ('cart2', green, green), 'chart': ('chart_mag', ink, green)}
     for k, sg in enumerate(stages):
@@ -107,7 +120,7 @@ def draw_journey_matrix(job, spec):
     boxes = []
     for it in spec['items']:
         i = lane_i[it['lane']] if it['lane'] in lane_i else int(it['lane'])
-        boxes.append((x0 + cw * it['from'] + 3, grid_top + lp * i, cw * (it['to'] - it['from'] + 1) - 8, lp - 3.5))
+        boxes.append((x0 + cw * it['from'] + 3, LT[i], cw * (it['to'] - it['from'] + 1) - 8, LH[i] - 3.5))
     for k in range(1, ns):                            # column rules run in the gaps between the item boxes
         x = x0 + cw * k - 2
         for ya, yb in _rule_gaps(x, grid_top, H, boxes):
@@ -121,30 +134,33 @@ def draw_journey_matrix(job, spec):
     lane_i = {}
     for i, ln in enumerate(lanes):
         lane_i[ln] = i
-        y = grid_top + lp * i
+        y = LT[i]
         lines, ls = U.fit_lines(ln, s_lane, lab_w - 4, 9, 2)
         lines = _even(lines)
-        C.text_lines(job, lines, lab_w - 4, y + lp / 2 - 1, ls, align='r', valign='middle', key='lane')
-        C.rect(job, (lab_w, y, 1.5, lp - 3), green, 'lanebar', 'fill')
+        C.text_lines(job, lines, lab_w - 4, y + LH[i] / 2 - 1, ls, align='r', valign='middle', key='lane')
+        C.rect(job, (lab_w, y, 1.5, LH[i] - 3), green, 'lanebar', 'fill')
     for it in spec['items']:
         i = lane_i[it['lane']] if it['lane'] in lane_i else int(it['lane'])
         bx = x0 + cw * it['from'] + 3
         bw = cw * (it['to'] - it['from'] + 1) - 8
-        by = grid_top + lp * i
-        bh = lp - 3.5
+        by = LT[i]
+        bh = LH[i] - 3.5
+        badge = it.get('badge') is not None and it.get('badge') is not False
+        rr_ = lp * 0.36
+        tw_box = bw - (2 * rr_ if badge else 0)        # the words keep clear of the badge on the right corner
         sh = U.rbox(job, (bx, by, bw, bh), g1, None, 5, key='item')
         U.grad(sh, [(0, g0), (1, g1)], spec.get('grad_angle', 25))
         st_b, st_l = s_box, s_lead
         runs = U.runs_from_marks(it['text'], st_b, st_l)
         while True:
-            lines = _wrap_even(runs, bw - 10)
+            lines = _wrap_even(runs, tw_box - 10)
             if len(lines) * C.line_pitch(st_b) <= bh - 2 or st_b.size <= 9:
                 break
             st_b, st_l = st_b.but(size=st_b.size - 0.5), st_l.but(size=st_l.size - 0.5)
             runs = U.runs_from_marks(it['text'], st_b, st_l)
-        U.rich_draw(job, lines, bx + bw / 2, by + bh / 2, 'c', 'middle', key='itext')
-        if it.get('badge') is not None and it.get('badge') is not False:
-            r = lp * 0.36
+        U.rich_draw(job, lines, bx + tw_box / 2, by + bh / 2, 'c', 'middle', key='itext')
+        if badge:
+            r = rr_
             k = it['badge'] if isinstance(it['badge'], int) and not isinstance(it['badge'], bool) else 0
             _avatar(job, bx + bw + 1, by + r * 0.2, r, AVATARS[k % len(AVATARS)])
 
