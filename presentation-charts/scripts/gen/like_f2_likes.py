@@ -195,7 +195,7 @@ def make(EX):
             -11.6, -13.2, -15.1, -19.4]
     rneg = [-0.1, -0.1, -0.2, -0.3, -0.3, -0.4, -0.5, -0.6, -0.8, -0.9, -1.0, -1.2, -1.3, -1.4, -1.6, -1.7, -1.9,
             -2.1, -2.4, -2.6, -2.9, -3.2, -3.6, -4.9]
-    L[39] = _sp(EX, 'winners_link', title='Only sales winners gain profit', subtitle='Change by brand', link_size=19,
+    L[39] = _sp(EX, 'winners_link', title='Only 37% of sales winners gain profit', subtitle='Change by brand', link_size=19,
                 left=dict(title='Sales change', subtitle='(selected brands | 2015-2019E yearly growth)',
                           values=_sorted_spread(38, 21.5, 0.6, 1.7, 0.4) + lneg),
                 right=dict(title='Profit change', subtitle='(sales winners | 2015-2019E change in points)',

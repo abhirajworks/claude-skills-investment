@@ -164,19 +164,21 @@ def draw_sorted_bars_by_era(job, spec):
     maxn = max([-v for e in eras for v in e['values'] if v < 0] or [1])
     kk = min(gw * 0.5 / maxp, gw * 0.3 / maxn)
     axes, splits = [], []
-    fill = spec.get('bar_fill', 0.9)
+    fill = min(spec.get('bar_fill', 0.78), 0.78)       # a bar is at most 78% of its row when the brands are few
     for k, e in enumerate(eras):
         ax = lm + gw * k + gw * 0.38
         axes.append(ax)
         vals = sorted(e['values'], reverse=True)
         m = len(vals)
         p = (yb - yt) / m
+        # many brands: the bars nearly touch, as a distribution (the liked page); few brands: inside the bar caps
+        th_ = p - 1.2 if p < 9 else min(max(p * min(fill, 0.74), 10.1), p * 0.79, 0.3 * 72)
         for i, v in enumerate(vals):
-            yy = yt + p * i + p * (1 - fill) / 2
+            yy = yt + p * i + (p - th_) / 2
             if v >= 0:
-                box(job, (ax, yy, v * kk, p * fill), red, None, 'bar')
+                box(job, (ax, yy, v * kk, th_), red, None, 'bar')
             else:
-                box(job, (ax + v * kk, yy, -v * kk, p * fill), grey, None, 'bar')
+                box(job, (ax + v * kk, yy, -v * kk, th_), grey, None, 'bar')
         splits.append(yt + p * sum(1 for v in vals if v >= 0))
         ln(job, [(ax, yt), (ax, yb)], pen('000000', 0.9), 'axis')
     # wave: through the point on each axis where the winners end (as the liked page), or by the market numbers
@@ -210,7 +212,7 @@ def draw_sorted_bars_by_era(job, spec):
     T(job, wl, 1, cyc + 2, sty(job, size, bold=True, color=red), align='l', valign='middle', key='winlab')
     ml = spec.get('market_label')
     if ml:
-        sm = sty(job, 7)
+        sm = sty(job, 9)
         TL(job, W(job, ml, cx0 - r - 6, sm)[:2], 1, cyc + 11, sm, align='l', valign='top', key='mktlab')
     for k, e in enumerate(eras):
         cx = axes[k] + gw * 0.24
@@ -258,7 +260,7 @@ def draw_winners_link(job, spec):
     Two sorted bar panels; a shaded band ties the left panel's winners to the right panel, a big circle names the link,
     a circle under each axis gives the share of winners."""
     Wd, H = job.w_pt, job.h_pt
-    red, grey, band = spec.get('accent', 'CC0000'), spec.get('grey', '808080'), spec.get('band', 'CD6868')
+    red, grey, band = spec.get('accent', 'CC0000'), spec.get('grey', '808080'), spec.get('band', 'F4D6D6')   # a light tint
     s_t, s_s = sty(job, 12.5, bold=True), sty(job, 8, bold=True)
     L, R = spec['left'], spec['right']
     pan = [(Wd * 0.035, Wd * 0.48), (Wd * 0.54, Wd * 0.985)]
@@ -291,12 +293,13 @@ def draw_winners_link(job, spec):
         rside += [(x, yt + pr * j), (x, yt + pr * (j + 0.9))]
     poly(job, [pts[0]] + [(axr, yt)] + rside + list(reversed(pts[1:-1])), band, None, 'band')
     for P, vals, ax, p, k in ((L, lv, axl, pl, kl), (R, rv, axr, pr, kr)):
+        th_ = min(p * 0.78, 0.3 * 72)                    # inside the bar caps, however few the brands
         for i, v in enumerate(vals):
-            yy = yt + p * i
+            yy = yt + p * i + (p * 0.9 - th_) / 2
             if v >= 0:
-                box(job, (ax, yy, v * k, p * 0.9), red, pen('FFFFFF', 0.4), 'bar')
+                box(job, (ax, yy, v * k, th_), red, pen('FFFFFF', 0.4), 'bar')
             else:
-                box(job, (ax + v * k, yy, -v * k, p * 0.9), grey, pen('FFFFFF', 0.4), 'bar')
+                box(job, (ax + v * k, yy, -v * k, th_), grey, pen('FFFFFF', 0.4), 'bar')
         ln(job, [(ax, yt), (ax, yb)], pen('000000', 1.0), 'axis')
     # big circle
     lt = spec.get('link_text', 'Winners only').upper()
