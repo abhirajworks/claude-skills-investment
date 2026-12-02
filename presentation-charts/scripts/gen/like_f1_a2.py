@@ -239,18 +239,41 @@ def _total_breakout_scaled(job, spec, top0, red, ramp, sz):
     Ssum = sum(vals) or 1
     y, rows = y_base, []
     nx = xb + bw + 14
+    # one ordered ramp, dark at the base to light at the top (largest part darkest), as many steps as parts
+    def _mix(c0, c1, t):
+        a_, b_ = [int(c0[i:i + 2], 16) for i in (0, 2, 4)], [int(c1[i:i + 2], 16) for i in (0, 2, 4)]
+        return '%02X%02X%02X' % tuple(int(round(x + (y_ - x) * t)) for x, y_ in zip(a_, b_))
+    if C.CS.ACTIVE.get('brand'):
+        shades = C.CS.ramp(len(parts), light=0.82, dark=0.18)[::-1]   # the brand's own ordered ramp, dark at the base
+    else:
+        shades = [_mix(ramp[0], ramp[-1], k / max(len(parts) - 1, 1)) for k in range(len(parts))]
+    pitch_ = B.pitch(job, sz + 0.5)
+    want, segs_ = [], []
     for k, p in enumerate(parts):
         hh = colh * p['value'] / Ssum
-        fill = ramp[k % len(ramp)]
+        fill = shades[k]
         rect(job, (xb, y - hh, bw, hh), fill)
         if k:
             ln(job, [(xb, y), (xb + bw, y)], 'FFFFFF', 0.75, key='sep')
         if hh >= 13:
             T(job, B.fmtv(p['value'], fm), xb + bw / 2, y - hh / 2, sz + 0.5, True,
               'FFFFFF' if C._lum(fill) < 0.3 else INK_, key='val')
-        T(job, p['name'], nx, y - hh / 2, sz + 0.5, False, INK_, align='l', key='name')
+        want.append(y - hh / 2)
         rows.append((y - hh, hh))
         y -= hh
+    # names beside their parts, pushed apart from the base up so thin parts' names never overlap; a short
+    # leader joins a moved name to its part
+    got, low = [], y_base + pitch_
+    for k, w_ in enumerate(want):
+        g_ = min(w_, low - pitch_)
+        got.append(g_)
+        low = g_
+    for k, p in enumerate(parts):
+        if abs(got[k] - want[k]) > 1.5:
+            ln(job, [(xb + bw + 1, want[k]), (nx + 4, got[k])], 'A6A6A6', 0.6, key='lead')
+            T(job, p['name'], nx + 8, got[k], sz + 0.5, False, INK_, align='l', key='name')
+        else:
+            T(job, p['name'], nx, got[k], sz + 0.5, False, INK_, align='l', key='name')
     if rest:
         hh = colh * rest['value'] / Ssum
         IC.hatch_lines(job, (xb, y - hh, bw, hh), 'C8C8C8', 0.5, 6.5)
