@@ -178,7 +178,9 @@ def draw_stacked_dual_axis(job, spec):
     cats, Ser, Ln = spec['categories'], spec['series'], spec['line']
     cols = spec.get('colors', ['C8C8C8', '19B5F0', '0565C0'])
     red = 'FF2A12'
-    C.CS.declare(cols + [red], 'series', key=len(cols) - 1)     # the line gets its own ink, apart from the columns
+    m_ = C.CS.declare(cols, 'series', key=len(cols) - 1)
+    if m_:      # the line takes the ink that stands farthest from the columns it crosses; its legend line shares it
+        red = C.CS.line_ink(list(m_.values()), key=True)
     sz = 9.5
     n = len(cats)
     tots = [sum(s['values'][i] for s in Ser) for i in range(n)]

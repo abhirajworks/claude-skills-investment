@@ -228,7 +228,12 @@ def draw_callout_map(job, spec):
     # the bins are a scale, lowest first; a white bin is told apart from the page's white ink (arrows, text) so
     # declaring the scale does not repaint them
     cols = [c if c.upper() != 'FFFFFF' else 'FCFCFC' for c in cols]
-    C.CS.declare(list(cols), 'ordinal')
+    # on the dark page the scale runs the other way: the highest bin is the lightest and stands out; it takes the
+    # accent only when the accent itself reads on the page
+    br = C.CS.ACTIVE.get('brand')
+    pg = C.CS.colour(spec.get('bg', '0B1A2C')) if br else None
+    acc_ok = bool(br) and C.CS.contrast(br['accent'], pg) >= 3.0
+    C.CS.declare(list(reversed(cols)), 'ordinal', accent=[0] if acc_ok else ())
     vals = {U.canon(k): v for k, v in spec['values'].items()}
     fill = lambda v: cols[sum(v >= b for b in bins)]
     mb = spec.get('map_box', (l_ + 40, 4, r_ - l_ - 44, H - 8))
