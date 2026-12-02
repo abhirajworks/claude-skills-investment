@@ -685,12 +685,14 @@ def draw_rank_table(job, spec):
             U.rect(job, (x, y, cwid, rp), f, 'cell')
             ink = _ink(f, '333333')
             new = j > 0 and name not in [tab[k][j - 1] for k in range(m)] and spec.get('stars', True)
-            s = 10.5
+            s = 10.5                              # type keeps its size: a long name wraps to two lines in its cell
             room = cwid - (42 if new else 10)
-            while tw(name, s) > room and s > 7:
-                s -= 0.5
-            cx = x + cwid / 2 + (8 if new and tw(name, s) > cwid - 58 else 0)
-            T(job, name, cx, cy, s, color=ink, align='c', key='name')
+            nl_ = wrap(name, s, room)
+            pz_ = min(pitch(s), (rp - 2) / len(nl_))   # two lines close up (never under the type's own size)
+            if len(nl_) > 2 or pz_ < s * 1.02:
+                raise ValueError('rank_table: the name %r needs more than two lines in its cell; shorten it' % name)
+            cx = x + cwid / 2 + (8 if new and max(tw(q, s) for q in nl_) > cwid - 58 else 0)
+            TL(job, nl_, cx, cy, s, color=ink, align='c', key='name', pitch=pz_)
             if new:
                 U.circle(job, x + 13, cy, min(8.5, rp * 0.32), '6B6B6B', key='star')
                 U.star(job, x + 13, cy + 0.3, min(5.2, rp * 0.2), None, 'FFFFFF', 0.9)
@@ -707,11 +709,13 @@ def draw_rank_table(job, spec):
         ls = wrap(spec['dropped_label'], 10, cwid * 0.8)
         TL(job, ls, x0 + cwid + 1, yb + 4, 10, color='333333', align='r', valign='top', key='drop')
         for j in range(1, n):
-            for k, nm in enumerate(dropped[j]):
-                yy = yb + 10 + k * 11.5
+            yy = yb + 10
+            for k, nm in enumerate(dropped[j]):  # a long name wraps inside its column, the next one below it
                 x = x0 + j * cwid + 10
+                dl_ = wrap(nm, 9.5, cwid - 18)
                 U.circle(job, x, yy, 1.6, GREEN, key='bul')
-                T(job, nm, x + 6, yy, 9.5, color='333333', key='drop')
+                TL(job, dl_, x + 6, yy, 9.5, color='333333', align='l', valign='middle', key='drop')
+                yy += 11.5 * len(dl_)
     # group legend
     lx = x0 + (n - 0.28) * cwid
     if n > 1 and dropped[n - 1]:
