@@ -293,7 +293,25 @@ def draw_era_steps(job, spec):
     if unit and not shown:                            # what the steps measure, top left over the era names
         T(job_, unit, (job.ox / float(C.EMU_PT) if bleed else X0) + 2, Y0 + 8, sty(job_, 10, color=greyl), align='l', valign='middle', key='unit')
     # ---- the discs, placed first so the steps can stop at their rims
-    stats = spec.get('stats', [])[:2]
+    stats = [dict(st_) for st_ in spec.get('stats', [])[:2]]
+    if spec.get('compute', True) and n > 1 and V[0] > 0 and V[-2] > 0:
+        # the disc numbers are worked out from the steps: the growth a year from the first to the last step, and
+        # the last step's growth; their titles name those years. A second row (another basis) keeps the spec's figure.
+        def pct(x):
+            return '%+.0f%%' % x
+        cagr = ((V[-1] / float(V[0])) ** (1.0 / (n - 1)) - 1) * 100
+        yoy = (V[-1] / float(V[-2]) - 1) * 100
+        for st_ in stats:
+            rows_ = [dict(r_) for r_ in st_.get('rows', [])]
+            if st_.get('dark'):
+                st_['title'] = "%s - %s YoY" % (cats[-2], cats[-1])
+                if rows_:
+                    rows_[0]['big'] = pct(yoy)
+            else:
+                st_['title'] = "%s - %s CAGR" % (cats[0], cats[-1])
+                if rows_:
+                    rows_[0]['big'] = pct(cagr)
+            st_['rows'] = rows_
     geo = spec.get('circles') or ([(0.665, 0.12, 0.92), (0.95, 0.165, 0.97)] if bleed else [(0.655, 84, None), (0.925, 104, None)])
     discs = []
     for si, stt in enumerate(stats):
@@ -366,6 +384,9 @@ def draw_era_steps(job, spec):
                        if bleed else Y0 + 14 + j * 17, lsz, greyl, align='r', key='estlab')
     # ---- the discs: a white gap, a coloured ring, the disc, cut by the bottom (and right) edge
     rect = (X0, -1e4, X1 - X0, H + 1e4)              # (x, y, w, h) as _clip reads it
+
+    def vis_w(cx, cy, r):
+        return min(X1 - 6, cx + r) - max(X0 + 6, cx - r)
     for cx, cy, r, stt in discs:
         dark = stt.get('dark')
         rim = r * 0.05
@@ -386,10 +407,15 @@ def draw_era_steps(job, spec):
         T(job_, stt.get('title', ''), tcx, ty, sty(job_, tsz, color=tc), align='c', valign='middle', key='stitle')
         rows = stt.get('rows', [])
         bigsz = r * (0.5 if bleed else 0.48)
+        widest = max([r_['big'].rstrip('%') for r_ in stt.get('rows', [])] or ['0'], key=len)
+        while bigsz > 12 and tw(widest, sty(job_, bigsz, bold=True)) + tw('%', sty(job_, bigsz * 0.58, bold=True)) > vis_w(cx, cy, r) * 0.8:
+            bigsz -= 1
         if len(rows) == 1 and not rows[0].get('note'):
             pct_text(job_, rows[0]['big'].rstrip('%'), vcx if bleed else cx, cy - r * 0.12, bigsz, bigsz * 0.58, tc, key='sbig')
         else:
             rsz = r * (0.3 if bleed else 0.29)
+            while rsz > 12 and tw(widest, sty(job_, rsz, bold=True)) + 90 > vis_w(cx, cy, r) * 0.85:
+                rsz -= 1
             for j, rw in enumerate(rows):
                 yy = cy - r * 0.3 + j * r * 0.36
                 big = rw['big'].rstrip('%')
