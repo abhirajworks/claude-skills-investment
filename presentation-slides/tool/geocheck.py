@@ -464,7 +464,7 @@ def bar_faults(marks, slide_w, form=""):
                        f"{lo[0]:.0%}); draw them with chart_style.slots")
     base = []                                           # bars on one base line: none much wider than the rest
     bars_any = [m for m in marks if re.match(r"gen_(fill|seg)_(bar|bars|col|cols)(_\d+)?$", m["name"]) and m["w"] > 1]
-    for r in sorted((r for r in bars_any if r["h"] >= r["w"] * 0.3),
+    for r in sorted((r for r in bars_any if r["h"] >= r["w"]),            # upright bars only
                     key=lambda r: r["y"] + r["h"]):
         if base and abs(r["y"] + r["h"] - (base[-1][-1]["y"] + base[-1][-1]["h"])) <= 3:
             base[-1].append(r)
@@ -475,7 +475,7 @@ def bar_faults(marks, slide_w, form=""):
             continue
         ws = sorted(q["w"] for q in g)
         med = ws[len(ws) // 2]
-        odd = [q for q in g if q["w"] > 1.5 * med]
+        odd = [q for q in g if q["w"] > 1.5 * med and med >= 7]   # slivers under 0.1 in are not bars to compare
         if odd:
             out.append(f"FAT BAR: {odd[0]['name']} is {odd[0]['w'] / 72:.2f} in wide beside bars of {med / 72:.2f} in; "
                        f"one width for bars of one chart")
@@ -1531,8 +1531,9 @@ def legend_order_faults(gen):
         f = [h.upper() for where, h in fills(q["el"]) if where == "fill"]
         if f and f[0] not in leg:
             leg.append(f[0])
-    if len(leg) < 3:
-        return []
+    one_line = len({round(q["y"] / 6) for q in sw}) == 1 or len({round(q["x"] / 6) for q in sw}) == 1
+    if len(leg) < 3 or not one_line:
+        return []                                        # a legend grid is read in rows, not in stack order
     stacks = {}
     for q in gen:
         if re.match(r"gen_(fill|seg)_(seg|stack|s\d+)(_\d+)?$", q["name"]):
@@ -1563,7 +1564,7 @@ def caps_faults(texts):
         if t["name"].startswith("gen_text"):
             grp.setdefault(re.sub(r"_\d+$", "", t["name"]), []).append(t)
     for key, ms in grp.items():
-        if len(ms) > 4 and len({round(t["y"] / 4) for t in ms}) <= 2:
+        if len(ms) > 6 or (len(ms) > 4 and len({round(t["y"] / 4) for t in ms}) <= 2):
             continue                                     # a row of tick or name labels
         style = any(r.get("cap") == "all" for t in ms for r in t["el"].iter(qn("a:rPr")))
         whole = " ".join(text_of(t["el"]) for t in ms)
@@ -1722,7 +1723,8 @@ def title_size_faults(slide, texts):
                                                           "badge", "uplift", "phead", "pbul", "bub", "corner"):
             continue
         t = text_of(s["el"])
-        caps_disp = t.isupper() and all(pt and pt >= 16 for tx_, pt, _, _ in runs(s["el"]) if tx_.strip())
+        caps_disp = (t.isupper() or len(t.split()) <= 4) and all(pt and pt >= 16 for tx_, pt, _, _ in runs(s["el"])
+                                                                  if tx_.strip())   # a short display caption
         if CS.is_value(k, t) or CS.is_number(t.strip()) or caps_disp:
             continue                                       # a display number is not chart text
         big = max([big] + [pt for _, pt, _, _ in runs(s["el"]) if pt and pt < 20])   # 20 pt and up: display figures

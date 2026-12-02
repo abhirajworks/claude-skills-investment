@@ -252,7 +252,7 @@ def sentence_case(slide):
     for key, members in groups.items():
         caps_style = any(r.get('cap') == 'all' for m in members for r in m._element.iter(qn('a:rPr')))
         txt = ' '.join(m.text_frame.text for m in members)
-        if len(members) > 4 and len({round(m.top / 12700 / 4) for m in members}) <= 2:
+        if len(members) > 6 or (len(members) > 4 and len({round(m.top / 12700 / 4) for m in members}) <= 2):
             continue                                # a row of labels (ticks, names), not one label
         words = _re.findall(r"[A-Za-z][A-Za-z'&]*", txt)
         shown = [w.upper() if caps_style else w for w in words]
@@ -261,8 +261,8 @@ def sentence_case(slide):
         for r in [r for m in members for r in m._element.iter(qn('a:rPr'))]:
             if r.get('cap') == 'all':
                 del r.attrib['cap']
-        first = [True]
         for t in [t for m in members for t in m._element.iter(qn('a:t'))]:
+            first = [t is next(t.getparent().getparent().iter(qn('a:t')))]   # each paragraph starts with a capital
             def fix(m):
                 w = m.group(0)
                 if w.upper() in ACRONYMS:
