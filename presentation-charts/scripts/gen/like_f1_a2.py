@@ -159,6 +159,10 @@ def draw_total_breakout_column(job, spec):
     red = spec.get('accent', 'CC0000')
     ramp = spec.get('colors', ['2B4559', '4A6378', '7A93AB', 'A6BCD2', 'DCE3EA', 'EEF2F6'])
     sz = 10.5
+    if spec.get('sum_label'):
+        # the parts' share is worked out from the drawn values (parts over parts plus rest), not taken as written
+        pv = sum(p_['value'] for p_ in spec['parts'])
+        spec = dict(spec, sum_label='%.0f%%' % (100.0 * pv / ((pv + spec['rest']['value']) or 1)))
     hd = spec.get('heading')
     top0 = 0.0
     if hd:      # bold chart heading, a grey rule across the chart and a short accent bar under its start

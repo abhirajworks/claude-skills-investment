@@ -250,10 +250,16 @@ def draw_stack_to_waterfall(job, spec):
     cw = W_ * 0.66 if notes else W_
     y_top = 74
     y_base = H_ - 64
+    # waterfall names too wide for their slot at 9 pt take two rows: the plot ends higher to leave that room
+    _n2 = len(spec['steps']['names']) + 1
+    _pt2 = (cw - 6 - (cw * 0.475 + 20)) / _n2
+    _cs = B.fit_size(job, list(spec['steps']['names']) + [spec['steps'].get('total', 'Total')], _pt2 - 4, sz + 0.5, floor=9.0)
+    if any(tw(job, w_, _cs) > _pt2 - 4 for l_ in spec['steps']['names'] for w_ in str(l_).split()):
+        y_base -= 3.2 * B.pitch(job, _cs)           # the second row of names, and the letters' bracket under it
     colh = y_base - y_top
     grp = spec.get('group')
     # ---- left stacked columns
-    labw = max(tw(job, s, sz) for s in segs) + 6
+    labw = min(max(tw(job, s, sz) for s in segs) + 6, cw * 0.13)    # long segment names wrap, the stack keeps its width
     lx = labw + 4
     left_w = cw * 0.43 - lx
     xs, bw, pt = B.slots(lx, left_w, len(years), 0.50 if grp else 0.40)
@@ -265,8 +271,27 @@ def draw_stack_to_waterfall(job, spec):
             if hh > sz * 1.15:
                 T(job, _pct(vals[k], spec.get('format')), xs[i] + bw / 2, yy + hh / 2, sz, False, 'FFFFFF', key='val')
         if i == 0:
-            for k, (yy, hh) in enumerate(rs):
-                T(job, segs[k], xs[0] - 6, yy + hh / 2, sz, False, DGREY, align='r', key='seg')
+            # segment names at the left: at their segment's middle, pushed apart (top down) so thin segments' names
+            # never sit on each other; a short leader joins a moved name to its segment
+            labs = [W(job, segs[k], labw - 2, sz) for k in range(len(rs))]
+            hs_ = [len(l_) * B.pitch(job, sz) for l_ in labs]
+            want = [yy + hh / 2 for yy, hh in rs]
+            order = sorted(range(len(rs)), key=lambda k_: want[k_])
+            got = dict(zip(range(len(rs)), want))
+            prev = y_top - 30
+            for k_ in order:
+                got[k_] = max(want[k_], prev + hs_[k_] / 2 + 2)
+                prev = got[k_] + hs_[k_] / 2
+            over = prev - y_base
+            if over > 0:                                     # pushed past the base: shift the stack of names up
+                for k_ in order:
+                    got[k_] -= over
+            for k_ in range(len(rs)):
+                lx_ = xs[0] - 6
+                if abs(got[k_] - want[k_]) > 2:
+                    lx_ = xs[0] - 14
+                    ln(job, [(xs[0] - 12, got[k_]), (xs[0] - 1, want[k_])], 'A6A6A6', 0.6, key='lead')
+                TL(job, labs[k_], lx_, got[k_], sz, False, DGREY, align='r', key='seg')
         T(job, years[i], xs[i] + bw / 2, y_base + 14, sz + 0.5, False, DGREY, key='cat')
         if grp:
             ya = rs[grp['to']][0]
@@ -295,6 +320,8 @@ def draw_stack_to_waterfall(job, spec):
     # ---- waterfall
     st_ = spec['steps']
     names, vals = st_['names'], st_['values']
+    if len(names) == len(V[-1]):
+        vals = list(V[-1])                    # the waterfall steps are the latest column's segments, as drawn
     n = len(vals) + 1
     wx0, wx1 = dx + 20, cw - 6
     xs2, bw2, pt2 = B.slots(wx0, wx1 - wx0, n, 0.38)
@@ -303,7 +330,8 @@ def draw_stack_to_waterfall(job, spec):
     run = 0
     wcols = [cols[k % len(cols)] for k in range(len(vals))] + ['C8C8C8']
     prev_top = None
-    csz = B.fit_size(job, list(names) + [st_.get('total', 'Total')], pt2 - 4, sz + 0.5)
+    csz = B.fit_size(job, list(names) + [st_.get('total', 'Total')], pt2 - 4, sz + 0.5, floor=9.0)
+    stagger = any(tw(job, w_, csz) > pt2 - 4 for l_ in list(names) + [st_.get('total', 'Total')] for w_ in str(l_).split())
     for i in range(n):
         if i < len(vals):
             a, b = run, run + vals[i]
@@ -317,7 +345,9 @@ def draw_stack_to_waterfall(job, spec):
             ln(job, [(xs2[i - 1] + bw2, prev_top), (xs2[i], prev_top)], '6E6E6E', 0.6, 'dash', key='link')
         prev_top = sc(b)
         lab = names[i] if i < len(names) else st_.get('total', 'Total')
-        TL(job, W(job, lab, pt2 - 4, csz), xs2[i] + bw2 / 2, y_base + 7, csz, False, DGREY, valign='top', key='cat')
+        # names too wide for their slot even at 9 pt take two rows, every other one lower
+        TL(job, W(job, lab, pt2 - 4, csz), xs2[i] + bw2 / 2, y_base + 7 + (2.1 * B.pitch(job, csz) if stagger and i % 2 else 0),
+           csz, False, DGREY, valign='top', key='cat')
     ln(job, [(wx0, y_base), (wx1, y_base)], 'A6A6A6', 0.75, key='base')
     for i in range(n + 1):
         xb = wx0 + pt2 * i
@@ -339,7 +369,7 @@ def draw_stack_to_waterfall(job, spec):
     if spec.get('year_tag'):
         cx = xs2[min(n - 2, max(2, n - 2))] + bw2 / 2 + pt2 * 0.25
         oval(job, cx, 28, 20, 'FFFFFF', G_BRIGHT, 1.6, key='yr')
-        T(job, spec['year_tag'], cx, 28, sz + 2, True, '595959', key='yr')
+        T(job, str(years[-1]), cx, 28, sz + 2, True, '595959', key='yr')   # the waterfall is the latest year
     letters = spec.get('letters')
     if letters:
         ly = H_ - 14
