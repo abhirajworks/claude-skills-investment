@@ -378,7 +378,7 @@ def _years_axis(job, x, w, bot, start, n, sx):
         yr = start + i
         if yr % 5 == 0:
             lab = str(yr) if (i == 0 or i == n - 1 or yr % 100 == 0) else '%02d' % (yr % 100)
-            tx(job, lab, sx(i), bot + 11, 9, INK, align='c', key='xl')
+            tx(job, lab, sx(i), bot + 14, 9, INK, align='c', key='xl')     # clear of the 0 tick
 
 
 # ================================================================================================ peak_stacked_area (56)
@@ -411,6 +411,24 @@ def draw_peak_stacked_area(job, spec):
     cagr = spec.get('cagr')
     xr = cw - (124 if cagr else 10)
     sy = C.Scale(ticks[0], ticks[-1], bot, top)
+    # each layer is named inside itself at its thickest point on the right half; a layer thinner than its name is
+    # named outside, just past the plot's right end, and the plot gives up that room
+    ht_ = U.pitch(job, 9.5) + 2
+    place = []
+    lo_ = [0.0] * n
+    for k, s in enumerate(ser):
+        rng = range(max(1, int(n * 0.55)), max(int(n * 0.92), int(n * 0.55) + 1))
+        # keep the name off the peak-year lines and their labels: index distance in steps of the x scale
+        half = (tw(job, s['name'], 9.5) / 2 + 8) / max((cw - (124 if cagr else 10) - x) / max(n - 1, 1), 0.1)
+        refs = [pk['index'] for pk in spec.get('peaks', [])] + ([spec['total_peak']['index']]
+                                                                if spec.get('total_peak') else [])
+        th_ = [(sy(lo_[i]) - sy(cum[k][i]), i) for i in rng if all(abs(i - r_) > half for r_ in refs)] or               [(sy(lo_[i]) - sy(cum[k][i]), i) for i in rng]
+        best = max(th_)
+        place.append(('in', best[1]) if best[0] >= ht_ + 3 else ('out', n - 1))
+        lo_ = cum[k]
+    outw = min(max([tw(job, s['name'], 9.5) for s, p_ in zip(ser, place) if p_[0] == 'out'] or [0]), 92)
+    if outw:
+        xr -= outw + 10
     sx = C.Scale(0, n - 1, x, xr)
     lower = [0.0] * n
     for k, s in enumerate(ser):
@@ -424,10 +442,20 @@ def draw_peak_stacked_area(job, spec):
         tx(job, _f(t, f), x - 6, sy(t), 9, INK, align='r', key='tick')
     _years_axis(job, x, xr - x, bot, spec.get('start', 1990), n, sx)
     # peaks inside the layers
+    toplabs = []
+    if spec.get('total_peak'):           # the total peak's marker and label are kept free before the layer peaks
+        ti_ = spec['total_peak']['index']
+        tpx, tpy = sx(ti_), sy(cum[-1][ti_])
+        tw0 = tw(job, spec['total_peak']['label'], 9.5, True)
+        toplabs.append((tpx - 8, tpy - 9, tpx + 8))
+        toplabs.append((tpx - tw0 / 2, tpy - 26, tpx + tw0 / 2))
     for pk in spec.get('peaks', []):
         k, i = pk['series'], pk['index']
         px, py = sx(i), sy(cum[k][i])
         topser = k == len(ser) - 1
+        if place[k][0] == 'out' and not topser:     # a layer too thin to hold a marker: marked over the stack
+            k, py = len(ser) - 1, sy(cum[-1][i])
+            topser = True
         C.line(job, [(px, py), (px, bot)], pen('FFFFFF', 0.9), 'ref')     # the peak year's reference line
         if topser:
             tri(job, px, py, 11, 9, ser[k]['color'], down=True, line='FFFFFF', lw=0.9, key='pk')
@@ -435,6 +463,9 @@ def draw_peak_stacked_area(job, spec):
             lw0 = tw(job, pk['label'], 9.5, True)
             span = [j for j in range(n) if lx0 - 2 <= sx(j) <= lx0 + lw0 + 2] or [i]
             pk_y = min(min(sy(cum[k][j]) for j in span), py - 9) - 9
+            while any(lx0 < q[2] + 4 and lx0 + lw0 > q[0] - 4 and abs(pk_y - q[1]) < ht_ for q in toplabs):
+                pk_y -= 2
+            toplabs.append((lx0, pk_y, lx0 + lw0))
             tx(job, pk['label'], lx0, pk_y, 9.5, INK, True, key='pk')
         else:
             tri(job, px, py, 11, 9, 'FFFFFF', down=True, key='pk')
@@ -444,7 +475,8 @@ def draw_peak_stacked_area(job, spec):
         i = tp['index']
         px, py = sx(i), sy(cum[-1][i])
         tri(job, px, py - 4, 11, 9, INK, down=True, key='tp')
-        tx(job, tp['label'], px, py - 26, 9.5, INK, True, align='c', key='tp')
+        ty_ = py - 26
+        tx(job, tp['label'], px, ty_, 9.5, INK, True, align='c', key='tp')
         dp = tp.get('dip')
         if dp:
             j = dp['index']
@@ -455,14 +487,27 @@ def draw_peak_stacked_area(job, spec):
             rrect(job, (dx - lw_ / 2 - 3, d0 - 22, lw_, 13), 'FFFFFF', 'BFBFBF', 0.6, key='dip', adj=0.5)
             tx(job, dp['label'], dx - 3, d0 - 15.5, 9, INK, True, align='c', key='dip')
     # names inside layers near the right end
-    li = n - max(3, n // 12)
     lower = [0.0] * n
+    used = []
     for k, s in enumerate(ser):
+        how, li = place[k]
         mid = (cum[k][li] + lower[li]) / 2
-        tx(job, s['name'], sx(li), sy(mid) + s.get('label_dy', 0), 9.5, s.get('label_color', 'FFFFFF'), align='c', key='nm')
+        if how == 'in':
+            tx(job, s['name'], sx(li), sy(mid) + s.get('label_dy', 0), 9.5, s.get('label_color', 'FFFFFF'), align='c',
+               key='nm')
+        else:
+            yy = sy(mid)
+            while any(abs(yy - u) < ht_ for u in used):
+                yy -= 2
+            used.append(yy)
+            nl_ = U.wrap(job, s['name'], 92, 9.5)[:3]
+            yy = min(yy, bot - len(nl_) * U.pitch(job, 9.5) / 2)
+            if abs(yy - sy(mid)) > 3:
+                polyline(job, [(xr + 1, sy(mid)), (xr + 4, yy)], '595959', 0.6, key='lead')
+            lines(job, nl_, xr + 5, yy, 9.5, INK, valign='middle', key='nm')
         lower = cum[k]
     if cagr:
-        cxs = [xr + 40, xr + 96]
+        cxs = [xr + 40 + (outw + 10 if outw else 0), xr + 96 + (outw + 10 if outw else 0)]
         lower = [0.0] * n
         mids = []
         for k in range(len(ser)):
