@@ -356,42 +356,62 @@ def draw_process_numbers(job, spec):
     if unit and not shown:                      # what the page shows, in the open sky over the annex
         ul, us = U.fit_lines(unit, _st(job, 10, color='595959'), X(x_a1 - x_b1 - 16), 9, 4)
         C.text_lines(job, ul, X(x_a1), Y(100), us, align='r', valign='top', key='head')
+    def _need(txt, width, st, sb):
+        return len(U.rich_wrap(U.runs_from_marks(txt, st, sb), width)) * C.line_pitch(st)
+
     for k, sp in enumerate(steps):
         x = xs[k]
         kind = sp.get('kind', 'bullets')
         items = sp.get('items', [])
+        st, sb = s_bx, s_bb
         if kind == 'bullets':
             w = 207.0
             U.rbox(job, (X(x), Y(top), X(w), Y(bot - top)), red, None, X(5), key='box')
-            hgt = U.bullets_height(items, X(w - 26), s_bx, gap=X(5), alt=s_bb)
-            U.bullets(job, items, X(x + 9), Y(top) + (Y(bot - top) - hgt) / 2, X(w - 18), s_bx, gap=X(5), alt=s_bb,
+            # the words shrink (9 pt at least) until they fit inside the box
+            gp = X(5)
+            while U.bullets_height(items, X(w - 26), st, gap=gp, alt=sb) > Y(bot - top) - 8 and (st.size > 9 or gp > X(1.5)):
+                if st.size > 9:
+                    st, sb = st.but(size=st.size - 0.5), sb.but(size=sb.size - 0.5)
+                else:
+                    gp -= X(0.5)                     # at 9 pt the gaps between the bullets close up next
+            hgt = U.bullets_height(items, X(w - 26), st, gap=gp, alt=sb)
+            U.bullets(job, items, X(x + 9), Y(top) + max(0.0, (Y(bot - top) - hgt) / 2), X(w - 18), st, gap=gp, alt=sb,
                       key='bul')
-        elif kind == 'stack':
-            x0, w = x + 2, 210.0
-            m = len(items)
-            g = 8.0
-            bh = (bot - top - g * (m - 1)) / m
-            fl = max(0.75, X(3))
-            U.line(job, [(X(x0 - 4), Y(top + 4)), (X(x0 - 4), Y(bot - 4))], 'F7F7F7', fl, key='frame')
-            U.line(job, [(X(x0 + w + 4), Y(top + 4)), (X(x0 + w + 4), Y(bot - 4))], 'F7F7F7', fl, key='frame')
-            for j, it in enumerate(items):
-                y = top + j * (bh + g)
-                if j:
-                    U.line(job, [(X(x0 - 4), Y(y - g / 2)), (X(x0 + w + 4), Y(y - g / 2))], 'F7F7F7', fl, key='frame')
-                U.rbox(job, (X(x0), Y(y), X(w), Y(bh)), red, None, X(5), key='box')
-                U.rich(job, it, X(x0 + w / 2), Y(y + bh / 2), X(w - 14), s_bx, s_bb, key='stk')
         else:
+            stack = kind == 'stack'
             m = len(items)
-            g = 30.0
-            bh = (bot - top - g * (m - 1)) / m
+            g = 8.0 if stack else 30.0
+            ws = []
+            for j in range(m):
+                wide = (not stack and j == m - 1 and sp.get('wide_last') and k == n - 1)
+                ws.append(210.0 if stack else ((x_a1 - 37 - x) if wide else 218.0))
+            # the boxes share the height by what their words need (each keeps 60% of an even share); the words
+            # shrink to 9 pt at least until every box holds them, clear of the cycle badges between the boxes
+            room = Y(bot - top - g * (m - 1))
+            while True:
+                need = [_need(it, X(ws[j] - 16), st, sb) + Y(10) for j, it in enumerate(items)]
+                if sum(max(nd, room / m * 0.6) for nd in need) <= room or st.size <= 9:
+                    break
+                st, sb = st.but(size=st.size - 0.5), sb.but(size=sb.size - 0.5)
+            base = [max(nd, room / m * 0.6) for nd in need]
+            kq = room / sum(base)
+            hs = [b_ * kq / (X(1) / 1.0 if False else 1) for b_ in base]       # in slide points
+            fl = max(0.75, X(3))
+            x0 = x + 2
+            if stack:
+                U.line(job, [(X(x0 - 4), Y(top + 4)), (X(x0 - 4), Y(bot - 4))], 'F7F7F7', fl, key='frame')
+                U.line(job, [(X(x0 + 210 + 4), Y(top + 4)), (X(x0 + 210 + 4), Y(bot - 4))], 'F7F7F7', fl, key='frame')
+            yy = Y(top)
             for j, it in enumerate(items):
-                y = top + j * (bh + g)
-                wide = (j == m - 1 and sp.get('wide_last') and k == n - 1)
-                w = (x_a1 - 37 - x) if wide else 218.0
-                U.rbox(job, (X(x + 2), Y(y), X(w), Y(bh)), red, None, X(5), key='box')
-                U.rich(job, it, X(x + 2 + w / 2), Y(y + bh / 2), X(w - 16), s_bx, s_bb, key='flow')
-                if j < m - 1:
-                    _cyc_badge(job, X(x + 2 + 109), Y(y + bh + g / 2), X(15), '8A8A8A')
+                w = ws[j]
+                if stack and j:
+                    U.line(job, [(X(x0 - 4), yy - Y(g / 2)), (X(x0 + w + 4), yy - Y(g / 2))], 'F7F7F7', fl, key='frame')
+                U.rbox(job, (X(x0), yy, X(w), hs[j]), red, None, X(5), key='box')
+                U.rich(job, it, X(x0 + w / 2), yy + hs[j] / 2, X(w - (14 if stack else 16)), st, sb,
+                       key='stk' if stack else 'flow')
+                if not stack and j < m - 1:
+                    _cyc_badge(job, X(x + 2 + 109), yy + hs[j] + Y(g / 2), X(15), '8A8A8A')
+                yy += hs[j] + Y(g)
     # base slots with white line-art scenes, then the red band
     sy0, sy1 = 450.0, 525.0
     for k, sp in enumerate(steps):
