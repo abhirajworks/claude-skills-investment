@@ -228,7 +228,10 @@ def draw_barrier_matrix(job, spec):
     groups, cols, lv = spec['groups'], spec['cols'], spec['levels']
     # the hurdle levels are a scale, weakest first (codes in spec['levels_order'], else M then H); the neutral
     # 'no hurdle' level stays grey
-    C.CS.declare([lv[c][0] for c in spec.get('levels_order', ['M', 'H']) if c in lv], 'ordinal')
+    # an unused lightest step first, so the weakest real level is a mid shade, never a near-white (the scale is
+    # set by the levels' order alone, never by how many cells each has)
+    C.CS.declare(['FEFDFC'] + [lv[c][0] for c in spec.get('levels_order', ['M', 'H']) if c in lv], 'ordinal')
+    BARS = ('404040', 'BFBFBF')      # the impact bars in two greys: fixed, and never mixed up with the hurdle scale
     nc = len(cols)
     rows = _group_rows(groups)
     nr = len(rows)
@@ -277,8 +280,8 @@ def draw_barrier_matrix(job, spec):
         TL(job, ls[:3], mx + 2, yc, 6.8, False, '1A1A1A', 'l', key='mname', pitch=pitch(6.8))
         bh = rp * 0.58
         xa = bx0 + 1
-        U.rect(job, (xa, yc - bh / 2, r['a'] * bsc, bh), NAVY, 'bar')
-        U.rect(job, (xa + r['a'] * bsc, yc - bh / 2, r['b'] * bsc, bh), 'A9DDF5', 'bar')
+        U.rect(job, (xa, yc - bh / 2, r['a'] * bsc, bh), BARS[0], 'bar')
+        U.rect(job, (xa + r['a'] * bsc, yc - bh / 2, r['b'] * bsc, bh), BARS[1], 'bar')
         T(job, '%.*f' % (dec, r['a'] + r['b']), xa + (r['a'] + r['b']) * bsc + 5, yc, 6.5, False, '1A1A1A', key='bval')
         for j, code in enumerate(r['cells']):
             f = lv.get(code, ['EDEDED'])[0]
@@ -287,7 +290,7 @@ def draw_barrier_matrix(job, spec):
     lx0, lx1 = W * 0.6, W - 0.5
     lx0 = W * 0.52
     U.outline(job, (lx0, 0.5, lx1 - lx0, 47), '8C8C8C', 0.6, key='lgbox')
-    for k, (c, lab) in enumerate(zip([NAVY, 'A9DDF5'], lg.get('bar', []))):
+    for k, (c, lab) in enumerate(zip(BARS, lg.get('bar', []))):
         yy = 14 + k * 20
         U.rect(job, (lx0 + 6, yy - 6, 11, 12), c, 'lg')
         TL(job, wrap(lab, 7.2, 78), lx0 + 21, yy, 7.2, False, '1A1A1A', 'l', key='lg', pitch=pitch(7.2))
@@ -314,7 +317,10 @@ def draw_bar_table(job, spec):
     groups, lv = spec['groups'], spec['levels']
     # capture levels are a scale in the legend's order: most captured lightest, little captured (the open saving
     # the page is about) darkest; the 'rule does not apply' level stays grey
-    C.CS.declare([lv[c][0] for c in spec.get('levels_order', ['G', 'O', 'R']) if c in lv], 'ordinal')
+    # two unused light steps first: little captured is a mid shade (no level lighter than about CAABEA), some
+    # darker, most captured darkest
+    C.CS.declare(['FEFDFB', 'FEFDFA'] + [lv[c][0] for c in spec.get('levels_order', ['R', 'O', 'G']) if c in lv],
+                 'ordinal')
     ccols = spec['cell_cols']
     ncc = len(ccols)
     rows = _group_rows(groups)

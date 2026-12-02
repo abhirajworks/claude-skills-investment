@@ -37,6 +37,16 @@ def draw_cost_curve(job, spec):
     W, H = job.w_pt, job.h_pt
     items = sorted(spec['items'], key=lambda i: i['cost'])
     gcol = dict((g, c) for g, c in spec['groups'])
+    gs = spec.get('group_scale')
+    if not gs and C.CS.scale_kind([g for g, c in spec['groups']]) == 'ordinal':
+        # the legend words name levels: they are taken in the order listed, the grey (not modelled) left out
+        gs = dict(kind='ordinal', order=[g for g, c in spec['groups'] if not C.CS.is_neutral(c)])
+    if gs and gs.get('kind') == 'ordinal':
+        # groups that are levels (weakest first in gs['order']): two unused light steps first, so even the weakest
+        # level is a mid shade and no step reads empty; groups left out of the order (not modelled) keep grey
+        C.CS.declare(['FEFDFB', 'FEFDFA'] + [gcol[g] for g in gs['order'] if g in gcol], 'ordinal')
+    else:
+        C.CS.declare([c for g, c in spec['groups']], 'series')     # categories: kept apart, fixed by their order
     fs = spec.get('label_pt', 6)
     lp = max(fs * spec.get('label_pitch', 1.45), U.pitch(job, fs) * spec.get('label_pitch_k', 1.0))
     blue = spec.get('title_color', '0B2F6B')

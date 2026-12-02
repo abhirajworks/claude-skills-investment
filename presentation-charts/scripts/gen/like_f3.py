@@ -410,6 +410,7 @@ _it71 = [dict(name=n, volume=v, cost=c, group=_st71[_g71[k % len(_g71)]], tag='(
 SPEC_71 = dict(
     title='Rules reach homes, not plants', subtitle='Cost of each step',
     source=S, type='cost_curve', legend='dots', groups=_grp71, items=_it71, corner='2030',
+    group_scale=dict(kind='ordinal', order=['Most captured (>50%)', 'Some captured (25-50%)', 'Little captured (<25%)']),
     up_bands=[[42, 50], [80, 90], [112, 122]], up_max=6,
     y_title='Saving cost', y_unit='$/unit, 2030', ticks=list(range(-600, 51, 50)), x_step=5, x_max=150,
     plot_top=66, plot_bottom=214, label_pt=5.6, up_wrap=120,
