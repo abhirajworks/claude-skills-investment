@@ -70,11 +70,10 @@ def draw_shaded_map(job, spec):
         if r[0] < 0 or r[2] > mapw or r[3] > clip[3]:
             continue
         placed.append(r)
-        fc_ = fills.get(n) if n not in pts else None   # the label reads on its own country's shade
-        ink_ = '3A3A3A'
-        if fc_ and C.CS.contrast('FFFFFF', fc_) > C.CS.contrast('262626', fc_):
-            ink_ = 'FFFFFF'
-        lines(job, [_fmt(v, f), nm], x, y, ls, ink_, align='c', valign='middle', key='lab')
+        # each label sits on its own small white plate, so it reads on any shade and across any border
+        pw_ = max(tw(job, nm, ls), tw(job, _fmt(v, f), ls)) + 4
+        C.rect(job, (x - pw_ / 2, y - hp - 0.5, pw_, 2 * hp + 1), 'FFFFFF', 'plate', kind='fill')
+        lines(job, [_fmt(v, f), nm], x, y, ls, '262626', align='c', valign='middle', key='lab')
     # legend under the map, left: caption with a drop arrow, a ramp bar, min and max; the note beside and below
     ly = min(P.box[1] + P.box[3] + 6, H - 52)
     lw_ = 112
