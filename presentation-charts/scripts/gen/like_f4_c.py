@@ -422,8 +422,8 @@ def draw_bar_table(job, spec):
         def pill(x, v, plain=False):
             s = f(v)
             if not plain:
-                w = tw(s, 7, True) + 14
-                U.ellipse(job, x, yc, w / 2, 7.5, LBLUE, key='tpill')
+                w = tw(s, 9.5, True) + 16                 # the total is a value label: drawn bold at 11 pt
+                U.ellipse(job, x, yc, w / 2, 9, LBLUE, key='tpill')
             T(job, s, x, yc, 7, True, NAVY, 'c', key='tot')
         pill(tc, tt['total'], plain=True)
         pill(ax0 + 18, tt['a'])

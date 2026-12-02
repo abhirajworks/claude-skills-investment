@@ -577,7 +577,7 @@ def draw_scenario_lines(job, spec):
         yr = st0 + i
         if yr % 5 == 0:
             lab = str(yr) if (i == 0 or i == n - 1 or yr % 100 == 0) else '%02d' % (yr % 100)
-            tx(job, lab, sx(i), bot + 10, 9, INK, align='c', key='xl')
+            tx(job, lab, sx(i), bot + 14, 9, INK, align='c', key='xl')     # clear of the 0 tick
     for ev in spec.get('events', []):
         ex = sx(ev['index'])
         C.line(job, [(ex, top - 10), (ex, bot)], pen(INK, 0.75), 'ev')

@@ -262,7 +262,7 @@ L69 = dict(
 
 # ------------------------------------------------------------------------------------------------- like 70
 L70 = dict(
-    title='Farms hold most open savings', subtitle='Water savings captured by rules', source=S,
+    title='Farms hold most open saving potential', subtitle='Water savings captured by rules', source=S,
     row_header='Step group',
     heads=dict(total=['Total saving potential, 2035', 'GL'], a=['Saving captured by rules', 'GL'],
                b=['Open saving potential', 'GL'], merged=['Wide-reach rules', 'Water levy, permits']),
