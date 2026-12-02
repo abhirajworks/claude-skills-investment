@@ -204,7 +204,7 @@ def make(EX):
                 neg_label='Negative change')
 
     # ------------------------------------------------------------------ like 45: columns on a strip of shares
-    L[45] = _sp(EX, 'strip_columns', title='Highest risk tasks hold $3.1 trillion in pay',
+    L[45] = _sp(EX, 'strip_columns', title='Highest risk tasks hold $2.7 trillion in pay',
                 subtitle='Hours on tasks that tools in use today can automate, %',
                 categories=['Coach', 'Judge', 'Negotiate', 'Field repair', 'Record entry', 'Sort and route', 'Line assembly'],
                 values=[6, 13, 23, 31, 57, 72, 86], shares=[10, 11, 18, 13, 14, 19, 15], strip_h=44,
@@ -212,8 +212,7 @@ def make(EX):
                 strip_label='Hours spent across all roles', strip_unit='%',
                 row=dict(label='Total pay in the region, 2025', unit='$ billion',
                          values=[645, 1080, 958, 432, 1120, 874, 691], format=dict(decimals=0)),
-                highlight={'from': 4, 'text': 'Highest risk tasks', 'stats': [dict(big='48%', small='of pay'),
-                                                                              dict(big='$3.1 trillion', small='in pay')]},
+                highlight={'from': 4, 'text': 'Highest risk tasks', 'stats': [dict(small='of pay'), dict(small='in pay')]},
                 format=dict(decimals=0))
 
     # ------------------------------------------------------------------ like 50: cascading bars and a full height panel

@@ -179,9 +179,36 @@ def draw_indexed_line(job, spec):
     small two-column table of growth figures aligned with each line end."""
     W, H = job.w_pt, job.h_pt
     D, ser = spec['dates'], spec['series']
-    cw = spec.get('chart_w', 398)
+    tb = spec.get('table')
+    lab_w = max(U.tw(job, w_, 13, True) for s_ in ser for w_ in U.wrap(job, s_['name'], 112, 13, True)) + 14
+    # the lines take the box, less the end labels and the table: no empty gap between the labels and the table
+    cw = spec.get('chart_w', W - lab_w - (170 if tb else 0) - 8)
+
+    def yy_(d):
+        m = re.search(r'(\d{2})(\D*)$', str(d))
+        return "'%s%s" % (m.group(1), m.group(2)) if m else str(d)
+
+    def rate(s_, i0, i1):
+        v0, v1 = s_['values'][i0], s_['values'][i1]
+        return ((v1 / float(v0)) ** (1.0 / max(i1 - i0, 1)) - 1) * 100 if v0 > 0 else 0.0
+    n_ = len(D)
+    if tb:
+        # the table is worked out from the drawn lines: a CAGR from the first date to the last actual one, and the
+        # last step's growth; the headers name those dates (the spec's own numbers are not used)
+        e = n_ - 2 if n_ > 2 else n_ - 1
+        tb = dict(headers=[['CAGR', '%s-%s' % (yy_(D[0]), yy_(D[e]))], ['YOY', '%s-%s' % (yy_(D[-2]), yy_(D[-1]))]],
+                  values=[['%.0f%%' % rate(s_, 0, e) for s_ in ser], ['%.0f%%' % rate(s_, n_ - 2, n_ - 1) for s_ in ser]])
     bn = spec.get('banner')
     hd = U.wrap(job, spec.get('heading', ''), spec.get('heading_w', 250), 13, True)
+    if bn:
+        # the banner is written from the lines too: the fastest last step, and the largest gain since the start
+        fast = max(ser, key=lambda s_: rate(s_, n_ - 2, n_ - 1))['name']
+        gain = max(ser, key=lambda s_: s_['values'][-1] / float(s_['values'][0] or 1))['name']
+        if fast == gain:
+            bn = '%s lead %s growth and keep the largest gain since %s' % (fast, D[-1], D[0])
+        else:
+            bn = '%s lead %s growth, while %s keep the largest gain since %s' % (fast, D[-1], gain, D[0])
+        bn = bn.upper()
     lines(job, hd, cw / 2 + 24, 0, 13, INK, True, align='c', key='head')
     rule_y = 4 + len(hd) * U.pitch(job, 13)
     C.line(job, [(30, rule_y), (cw + 10, rule_y)], pen(INK, 0.75), 'rule')
@@ -222,9 +249,8 @@ def draw_indexed_line(job, spec):
             ys[b] = ys[a] + need
     for s, ls, yy in zip(ser, lab_lines, ys):
         lines(job, ls, lx, yy, 13, s['color'], True, valign='middle', key='end')
-    tb = spec.get('table')
     if tb:
-        cxs = [W - 112, W - 30]
+        cxs = [W - 135, W - 40]
         for k, hdr in enumerate(tb['headers']):
             lines(job, hdr, cxs[k], rule_y - 2, 11, INK, align='c', key='th')
             for s, yy, v in zip(ser, ys, tb['values'][k]):

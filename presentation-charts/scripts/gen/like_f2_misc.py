@@ -601,7 +601,23 @@ def draw_strip_columns(job, spec):
                        (cxl, cy0 + ch_h * 0.88)], orange, None, 'chev')
             TL(job, tl, cxl + 6, cy0 + ch_h / 2, sw_, align='l', valign='middle', key='chev')
             sx = cxl + cw + 14
-            for j, stt in enumerate(hlt.get('stats', [])[:2]):
+            # the two numbers are worked out from the row: the highlighted columns' share of the row total, and
+            # their sum (in the row's unit; billions of 1,000 or more read as trillions); only their words come
+            # from the spec
+            given = hlt.get('stats', [])
+            words = [(given[j].get('small', '') if j < len(given) else '') for j in range(2)]
+            rv = row['values']
+            part, whole = sum(rv[a:]), sum(rv) or 1
+            pre = hlt.get('stat_prefix', '$')
+            unit = (row.get('unit') or '').lower()
+            if 'billion' in unit and part >= 1000:
+                amt = '%s%.1f trillion' % (pre, part / 1000.0)
+            elif 'billion' in unit:
+                amt = '%s%s billion' % (pre, '{:,.0f}'.format(part))
+            else:
+                amt = '%s%s' % (pre, '{:,.0f}'.format(part))
+            stats = [dict(big='%.0f%%' % (100.0 * part / whole), small=words[0]), dict(big=amt, small=words[1])]
+            for j, stt in enumerate(stats):
                 yy = cy0 + ch_h * (0.3 + 0.45 * j)
                 sb = sty(job, 19, color=orange)
                 T(job, stt['big'], sx, yy + 6, sb, align='l', valign='baseline', key='sbig')
