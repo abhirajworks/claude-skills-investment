@@ -70,7 +70,7 @@ def make(EX):
     # ------------------------------------------------------------------ like 19: 100% column -> 100% column -> histogram
     L[19] = _sp(EX, 'drill_histogram', title='41% of tagged stock is sold', subtitle='Tagged stock and how long it waits',
                 head_size=14.5, head_wrap=[0.9, 0.9, 0.82],
-                headings=['12% of new stock is tagged...', '...83% find a buyer...',
+                headings=['12% of new stock is tagged...', '...{share:Sold+Swapped+Marked down} are sold, swapped or marked down...',
                           '...{pct} of tagged sales happen inside the 8 week window'],
                 stack1=dict(label='2025 new stock', total_label='14,560', drill=1,
                             segments=[dict(name='Not tagged', value=12815, lines=['12,815', '(88%)']),

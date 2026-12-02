@@ -99,6 +99,15 @@ def draw_drill_histogram(job, spec):
         pct_ = '%d%%' % round(100.0 * sum(hi0['counts'][:hi0['marker'] + 1]) / (float(sum(hi0['counts'])) or 1))
         spec = dict(spec, headings=[h.replace('{pct}', pct_) for h in spec.get('headings', ['', '', ''])],
                     hist=dict(hi0, **{k: hi0[k].replace('{pct}', pct_) for k in ('box1', 'box2') if hi0.get(k)}))
+    # '{share:A+B}' in a heading is the share of those named segments of the second column, summed from the data
+    import re as _re
+    st2 = spec.get('stack2', {})
+    t2 = float(sum(x['value'] for x in st2.get('segments', []))) or 1
+
+    def _share(mo):
+        names = [q.strip() for q in mo.group(1).split('+')]
+        return '%d%%' % round(100.0 * sum(x['value'] for x in st2['segments'] if x['name'] in names) / t2)
+    spec = dict(spec, headings=[_re.sub(r'\{share:([^}]*)\}', _share, h) for h in spec.get('headings', ['', '', ''])])
     hd = spec.get('headings', ['', '', ''])
     P = [(0, Wd * 0.235), (Wd * 0.275, Wd * 0.5), (Wd * 0.535, Wd)]
     hw = spec.get('head_wrap', [0.95, 0.95, 0.95])
