@@ -336,51 +336,75 @@ def draw_map_tables(job, spec):
         if r:
             fills[n] = rc.get(r, 'DDDDDD')
     mx0 = lw + 12
-    # tables sized from their own text: values are bold value labels (the type scale's value size), labels plain
-    vs, ls_ = 7.5, 7.5
-    allrows = [r for tb in spec['tables'] for r in tb['rows']]
-    rw = max(tw(job, r[0], ls_) for r in allrows) + 8
-    cw = max(tw(job, str(v), vs, True) for r in allrows for v in r[1:3]) + 8
-    rh = U.pitch(job, vs) + 2
-    nmax = max(len(tb['rows']) for tb in spec['tables'])
-    thmax = 14 + nmax * rh
-    has_top = any(tb.get('pos', 'top') == 'top' for tb in spec['tables'])
-    has_bot = any(tb.get('pos', 'top') != 'top' for tb in spec['tables'])
-    my0 = (16 + thmax - 4) if has_top else 16
-    my1 = (H - thmax + 4) if has_bot else H
+    # each table sized from its own text: values at the value size (11, bold), labels at 10. Tables of one row
+    # (top or bottom) that do not fit side by side wrap their labels; then they keep their order, never overlap
+    vs, ls_ = 9.5, 7.5
+    lp_ = U.pitch(job, vs) + 2
+    gap = 10
+    tabs = []
+    for tb in spec['tables']:
+        rw = max(tw(job, r[0], ls_) for r in tb['rows']) + 8
+        cw = max(tw(job, str(v), vs, True) for r in tb['rows'] for v in r[1:3]) + 8
+        tabs.append(dict(tb=tb, rw=rw, cw=cw, pos=tb.get('pos', 'top')))
+    span = W - mx0
+    for pos in ('top', 'bottom'):
+        g = [t for t in tabs if t['pos'] == pos]
+        if not g:
+            continue
+        need = sum(t['rw'] + 2 * t['cw'] + 4 for t in g) + gap * (len(g) - 1)
+        if need > span:
+            cut = (need - span) / len(g)
+            for t in g:
+                t['rw'] = max(t['rw'] - cut, 64)
+        for t in g:
+            t['lines'] = [U.wrap(job, r[0], t['rw'] - 6, ls_)[:2] for r in t['tb']['rows']]
+            t['rh'] = [max(len(l), 1) * U.pitch(job, ls_) * 0.98 + 4 if len(l) > 1 else lp_ for l in t['lines']]
+            t['tw'] = t['rw'] + 2 * t['cw'] + 4
+            t['th'] = 14 + sum(t['rh'])
+        n_ = len(g)
+        tot = sum(t['tw'] for t in g)
+        free = max(span - tot, 0)
+        for k, t in enumerate(g):            # wanted x: the spec's, else spread evenly
+            t['x'] = t['tb'].get('x', mx0 + sum(q['tw'] for q in g[:k]) + (free * k / (n_ - 1) if n_ > 1 else free / 2))
+        g.sort(key=lambda t: t['x'])
+        end = mx0 - gap
+        for t in g:                           # push right past the table before
+            t['x'] = max(t['x'], end + gap)
+            end = t['x'] + t['tw']
+        over = end - W
+        if over > 0:                          # then pull back left from the right edge
+            nxt = W
+            for t in reversed(g):
+                t['x'] = min(t['x'], nxt - t['tw'])
+                nxt = t['x'] - gap
+    th_top = max([t['th'] for t in tabs if t['pos'] == 'top'] or [0])
+    th_bot = max([t['th'] for t in tabs if t['pos'] != 'top'] or [0])
+    my0 = (16 + th_top + 12) if th_top else 16          # the map (Greenland reaches past 78N) keeps clear of the tables
+    my1 = (H - th_bot - 4) if th_bot else H
     P = U.proj((mx0, my0, W - mx0, my1 - my0), -168, 192, -56, 78, ys=1.08)
     U.draw_countries(job, P, fills, border='FFFFFF', bw=0.35)
-    tw_ = rw + 2 * cw + 4
-    groups = {}
-    for tb in spec['tables']:
-        groups.setdefault(tb.get('pos', 'top'), []).append(tb)
-    auto_x = {}
-    span = W - mx0 - tw_
-    for pos, tbs in groups.items():
-        for k, tb in enumerate(tbs):
-            auto_x[id(tb)] = mx0 + (span * k / (len(tbs) - 1) if len(tbs) > 1 else span / 2)
-    for tb in spec['tables']:
-        n = len(tb['rows'])
-        th = 14 + n * rh
-        x0 = min(tb.get('x', auto_x[id(tb)]), W - tw_)
-        y0 = 16 if tb.get('pos', 'top') == 'top' else H - th
+    for t in tabs:
+        tb, rw, cw, x0, th = t['tb'], t['rw'], t['cw'], t['x'], t['th']
+        y0 = 16 if t['pos'] == 'top' else H - th
         ax, ay = P(*tb['at'])
         lx = min(max(ax, x0 + 10), x0 + rw)
         sy = y0 + th if y0 < ay else y0
         if abs(lx - ax) < 0.5:
-            polyline(job, [(lx, sy), (ax, ay)], '1F3F66', 0.75, key='lead')
+            polyline(job, [(lx, sy), (ax, ay)], '000000', 0.75, key='lead')
         else:
-            polyline(job, [(lx, sy), (lx, ay), (ax, ay)], '1F3F66', 0.75, key='lead')
+            polyline(job, [(lx, sy), (lx, ay), (ax, ay)], '000000', 0.75, key='lead')
         poly(job, [(ax, ay - 4.5), (ax + 4.5, ay), (ax, ay + 4.5), (ax - 4.5, ay)], '0B2B4F', 'FFFFFF', 0.75, key='dia')
         tx(job, tb['name'], x0, y0 + 6, 8, '1F6FC0', True, key='th')
-        for k, row in enumerate(tb['rows']):
-            ry = y0 + 14 + k * rh
+        ry = y0 + 14
+        for row, ls, rh in zip(tb['rows'], t['lines'], t['rh']):
             C.rect(job, (x0, ry, rw, rh - 1.2), 'F2F2F2', 'tbl', kind='fill')
-            tx(job, row[0], x0 + 3, ry + rh / 2 - 0.6, ls_, INK, key='rowlab')
+            lines(job, ls, x0 + 3, ry + rh / 2 - 0.6, ls_, INK,
+                  valign='middle', key='rowlab', pitch=U.pitch(job, ls_) * 0.98) if len(ls) > 1 else                 tx(job, row[0], x0 + 3, ry + rh / 2 - 0.6, ls_, INK, key='rowlab')
             C.rect(job, (x0 + rw + 2, ry, cw, rh - 1.2), 'D9D9D9', 'tbl', kind='fill')
             tx(job, row[1], x0 + rw + 2 + cw / 2, ry + rh / 2 - 0.6, vs, INK, True, align='c', key='val')
             C.rect(job, (x0 + rw + 4 + cw, ry, cw, rh - 1.2), '00B0F0', 'tbl', kind='fill')
             tx(job, row[2], x0 + rw + 4 + cw * 1.5, ry + rh / 2 - 0.6, vs, 'FFFFFF', True, align='c', key='val')
+            ry += rh
 
 
 # ================================================================================================ bubble_map (like 36)

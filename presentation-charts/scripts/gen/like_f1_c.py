@@ -184,9 +184,11 @@ def draw_stacked_dual_axis(job, spec):
     side = spec.get('side_note')
     if side:
         sw = W_ * 0.19
-        rect(job, (W_ - sw, 30, sw, H_ - 30), '0B72C8', key='side')
-        TL(job, W(job, side, sw - 14, sz + 1.5, True), W_ - sw + 7, 38, sz + 1.5, True, 'FFFFFF', align='l', valign='top',
-           key='side')
+        sl = W(job, side, sw - 16, sz + 1.5, True)
+        # the panel fits its text (the liked page fills the rest with a photo, which a chart form does not draw)
+        sh_ = min(H_ - 30, len(sl) * B.pitch(job, sz + 1.5) + 20)
+        rect(job, (W_ - sw, 30, sw, sh_), '0B72C8', key='side')
+        TL(job, sl, W_ - sw + 8, 40, sz + 1.5, True, 'FFFFFF', align='l', valign='top', key='side')
         W_ = W_ - sw - 8
     items = [(Ln['name'], red, 'line')] + [(s['name'], cols[k % len(cols)], 'sq') for k, s in reversed(list(enumerate(Ser)))]
     _legend_row(job, W_ * 0.25, 8, items, sz - 0.5, gap=22, align='l')
@@ -220,6 +222,7 @@ def draw_stacked_dual_axis(job, spec):
     B.smooth_line(job, pts, red, 2.2)
     curve = _sample_smooth(pts)
     ls = sz + 1.5
+    tot_boxes = []
     for i in range(n):
         t_ = B.fmtv(tots[i], spec.get('format', {'decimals': 0}))
         cx_, w_ = xs[i] + bw / 2, tw(job, t_, ls)
@@ -231,6 +234,7 @@ def draw_stacked_dual_axis(job, spec):
             below = max(ys) + ls * 0.8 + 4
             yb_ = above if (above - ls * 0.8 > y_top - 20 and (below > rsc(tots[i]) - 1)) else below
         T(job, t_, cx_, yb_, ls, False, navy, valign='baseline', key='tot')
+        tot_boxes.append((cx_ - w_ / 2, yb_ - ls * 0.95, cx_ + w_ / 2, yb_ + 2))
         T(job, cats[i], xs[i] + bw / 2, y_base + 5, sz + 1.5, False, INK, valign='top', key='cat')
     ln(job, [(x0, y_base), (x1, y_base)], '7F7F7F', 0.75, key='base')
     nt = spec.get('note')
@@ -240,9 +244,19 @@ def draw_stacked_dual_axis(job, spec):
         cx, cy = pts[k]
         s_ = 9
         yy = max(cy - 22, 30)
+        lines = W(job, nt['text'], 70, sz + 1.5, True)
+        nh_ = len(lines) * B.pitch(job, sz + 1.5)
+        nw_ = max(tw(job, l_, sz + 1.5, True) for l_ in lines)
+
+        def _hits(y_):                    # the cross and its note keep 4 pt clear of every total and of the line
+            r1 = (cx - s_ - 4, y_ - s_ - 4, cx + s_ + 4, y_ + s_ + 4)
+            r2 = (cx - s_ - 8 - nw_ - 4, y_ - nh_ / 2 - 4, cx - s_ - 4, y_ + nh_ / 2 + 4)
+            bad = any(r[0] < q[2] and r[2] > q[0] and r[1] < q[3] and r[3] > q[1] for r in (r1, r2) for q in tot_boxes)
+            return bad or any(r1[0] <= x_ <= r1[2] and r1[1] <= y__ <= r1[3] for x_, y__ in curve)
+        while _hits(yy) and yy > s_ + 2:
+            yy -= 2
         for d in (-1, 1):
             ln(job, [(cx - s_, yy - s_ * d), (cx + s_, yy + s_ * d)], 'D9261C', 3.4, key='cross')
-        lines = W(job, nt['text'], 70, sz + 1.5, True)
         TL(job, lines, cx - s_ - 8, yy, sz + 1.5, True, 'C00000', align='r', key='note')
 
 
