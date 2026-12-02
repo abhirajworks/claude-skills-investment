@@ -168,7 +168,9 @@ def draw_heat_grid(job, spec):
         if ra > rb or ca > cb:
             continue
         x, y = gx0 + ca * cwid, ry0 + ra * rp
-        U.outline(job, (x, y, (cb - ca + 1) * cwid, (rb - ra + 1) * rp), '00AEEF', 1.75, key='zone')
+        zr = (x, y, (cb - ca + 1) * cwid, (rb - ra + 1) * rp)
+        U.outline(job, zr, 'FFFFFF', 3.0, key='zone')      # a white band with a dark keyline: reads on any cell
+        U.outline(job, zr, '262626', 1.0, key='zone')
         at = z.get('at')
         if at:
             at = (min(max(at[0], ra), rb), min(max(at[1], ca), cb))

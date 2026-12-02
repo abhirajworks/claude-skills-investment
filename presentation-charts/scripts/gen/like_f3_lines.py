@@ -371,6 +371,10 @@ def _dark_side(job, sd, x):
     top = U.band_top(job, x)
     w = r - x
     f0, f1 = sd.get('fill', '0C1C33'), sd.get('fill2', '1B3CA8')
+    br = C.CS.ACTIVE.get('brand')
+    if br:                                 # one fixed panel colour from the brand, whatever the chart's data colours
+        f0, f1 = br['dark'], (br['main'] if f1 != f0 else br['dark'])
+        C.CS._fix([f0, f1])
     if f1 != f0:
         U.grad_rect(job, (x, top, w, b - top), [(0, f0), (0.45, f0), (1.0, f1)], sd.get('angle', 70), key='side')
     else:

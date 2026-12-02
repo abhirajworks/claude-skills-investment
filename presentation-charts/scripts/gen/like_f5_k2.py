@@ -374,7 +374,7 @@ def draw_team_of_teams(job, spec):
     fz = spec.get('font_pt', 9.0)
     s_t = _st(job, fz + 1.6, bold=True, color=WHITE)
     s_b = _st(job, fz, color=WHITE)
-    s_ph = _st(job, fz + 2.6, bold=True, color=blue)
+    s_ph = _st(job, fz + 2.6, bold=True, color=navy)     # phase words in the dark brand colour: they read on white
     tops = spec['top']
     tx0, tx1 = W * 0.35, W * 0.606
     th = H * 0.08

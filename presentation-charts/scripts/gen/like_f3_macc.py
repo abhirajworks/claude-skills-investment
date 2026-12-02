@@ -208,7 +208,7 @@ def draw_cost_curve(job, spec):
             while any(_hit(r, q) for q in labs) or any(_vcross(L[0], L[1], L[2], r) for L in leads if L[3] == 'v'):
                 ry += lp
                 r = (col - wv, ry - lp / 2 + 0.4, col, ry - lp / 2 + hh - 0.4)
-            if r[3] > y0 - 3 or r[0] < 2:
+            if r[3] > y0 - 11 or r[0] < 2:     # stacked labels stop above the row of x numbers
                 break
             labs.append(r)
             ly_ = ry + (len(ls_) - 1) * lp
@@ -283,7 +283,7 @@ def draw_cost_curve(job, spec):
         nw = tw(job, s_, 5.5) + 1
         al = 'l' if t == 0 else 'c'
         xl = xx + 2.5 if t == 0 else xx - nw / 2
-        for yy in (y0 - 5.5, y0 + 5.5):
+        for yy in (y0 - 5.5,):                 # one row of numbers, on top of the zero line
             r = (xl, yy - 4.5, xl + nw, yy + 4.5)
             if any(_hit(r, (b['x0'], b['top'], b['x1'], b['bot']), 0.3, 0.3) for b in bars):
                 continue

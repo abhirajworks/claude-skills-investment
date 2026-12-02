@@ -229,10 +229,10 @@ def draw_stacked_dual_axis(job, spec):
         cx_, w_ = xs[i] + bw / 2, tw(job, t_, ls)
         yb_ = rsc(tots[i]) - 3
         # keep the total clear of the line: if the line runs through the label, lift the label above the line
-        ys = [y for x, y in curve if cx_ - w_ / 2 - 3 <= x <= cx_ + w_ / 2 + 3]
-        if ys and any(yb_ - ls * 0.8 - 2 <= y <= yb_ + 3 for y in ys):
-            above = min(ys) - 4
-            below = max(ys) + ls * 0.8 + 4
+        ys = [y for x, y in curve if cx_ - w_ / 2 - 5 <= x <= cx_ + w_ / 2 + 5]      # 4 pt clear of the line
+        if ys and any(yb_ - ls * 0.8 - 5 <= y <= yb_ + 5 for y in ys):
+            above = min(ys) - 6
+            below = max(ys) + ls * 0.8 + 6
             yb_ = above if (above - ls * 0.8 > y_top - 20 and (below > rsc(tots[i]) - 1)) else below
         T(job, t_, cx_, yb_, ls, False, navy, valign='baseline', key='tot')
         tot_boxes.append((cx_ - w_ / 2, yb_ - ls * 0.95, cx_ + w_ / 2, yb_ + 2))
