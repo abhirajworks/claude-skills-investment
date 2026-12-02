@@ -407,10 +407,14 @@ def draw_wheel(job, spec):
             R, r, cy_t, cy_b = R_, R_ * ri_, cyt_, cyb_
             break
     else:
-        w_bad = max(bad.split(), key=lambda q: C.text_width(q, s_seg)) if bad else ''
-        raise ValueError('wheel: %r (the word %r is %.0f pt at the form type size) does not fit its segment even '
-                         'with the largest ring the box holds (outer radius %.0f pt); shorten it or use fewer segments'
-                         % (bad, w_bad, C.text_width(w_bad, s_seg), H * 0.455))
+        Rm, rm = H * 0.455, H * 0.455 * 0.34
+        nseg = max(len(top['segments']), len(bot['segments']))
+        chord_ = 2 * (Rm + rm) / 2 * math.sin(math.radians(180.0 / nseg / 2)) * 0.8
+        need_ = len(U.wrap_lines(bad, s_seg, chord_)) if bad else 0
+        holds_ = int((Rm - rm - 8) / C.line_pitch(s_seg))
+        raise ValueError('wheel: %r needs %d lines in its segment, and the segment holds %d at the form type size '
+                         'even with the largest ring the box allows; shorten it or use fewer segments in that half'
+                         % (bad, need_, holds_))
     s_hd = _st(job, 11.5, bold=True, color=WHITE)
     s_co = _st(job, 11)
     seg_gap = spec.get('seg_gap', 2.6)
@@ -436,9 +440,16 @@ def draw_wheel(job, spec):
     s_nt = _st(job, 10.5, italic=True, color=h_top)
     lines = U.wrap_lines(top.get('note', ''), s_nt, cx - R - 22)
     C.text_lines(job, lines, 9, ht0 + bh + 6, s_nt, align='l', valign='top', key='note')
+    notes_ = []                                   # the notes' boxes: no leader runs through them
+    if top.get('note'):
+        notes_.append((9 - 2, ht0 + bh + 4, 9 + max(C.text_width(l_, s_nt) for l_ in lines) + 2,
+                       ht0 + bh + 8 + len(lines) * C.line_pitch(s_nt)))
     s_nb = s_nt.but(color=h_bot)
     lines = U.wrap_lines(bot.get('note', ''), s_nb, W - cx - R * 0.98 - 2)
     C.text_lines(job, lines, W - 3, hb0 + bh + 5, s_nb, align='r', valign='top', key='note')
+    if bot.get('note'):
+        notes_.append((W - 3 - max(C.text_width(l_, s_nb) for l_ in lines) - 2, hb0 + bh + 3, W,
+                       hb0 + bh + 7 + len(lines) * C.line_pitch(s_nb)))
     segs = []
     for half, ccy, a0, a1, col in ((top, cy_t, 180, 360, c_top), (bot, cy_b, 0, 180, c_bot)):
         ss = half['segments']
@@ -586,11 +597,19 @@ def draw_wheel(job, spec):
             sg_, ccy_, b0_, b1_, _ = segs[c_['segment']]
             return ept(ccy_, R, (b0_ + b1_) / 2)
 
+        cym_ = (cy_t + cy_b) / 2
+
+        def ang(x_, y_):
+            return math.degrees(math.atan2(y_ - cym_, x_ - cx)) % 360
+
         def cost(order):
+            # slots are matched to segments by angle round the wheel: a left segment takes a left slot
             t_ = 0.0
             for c_, sl in zip(cos, order):
                 bx_, by_ = slots[sl]
                 qx, qy = rim(c_)
+                da_ = abs(ang(bx_ + bw / 2, by_ + bh2 / 2) - ang(qx, qy)) % 360
+                t_ += min(da_, 360 - da_) * 50
                 t_ += ((bx_ + bw / 2 - qx) ** 2 + (by_ + bh2 / 2 - qy) ** 2) ** 0.5
                 if (bx_ + bw / 2 - cx) * (qx - cx) < 0:   # a box on the far side of the wheel from its segment
                     t_ += 1e4
@@ -608,6 +627,7 @@ def draw_wheel(job, spec):
         best_o = min(itertools.permutations(given), key=cost)
         for c_, sl in zip(cos, best_o):
             c_['slot'] = sl
+    boxes_ = []
     for co in cos:
         sx, sy = slots.get(co.get('slot', 'tr'))
         sx, sy = max(0.0, min(W - bw, sx)), max(0.0, min(H - bh2, sy))
@@ -638,6 +658,7 @@ def draw_wheel(job, spec):
         bh_ = max(bh2, len(lines) * C.line_pitch(lst) + 8)
         sy = max(0.0, min(sy, H - bh_))
         U.rbox(job, (sx, sy, bw, bh_), 'E3E3E3', None, 0, key='co')
+        own_box = (sx - 1, sy - 1, sx + bw + 1, sy + bh_ + 1)
         _logo(job, co.get('logo', {}), sx + 8 + ls / 2, sy + bh_ / 2, ls)
         C.text_lines(job, lines, (tx0 + sx + bw - 4) / 2, sy + bh_ / 2, lst, align='c', valign='middle', key='co')
         bh2_keep, bh2 = bh2, bh_
@@ -657,24 +678,31 @@ def draw_wheel(job, spec):
         ey = min(max(py, sy + 6), sy + bh2 - 6)
         if ex == px:
             ey = sy + bh2 if sy + bh2 < py else sy
-        def _cross(px_, py_):
-            for q in slabs:
-                for k in range(11):
-                    t = k / 10.0
-                    qx, qy = ex + (px_ - ex) * t, ey + (py_ - ey) * t
-                    if q[0] <= qx <= q[2] and q[1] <= qy <= q[3]:
-                        return True
-            return False
-        if _cross(px, py):                        # the leader lands further round the segment, clear of its label
-            for tn in (8, -8, 16, -16, 24, -24):
-                a_ = (b0 + b1) / 2 + co.get('turn', 0) + tn
-                if not (min(b0, b1) + 3 < a_ < max(b0, b1) - 3):
-                    continue
-                qx, qy = ept(ccy, R + 3, a_)
-                if not _cross(qx, qy):
-                    px, py = qx, qy
-                    break
+        def _hits(px_, py_, ex_, ey_):
+            # how badly a leader run collides: points over the wheel (other than at its own rim) and over text
+            n_ = 0
+            for k in range(0, 21):
+                t = k / 20.0
+                qx, qy = ex_ + (px_ - ex_) * t, ey_ + (py_ - ey_) * t
+                if t < 0.9 and any(((qx - cx) ** 2 + (qy - cc_) ** 2) ** 0.5 < R + 1 and
+                                   (qy - (cy_t + cy_b) / 2) * (cc_ - (cy_t + cy_b) / 2) > 0 for cc_ in (cy_t, cy_b)):
+                    n_ += 1
+                if any(q[0] <= qx <= q[2] and q[1] <= qy <= q[3] for q in slabs + notes_ + boxes_):
+                    n_ += 3
+            return n_
+        if _hits(px, py, ex, ey):                 # the leader lands elsewhere on its segment's rim, or leaves the
+            starts = [(ex, ey), (sx + 6, sy), (sx + bw - 6, sy), (sx + 6, sy + bh2), (sx + bw - 6, sy + bh2),
+                      (sx, sy + bh2 / 2), (sx + bw, sy + bh2 / 2)]          # box from another side: fewest crossings
+            best_l = (_hits(px, py, ex, ey), px, py, ex, ey)
+            for f_ in (0.5, 0.1, 0.2, 0.3, 0.4, 0.6, 0.7, 0.8, 0.9):
+                qx, qy = ept(ccy, R + 3, b0 + (b1 - b0) * f_)
+                for sx_, sy_ in starts:
+                    h_ = _hits(qx, qy, sx_, sy_)
+                    if h_ < best_l[0]:
+                        best_l = (h_, qx, qy, sx_, sy_)
+            px, py, ex, ey = best_l[1:]
         U.line(job, [(ex, ey), (px, py)], '7F7F7F', 0.75, 'dash', key='leader')
+        boxes_.append(own_box)
         bh2, bw = bh2_keep, bw_old
 
 
