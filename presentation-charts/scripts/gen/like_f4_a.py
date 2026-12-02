@@ -202,6 +202,7 @@ def draw_trend_line_table(job, spec):
         U.line(job, [(tx0, y), (tx1, y)], '8E9FEA', 0.6, 'dash', key='rowsep')
     co = spec.get('callout')
     co_box = None
+    co_lab = False
     if co:
         i_, (a_, b_) = co['row'], co['cols']
         w_ = max((b_ - a_) * cwid + 12, tw(co['text'], 9) + 22)
@@ -214,8 +215,39 @@ def draw_trend_line_table(job, spec):
         span_ = (hi_ - lo_) or 1
         labs_ = [ry0 + i_ * rp + rp * max(0.36, min(0.84, 0.6 + (mean_ - vals_[j] ) / span_ * 0.42)) - 9
                  for j in range(a_, min(b_ + 1, len(vals_)))]
-        y_ = ry0 + (i_ + 1) * rp + 10         # the pill sits just under the row's bottom line, clear of its values
-        co_y = y_
+        # every value tag on the table (same rule as drawn below), then the pill's place nearest its row's bottom
+        # line where it covers no tag (scanning both rows it can touch)
+        tags_ = []
+        for ri_, r_ in enumerate(rows):
+            vs_ = r_['values']
+            mn_ = sum(vs_) / len(vs_)
+            for j_, v_ in enumerate(vs_):
+                py_ = ry0 + ri_ * rp + rp * max(0.36, min(0.84, 0.6 + (mn_ - v_) / span_ * 0.42)) - 9
+                tw_ = tw('%g%%' % v_, 9.5) / 2 + 3
+                tags_.append((tx0 + (j_ + 0.5) * cwid - tw_, py_ - 8, tx0 + (j_ + 0.5) * cwid + tw_, py_ + 8))
+        base_ = ry0 + (i_ + 1) * rp
+        best_ = None
+        xs_ = sorted({min(max(cx_ + k_ * cwid / 2, tx0 + w_ / 2 + 2), tx1 - w_ / 2 - 2) for k_ in range(-2 * nc, 2 * nc + 1)},
+                     key=lambda q: abs(q - cx_))
+        for d_ in sorted(range(-int(rp), int(rp) + 1, 2), key=abs):
+            yc_ = base_ + d_
+            if yc_ - 9 < ry0 or yc_ + 9 > ry0 + len(rows) * rp:
+                continue
+            if any(abs(yc_ - (ry0 + k_ * rp)) < 11 for k_ in range(len(rows) + 1)):
+                continue                          # never across a row rule
+            for xc_ in xs_:                       # near its own columns first
+                bx_ = (xc_ - w_ / 2 - 2, yc_ - 9, xc_ + w_ / 2 + 2, yc_ + 9)
+                if not any(bx_[0] < t_[2] and bx_[2] > t_[0] and bx_[1] < t_[3] and bx_[3] > t_[1] for t_ in tags_):
+                    best_ = (xc_, yc_)
+                    break
+            if best_:
+                break
+        co_lab = False
+        if best_ is None:                         # no free gap in the table: the pill goes beside the row's name
+            co_lab = True
+            best_ = ((36 + tx0) / 2 + 2, ry0 + (i_ + 1) * rp - 6)
+        cx_, y_ = best_
+        co_y, co_cx = y_, cx_
         co_box = (cx_ - w_ / 2 - 2, y_ - 9, cx_ + w_ / 2 + 2, y_ + 10)
     for j in range(1, nc):
         x = tx0 + j * cwid
@@ -245,19 +277,26 @@ def draw_trend_line_table(job, spec):
         U.circle(job, 19, cy, 13.5, BLUE, key='icon')
         U.glyph(job, r.get('icon', 'bag'), 19, cy, 14, 'FFFFFF', 1.0, 'icon')
         ls = wrap(r['name'], 10.5, tx0 - 40)
-        TL(job, ls[:2], (36 + tx0) / 2 + 2, cy, 10.5, color=BLUE, align='c', key='rname')
+        ny_ = cy
+        if co_lab and i == co['row']:            # the row's name moves up to make room for the pill under it
+            ny_ = ry0 + i * rp + 4 + len(ls[:2]) * pitch(10.5) / 2
+        TL(job, ls[:2], (36 + tx0) / 2 + 2, ny_, 10.5, color=BLUE, align='c', key='rname')
     if co:
         i, (a, b) = co['row'], co['cols']
         x = tx0 + (a + 0.5) * cwid - 6
         w = (b - a) * cwid + 12
         wt = tw(co['text'], 9)
         w = max(w, wt + 22)
-        cx = tx0 + (a + b + 1) / 2 * cwid
+        cx = co_cx
         y = co_y
-        if y > ry0 + i * rp + rp / 2:
-            U.line(job, [(tx0 + (a + 0.5) * cwid, y - 4), (tx0 + (a + 0.5) * cwid, y - 13)], 'F5A623', 1.0)
-        U.rrect(job, (cx - w / 2, y - 7, w, 15), 'FAC35E', radius=0.5, key='callout')
-        T(job, co['text'], cx, y + 0.5, 9, color='1A1A1A', align='c', key='callout')
+        if co_lab:                                # beside the row name: wrapped to the name column
+            cl_ = wrap(co['text'], 9, tx0 - 46)
+            ch_ = len(cl_) * pitch(9) + 4
+            U.rrect(job, (cx - (tx0 - 40) / 2, y - ch_ + 6, tx0 - 40, ch_), 'FAC35E', radius=0.3, key='callout')
+            TL(job, cl_, cx, y - ch_ / 2 + 6, 9, color='1A1A1A', align='c', key='callout')
+        else:
+            U.rrect(job, (cx - w / 2, y - 7, w, 15), 'FAC35E', radius=0.5, key='callout')
+            T(job, co['text'], cx, y + 0.5, 9, color='1A1A1A', align='c', key='callout')
     if notes:
         nx = tx1 + 9
         for i, nt in enumerate(notes):
