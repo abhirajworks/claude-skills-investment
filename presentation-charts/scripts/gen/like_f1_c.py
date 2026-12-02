@@ -466,7 +466,7 @@ def draw_stack_line_inset(job, spec):
     y_base = H_ - 16
     bar_top = H_ * 0.50
     sc = C.Scale(0, max(tots) or 1, y_base, bar_top)
-    xs, bw, pt = B.slots(2, W_ - 4, n, 0.25)
+    xs, bw, pt = B.slots(2, W_ - 4 - (26 if spec.get('drop') else 0), n, 0.25)     # room for the drop arrow
     f = spec.get('format', {'decimals': 0})
     tsz = spec.get('total_pt', sz + 2.5)
     for i in range(n):
@@ -478,7 +478,17 @@ def draw_stack_line_inset(job, spec):
         T(job, cats[i], cxp, y_base + 3, sz + 1.5, False, INK, valign='top', key='cat')
     lv = Ln['values']
     lmin, lmax = min(lv), max(lv)
-    lsc = C.Scale(lmin, lmax, H_ * 0.66, H_ * 0.215)
+    ltop = H_ * 0.215
+    if spec.get('inset'):                 # the line keeps under the inset box where it runs below it
+        ib_ = 4 + H_ * 0.31 + 16 + spec.get('line_pt', sz + 3.0)
+        ir_ = 2 + W_ * 0.585 + 10
+        y0_ = H_ * 0.66
+        for i, v in enumerate(lv):
+            f_ = (v - lmin) / ((lmax - lmin) or 1)
+            if xs[i] + bw / 2 <= ir_ and f_ > 0:
+                ltop = max(ltop, y0_ - (y0_ - ib_) / f_)
+        ltop = min(ltop, y0_ - 40)
+    lsc = C.Scale(lmin, lmax, H_ * 0.66, ltop)
     pts = [(xs[i] + bw / 2, lsc(v)) for i, v in enumerate(lv)]
     B.smooth_line(job, pts, teal, 1.6)
     curve = _sample_smooth(pts, 32)
@@ -507,9 +517,9 @@ def draw_stack_line_inset(job, spec):
             return (px_ - w_ / 2, py_ + o, px_ + w_ / 2, py_ + o + ls * 0.75)
 
         def hits(bx_, down):
-            pad = 10 if down else 1          # a label under the line keeps well clear of the bar totals
+            pad = 10 if down else 5          # a label keeps clear of the bar totals (5 pt over, 10 pt under)
             for j, q in enumerate(boxes):
-                qq = (q[0] - 1, q[1] - pad, q[2] + 1, q[3]) if j < nbar else q
+                qq = (q[0] - 3, q[1] - pad, q[2] + 3, q[3]) if j < nbar else (q[0] - 3, q[1] - 3, q[2] + 3, q[3] + 3)
                 if bx_[0] < qq[2] and bx_[2] > qq[0] and bx_[1] < qq[3] and bx_[3] > qq[1]:
                     return True
             return any(bx_[0] - 4 <= x <= bx_[2] + 4 and bx_[1] - 4 <= y <= bx_[3] + 4 for x, y in curve)
@@ -531,11 +541,21 @@ def draw_stack_line_inset(job, spec):
         xr = W_ - 6
         ln(job, [(xa, ya), (xr, ya)], 'BFBFBF', 0.6, 'dot', key='drop')
         B.tick_arrow(job, (xr, ya), (xr, yb - 8), '0B5F6B', 2.4, 7, key='drop')
-        T(job, d['label'], xr - 6, ya + (yb - ya) * 0.4, sz + 2.5, True, teal, align='r', key='drop')
+        # the label sits left of the arrow, at the first height clear of the totals, line labels and columns
+        dw_, dh_ = tw(job, d['label'], sz + 2.5, True), (sz + 2.5) * 0.9
+        obst_ = boxes + [(xs[i], sc(tots[i]), xs[i] + bw, sc(0)) for i in range(n)]
+        ly_ = ya + (yb - ya) * 0.4
+        for k_ in range(0, 60):
+            yy_ = ya + (yb - ya) * 0.4 + (k_ // 2 + 1) * 3 * (1 if k_ % 2 else -1) if k_ else ly_
+            r_ = (xr - 6 - dw_ - 3, yy_ - dh_ / 2 - 3, xr - 3, yy_ + dh_ / 2 + 3)
+            if not any(r_[0] < q[2] and r_[2] > q[0] and r_[1] < q[3] and r_[3] > q[1] for q in obst_) and                     not any(r_[0] <= x_ <= r_[2] and r_[1] <= y__ <= r_[3] for x_, y__ in curve):
+                ly_ = yy_
+                break
+        T(job, d['label'], xr - 6, ly_, sz + 2.5, True, teal, align='r', key='drop')
     ins = spec.get('inset')
     if ins:
         bx, by, bwid, bh = 2, 4, W_ * 0.585, H_ * 0.31
-        rect(job, (bx, by, bwid, bh), 'FFFFFF', line='9A9A9A', lw=0.9, key='ibox')
+        rect(job, (bx, by, bwid, bh), None, line='9A9A9A', lw=0.9, key='ibox')     # an outline: nothing under it
         T(job, ins['title'], bx + 6, by + 10, sz + 2, False, '8C8C8C', align='l', key='ins')
         nm = ins.get('names', ['Bars', 'Line'])
         lgx = bx + bwid * 0.58
@@ -547,19 +567,26 @@ def draw_stack_line_inset(job, spec):
         iv, il, ic = ins['values'], ins['line'], ins['categories']
         m = len(iv)
         ib = by + bh - 15
-        itop = by + bh * 0.55
+        itop = by + bh * 0.58
         isc = C.Scale(0, max(iv) or 1, ib, itop)
-        ixs, ibw, ipt = B.slots(bx + 6, bwid - 12, m, 0.22)
+        ixs, ibw, ipt = B.slots(bx + 6, bwid - 12, m, 0.4 if ins.get('breaks') else 0.22)    # room for the break marks
         fi = ins.get('format', {'decimals': 1})
         for i, v in enumerate(iv):
             rect(job, (ixs[i], isc(v), ibw, ib - isc(v)), '0B2A5B', key='ibar')
             T(job, B.fmtv(v, fi), ixs[i] + ibw / 2, isc(v) - 2, sz, False, INK, valign='baseline', key='ival')
-            T(job, ic[i], ixs[i] + ibw / 2, ib + 2, sz, False, INK, valign='top', key='icat')
-        ln(job, [(bx + 6, ib), (bx + bwid - 6, ib)], '7F7F7F', 0.9, key='ibase')
-        for b in ins.get('breaks', []):
-            B.axis_break(job, ixs[b] + ibw + (ipt - ibw) / 2, ib - 3, '7F7F7F', 0.75)
+            T(job, ic[i], ixs[i] + ibw / 2, ib + 5, sz, False, INK, valign='top', key='icat')     # clear of the break marks
+        # the base line stops at each break; two short slanted strokes sit in the gap between the columns
+        gx = [ixs[b] + ibw + (ipt - ibw) / 2 for b in ins.get('breaks', [])]
+        hg = max(min((ipt - ibw) / 2 - 1.0, 4.0), 1.2)
+        segx = [bx + 6] + [v for g_ in gx for v in (g_ - hg, g_ + hg)] + [bx + bwid - 6]
+        for k_ in range(0, len(segx), 2):
+            ln(job, [(segx[k_], ib), (segx[k_ + 1], ib)], '7F7F7F', 0.9, key='ibase')
+        for g_ in gx:
+            for d_ in (-1, 1):
+                ln(job, [(g_ + d_ * hg - hg * 0.5, ib + 3.5), (g_ + d_ * hg + hg * 0.5, ib - 3.5)], '7F7F7F', 0.75,
+                   key='break')
         imin, imax = min(il), max(il)
-        ilsc = C.Scale(imin, imax, by + bh * 0.36, by + bh * 0.25)
+        ilsc = C.Scale(imin, imax, by + bh * 0.45, by + bh * 0.33)     # clear of the inset title
         ipts = [(ixs[i] + ibw / 2, ilsc(v)) for i, v in enumerate(il)]
         B.smooth_line(job, ipts, '1F6BC4', 1.4, key='iline')
         for i, v in enumerate(il):
