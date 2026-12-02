@@ -229,7 +229,7 @@ def draw_org_chart(job, spec):
                     C.text(job, d['name'], x + n.w * unit / 2, y + h / 2 + 1.5, s_mark.but(color=tc), align='c',
                            valign='middle', key='mark')
                 else:
-                    U.rbox(job, (x + 0.5, y, n.w * unit - 1, h), fill, ln, 0, 0.9, dash=dash, key='tile')
+                    U.rbox(job, (x + 0.5, y, n.w * unit - 1, h), fill, ln, 0, 0.9, dash=dash, key='org')
                     C.text_lines(job, lines, x + n.w * unit / 2, y + h / 2, ss.but(color=tc), align='c',
                                  valign='middle', key='org')
                 boxes.append((x, y, n.w * unit, h))

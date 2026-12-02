@@ -27,7 +27,16 @@ def draw_share_braces_columns(job, spec):
     f = spec.get('format', {'decimals': 0})
     full = C.CS.ACTIVE['scale'] and all(abs(t - 100) < 0.6 for t in tots)   # a 100% stack: axis to 100, no totals
     ticks = [0, 25, 50, 75, 100] if full else C.nice_ticks(0, max(tots) * 1.12, 5)
-    leg_h = 22
+    # the legend wraps onto as many centred rows as its names need
+    _items = list(reversed(list(enumerate(S))))
+    _iw = lambda s_: 9 + 4 + tw(job, s_['name'], sz) + 14
+    leg_rows = [[]]
+    for k_, s_ in _items:
+        if leg_rows[-1] and sum(_iw(q) for _, q in leg_rows[-1]) + _iw(s_) > W_ - 4:
+            leg_rows.append([])
+        leg_rows[-1].append((k_, s_))
+    leg_p = B.pitch(job, sz) * 1.35
+    leg_h = 22 + (len(leg_rows) - 1) * leg_p
     y_top = 52
     y_base = H_ - leg_h - 2 * B.pitch(job, sz) - 10
     sc = C.Scale(0, ticks[-1], y_base, y_top)
@@ -114,14 +123,13 @@ def draw_share_braces_columns(job, spec):
         T(job, t2, tx + w1 + 4, ym + 1, sz + 0.5, False, INK_, align='l', key='gcagr')
         ew = w1 + w2 + 24
         C.oval(job, (tx - 11, ym - 15, min(ew, W_ - (tx - 11) - 1), 30), None, 'ring', pen=B.pen('22B14C', 2.0))
-    ly = H_ - 9
-    items = list(reversed(list(enumerate(S))))
-    tot_w = sum(9 + 4 + tw(job, s['name'], sz) + 14 for _, s in items)
-    lx = max(2, (W_ - tot_w) / 2)
-    for k, s in items:
-        rect(job, (lx, ly - 4.5, 9, 9), cols[k % len(cols)], key='leg', line='8C8C8C', lw=0.5)
-        T(job, s['name'], lx + 13, ly, sz, False, INK_, align='l', key='leg')
-        lx += 9 + 4 + tw(job, s['name'], sz) + 14
+    for ri, row in enumerate(leg_rows):
+        ly = H_ - 9 - (len(leg_rows) - 1 - ri) * leg_p
+        lx = max(2, (W_ - sum(_iw(q) for _, q in row)) / 2)
+        for k, s in row:
+            rect(job, (lx, ly - 4.5, 9, 9), cols[k % len(cols)], key='leg', line='8C8C8C', lw=0.5)
+            T(job, s['name'], lx + 13, ly, sz, False, INK_, align='l', key='leg')
+            lx += _iw(s)
 
 
 # ================================================================================================= like 44

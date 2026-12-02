@@ -58,7 +58,9 @@ def draw_profile_cards(job, spec):
     cx0 = lab_w + 6
     n = len(cards)
     cw = (W_ - cx0 - 4 - gap * (n - 1)) / n
-    head_h = 28
+    # card names wrap to their card; the name row is as tall as the longest name
+    names = [W(job, cd['name'], cw - 10, 14, True) for cd in cards]
+    head_h = max(28.0, max(len(n_) for n_ in names) * B.pitch(job, 14) + 10)
     top = 6
     wts = [1.12 if r['kind'] == 'bullets' else (0.98 if len(r.get('headers', [])) <= 2 else 1.1) for r in rows]
     avail = H_ - top - head_h - 6
@@ -66,7 +68,7 @@ def draw_profile_cards(job, spec):
     for j, cd in enumerate(cards):
         x = cx0 + j * (cw + gap)
         B.rbox(job, (x, top, cw, H_ - top - 2), card_fill, radius=0.035, key='card')
-        T(job, cd['name'], x + cw / 2, top + head_h / 2 + 1, 14, True, head_c, key='cardh')
+        TL(job, names[j], x + cw / 2, top + head_h / 2 + 1, 14, True, head_c, key='cardh')
     y = top + head_h
     icons = ['gem', 'fold', 'tag', 'target']
     for ri, r in enumerate(rows):
@@ -83,12 +85,17 @@ def draw_profile_cards(job, spec):
             if r['kind'] == 'bullets':
                 bx, by, bw_, bh = x + 7, y + 5, cw - 14, h - 12
                 rect(job, (bx, by, bw_, bh), 'F7FBFA', key='box', line='D7DF4E', lw=1.75)
+                bs = sz + 1.5                     # the bullets shrink (to the 9 pt floor) to stay inside their box
+                while bs > 9 and sum(_lines_h(job, W(job, b, bw_ - 28, bs), bs) for b in val) > bh - 10:
+                    bs -= 0.5
                 ty = by + 6
                 for b in val:
-                    bl = W(job, b, bw_ - 28, sz + 1.5)
-                    oval(job, bx + 12, ty + B.pitch(job, sz + 1.5) * 0.5, 1.7, '2BB673', key='bul')
-                    TL(job, bl, bx + 20, ty, sz + 1.5, False, '333333', align='l', valign='top', key='bul')
-                    ty += _lines_h(job, bl, sz + 1.5)
+                    bl = W(job, b, bw_ - 28, bs)
+                    if ty + _lines_h(job, bl, bs) > by + bh - 3:
+                        break
+                    oval(job, bx + 12, ty + B.pitch(job, bs) * 0.5, 1.7, '2BB673', key='bul')
+                    TL(job, bl, bx + 20, ty, bs, False, '333333', align='l', valign='top', key='bul')
+                    ty += _lines_h(job, bl, bs)
             else:
                 hd = r['headers']
                 m = len(hd)
@@ -142,7 +149,7 @@ def draw_breakout_reasons(job, spec):
     ln(job, [(pw * 0.07, base), (pw * 0.93, base)], 'C9D2FA', 0.75, key='base')
     if L.get('growth') and n >= 2:
         # the arrow runs clear over both value labels (its head ends past the second bar)
-        b = (xs[1] + bw + 6, sc(vals[1]) - 9 - B.pitch(job, sz + 1.5) / 2 - 18)
+        b = (xs[1] + bw + 10, sc(vals[1]) - 9 - B.pitch(job, sz + 1.5) / 2 - 18)
         a = (xs[0] - 12, min(sc(vals[0]) - 22, b[1] + 12))
         mid = ((a[0] + b[0]) / 2, a[1] - 7)
         P, Ty = B.smooth([a, mid, b], 0.6)
@@ -153,7 +160,12 @@ def draw_breakout_reasons(job, spec):
         hx, hy = b[0] + ux * 6, b[1] + uy * 6
         C.path(job, [dict(pts=[[hx, hy], [b[0] - uy * 4, b[1] + ux * 4], [b[0] + uy * 4, b[1] - ux * 4]], closed=True)], ORANGE,
                None, 'growth')
-        T(job, L['growth'], (a[0] + b[0]) / 2 - 2, min(a[1], b[1]) - 10, sz + 6, False, 'F7B84A', key='growth')
+        gt = L['growth']
+        if '{range}' in gt:                       # the growth range is read off the bars, step by step
+            rs = [100.0 * (b_ / a_ - 1) for a_, b_ in zip(vals, vals[1:]) if a_]
+            lo_, hi_ = int(round(min(rs))), int(round(max(rs)))
+            gt = gt.replace('{range}', ('%d%%' % lo_) if lo_ == hi_ else ('%d-%d%%' % (lo_, hi_)))
+        T(job, gt, (a[0] + b[0]) / 2 - 2, min(a[1], b[1]) - 10, sz + 6, False, 'F7B84A', key='growth')
     rx = pw + 16
     rect(job, (rx, 0, W_ - rx - 1, H_ - 1), 'FFFFFF', line=BL, lw=1.25, key='frame')
     B.chevron_circle(job, rx, H_ * 0.48, 9, 'FFFFFF', BL, BL)
@@ -258,12 +270,14 @@ def draw_breakout_split_bars(job, spec):
     ln(job, [(xs[0] - 16, y_base), (xs[-1] + bw + 16, y_base)], BL_L, 0.75, key='base')
     for k, lb in enumerate(labels):
         yy, hh = tops[0][k]
-        note = W(job, lb.get('note', ''), lw_ + 14, sz)
-        bh = B.pitch(job, sz + 0.5) + _lines_h(job, note, sz)
+        room = xs[0] - 9                          # name and note wrap inside the space left of the column
+        nm = W(job, lb['name'], room, sz + 0.5)
+        note = W(job, lb.get('note', ''), room, sz)
+        bh = _lines_h(job, nm, sz + 0.5) + _lines_h(job, note, sz)
         yc = yy + hh / 2 if k else yy + hh - bh / 2 - 2
         y0 = yc - bh / 2
-        T(job, lb['name'], xs[0] - 7, y0, sz + 0.5, False, BL, align='r', valign='top', key='lab')
-        TL(job, note, xs[0] - 7, y0 + B.pitch(job, sz + 0.5), sz, False, DG, align='r', valign='top', key='lab')
+        TL(job, nm, xs[0] - 7, y0, sz + 0.5, False, BL, align='r', valign='top', key='lab')
+        TL(job, note, xs[0] - 7, y0 + _lines_h(job, nm, sz + 0.5), sz, False, DG, align='r', valign='top', key='lab')
     px = W_ * 0.525
     rect(job, (px, 0, W_ - px - 1, H_ - 1), 'FAFBFF', line=BL, lw=1.0, key='frame')
     yb = y_base + 9
@@ -570,9 +584,9 @@ EXAMPLES = {
                                                   'New to premium goods, still learning the codes'],
                                                  [46, 38], [21, 6.7, 58]])]),
     'breakout_reasons': dict(
-        title='Premium market to grow 26-29%', subtitle='Market size and reasons for higher spend', source=S,
+        title='Premium market to grow 29-30% a year', subtitle='Market size and reasons for higher spend', source=S,
         left=dict(title='Premium market size in the home region', unit='(EUR 10bn)', categories=['2022', '2023F', '2024F'],
-                  values=[3.1, 4.0, 5.2], hatch_last=True, growth='+26-29%'),
+                  values=[3.1, 4.0, 5.2], hatch_last=True, growth='+{range}'),
         panel_title='Why buyers in the home region spend more on premium goods',
         total_label='About EUR 10bn market growth',
         segments=[dict(name='Buyers choose to spend more', value=22), dict(name='Buy at home by choice', value=36),

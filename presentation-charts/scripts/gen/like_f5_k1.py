@@ -160,8 +160,14 @@ def draw_funnel_steps(job, spec):
                     for g in groups for s in g['steps'])
     leg_h = 18 if spec.get('legend') else 0
     base = H - leg_h - 8 - lab_lines * C.line_pitch(s_lab) - 5
+    for g in groups:                              # a funnel never grows: each step is at most the one before
+        vs = [s['value'] for s in g['steps']]
+        for a_, b_ in zip(vs, vs[1:]):
+            if b_ > a_:
+                raise ValueError('funnel_steps: in %r a step (%g) is larger than the step before it (%g)' % (g['name'], b_, a_))
+    gnl = [U.wrap_lines(g['name'], s_name, pw - 6) for g in groups]   # group names wrap to their own panel
     fh = 11.0
-    name_y = fh + 6 + C.line_pitch(s_name) * 0.8
+    name_y = fh + 6 + C.line_pitch(s_name) * (0.8 + max(len(l) for l in gnl) - 1)
     top_bar = name_y + 14
     if C.CS.ACTIVE['scale']:      # room over the tallest column for its elbow and step ratio, under the group name
         top_bar = name_y + 10 + spec.get('elbow_rise', 14.0) + C.line_pitch(s_ratio) + 4
@@ -171,7 +177,11 @@ def draw_funnel_steps(job, spec):
         x0 = gi * (pw + pgap)
         if g.get('flag'):
             U.flag(job, g['flag'], x0, 0, fh * 1.5, fh, key='flag')
-        C.text(job, g['name'], x0, name_y, s_name, align='l', valign='baseline', key='gname')
+        gl = gnl[gi]
+        for j_, l_ in enumerate(gl):
+            C.text(job, l_, x0, name_y - (len(gl) - 1 - j_) * C.line_pitch(s_name), s_name, align='l', valign='baseline',
+                   key='gname')
+        placed = []                               # the yes words and step ratios already set in this panel
         steps = g['steps']
         tops = []
         for k, s in enumerate(steps):
@@ -214,13 +224,27 @@ def draw_funnel_steps(job, spec):
             # the elbow leaves the top of one column and lands on the top of the next: it never runs inside a bar
             yh = min(ay, by2) - spec.get('elbow_rise', 14.0)
             sx, ex = ax + bw * 0.5, bx2 + bw * 0.5
+            ratio = steps[k + 1].get('ratio', round(100.0 * steps[k + 1]['value'] / steps[k]['value']))
+            yw, rt = spec.get('yes_word', 'Yes'), '%g%%' % ratio
+            pz = C.line_pitch(s9)
+
+            def _boxes(y_):
+                out = [(ex + 6, y_ - 1 - pz, ex + 6 + C.text_width(rt, s_ratio) + 2, y_ + 2)]
+                if yw:
+                    w_ = C.text_width(yw, s9)
+                    out.append(((sx + ex) / 2 - w_ / 2, y_ - 6 - pz, (sx + ex) / 2 + w_ / 2, y_ - 4))
+                return out
+            # an elbow over small columns climbs until its yes word and ratio clear the ones already set
+            while yh > name_y + 12 and any(q[0] < p_[2] + 2 and q[2] > p_[0] - 2 and q[1] < p_[3] + 2 and q[3] > p_[1] - 2
+                                           for q in _boxes(yh) for p_ in placed):
+                yh -= 3
+            placed.extend(_boxes(yh))
             U.elbow_arrow(job, [(sx, ay - 4.5), (sx, yh), (ex, yh), (ex, by2 - 0.5)], arr_c, lw=1.9, hl=5.5, hw=4.0,
                           key='elbow')
             if spec.get('yes_word', 'Yes'):
                 C.text(job, spec.get('yes_word', 'Yes'), (sx + ex) / 2, yh - 6, s9, align='c', valign='baseline',
                        key='yes')
-            ratio = steps[k + 1].get('ratio', round(100.0 * steps[k + 1]['value'] / steps[k]['value']))
-            C.text(job, '%g%%' % ratio, ex + 6, yh - 1, s_ratio, align='l', valign='bottom' if False else 'baseline',
+            C.text(job, rt, ex + 6, yh - 1, s_ratio, align='l', valign='bottom' if False else 'baseline',
                    key='ratio')
     lg = spec.get('legend')
     if lg:

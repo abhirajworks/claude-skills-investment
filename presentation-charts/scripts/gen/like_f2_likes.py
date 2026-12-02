@@ -71,7 +71,7 @@ def make(EX):
     L[19] = _sp(EX, 'drill_histogram', title='41% of tagged stock is sold', subtitle='Tagged stock and how long it waits',
                 head_size=14.5, head_wrap=[0.9, 0.9, 0.82],
                 headings=['12% of new stock is tagged...', '...83% find a buyer...',
-                          '...91% of tagged sales happen inside the 8 week window'],
+                          '...{pct} of tagged sales happen inside the 8 week window'],
                 stack1=dict(label='2025 new stock', total_label='14,560', drill=1,
                             segments=[dict(name='Not tagged', value=12815, lines=['12,815', '(88%)']),
                                       dict(name='Tagged', value=1745, lines=['1,745', '(12%)'])]),
@@ -83,8 +83,8 @@ def make(EX):
                                 '22', '26', '33'],
                           counts=[34, 71, 96, 58, 41, 27, 19, 14, 11, 6, 5, 3, 2, 2, 1, 1, 1, 1, 1, 1],
                           left_title='Tagged items by weeks on shelf', right_title='Cumulative % of tagged items sold',
-                          x_title='Weeks on shelf', marker=8, marker_pct=91,
-                          box1='Sales keep coming in over many weeks', box2='91% of tagged items sell in 8 weeks or less'),
+                          x_title='Weeks on shelf', marker=8,
+                          box1='Sales keep coming in over many weeks', box2='{pct} of tagged items sell in 8 weeks or less'),
                 banner='A shorter shelf window is a trade-off, since a long tail of tagged items still sells after week eight')
 
     # ------------------------------------------------------------------ like 20: build-up, total, divider, compare
@@ -95,12 +95,12 @@ def make(EX):
                        dict(label='Mean days at hub B before sale', value=1.85)],
                 total=dict(label='Mean days for stock sent to hub B and sold'),
                 compare=dict(label='Mean days at hub A for stock kept there', value=9.42),
-                callout=dict(text='Hub B turns stock over in about a third of the time hub A needs', targets=[2, 'compare']),
+                callout=dict(text='Hub B turns stock over in about {ratio} of the time hub A needs', targets=[2, 'compare']),
                 ring=2, format=dict(decimals=2),
                 banner='Should more stock go to hub B early, so hub A frees shelf space for new lines?')
 
     # ------------------------------------------------------------------ like 22: likert panels with hand loops
-    L[22] = _sp(EX, 'likert_panels', title='Most would support clearing hire scooters off the pavements', subtitle='Answers by area',
+    L[22] = _sp(EX, 'likert_panels', title='Most would support clearing scooters if they are stored, not scrapped', subtitle='Answers by area',
                 head_size=14.5, q_size=11, val_size=10, ax_size=11, leg_size=10,
                 top_note='Answers come from an open web poll, so keen users may be over-represented. Repeat entries deleted.',
                 panels=['Whole borough', 'East side', 'West side'],

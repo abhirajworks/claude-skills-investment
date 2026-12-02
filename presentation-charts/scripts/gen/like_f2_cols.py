@@ -428,6 +428,16 @@ def draw_step_compare(job, spec):
     bn_h = banner_height(job, spec.get('banner'), bn_w)
     yb = H - cat_h - 10 - (bn_h + 8 if bn_h else 0)
     co = spec.get('callout')
+    if co and '{ratio}' in co.get('text', ''):
+        # the callout's share is read off the data: the first target's value over the compared value
+        t0 = co.get('targets', [0])[0]
+        a_ = spec['compare']['value'] if t0 == 'compare' else spec['steps'][t0]['value']
+        r_ = a_ / float(spec['compare']['value'] or 1)
+        words = [(1 / 2., 'half'), (1 / 3., 'a third'), (1 / 4., 'a quarter'), (1 / 5., 'a fifth'), (1 / 6., 'a sixth'),
+                 (1 / 8., 'an eighth'), (1 / 10., 'a tenth')]
+        best = min(words, key=lambda q: abs(q[0] - r_))
+        txt = best[1] if abs(best[0] - r_) <= best[0] * 0.08 else '%d%%' % round(100 * r_)
+        co = dict(co, text=co['text'].replace('{ratio}', txt))
     s_co = sty(job, 10.5)
     co_lines = W(job, co['text'], sw * 1.02, s_co) if co else []
     co_h = len(co_lines) * lh(s_co) + 6

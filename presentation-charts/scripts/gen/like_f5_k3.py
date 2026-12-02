@@ -368,7 +368,7 @@ def draw_wheel(job, spec):
             m = 40
             pts = [ept(ccy, R, b0 + (b1 - b0) * t / m) for t in range(m + 1)] + \
                   [ept(ccy, r, b1 - (b1 - b0) * t / m) for t in range(m + 1)]
-            U.P(job, pts, fill=col, key='sect')      # a diagram sector (no value), not a data bar
+            U.P(job, pts, fill=col, key='seg')
             segs.append((ss[j], ccy, b0, b1, col))
     # white gaps between segments (drawn over the ring, so nothing behind shows through)
     for sg, ccy, b0, b1, col in segs:
@@ -408,6 +408,39 @@ def draw_wheel(job, spec):
             else:
                 lx, al = cx - seg_gap - 5, 'r'
             iy = min(iy, ly - lh / 2 - isz * 0.6)
+        # the label must sit inside its own segment: if the form's place does not hold it, the label moves to the
+        # place in the segment (and the wrap width) that does, keeping clear of the white gaps
+        def _inside(lines_, lx_, ly_, al_):
+            w_ = max(C.text_width(l_, s_seg) for l_ in lines_)
+            h_ = len(lines_) * C.line_pitch(s_seg)
+            x0_ = lx_ - w_ / 2 if al_ == 'c' else (lx_ if al_ == 'l' else lx_ - w_)
+            lo_, hi_ = min(b0, b1), max(b0, b1)
+            for px_ in (x0_, x0_ + w_ / 2, x0_ + w_):
+                for py_ in (ly_ - h_ / 2, ly_, ly_ + h_ / 2):
+                    rr_ = ((px_ - cx) ** 2 + (py_ - ccy) ** 2) ** 0.5
+                    an_ = math.degrees(math.atan2(py_ - ccy, px_ - cx)) % 360
+                    if ccy == cy_t and an_ < 90:
+                        an_ += 360
+                    marg = math.degrees((seg_gap / 2 + 3) / max(rr_, 1))
+                    if not (r + 3 <= rr_ <= R - 3 and lo_ + marg <= an_ <= hi_ - marg):
+                        return False
+            return True
+        if not _inside(lines, lx, ly, al):
+            found = None
+            chord = lambda rad: 2 * rad * math.sin(math.radians(abs(b1 - b0) / 2)) * 0.8
+            for fr in (0.5, 0.42, 0.58, 0.35, 0.66):
+                rad = r + (R - r) * fr
+                for ww in sorted({(R - r) * 0.95, chord(rad), (R - r) * 0.75, (R - r) * 0.6}, reverse=True):
+                    ls_ = U.wrap_lines(sg['name'], s_seg, max(ww, 30))
+                    qx, qy = ept(ccy, rad, mid)
+                    if _inside(ls_, qx, qy, 'c'):
+                        found = (ls_, qx, qy)
+                        break
+                if found:
+                    break
+            if found:
+                lines, lx, ly, al = found[0], found[1], found[2], 'c'
+                lh = len(lines) * C.line_pitch(s_seg)
         # the icon never sits on its label: it steps away from the label (and shrinks a little) until 3 pt clear
         lw_ = max(C.text_width(l_, s_seg) for l_ in lines) if lines else 0
         lx0 = lx - lw_ / 2 if al == 'c' else (lx if al == 'l' else lx - lw_)
@@ -447,7 +480,28 @@ def draw_wheel(job, spec):
     bw, bh2 = W * 0.238, H * 0.155
     slots = {'tr': (cx + R * 0.57, cy_t - R * 1.2), 'r': (W - bw, cy_t - R * 0.6), 'l': (0, cy_t - bh2 * 0.15),
              'bl': (cx - R * 1.82, H - bh2), 'br': (cx + R * 0.76, H - bh2), 'tl': (0, 0)}
-    for co in spec.get('callouts', []):
+    cos = [dict(c_) for c_ in spec.get('callouts', [])]
+    if 1 < len(cos) <= 6:
+        # the callouts take the slots they were given, but in the order that puts each box nearest its segment,
+        # so no leader has to cross the wheel
+        import itertools
+        given = [c_.get('slot', 'tr') for c_ in cos]
+
+        def rim(c_):
+            sg_, ccy_, b0_, b1_, _ = segs[c_['segment']]
+            return ept(ccy_, R, (b0_ + b1_) / 2)
+
+        def cost(order):
+            t_ = 0.0
+            for c_, sl in zip(cos, order):
+                bx_, by_ = slots[sl]
+                qx, qy = rim(c_)
+                t_ += ((bx_ + bw / 2 - qx) ** 2 + (by_ + bh2 / 2 - qy) ** 2) ** 0.5
+            return t_
+        best_o = min(itertools.permutations(given), key=cost)
+        for c_, sl in zip(cos, best_o):
+            c_['slot'] = sl
+    for co in cos:
         sx, sy = slots.get(co.get('slot', 'tr'))
         sx, sy = max(0.0, min(W - bw, sx)), max(0.0, min(H - bh2, sy))
         # a callout never sits on the ring: it moves out sideways until its nearest corner clears the ring by 6 pt
@@ -472,6 +526,11 @@ def draw_wheel(job, spec):
         C.text_lines(job, lines, (tx0 + sx + bw - 4) / 2, sy + bh2 / 2, lst, align='c', valign='middle', key='co')
         sg, ccy, b0, b1, _c = segs[co['segment']]
         px, py = ept(ccy, R + 3, (b0 + b1) / 2 + co.get('turn', 0))
+        # the leader lands on the part of its segment's rim nearest the box, so it never crosses the wheel
+        bcx, bcy = sx + bw / 2, sy + bh2 / 2
+        if co.get('turn') is None:
+            cands = [ept(ccy, R + 3, b0 + (b1 - b0) * f_) for f_ in (0.15, 0.3, 0.5, 0.7, 0.85)]
+            px, py = min(cands, key=lambda q: (q[0] - bcx) ** 2 + (q[1] - bcy) ** 2)
         if sx > px:
             ex = sx
         elif sx + bw < px:

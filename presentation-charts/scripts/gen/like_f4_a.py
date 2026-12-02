@@ -337,16 +337,33 @@ def draw_check_table(job, spec):
             ls = t
         return ls
     rlines = [_bal(r) for r in rows]
+    while hs > 9 and sum(len(l) * pitch(hs) + 12 for l in rlines) > y1 - y0:
+        hs -= 0.5                                 # many long row names: the names step down to the 9 pt floor
+        rlines = [_bal(r) for r in rows]
     wts = [len(l) + 1.3 for l in rlines]
     tot = sum(wts)
+    # every row is at least as tall as its label (plus its margins); the rest is shared by the weights
+    need = [len(l) * pitch(hs) + 12 for l in rlines]
+    hts = [(y1 - y0) * w_ / tot for w_ in wts]
+    for _ in range(6):
+        short = [i for i, h_ in enumerate(hts) if h_ < need[i]]
+        if not short:
+            break
+        extra = sum(need[i] - hts[i] for i in short)
+        rich = [i for i in range(len(hts)) if i not in short]
+        for i in short:
+            hts[i] = need[i]
+        give = sum(hts[i] - need[i] for i in rich) or 1
+        for i in rich:
+            hts[i] -= extra * (hts[i] - need[i]) / give
+    s = min(27.0, min(hts) * 0.72)               # one tick size for the whole table
     y = y0
     for i, (r, ls) in enumerate(zip(rows, rlines)):
-        h = (y1 - y0) * wts[i] / tot
+        h = hts[i]
         U.rect(job, (0, y + 1.5, lw, h - 3), GREEN, 'rlabel')
         TL(job, ls, 7, y + 1.5 + 6, hs, True, 'FFFFFF', 'l', 'top', key='rlabel')
         if i:
             U.line(job, [(lw, y), (W, y)], '9A9A9A', 0.75, 'dash', key='sep')
-        s = min(27.0, h * 0.72)
         for j in range(nc):
             if ck[i][j]:
                 U.check(job, gx + j * cwid + cwid * 0.4, y + h * 0.5, s, TICK)

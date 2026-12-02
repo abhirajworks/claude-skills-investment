@@ -80,6 +80,12 @@ def draw_drill_histogram(job, spec):
     barc = spec.get('bar_color', '7BA1B5')
     s_h = sty(job, spec.get('head_size', 11.5), bold=True)
     s_sm = sty(job, 7.5)
+    hi0 = spec['hist']
+    if hi0.get('marker') is not None:
+        # the marked share is read off the counts ('{pct}' in a heading or box takes it), never typed by hand
+        pct_ = '%d%%' % round(100.0 * sum(hi0['counts'][:hi0['marker'] + 1]) / (float(sum(hi0['counts'])) or 1))
+        spec = dict(spec, headings=[h.replace('{pct}', pct_) for h in spec.get('headings', ['', '', ''])],
+                    hist=dict(hi0, **{k: hi0[k].replace('{pct}', pct_) for k in ('box1', 'box2') if hi0.get(k)}))
     hd = spec.get('headings', ['', '', ''])
     P = [(0, Wd * 0.235), (Wd * 0.275, Wd * 0.5), (Wd * 0.535, Wd)]
     hw = spec.get('head_wrap', [0.95, 0.95, 0.95])
@@ -149,7 +155,7 @@ def draw_drill_histogram(job, spec):
     m = hi.get('marker')
     if m is not None:
         mx = axl + pitch * (m + 0.5)
-        lvl = sp(hi.get('marker_pct', 100.0 * sum(counts[:m + 1]) / tot))
+        lvl = sp(100.0 * sum(counts[:m + 1]) / tot)
         ln(job, [(mx, lvl), (axr, lvl)], pen('A6A6A6', 0.9, 'dash'), 'level')
         sb1 = sty(job, 10)
         sb2 = sty(job, 8.5)
