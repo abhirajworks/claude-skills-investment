@@ -269,14 +269,16 @@ def draw_value_chain(job, spec):
     above the line at its tail and an optional green note under it.
     columns [{name, color, tint, value, value_label?, actor_w?, actors [{name, icon, lines, h? (share of the room)}]}],
     flows [{from, to, at (0..1 down the actor box), label [lines], note?}], down [{col, label [lines]}]."""
-    job = U.frame(job, spec.get('aspect', 2.09), stretch=spec.get('stretch', 1.02))
+    # the liked page is 2.09 wide per unit of height; a wider deck box is used in full (no empty side gutters)
+    asp = spec.get('aspect') or max(2.09, min(2.6, job.w_pt / max(job.h_pt, 1)))
+    job = U.frame(job, asp, stretch=spec.get('stretch', 1.02))
     W, H = job.w_pt, job.h_pt
     cols = spec['columns']
     n = len(cols)
     gap = W * 0.0105
     cw = (W - gap * (n - 1)) / n
     hh = H * 0.064
-    fz = spec.get('font_pt', 9.5)
+    fz = spec.get('font_pt', 10.5 if C.CS.ACTIVE['scale'] else 9.5)   # body text near the liked page's 10 pt
     s_h = _st(job, fz + 3.5, color=WHITE)
     s_t = _st(job, fz, color='262626')
     s_ab = _st(job, fz + 1.5, color=WHITE)
@@ -285,6 +287,12 @@ def draw_value_chain(job, spec):
     s_note = _st(job, fz, color='15845F')
     py0, py1 = hh + 3, H - 1
     cr = H * 0.077
+    # the ring holds its value: the value steps down to 9 pt first, then the ring grows a little (to 0.095 H)
+    vz = fz + 2.5
+    while vz > 9 and max(C.text_width(c['value'], _st(job, vz, bold=True)) for c in cols) > 2 * cr - 10:
+        vz -= 0.5
+    s_v = _st(job, vz, color='262626')
+    cr = min(H * 0.095, max(cr, max(C.text_width(c['value'], _st(job, vz, bold=True)) for c in cols) / 2 + 5))
     cyc = H * 0.169
     ab_top = H * 0.27
     ab_bot = py1 - 4
