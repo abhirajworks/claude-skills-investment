@@ -230,7 +230,12 @@ def draw_bridge_factors(job, spec):
                                                                      (spec.get('steps') or [spec.get('step', {})]))
     side_w = Wd * 0.24 if side else 0
     pr -= side_w
-    ytop = y0 + 16
+    # the badge is sized to its numbers; the plot starts low enough that it never reaches the heading rule
+    d0 = endv - start['value']
+    l0 = spec.get('badge', [fmt(d0, spec.get('format', {})) if d0 < 0 else '+' + fmt(d0, spec.get('format', {})),
+                            '(%+.0f%%)' % (100.0 * d0 / start['value'])])
+    r0 = max(max(tw(t, sty(job, 12, bold=True)) for t in l0) / 2 + 9, 25)
+    ytop = y0 + max(16, r0 * 0.92 + 6 - 10)
     note = spec.get('note')
     cats = [start] + steps + [end]
     n = len(cats)

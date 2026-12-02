@@ -121,6 +121,14 @@ def draw_impact_chain(job, spec):
                 need = tot * (plot_bot - plot_top) / (plot_bot - need_y)
                 while vmax < need - 1e-6:
                     vmax += step
+        if p.get('kind') in ('tagged', 'waterfall') and any(i.get('tag') for i in items):
+            # the tallest column and its value stay under the tag row
+            top_v = tot if tot else max(i['value'] for i in items)
+            need_y = plot_top + 10 + 9 + lab_h + 2 + (lift + 14 if tot else 0)
+            if plot_bot - need_y > 10:
+                need = top_v * (plot_bot - plot_top) / (plot_bot - need_y)
+                while vmax < need - 1e-6:
+                    vmax += step
         ticks = [step * k for k in range(int(vmax / step + 1e-6) + 1)]
         tick_w = max(C.text_width(_fmt(t, f), s_ax) for t in ticks)
         ax = x0 + tick_w + 6
