@@ -659,7 +659,7 @@ def draw_pnl_bridge(job, spec):
             ww = tw(lab, s_tag) + 8
             # a thin step: its value on a plate of the step's colour just under it, clear of the links and the box
             ty_ = max(ya, yb_) + 3
-            box(job, (cxs[i] - ww / 2, ty_, ww, 14), teal, None, 'steptag')
+            box(job, (cxs[i] - ww / 2, ty_, ww, 14), teal, None, 'tag')
             T(job, lab, cxs[i], ty_ + 7, s_tag, align='c', valign='middle', key='val')
         T(job, fmt(v + ex, f), cxs[i], t_y - 4, s, align='c', valign='baseline', key='tot')
         lvl -= v + ex
@@ -692,7 +692,7 @@ def draw_pnl_bridge(job, spec):
             TL(job, W(job, lab, lw - 14 - tile / 2 - (8 if spec.get('bleed') else 0), s_row), 0 if spec.get('bleed') else 8, yc, s_row if spec.get('band', True) else s_row.but(color=band),
                align='l', valign='middle', key='rowlab')
         if icons and li < len(icons) and icons[li]:
-            icon_tile(job, lw, yc, tile, icons[li], band, 'card')   # a row label's icon card, not a data mark
+            icon_tile(job, lw, yc, tile, icons[li], band, 'tile')
 
 
 EX_PNL = dict(

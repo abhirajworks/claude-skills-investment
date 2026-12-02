@@ -348,11 +348,11 @@ def draw_era_steps(job, spec):
     for cx, cy, r, stt in discs:
         dark = stt.get('dark')
         rim = r * 0.05
-        _clipped_circle(job_, cx, cy, r + rim * 1.9, 'FFFFFF', 'stat', rect)
-        _clipped_circle(job_, cx, cy, r + rim * 1.4, red, 'stat', rect)
+        _clipped_circle(job_, cx, cy, r + rim * 1.9, 'FFFFFF', 'circle', rect)
+        _clipped_circle(job_, cx, cy, r + rim * 1.4, red, 'circle', rect)
         if dark:
-            _clipped_circle(job_, cx, cy, r + rim * 0.55, 'FFFFFF', 'stat', rect)
-        _clipped_circle(job_, cx, cy, r, darkc if dark else 'FFFFFF', 'stat', rect)
+            _clipped_circle(job_, cx, cy, r + rim * 0.55, 'FFFFFF', 'circle', rect)
+        _clipped_circle(job_, cx, cy, r, darkc if dark else 'FFFFFF', 'circle', rect)
         tc = 'FFFFFF' if dark else red
         vcx = (min(X1 - 6, cx + r) + max(X0 + 6, cx - r)) / 2
         tsz = spec.get('stat_title_size', 14 if not bleed else 15)

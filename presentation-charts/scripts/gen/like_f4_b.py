@@ -292,7 +292,7 @@ def draw_bubble_grid(job, spec):
         ls = wrap(c, hs, cwid - 3, True)
         TL(job, ls, fx0 + (j + 0.5) * cwid, hb, hs, True, '111111', 'c', 'bottom', key='col')
     if spec.get('row_header'):
-        T(job, spec['row_header'], 0, hb, hs, True, '111111', 'l', 'baseline', key='head')
+        T(job, spec['row_header'], 0, hb, hs, True, '111111', 'l', 'baseline', key='rh')
     # area scale (diameter grows with the square root of size) set so the median bubble is about one row pitch, with a floor;
     # mid-size bubbles touch down a column as on the liked page
     flat = sorted(v for r in sizes for v in r if v > 0) or [1.0]

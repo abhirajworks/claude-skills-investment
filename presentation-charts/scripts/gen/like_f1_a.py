@@ -154,7 +154,9 @@ def draw_shift_split_columns(job, spec):
     split = W_ * spec.get('split', 0.45)
     nR = len(R['categories'])
     _, bwr, _ = B.slots(split + 26, W_ - 2 - split - 26, nR, 0.38)
-    avail = H_ - hdr_h - 34 - 34
+    ncl = max(len(W(job, c, B.slots(split + 26, W_ - 2 - split - 26, nR, 0.38)[2] - 2, sz + 1)) for c in R['categories'])
+    cat_room = 12 + ncl * B.pitch(job, sz + 1)                 # the names under the columns, all their lines
+    avail = H_ - hdr_h - 34 - max(34, cat_room)
     colh = min(avail, spec.get('ratio', 5.4) * bwr)
     oy = max(0.0, (avail - colh) * 0.55)
     y_top = oy + hdr_h + 34
@@ -175,15 +177,22 @@ def draw_shift_split_columns(job, spec):
             if hh > sz * 1.4:
                 T(job, _pct(vals[k], L.get('format')), xs[i] + bw / 2, yy + (min(hh / 2, 26) if k == len(rs) - 1 else hh / 2),
                   sz, False, 'FFFFFF', key='val')
-        T(job, L['categories'][i], xs[i] + bw / 2, y_base + 16, sz + 1, False, DGREY, key='cat')
+        T(job, L['categories'][i], xs[i] + bw / 2, y_base + 8, sz + 1, False, DGREY, valign='top', key='cat')
     for i in range(nL - 1):
         a, b = tops[i], tops[i + 1]
         for k in range(1, min(len(a), len(b))):
             ln(job, [(xs[i] + bw, a[k][0] + a[k][1]), (xs[i + 1], b[k][0] + b[k][1])], '6E6E6E', 0.6, 'dash', key='link')
         ln(job, [(xs[i] + bw, y_top), (xs[i + 1], y_top)], '6E6E6E', 0.6, 'dash', key='link')
     if L.get('delta') and nL >= 2:
-        y0 = tops[-1][0]
-        T(job, L['delta'], (xs[-2] + bw + xs[-1]) / 2, y0[0] + y0[1] / 2 - 6, sz + 1, True, G_TEXT, italic=True, key='delta')
+        # the change label sits under the link between the two bottom segments, 6 pt clear of it at its widest
+        (ya, ha), (yb, hb) = tops[-2][0], tops[-1][0]
+        x_a, x_b = xs[-2] + bw, xs[-1]
+        mx = (x_a + x_b) / 2
+        my = (ya + yb) / 2
+        wd = tw(job, L['delta'], sz + 1, True)
+        slope = abs(yb - ya) / max(x_b - x_a, 1)
+        dy = B.pitch(job, sz + 1) / 2 + 8 + slope * (wd / 2 + 6)
+        T(job, L['delta'], mx, my + dy, sz + 1, True, G_TEXT, italic=True, key='delta')
     last = tops[-1]
     for k, lab in enumerate(L.get('labels', [])):
         if k < len(last):
@@ -214,7 +223,7 @@ def draw_shift_split_columns(job, spec):
             yy, hh = rs[0]
             rect(job, (xs[i] + 0.8, yy + 0.8, bw - 1.6, hh - 1.6), None, line='C8D400', lw=2.2)
         cl = W(job, R['categories'][i], pt - 2, sz + 1)
-        TL(job, cl, xs[i] + bw / 2, y_base + 16, sz + 1, False, DGREY, key='cat')
+        TL(job, cl, xs[i] + bw / 2, y_base + 8, sz + 1, False, DGREY, valign='top', key='cat')
     ln(job, [(rx0 - 10, y_base), (rx1, y_base)], 'A6A6A6', 0.75, key='base')
     for i in range(nR + 1):
         xb = rx0 + pt * i if 0 < i < nR else (rx0 - 10 if i == 0 else rx1)
