@@ -282,7 +282,15 @@ def fit_labels(slide):
 
 def fix_contrast(slide):
     """text that sits on a filled shape takes white or near-black when its own colour does not read on that fill
-    (after recolouring, a dark bar can carry text drawn for a pale one)."""
+    (after recolouring, a dark bar can carry text drawn for a pale one). Lines read on what they sit on (3 to 1);
+    a series line that must change keeps clear (delta E 12) of the other series lines."""
+    import re as _re
+    from pptx.oxml.ns import qn as _qn
+    series_ink = []
+    for sh_ in slide.shapes:
+        if _re.match(r'gen_line_(line|ser|series|s\d+|trend|curve|smooth|spline|data)', sh_.name or '') or                 _re.match(r'gen_(seg|fill)_(seg|bar|col|stack|area|band|gap|cost)', sh_.name or ''):
+            for c_ in sh_._element.iter(_qn('a:srgbClr')):
+                series_ink.append(c_.get('val'))
     from pptx.oxml.ns import qn
     filled = []
     for sh in slide.shapes:
@@ -300,6 +308,19 @@ def fix_contrast(slide):
             for c in sh._element.iter(qn('a:srgbClr')):
                 if c.getparent().getparent().tag == qn('a:ln'):
                     v = c.get('val')
+                    if _re.match(r'gen_line_(line|ser|series|s\d+|trend|curve|smooth|spline|data|gap|lead)', nm) \
+                            or C.CS.is_fixed(v):
+                        if C.CS.contrast(v, bg) >= 3.0:
+                            continue                # a series line keeps the colour that sets it apart
+                        others = [o for o in series_ink if o != v]
+                        cand = v
+                        for need in (3.0, 3.6, 4.5, 6.0, 8.0):   # readable, and still apart from the other series
+                            cand = C.CS.readable_on(v, bg, need)
+                            if all(C.CS.delta_e(cand, o) >= 12 for o in others):
+                                break
+                        c.set('val', cand)
+                        series_ink.append(cand)
+                        continue
                     if C.CS.contrast(v, bg) < 3.0 and (not C.CS.is_neutral(v) or C.CS.lum(bg) < 0.2):
                         c.set('val', C.CS.readable_on(v, bg, 3.0))      # an arrow on a dark panel, a pale line
         elif nm.startswith('gen_text') and sh.has_text_frame:

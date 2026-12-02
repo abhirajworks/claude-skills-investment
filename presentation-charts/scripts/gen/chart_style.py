@@ -270,6 +270,11 @@ def colour(h):
         return b['cache'][h]
     if is_fixed(h):                    # a colour the form took from series_colours / ordinal_colours stays
         return h
+    r_, g_, b_ = _rgb(h)
+    if max(r_, g_, b_) - min(r_, g_, b_) < 0.20 and colorsys.rgb_to_hls(r_, g_, b_)[2] < 0.35 and not is_neutral(h):
+        out = grey_at(lum(h))          # a grey with a cast (a connector, a rule): a true grey, never pink
+        b['cache'][h] = out
+        return out
     if is_neutral(h):
         out = h
     else:
@@ -301,8 +306,11 @@ def ramp(n, light=0.85, dark=0.12):
 def palette_ok(h, brand=None):
     """True when h is a grey or a shade of the brand's main or accent hue (what the checker accepts)."""
     b = brand or ACTIVE['brand']
-    if not b or is_neutral(h):
+    if not b or is_neutral(h) or is_fixed(h):
         return True
+    r_, g_, b_ = _rgb(h)
+    if max(r_, g_, b_) - min(r_, g_, b_) < 0.20 and colorsys.rgb_to_hls(r_, g_, b_)[2] < 0.35:
+        return True                    # a near-grey (the engine's neutral side)
     hh = colorsys.rgb_to_hls(*_rgb(h))[0] * 360
     for c in {b['main'], b['accent'], b.get('dark', b['main'])}:
         hc = colorsys.rgb_to_hls(*_rgb(c))[0] * 360
@@ -380,14 +388,23 @@ def series_colours(n, key=0):
     return out
 
 
-def ordinal_colours(n, dark_last=True):
-    """n colours for n ordered levels (weak to strong): one hue, light to dark, evenly apart in lightness, never
-    out of order. Registered, so the recolour pass keeps them."""
+ORDINAL_LIGHTEST = 0.46                              # about CAABEA: the lowest level is a visible tint, never near-white
+
+
+def ordinal_colours(n, dark_last=True, accent=()):
+    """n colours for n ordered levels (weak to strong): one hue, the lowest a visible tint (no lighter than about
+    CAABEA), each level evenly apart in contrast (1.5 to 1 between neighbours where the number of levels allows),
+    never out of order. accent: indexes of levels that take the brand accent instead (a top bin to point at).
+    Registered, so the recolour pass keeps them."""
     b = _brand()
-    lo, hi = 0.02, 0.86
-    out = [shift_to_lum(b['main'], hi - (hi - lo) * (i / max(n - 1, 1)) ** 0.85) for i in range(n)]
+    lo, hi = 0.015, ORDINAL_LIGHTEST
+    k = ((hi + 0.05) / (lo + 0.05)) ** (1.0 / max(n - 1, 1))   # one contrast step between neighbours
+    out = [shift_to_lum(b['main'], (hi + 0.05) / (k ** i) - 0.05) for i in range(n)]
     if not dark_last:
         out = out[::-1]
+    for i in accent:
+        if 0 <= i < n:
+            out[i] = b['accent'] if b['accent'] != b['main'] else b.get('dark', b['main'])
     _fix(out)
     return out
 
@@ -396,7 +413,7 @@ def _fix(cols):
     ACTIVE.setdefault('fixed', set()).update(c.upper() for c in cols)
 
 
-def declare(orig, kind='series', key=None):
+def declare(orig, kind='series', key=None, accent=()):
     """a form says what its colours are and what kind of scale they make. orig = its own colours in its order:
     kind 'series' (categories; key = the series that keeps the brand colour), 'ordinal' (levels, weakest first) or
     'diverging' (one side, then the middle, then the other side). They map in that order, whatever ink each carries.
@@ -406,7 +423,7 @@ def declare(orig, kind='series', key=None):
         return {}
     orig = [o.upper() for o in orig]
     if kind == 'ordinal':
-        new = ordinal_colours(len(orig))
+        new = ordinal_colours(len(orig), accent=accent)
     elif kind == 'diverging':
         new = diverging_colours(len(orig))
     else:
@@ -426,6 +443,17 @@ def readable_on(h, bg='FFFFFF', need=4.5):
     need += 0.15                                      # a little margin over the line, never exactly on it
     if contrast(h, bg) >= need:
         return h
+    r_, g_, b_ = _rgb(h)
+    if max(r_, g_, b_) - min(r_, g_, b_) < 0.20:      # a grey stays a grey: darker or lighter, never tinted
+        lo_, hi_ = (0.0, lum(h)) if lum(bg) >= 0.18 else (lum(h), 1.0)
+        for _ in range(25):
+            mid = (lo_ + hi_) / 2
+            ok = contrast(grey_at(mid), bg) >= need
+            if lum(bg) >= 0.18:
+                lo_, hi_ = (mid, hi_) if ok else (lo_, mid)
+            else:
+                lo_, hi_ = (lo_, mid) if ok else (mid, hi_)
+        return grey_at(lo_ if lum(bg) >= 0.18 else hi_)
     dark_bg = lum(bg) < 0.18
     lo, hi = (0.0, lum(h)) if not dark_bg else (lum(h), 1.0)
     for _ in range(25):
@@ -451,10 +479,10 @@ def diverging_colours(n):
     if acc != '595959' and min(abs(hm - ha), 360 - abs(hm - ha)) < 30:
         acc = '595959'                                # an accent of the same hue cannot be the other side: grey is
     half = n // 2
-    steps = [0.06 + (0.55 - 0.06) * (i / max(half - 1, 1)) for i in range(half)]       # dark at the end -> light
-    low = [shift_to_lum(acc, v) if acc != '595959' else shift_to_lum('7F7F7F', v) for v in steps]
+    steps = [0.05 + (0.34 - 0.05) * (i / max(half - 1, 1)) for i in range(half)]       # dark at the end -> mid, never pale
+    low = [shift_to_lum(acc, v) if acc != '595959' else grey_at(v) for v in steps]
     high = [shift_to_lum(b['main'], v) for v in steps][::-1]
-    out = low + (['C8C8C8'] if n % 2 else []) + high
+    out = low + ([grey_at(0.80)] if n % 2 else []) + high      # a clearly light neutral between the two sides
     _fix(out)
     return out
 
@@ -475,3 +503,31 @@ def scale_kind(labels):
         return 'diverging'
     hits = sum(any(w in l for w in ORDER_WORDS) or any(c.isdigit() for c in l) for l in low)
     return 'ordinal' if len(low) >= 3 and hits >= len(low) - 1 else 'series'
+
+
+
+def grey_at(want):
+    """the neutral grey of luminance want."""
+    lo, hi = 0.0, 1.0
+    for _ in range(30):
+        mid = (lo + hi) / 2
+        if lum(_hex(mid, mid, mid)) < want:
+            lo = mid
+        else:
+            hi = mid
+    v = (lo + hi) / 2
+    return _hex(v, v, v)
+
+
+def line_ink(over=(), key=False):
+    """a colour for a data line drawn over columns or areas: the brand's darkest shade, the accent, near-black or a
+    mid grey, whichever stands farthest (delta E) from every fill it crosses. key=True prefers the brand colours.
+    Registered, so no later step moves it onto a fill's shade."""
+    b = _brand()
+    cands = [b.get('dark', b['main']), b['accent'], '262626', '7F7F7F']
+    if not key:
+        cands = cands[2:] + cands[:2]
+    over = [o for o in over if o]
+    best = max(cands, key=lambda c: min([delta_e(c, o) for o in over] or [99]))
+    _fix([best])
+    return best
