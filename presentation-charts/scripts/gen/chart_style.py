@@ -212,7 +212,8 @@ def anchor(h):
     brightness relative to it (lighter stays lighter, darker stays darker)."""
     if ACTIVE['brand'] and h:
         ACTIVE['brand']['anchor'] = h.upper()
-        ACTIVE['brand']['cache'] = {}
+        if not ACTIVE['brand'].get('declared'):       # a form's declared colours stay
+            ACTIVE['brand']['cache'] = {}
 
 
 def spread(cols, by_order=False):
@@ -266,6 +267,8 @@ def colour(h):
     h = h.upper()
     if h in b['cache']:
         return b['cache'][h]
+    if is_fixed(h):                    # a colour the form took from series_colours / ordinal_colours stays
+        return h
     if is_neutral(h):
         out = h
     else:
@@ -320,3 +323,110 @@ def ink_for(fill, want='000000', size=10.0, bold=False):
     if contrast(want, fill) >= need:
         return want
     return 'FFFFFF' if contrast('FFFFFF', fill) >= contrast('000000', fill) else '000000'
+
+
+
+# ---------------------------------------------------------------- colours by declared order (the form's own order)
+def _lab(h):
+    def f(c):
+        return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = (f(v) for v in _rgb(h))
+    x, y, z = (0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047, 0.2126 * r + 0.7152 * g + 0.0722 * b, \
+        (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883
+
+    def k(v):
+        return v ** (1 / 3) if v > 0.008856 else 7.787 * v + 16 / 116
+    fx, fy, fz = k(x), k(y), k(z)
+    return 116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)
+
+
+def delta_e(a, b):
+    """CIE76 colour difference: under about 10 two marks read as one colour; 15 and up they stand apart."""
+    la, lb = _lab(a), _lab(b)
+    return sum((p - q) ** 2 for p, q in zip(la, lb)) ** 0.5
+
+
+MIN_DE = 15.0
+
+
+def _brand():
+    return ACTIVE['brand'] or dict(main='1F4E79', accent='C8402F', dark='0A1A29', cache={})
+
+
+def series_colours(n, key=0):
+    """n colours for n series in the form's own order: the key series is the brand's main colour; the others
+    alternate darker and lighter shades of it, then the accent and greys, each at least MIN_DE from all the others,
+    so no two series merge. Registered, so the recolour pass keeps them."""
+    b = _brand()
+    lm = lum(b['main'])
+    ladder = [lm * 0.30, 0.45, lm * 0.12 + 0.005, 0.70, (lm + 0.45) / 2, 0.85, lm * 0.6, 0.58]
+    cands = [shift_to_lum(b['main'], max(0.004, min(0.92, v))) for v in ladder]
+    if b['accent'] != b['main']:
+        cands += [b['accent'], shift_to_lum(b['accent'], 0.30), shift_to_lum(b['accent'], 0.62)]
+    cands += ['595959', 'A6A6A6', 'D0D0D0', '262626', shift_to_lum(b['main'], 0.30), shift_to_lum(b['main'], 0.78)]
+    chosen = [b['main']]
+    for c in cands:
+        if len(chosen) >= n:
+            break
+        if all(delta_e(c, q) >= MIN_DE for q in chosen):
+            chosen.append(c)
+    while len(chosen) < n:                             # more series than the brand can keep apart: reuse greys
+        chosen.append(['7F7F7F', 'BFBFBF', '404040'][len(chosen) % 3])
+    out = chosen[1:1 + key] + [chosen[0]] + chosen[1 + key:n] if key else chosen[:n]
+    _fix(out)
+    return out
+
+
+def ordinal_colours(n, dark_last=True):
+    """n colours for n ordered levels (weak to strong): one hue, light to dark, evenly apart in lightness, never
+    out of order. Registered, so the recolour pass keeps them."""
+    b = _brand()
+    lo, hi = 0.02, 0.86
+    out = [shift_to_lum(b['main'], hi - (hi - lo) * (i / max(n - 1, 1)) ** 0.85) for i in range(n)]
+    if not dark_last:
+        out = out[::-1]
+    _fix(out)
+    return out
+
+
+def _fix(cols):
+    ACTIVE.setdefault('fixed', set()).update(c.upper() for c in cols)
+
+
+def declare(orig, kind='series', key=None):
+    """a form says what its colours are: orig = its own colours in its order (series order, or levels weak to
+    strong). They map to series_colours or ordinal_colours in that order, whatever ink each carries."""
+    b = ACTIVE['brand']
+    if not b or not orig:
+        return {}
+    orig = [o.upper() for o in orig]
+    if kind == 'ordinal':
+        new = ordinal_colours(len(orig))
+    else:
+        new = series_colours(len(orig), key or 0)
+    m = dict(zip(orig, new))
+    b['cache'].update(m)
+    b['declared'] = True
+    return m
+
+
+def is_fixed(h):
+    return bool(h) and h.upper() in ACTIVE.get('fixed', set())
+
+
+def readable_on(h, bg='FFFFFF', need=4.5):
+    """h made dark (or light) enough to reach need contrast on bg, keeping its hue."""
+    need += 0.15                                      # a little margin over the line, never exactly on it
+    if contrast(h, bg) >= need:
+        return h
+    dark_bg = lum(bg) < 0.18
+    lo, hi = (0.0, lum(h)) if not dark_bg else (lum(h), 1.0)
+    for _ in range(25):
+        mid = (lo + hi) / 2
+        c = shift_to_lum(h, mid)
+        ok = contrast(c, bg) >= need
+        if dark_bg:
+            hi, lo = (mid, lo) if ok else (hi, mid)
+        else:
+            lo, hi = (mid, hi) if ok else (lo, mid)
+    return shift_to_lum(h, hi if dark_bg else lo)

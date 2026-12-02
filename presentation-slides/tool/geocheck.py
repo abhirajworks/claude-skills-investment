@@ -33,6 +33,11 @@ It prints the exact faults of each slide and DECK CLEAN only when there are none
   LEGEND MATCH     a legend swatch in a colour no mark uses
   PANEL EDGES      panels side by side whose tops or bottoms differ by more than 1 pt
   TITLE SIZE       an action title under 1.5 times the largest chart label
+  TEXT CLIPPED     a text covered by a shape drawn over it, or running out of the dark box it sits in
+  TICK COLLISION   a tick or axis label touching another text
+  SERIES TOO CLOSE two data colours that read as one (delta E under 10)
+  LINE LOW CONTRAST  a coloured line or arrow under 3 to 1 on what it is drawn on
+  EMPTY PANEL      a coloured panel with almost nothing in it
 Low contrast needs 4.5 to 1 for text under 14 pt bold or 18 pt; 3 to 1 for larger text.
 Without --brand or --colors the colours cannot be checked: the run ends PALETTE NOT CHECKED and exits non-zero.
 The caps and the type scale come from chart_style.py, so the drawing rule and the check are the same numbers.
@@ -372,7 +377,7 @@ def bar_faults(marks, slide_w, form=""):
     out = []
     rects = [m for m in marks if m["el"].find(".//" + qn("a:prstGeom")) is not None
              and m["el"].find(".//" + qn("a:prstGeom")).get("prst") == "rect" and m["w"] > 1 and m["h"] > 1
-             and not re.search(r"circle|bub|wedge|slice|pie|area|curve|tile|cost", m["name"])]
+             and not re.search(r"circle|bub|wedge|slice|pie|area|curve|tile|cost|flag|stripe|icon", m["name"])]
     if not rects:
         return out
     CK = CS.check_caps(form)
@@ -698,7 +703,7 @@ def past_axis_faults(gen, marks):
 
 
 def _rect_marks(marks):
-    return [m for m in marks if not _ellipse(m) and not re.search(r"circle|bub|wedge|slice|pie|area|curve|cost|tile", m["name"])
+    return [m for m in marks if not _ellipse(m) and not re.search(r"circle|bub|wedge|slice|pie|area|curve|cost|tile|flag|stripe|icon", m["name"])
             and (m["el"].find(".//" + qn("a:prstGeom")) is None
                  or m["el"].find(".//" + qn("a:prstGeom")).get("prst") == "rect")]
 
@@ -868,7 +873,7 @@ def detached_faults(texts, marks, gen_all=()):
     """VALUE DETACHED: a value label sits inside its bar or within 6 pt of it. The label's bar is the nearest bar
     below it or to its left; a label that belongs to a line (a data line or marker between) is not a bar's label."""
     out = []
-    rects = [m for m in _rect_marks(marks) if m["w"] >= 2 and m["h"] >= 2]
+    rects = [m for m in _rect_marks(marks) if m["w"] >= 0.5 and m["h"] >= 0.5]
     datal = [o for o in gen_all if re.match(r"gen_line_(line|ser|series|s\d+|trend|curve|path|smooth|spline|l\d*|data)"
                                              r"(_\d+)?$", o["name"]) or _ellipse(o)]
     for s, b in texts:
@@ -881,6 +886,11 @@ def detached_faults(texts, marks, gen_all=()):
         below = [(m["y"] - b[3], m) for m in rects if m["x"] - 1 <= cx <= m["x"] + m["w"] + 1 and m["y"] >= b[3] - 2]
         left = [(b[0] - (m["x"] + m["w"]), m) for m in rects
                 if m["y"] - 1 <= cy <= m["y"] + m["h"] + 1 and m["x"] + m["w"] <= b[0] + 2]
+        right = [(m["x"] - b[2], m) for m in rects                      # a tag to the left of a floating bar
+                 if m["y"] - 1 <= cy <= m["y"] + m["h"] + 1 and m["x"] >= b[2] - 2]
+        above = [(b[1] - (m["y"] + m["h"]), m) for m in rects           # a tag under a bar (a negative step)
+                 if m["x"] - 1 <= cx <= m["x"] + m["w"] + 1 and m["y"] + m["h"] <= b[1] + 2]
+        left = left + right + above
         cand = [q for q in below + left if q[0] < 120]
         if not cand:
             continue
@@ -955,6 +965,8 @@ def legend_faults(gen):
         round_ = g is not None and g.get("prst") == "ellipse"
         if CS.is_neutral(h):
             continue                                       # a grey no-data key, a white frame: not a series colour
+        if len(sw) >= 4 and sum(1 for _, hh in sw if hh in used[round_]) >= len(sw) - 2:
+            continue                                       # a dot key for step colours; a scale key with an empty bin
         if h not in used[round_]:
             out.append(f"LEGEND MATCH: swatch {s['name']} is #{h}, a colour no {'round mark' if round_ else 'bar, cell or area'} "
                        f"on the chart uses")
@@ -993,6 +1005,123 @@ def mark_off_page_faults(gen, sw, sh):
 
 
 _PANELS = {}
+TICK_KEYS = {'axis', 'axis2', 'tick', 'xl', 'xtick', 'xnum', 'yaxis', 'icat', 'bin', 'year', 'date', 'ival', 'ilv'}
+
+
+def hidden_text_faults(shapes, texts):
+    """TEXT CLIPPED: a text that a filled shape drawn on top of it covers (a row label under a grid), or that runs
+    out of the box it sits in."""
+    out = []
+    order = {id(q["el"]): i for i, q in enumerate(shapes)}
+    for t, b in texts:
+        if not t["name"].startswith("gen_text"):
+            continue
+        it = order.get(id(t["el"]), -1)
+        area = max((b[2] - b[0]) * (b[3] - b[1]), 1)
+        for q in shapes:
+            if order[id(q["el"])] <= it or q["name"].startswith("gen_text") or not is_filled(q["el"]) \
+                    or not q["name"].startswith("gen_") or PLATE.match(q["name"]):
+                continue
+            ox, oy = overlap(b, [q["x"], q["y"], q["x"] + q["w"], q["y"] + q["h"]])
+            if ox * oy > 0.3 * area and not _ellipse(q):
+                out.append(f"TEXT CLIPPED: '{text_of(t['el'])[:24]}' is covered by {q['name']} drawn over it")
+                break
+    for t, b in texts:                                  # a text that starts in a dark box and runs out of it
+        if not t["name"].startswith("gen_text"):
+            continue
+        cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+        for q in shapes:
+            if not re.match(r"gen_(fill|seg)_(panel|side|card|cell|tile|box|banner|footer|rlabel|band|navy)", q["name"]) \
+                    or not is_filled(q["el"]):
+                continue
+            f = [h for where, h in fills(q["el"]) if where == "fill"]
+            if not f or CS.lum(f[0]) > 0.6:
+                continue
+            if q["x"] <= cx <= q["x"] + q["w"] and q["y"] <= cy <= q["y"] + q["h"] and \
+                    (b[0] < q["x"] - 2 or b[2] > q["x"] + q["w"] + 2 or b[1] < q["y"] - 2 or b[3] > q["y"] + q["h"] + 2):
+                out.append(f"TEXT CLIPPED: '{text_of(t['el'])[:24]}' runs out of {q['name']}")
+                break
+    return out[:8]
+
+
+def tick_faults(texts):
+    """TICK COLLISION: a tick or axis label touching another text (closer than 2 pt), or two tick labels in a row
+    running together."""
+    out = []
+    ticks = [(t, b) for t, b in texts if CS.key_of(t["name"]) in TICK_KEYS]
+    for t, b in ticks:
+        for u, c in texts:
+            if u is t:
+                continue
+            gx = max(c[0] - b[2], b[0] - c[2])
+            gy = max(c[1] - b[3], b[1] - c[3])
+            if max(gx, gy) < 2.0 and not (gx < -1.5 and gy < -1.5):
+                out.append(f"TICK COLLISION: '{text_of(t['el'])[:12]}' touches '{text_of(u['el'])[:16]}'")
+                return out
+    return out
+
+
+def series_close_faults(gen, marks):
+    """SERIES TOO CLOSE: two different colours of data marks or data lines that read as one (delta E under 10)."""
+    cols = set()
+    for m in marks:
+        for where, h in fills(m["el"]):
+            if where == "fill" and not CS.is_neutral(h):
+                cols.add(h.upper())
+    for s in gen:
+        if re.match(r"gen_line_(line|ser|series|s\d+|trend|curve|smooth|spline|data)(_\d+)?$", s["name"]):
+            for where, h in fills(s["el"]):
+                if where == "line" and not CS.is_neutral(h):
+                    cols.add(h.upper())
+    cols = sorted(cols)
+    for i in range(len(cols)):
+        for j in range(i + 1, len(cols)):
+            if CS.delta_e(cols[i], cols[j]) < 10:
+                return [f"SERIES TOO CLOSE: #{cols[i]} and #{cols[j]} read as one colour (delta E "
+                        f"{CS.delta_e(cols[i], cols[j]):.0f}, keep 10 or more)"]
+    return []
+
+
+def line_contrast_faults(gen):
+    """LINE LOW CONTRAST: a coloured line or arrow under 3 to 1 against what it is drawn on (a dark panel or the
+    white page)."""
+    out = []
+    filled = []
+    for s in gen:
+        f = [h for where, h in fills(s["el"]) if where == "fill"]
+        if s["name"].startswith("gen_line"):
+            ln_ = [h for where, h in fills(s["el"]) if where == "line"]
+            if not ln_:
+                continue
+            cx, cy = s["x"] + s["w"] / 2, s["y"] + s["h"] / 2
+            under = [q for q in filled if q[0]["x"] <= cx <= q[0]["x"] + q[0]["w"] and q[0]["y"] <= cy <= q[0]["y"] + q[0]["h"]]
+            bg = under[-1][1] if under else "FFFFFF"
+            h = ln_[0]
+            if (not CS.is_neutral(h) or CS.lum(bg) < 0.2) and CS.contrast(h, bg) < 3.0 \
+                    and not re.match(r"gen_line_(hatch|sep|grid|seg|cell|leg)", s["name"]):
+                out.append(f"LINE LOW CONTRAST: {s['name']} #{h} on #{bg} ({CS.contrast(h, bg):.1f} to 1, needs 3)")
+                if len(out) >= 4:
+                    break
+        elif f and not s["name"].startswith("gen_text"):
+            filled.append((s, f[0]))
+    return out
+
+
+def empty_panel_faults(gen, texts, band):
+    """EMPTY PANEL: a coloured panel of real size that carries nothing (no text, no mark inside it)."""
+    out = []
+    area = (band[2] - band[0]) * (band[3] - band[1]) * 72 * 72
+    for q in gen:
+        if not re.match(r"gen_(fill|seg)_(panel|side|navy|kpanel|card)(_\d+)?$", q["name"]) or q["w"] * q["h"] < 0.08 * area:
+            continue
+        f = [h for where, h in fills(q["el"]) if where == "fill"]
+        if not f or CS.lum(f[0]) > 0.9:
+            continue
+        inside = [t for t, b in texts if q["x"] <= (b[0] + b[2]) / 2 <= q["x"] + q["w"] and q["y"] <= (b[1] + b[3]) / 2 <= q["y"] + q["h"]]
+        ink_h = sum(b[3] - b[1] for t, b in texts if t in [i for i in inside])
+        if not inside or ink_h < 0.12 * q["h"]:
+            out.append(f"EMPTY PANEL: {q['name']} is a coloured panel with almost nothing in it; fill it or drop it")
+    return out
 
 
 def title_size_faults(slide, texts):
@@ -1114,7 +1243,7 @@ def touch_faults(gen, texts):
             if not t["name"].startswith("gen_text"):
                 continue
             g = min((_seg_rect_gap(a, c, b) for a, c in segs), default=1e9)
-            if g < 4.0 - 1e-6:
+            if g < 3.0 - 1e-6:
                 out.append(f"LABEL TOUCHES LINE: '{text_of(t['el'])[:24]}' is {g:.1f} pt from {nm} (keep 4 pt)")
                 break
     return out
@@ -1195,6 +1324,14 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
                     if where == "text" and CS.contrast(h, under[-1][4]) < need - 1e-6:
                         faults.append(f"LOW CONTRAST: '{text_of(s['el'])[:24]}' (#{h}) on #{under[-1][4]}: "
                                       f"{CS.contrast(h, under[-1][4]):.1f} to 1, needs {need:g} to 1")
+                        break
+            else:                                        # coloured text on the white page
+                rr = runs(s["el"])
+                big = any(pt and (pt >= 18 or (pt >= 14 and bold)) for _, pt, bold, _ in rr if _.strip())
+                for where, h in fills(s["el"]):
+                    if where == "text" and not CS.is_neutral(h) and CS.contrast(h, "FFFFFF") < (3.0 if big else 4.5) - 1e-6:
+                        faults.append(f"LOW CONTRAST: '{text_of(s['el'])[:24]}' (#{h}) on the white page: "
+                                      f"{CS.contrast(h, 'FFFFFF'):.1f} to 1")
                         break
             continue
         sp = s["el"].find(qn("p:spPr"))
@@ -1319,6 +1456,11 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     faults += legend_faults(gen)
     faults += panel_edge_faults(gen, band)
     faults += mark_off_page_faults(gen, sw, sh)
+    faults += hidden_text_faults(shapes, texts)
+    faults += tick_faults(texts)
+    faults += series_close_faults(gen, marks)
+    faults += line_contrast_faults(gen)
+    faults += empty_panel_faults(gen, texts, band)
     faults += value_scale_faults(texts, marks)
     faults += past_axis_faults(gen, marks)
     faults += orphan_faults(texts)

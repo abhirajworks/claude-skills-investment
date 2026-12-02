@@ -137,9 +137,40 @@ def recolour(slide, kind=''):
                     order.append(v)
     C.CS.anchor(max(area, key=area.get) if area else None)
     big = [h for h in order if area[h] > 0.004 * max(area.values())] if area else []
-    if len(big) >= 3:
+    # the form's declared order: a form that called chart_style.declare (or took series_colours / ordinal_colours)
+    # is kept as it is; else the legend gives the order (series, or levels when its colours step light to dark)
+    legend = []
+    for sh in slide.shapes:
+        if _re.match(r'gen_(fill|seg)_(leg|legend|lg|key)(_\d+)?$', sh.name or ''):
+            sf = sh._element.find(qn('p:spPr') + '/' + qn('a:solidFill') + '/' + qn('a:srgbClr'))
+            if sf is not None and not C.CS.is_neutral(sf.get('val')) and not C.CS.is_fixed(sf.get('val')):
+                legend.append((sh.top, sh.left, sf.get('val').upper()))
+    seen, lorder = set(), []
+    for _, _, h in sorted(legend, key=lambda q: (round(q[0] / 12700 / 6), q[1])):
+        if h not in seen:
+            seen.add(h)
+            lorder.append(h)
+    if C.CS.ACTIVE['brand'].get('declared'):
+        pass
+    elif len(lorder) >= 2:
+        ls = [C.CS.lum(h) for h in lorder]
+        steps = [b_ - a_ for a_, b_ in zip(ls, ls[1:])]
+        ordinal = len(lorder) >= 3 and (all(d > 0.015 for d in steps) or all(d < -0.015 for d in steps))
+        if ordinal:                                   # levels: one hue, light to dark, in the legend's direction
+            C.CS.declare(lorder if steps[0] < 0 else lorder[::-1], 'ordinal')
+        else:                                         # series: the one with most ink keeps the brand colour
+            key = max(range(len(lorder)), key=lambda i: area.get(lorder[i], 0))
+            C.CS.declare(lorder, 'series', key)
+        rest = [h for h in big if h not in lorder]
+        if rest:
+            C.CS.declare(lorder + rest, 'series', max(range(len(lorder)), key=lambda i: area.get(lorder[i], 0)))
+    elif len(big) >= 3:
         # series stacked bottom to top go dark to light in drawing order; any other scale keeps its brightness order
         C.CS.spread(big, by_order=any(k in kind for k in ('stack', 'column', 'braces', 'area', 'breakout')))
+        got = [C.CS.colour(h) for h in big]
+        close = any(C.CS.delta_e(a_, b_) < C.CS.MIN_DE for i, a_ in enumerate(got) for b_ in got[i + 1:])
+        if close and not any(k in kind for k in ('heat', 'grid', 'table', 'map')):
+            C.CS.declare(big, 'series', big.index(max(big, key=lambda h: area.get(h, 0))))
     for sh in slide.shapes:
         if not (sh.name or '').startswith('gen_'):
             continue
@@ -216,10 +247,27 @@ def fix_contrast(slide):
             sf = sh._element.find(qn('p:spPr') + '/' + qn('a:solidFill') + '/' + qn('a:srgbClr'))
             if sf is not None:
                 filled.append((sh.left, sh.top, sh.left + sh.width, sh.top + sh.height, sf.get('val'), sh))
+        elif nm.startswith('gen_line') and C.CS.ACTIVE['scale']:
+            cx, cy = sh.left + sh.width / 2, sh.top + sh.height / 2
+            under = [f for f in filled if f[0] <= cx <= f[2] and f[1] <= cy <= f[3] and f[5] is not sh]
+            bg = under[-1][4] if under else 'FFFFFF'
+            for c in sh._element.iter(qn('a:srgbClr')):
+                if c.getparent().getparent().tag == qn('a:ln'):
+                    v = c.get('val')
+                    if C.CS.contrast(v, bg) < 3.0 and (not C.CS.is_neutral(v) or C.CS.lum(bg) < 0.2):
+                        c.set('val', C.CS.readable_on(v, bg, 3.0))      # an arrow on a dark panel, a pale line
         elif nm.startswith('gen_text') and sh.has_text_frame:
             cx, cy = sh.left + sh.width / 2, sh.top + sh.height / 2
             under = [f for f in filled if f[0] <= cx <= f[2] and f[1] <= cy <= f[3]]
             if not under:
+                if C.CS.ACTIVE['scale']:                # coloured text on the white page reads at 4.5 to 1
+                    for c in sh._element.iter(qn('a:srgbClr')):
+                        rp = c.getparent().getparent()
+                        if c.getparent().tag == qn('a:solidFill') and rp.tag == qn('a:rPr') \
+                                and not C.CS.is_neutral(c.get('val')):
+                            z = int(rp.get('sz', '1000')) / 100.0
+                            need = 3.0 if (z >= 18 or (z >= 14 and rp.get('b') in ('1', 'true'))) else 4.5
+                            c.set('val', C.CS.readable_on(c.get('val'), 'FFFFFF', need))
                 continue
             fill = under[-1][4]
             for c in sh._element.iter(qn('a:srgbClr')):
@@ -269,6 +317,9 @@ def build_deck(specs, out, wide=False, box_in=None):
                 else:
                     shp._element.getparent().remove(shp._element)
         C.CS.KIND['name'] = spec['type']
+        if C.CS.ACTIVE['brand']:                  # each slide starts with no declared colours
+            C.CS.ACTIVE['brand'].update(cache={}, declared=False)
+        C.CS.ACTIVE['fixed'] = set()
         n0 = len(sl.shapes)
         K.DRAW[spec['type']](C.Job(slide=sl, box_emu=C.chart_box(chart), chart=chart, page=page), spec)
         for shp in list(sl.shapes)[n0:]:       # the form's name travels with its shapes, for the checker's caps
@@ -366,6 +417,10 @@ def main(argv):
         print(__doc__); return 2
     build_deck(specs, out, wide='--narrow' not in argv, box_in=box_in)
     print('wrote', out, '|', len(specs), 'slides')
+    if '--render' in argv:                      # pictures first, so a failing check still leaves them
+        pngs = render_any(out, os.path.splitext(out)[0], wide='--narrow' not in argv)
+        print('rendered %d png -> %s' % (len(pngs), os.path.splitext(out)[0]))
+        argv = [a for a in argv if a != '--render']
     if '--check' in argv:
         gc = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), 'presentation-slides', 'tool')
         sys.path.insert(0, gc)
