@@ -359,11 +359,13 @@ def series_colours(n, key=0):
     so no two series merge. Registered, so the recolour pass keeps them."""
     b = _brand()
     lm = lum(b['main'])
-    ladder = [lm * 0.30, 0.45, lm * 0.12 + 0.005, 0.70, (lm + 0.45) / 2, 0.85, lm * 0.6, 0.58]
-    cands = [shift_to_lum(b['main'], max(0.004, min(0.92, v))) for v in ladder]
-    if b['accent'] != b['main']:
-        cands += [b['accent'], shift_to_lum(b['accent'], 0.30), shift_to_lum(b['accent'], 0.62)]
-    cands += ['595959', 'A6A6A6', 'D0D0D0', '262626', shift_to_lum(b['main'], 0.30), shift_to_lum(b['main'], 0.78)]
+    sm = lambda v: shift_to_lum(b['main'], max(0.004, min(0.92, v)))
+    acc = b['accent'] if b['accent'] != b['main'] else None
+    # brand main, then a dark shade, a grey, the accent family, then light and dark shades in turn
+    cands = [sm(lm * 0.30), 'A6A6A6']
+    if acc:
+        cands += [acc if delta_e(acc, b['main']) >= MIN_DE else shift_to_lum(acc, 0.30), shift_to_lum(acc, 0.62)]
+    cands += [sm(0.70), '595959', sm(0.45), sm(lm * 0.12 + 0.005), sm(0.85), 'D0D0D0', sm(0.58), '262626', sm(0.30)]
     chosen = [b['main']]
     for c in cands:
         if len(chosen) >= n:
@@ -394,14 +396,18 @@ def _fix(cols):
 
 
 def declare(orig, kind='series', key=None):
-    """a form says what its colours are: orig = its own colours in its order (series order, or levels weak to
-    strong). They map to series_colours or ordinal_colours in that order, whatever ink each carries."""
+    """a form says what its colours are and what kind of scale they make. orig = its own colours in its order:
+    kind 'series' (categories; key = the series that keeps the brand colour), 'ordinal' (levels, weakest first) or
+    'diverging' (one side, then the middle, then the other side). They map in that order, whatever ink each carries.
+    Forms call this; when a form does not, extra_make reads the legend's words (scale_kind)."""
     b = ACTIVE['brand']
     if not b or not orig:
         return {}
     orig = [o.upper() for o in orig]
     if kind == 'ordinal':
         new = ordinal_colours(len(orig))
+    elif kind == 'diverging':
+        new = diverging_colours(len(orig))
     else:
         new = series_colours(len(orig), key or 0)
     m = dict(zip(orig, new))
@@ -430,3 +436,37 @@ def readable_on(h, bg='FFFFFF', need=4.5):
         else:
             lo, hi = (mid, hi) if ok else (lo, mid)
     return shift_to_lum(h, hi if dark_bg else lo)
+
+
+
+def diverging_colours(n):
+    """n levels from one side to the other (against ... neutral ... in favour): the low side in the accent family,
+    the high side in the brand colour, both darkest at the ends, and a clear grey neutral in the middle when n is
+    odd. Registered, so the recolour pass keeps them."""
+    b = _brand()
+    acc = b['accent'] if b['accent'] != b['main'] else '595959'
+    half = n // 2
+    steps = [0.06 + (0.55 - 0.06) * (i / max(half - 1, 1)) for i in range(half)]       # dark at the end -> light
+    low = [shift_to_lum(acc, v) if acc != '595959' else shift_to_lum('7F7F7F', v) for v in steps]
+    high = [shift_to_lum(b['main'], v) for v in steps][::-1]
+    out = low + (['C8C8C8'] if n % 2 else []) + high
+    _fix(out)
+    return out
+
+
+ORDER_WORDS = ('low', 'high', 'weak', 'strong', 'less', 'more', 'least', 'most', 'none', 'some', 'never', 'always',
+               'small', 'large', 'little', 'few', 'many', 'band', 'quartile', 'tier', 'level', 'below', 'above',
+               'not given', 'partial', 'full', 'lowest', 'highest', 'top', 'bottom', 'mid', '<', '>', 'up to', 'over')
+DIVERGING_WORDS = ('against', 'in favour', 'in favor', 'oppose', 'support', 'negative', 'positive', 'decline',
+                   'increase', 'disagree', 'agree', 'worse', 'better', 'loss', 'gain')
+
+
+def scale_kind(labels):
+    """'diverging', 'ordinal' or 'series' from a legend's words: two opposite sides read diverging; order words
+    or numbers on most labels read ordinal; anything else is a set of categories."""
+    low = [str(l).lower() for l in labels]
+    if sum(any(w in l for w in DIVERGING_WORDS) for l in low) >= 2 and any('neutral' in l or 'mixed' in l for l in low) \
+            or sum(any(w in l for w in DIVERGING_WORDS) for l in low) >= 3:
+        return 'diverging'
+    hits = sum(any(w in l for w in ORDER_WORDS) or any(c.isdigit() for c in l) for l in low)
+    return 'ordinal' if len(low) >= 3 and hits >= len(low) - 1 else 'series'

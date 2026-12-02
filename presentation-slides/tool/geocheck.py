@@ -38,6 +38,8 @@ It prints the exact faults of each slide and DECK CLEAN only when there are none
   SERIES TOO CLOSE two data colours that read as one (delta E under 10)
   LINE LOW CONTRAST  a coloured line or arrow under 3 to 1 on what it is drawn on
   EMPTY PANEL      a coloured panel with almost nothing in it
+  ORDINAL NOT MONOTONIC  a legend of ordered levels whose colours do not step light to dark
+  CATEGORIES TOO CLOSE   two category colours of a legend that read as one
 Low contrast needs 4.5 to 1 for text under 14 pt bold or 18 pt; 3 to 1 for larger text.
 Without --brand or --colors the colours cannot be checked: the run ends PALETTE NOT CHECKED and exits non-zero.
 The caps and the type scale come from chart_style.py, so the drawing rule and the check are the same numbers.
@@ -295,10 +297,19 @@ def seg_hits_rect(a, b, r):
     return t1 - t0 > 1e-6
 
 
+_POLY = {}
+
+
 def _poly(m):
-    """the outline of a freeform mark (an area) as points, or None."""
-    segs = segments(m) if m["el"].find(".//" + qn("a:custGeom")) is not None else []
-    return [a for a, b in segs] if len(segs) >= 3 else None
+    """the outline of a freeform mark (an area) as points, or None (read once per shape)."""
+    k = id(m["el"])
+    if k not in _POLY:
+        segs = segments(m) if m["el"].find(".//" + qn("a:custGeom")) is not None else []
+        pts = [a for a, b in segs] if len(segs) >= 3 else None
+        if pts and len(pts) > 400:                         # a long outline (a country): every k-th point is enough
+            pts = pts[::max(1, len(pts) // 400)]
+        _POLY[k] = pts
+    return _POLY[k]
 
 
 def _inside_poly(pt, poly):
@@ -326,11 +337,13 @@ def mark_has(pt, m, pad=2.0):
 
 
 def seg_hits_mark(a, b, m, pad=2.0):
-    """does the segment a-b run into the mark's real shape?"""
+    """does the segment a-b run into the mark's real shape? (boxes first: a segment that misses the box misses)"""
+    if max(a[0], b[0]) < m["x"] or min(a[0], b[0]) > m["x"] + m["w"] or max(a[1], b[1]) < m["y"]             or min(a[1], b[1]) > m["y"] + m["h"]:
+        return False
     g = m["el"].find(".//" + qn("a:prstGeom"))
     if (g is not None and g.get("prst") == "rect") or (g is None and not _poly(m)):
         return seg_hits_rect(a, b, shrink([m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]], pad))
-    n = max(4, int(((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2) ** 0.5 / 2))
+    n = min(60, max(4, int(((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2) ** 0.5 / 2)))   # capped samples
     return any(mark_has((a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n), m, pad) for k in range(n + 1))
 
 
@@ -1031,9 +1044,10 @@ def hidden_text_faults(shapes, texts):
             continue
         cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
         for q in shapes:
-            if not re.match(r"gen_(fill|seg)_(panel|side|card|cell|tile|box|banner|footer|rlabel|band|navy)", q["name"]) \
-                    or not is_filled(q["el"]):
-                continue
+            if not q["name"].startswith(("gen_fill", "gen_seg")) or not is_filled(q["el"]) or q is t \
+                    or MARK.match(q["name"]) or PLATE.match(q["name"]) or _ellipse(q) \
+                    or q["w"] * q["h"] < 2 * (b[2] - b[0]) * (b[3] - b[1]):
+                continue                                  # any box of any key big enough to hold the text
             f = [h for where, h in fills(q["el"]) if where == "fill"]
             if not f or CS.lum(f[0]) > 0.6:
                 continue
@@ -1104,6 +1118,45 @@ def line_contrast_faults(gen):
                     break
         elif f and not s["name"].startswith("gen_text"):
             filled.append((s, f[0]))
+    return out
+
+
+def scale_kind_faults(gen, texts):
+    """ORDINAL NOT MONOTONIC: a legend whose words give an order (low to high, weak to strong, bands of numbers)
+    must step steadily in lightness. CATEGORIES TOO CLOSE: two swatches of a category legend that read as one."""
+    sw = []
+    for s in gen:
+        if re.match(r"gen_(fill|seg)_(leg|legend|lg|key)(_\d+)?$", s["name"]):
+            f = [h.upper() for where, h in fills(s["el"]) if where == "fill"]
+            if f:
+                sw.append((s, f[0]))
+    if len(sw) < 3:
+        return []
+    sw.sort(key=lambda q: (round(q[0]["y"] / 6), q[0]["x"]))
+    labels = []
+    for s, h in sw:
+        near = [(b[0], text_of(t["el"])) for t, b in texts if abs((b[1] + b[3]) / 2 - (s["y"] + s["h"] / 2)) < 12
+                and 0 <= b[0] - s["x"] < 220]
+        labels.append(min(near)[1] if near else "")
+    seen, rows = set(), []
+    for (s, h), l in zip(sw, labels):
+        if h not in seen:
+            seen.add(h)
+            rows.append((h, l))
+    kind = CS.scale_kind([l for h, l in rows]) if any(l for h, l in rows) else "series"
+    out = []
+    ls = [CS.lum(h) for h, l in rows]
+    if kind == "ordinal" and len(rows) >= 3:
+        steps = [b - a for a, b in zip(ls, ls[1:])]
+        if not (all(d > 0.005 for d in steps) or all(d < -0.005 for d in steps)):
+            out.append("ORDINAL NOT MONOTONIC: the legend names ordered levels but its colours do not step light to "
+                       "dark in that order")
+    if kind == "series":
+        hs = [h for h, l in rows if not CS.is_neutral(h)]
+        for i in range(len(hs)):
+            for j in range(i + 1, len(hs)):
+                if CS.delta_e(hs[i], hs[j]) < 10:
+                    return out + [f"CATEGORIES TOO CLOSE: legend colours #{hs[i]} and #{hs[j]} read as one"]
     return out
 
 
@@ -1250,7 +1303,12 @@ def touch_faults(gen, texts):
 
 
 # ------------------------------------------------------------------------------------------------ one slide
+CHECK_SECONDS = 90                                       # one slide never holds a build up longer than this
+
+
 def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
+    import time as _time
+    t_end = _time.time() + CHECK_SECONDS
     faults = []
     shapes = flatten(slide.shapes._spTree)
     gen = [s for s in shapes if s["name"].startswith("gen_")]
@@ -1344,6 +1402,9 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         f = [h for where, h in fills(m["el"]) if where == "fill"]
         return BACKGROUND.match(m["name"]) and f and CS.lum(f[0]) > 0.6
     for s, b in texts:
+        if _time.time() > t_end:
+            faults.append(f"CHECK STOPPED: the slide is too complex to check in {CHECK_SECONDS} s; simplify it")
+            break
         if not s["name"].startswith("gen_text"):
             continue
         for m, r in mrect:
@@ -1367,6 +1428,10 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
                 break
     # LINE ON MARK (annotations only), LINE ON TEXT (every line: an axis through a label is as broken as an arrow)
     for s in gen:
+        if _time.time() > t_end:
+            if not any(f.startswith("CHECK STOPPED") for f in faults):
+                faults.append(f"CHECK STOPPED: the slide is too complex to check in {CHECK_SECONDS} s; simplify it")
+            break
         nm = s["name"]
         if not nm.startswith("gen_line_") or re.match(r"gen_line_(sep|hatch|glyph|icon|seg|map|coast|dot|land|border|"
                                                      r"shade|pattern)", nm):
@@ -1461,6 +1526,7 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     faults += series_close_faults(gen, marks)
     faults += line_contrast_faults(gen)
     faults += empty_panel_faults(gen, texts, band)
+    faults += scale_kind_faults(gen, texts)
     faults += value_scale_faults(texts, marks)
     faults += past_axis_faults(gen, marks)
     faults += orphan_faults(texts)

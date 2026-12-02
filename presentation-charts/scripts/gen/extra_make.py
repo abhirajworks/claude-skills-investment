@@ -145,19 +145,31 @@ def recolour(slide, kind=''):
             sf = sh._element.find(qn('p:spPr') + '/' + qn('a:solidFill') + '/' + qn('a:srgbClr'))
             if sf is not None and not C.CS.is_neutral(sf.get('val')) and not C.CS.is_fixed(sf.get('val')):
                 legend.append((sh.top, sh.left, sf.get('val').upper()))
-    seen, lorder = set(), []
-    for _, _, h in sorted(legend, key=lambda q: (round(q[0] / 12700 / 6), q[1])):
+    seen, lorder, labels = set(), [], []
+    texts = [sh for sh in slide.shapes if (sh.name or '').startswith('gen_text') and sh.has_text_frame]
+    for top, left, h in sorted(legend, key=lambda q: (round(q[0] / 12700 / 6), q[1])):
         if h not in seen:
             seen.add(h)
             lorder.append(h)
+            near = [x for x in texts if abs((x.top + x.height / 2) - top) < 12 * 12700 and 0 <= x.left - left < 220 * 12700]
+            labels.append(min(near, key=lambda x: x.left).text_frame.text if near else '')
     if C.CS.ACTIVE['brand'].get('declared'):
         pass
     elif len(lorder) >= 2:
         ls = [C.CS.lum(h) for h in lorder]
         steps = [b_ - a_ for a_, b_ in zip(ls, ls[1:])]
-        ordinal = len(lorder) >= 3 and (all(d > 0.015 for d in steps) or all(d < -0.015 for d in steps))
-        if ordinal:                                   # levels: one hue, light to dark, in the legend's direction
-            C.CS.declare(lorder if steps[0] < 0 else lorder[::-1], 'ordinal')
+        kind_ = C.CS.scale_kind(labels) if any(labels) else 'series'
+        if kind_ == 'series' and len(lorder) >= 3 and (all(d > 0.015 for d in steps) or all(d < -0.015 for d in steps)):
+            kind_ = 'ordinal'                           # no words, but the form drew a light-to-dark ramp
+        if kind_ == 'diverging':                        # two sides and a neutral, in the legend's order
+            C.CS.declare(lorder, 'diverging')
+        elif kind_ == 'ordinal':                        # levels: one hue, lightest = lowest, in the legend's order
+            rising = any(w in (labels[0] or '').lower() for w in ('low', 'weak', 'none', 'little', 'not', 'few', 'least', '<'))
+            if not rising and labels[0]:
+                rising = not any(w in (labels[0] or '').lower() for w in ('high', 'strong', 'most', 'top', '>'))
+            if not any(labels):
+                rising = steps[0] < 0
+            C.CS.declare(lorder if rising else lorder[::-1], 'ordinal')
         else:                                         # series: the one with most ink keeps the brand colour
             key = max(range(len(lorder)), key=lambda i: area.get(lorder[i], 0))
             C.CS.declare(lorder, 'series', key)
