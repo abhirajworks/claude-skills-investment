@@ -61,7 +61,8 @@ def digest(*paths_or_text):
     return h.hexdigest()
 
 
-FRAME_STYLES = ("photo", "navy", "chevron", "diagonal", "split", "band", "card")    # how the cover and dividers carry their photo
+FRAME_STYLES = ("photo",)    # the photo fills the page; panels, boxes, washes and half-photo styles are retired
+FRAME_FAULTS = []             # photo faults found while drawing the frame pages (under 4K, no plain area)
 TEMPLATE_COVER = False     # True: the cover is the brand template's own title slide, filled but not redrawn
 KEEP_LOGO = False          # True: the logo and pictures of the template layout are put back on top of every frame page
 
@@ -190,265 +191,144 @@ def furniture(plan, dividers, brand, out, base):
     when = plan.get("date") or dt.date.today().strftime("%B %Y")
     style = plan.get("frame_style", "photo")
     if style not in FRAME_STYLES:
-        die(f"frame_style must be one of {', '.join(FRAME_STYLES)}")
-    contents_style = plan.get("contents_style", "tracker" if style == "navy" else "list")
-    divider_style = plan.get("divider_style", "frame")
+        print(f"note: frame_style '{style}' is retired (a panel, box or wash on the photo breaks the deck rules); "
+              f"using 'photo'")
+        style = "photo"
     conf = plan.get("confidential", "Strictly private and confidential")
+    INKD = "1E1C1F"                                  # near-black for words on a light photo
+    LEFT = K.L                                       # one left edge for cover, openers and content slides
+
+    def plain_side(path):
+        """(side, text colour, busyness) of a photo as the slide crops it: the side (left or right half, middle
+        rows) with the fewest edges takes the words; white on a dark area, near-black on a light one."""
+        try:
+            from PIL import Image, ImageFilter, ImageStat
+            im = Image.open(path).convert("L")
+            iw, ih = im.size
+            box_r = 13.333 / 7.5
+            if iw / ih > box_r:
+                cw = ih * box_r
+                im = im.crop((int((iw - cw) / 2), 0, int((iw + cw) / 2), ih))
+            else:
+                chh = iw / box_r
+                top = (ih - chh) * 0.3
+                im = im.crop((0, int(top), iw, int(top + chh)))
+            im = im.resize((480, 270))
+            edges = im.filter(ImageFilter.FIND_EDGES)
+            out = {}
+            for side, (x0, x1) in (("left", (0, 260)), ("right", (220, 480))):
+                reg = (x0, 60, x1, 250)
+                busy = ImageStat.Stat(edges.crop(reg)).mean[0]
+                light = ImageStat.Stat(im.crop(reg)).mean[0]
+                out[side] = (busy, light)
+            side = min(out, key=lambda k: out[k][0])
+            busy, light = out[side]
+            return side, (INKD if light > 150 else WHITE), busy
+        except Exception:
+            return "left", WHITE, 0.0
+
+    def need_4k(path):
+        """a cover, opener or closing photo must be 3840 px or more on its long edge (never upscaled)."""
+        try:
+            from PIL import Image
+            w_, h_ = Image.open(path).size
+        except Exception:
+            return
+        if max(w_, h_) < 3840:
+            FRAME_FAULTS.append(f"PHOTO UNDER 4K: {os.path.basename(path)} is {w_} x {h_} px; use a photo of 3840 px "
+                                f"or more on its long edge")
+
+    def frame_text(s, pic, blocks):
+        """the words of a frame page on the photo's plainest side. blocks: [(text, pt, bold, serif, height)]."""
+        side, col, busy = plain_side(pic) if pic else ("left", WHITE, 0.0)
+        if pic and busy > 22:
+            FRAME_FAULTS.append(f"PHOTO BUSY: {os.path.basename(pic)} has no plain area for the words "
+                                f"(edge level {busy:.0f}); choose a photo with an empty side")
+        w = 6.4
+        x = LEFT if side == "left" else 13.333 - LEFT - w
+        al = PP_ALIGN.LEFT if side == "left" else PP_ALIGN.RIGHT
+        total = sum(q[4] for q in blocks)
+        y = max(1.4, (7.5 - total) / 2 + 0.4)
+        for text, pt, bold, serif, h in blocks:
+            if text:
+                words(s, x, y, w, h, text, pt, color=col, bold=bold, serif=serif, floor=pt, align=al,
+                      anchor=MSO_ANCHOR.TOP)
+            y += h
+        return col
 
     def draw_cover(s, title, sub, closing=False):
-        """The cover, or the closing page that mirrors it."""
+        """The cover, or the closing page that mirrors it: the photo fills the slide, sharp, with no wash and no box;
+        the title, subtitle, then the name and date together, on the photo's plainest side."""
         clear(s)
         pic = ph("closing" if closing and photos.get("closing") else "cover")
-        st = style if pic else "photo"
-        small = (lambda c: None) if closing else (lambda c: (words(s, 0.72, 6.55, 6, 0.4, conf, 11, color=c),))
-        if st == "photo":
-            if pic:
-                picture(s, pic, 0, 0, 13.333, 7.5)
-                veil(s, 0, 0, 13.333, 7.5, [(0, 88), (45, 62), (100, 8)])
-            else:
-                K.shape(s, MSO_SHAPE.RECTANGLE, 0, 0, 13.333, 7.5, fill=K.NAVY)
-            if plan.get("brand_line"):
-                words(s, 0.7, 0.55, 6, 0.4, plan["brand_line"], 13, bold=True)
-            words(s, 0.7, 2.0, 7.6, 2.6, title, 48, serif=True, anchor=MSO_ANCHOR.BOTTOM, floor=30)
-            if sub:
-                words(s, 0.72, 4.75, 7.2, 1.0, sub, 18, floor=13)
-            small(WHITE)
-            words(s, 8.6, 6.5, 4.1, 0.45, when, 14, bold=True, align=PP_ALIGN.RIGHT)
-        elif st == "navy":
-            # a navy field, the title on the left, the picture on the right fading into the navy
-            K.shape(s, MSO_SHAPE.RECTANGLE, 0, 0, 13.333, 7.5, fill=K.NAVY)
-            picture(s, pic, 5.6, 0, 7.733, 7.5)
-            veil(s, 5.6, 0, 7.733, 7.5, [(0, 100), (30, 70), (65, 15), (100, 0)])
-            if plan.get("brand_line"):
-                words(s, 0.7, 0.55, 6, 0.4, plan["brand_line"], 13, bold=True)
-            words(s, 0.7, 1.7, 6.6, 2.7, title, 46, serif=True, anchor=MSO_ANCHOR.BOTTOM, floor=28)
-            if sub:
-                words(s, 0.72, 4.6, 6.0, 1.0, sub, 17, alpha=85, floor=12)
-            words(s, 0.72, 5.9, 6, 0.4, when, 13, bold=True)
-            small(WHITE)
-        elif st == "chevron":
-            # a full photo, a large see-through arrow pointing right, the title centred in it
+        if pic:
+            need_4k(pic)
             picture(s, pic, 0, 0, 13.333, 7.5)
-            veil(s, 0, 0, 13.333, 7.5, [(0, 25), (100, 25)])
-            poly(s, [(1.0, -0.01), (7.6, -0.01), (11.4, 3.75), (7.6, 7.51), (1.0, 7.51), (4.8, 3.75)], K.NAVY, 62, "Arrow")
-            if plan.get("brand_line"):
-                words(s, 0.6, 0.45, 6, 0.4, plan["brand_line"], 13, bold=True)
-            words(s, 3.2, 2.2, 6.6, 1.9, title, 40, serif=True, anchor=MSO_ANCHOR.BOTTOM, align=PP_ALIGN.CENTER, floor=26)
-            if sub:
-                words(s, 3.6, 4.2, 5.8, 1.0, sub, 16, alpha=85, align=PP_ALIGN.CENTER, floor=12)
-            words(s, 3.6, 5.3, 5.8, 0.4, when, 13, bold=True, align=PP_ALIGN.CENTER)
-            small(WHITE)
-        elif st == "diagonal":
-            # a colour panel with a slanted edge over a full photo, a lighter stripe beside the edge
-            picture(s, pic, 0, 0, 13.333, 7.5)
-            poly(s, [(0, 0), (7.0, 0), (5.0, 7.5), (0, 7.5)], K.BLUE, 92, "Panel")
-            poly(s, [(7.25, 0), (7.7, 0), (5.7, 7.5), (5.25, 7.5)], K.MID, 70, "Stripe")
-            if plan.get("brand_line"):
-                words(s, 0.7, 0.6, 5, 0.4, plan["brand_line"], 13, bold=True)
-            words(s, 0.7, 1.9, 5.2, 2.6, title, 40, serif=True, anchor=MSO_ANCHOR.BOTTOM, floor=26)
-            if sub:
-                words(s, 0.72, 4.65, 4.6, 1.1, sub, 16, alpha=90, floor=12)
-            words(s, 0.72, 6.0, 4.2, 0.4, when, 13, bold=True)
-            small(WHITE)
-        elif st == "split":
-            picture(s, pic, 6.2, 0, 7.133, 7.5)
-            K.shape(s, MSO_SHAPE.RECTANGLE, 6.2, 0, 0.08, 7.5, fill=K.BLUE)
-            if plan.get("brand_line"):
-                words(s, 0.7, 0.6, 5, 0.4, plan["brand_line"], 13, color=K.BLUE, bold=True)
-            words(s, 0.7, 1.6, 5.2, 2.9, title, 44, color=K.NAVY, serif=True, anchor=MSO_ANCHOR.BOTTOM, floor=28)
-            K.shape(s, MSO_SHAPE.RECTANGLE, 0.72, 4.7, 1.0, 0.05, fill=K.BLUE)
-            if sub:
-                words(s, 0.72, 4.9, 5.1, 1.2, sub, 17, color=K.GREY, floor=12)
-            words(s, 0.72, 6.2, 5, 0.4, when, 13, color=K.NAVY, bold=True)
-            small(K.GREY)
-        elif st == "band":
-            picture(s, pic, 0, 0, 13.333, 4.3)
-            veil(s, 0, 0, 13.333, 4.3, [(0, 35), (100, 5)])
-            if plan.get("brand_line"):
-                words(s, 0.7, 0.5, 6, 0.4, plan["brand_line"], 13, bold=True)
-            words(s, 0.7, 4.55, 9.5, 1.5, title, 44, color=K.NAVY, serif=True, floor=28)
-            if sub:
-                words(s, 0.72, 5.75, 9.0, 0.8, sub, 17, color=K.GREY, floor=12)
-            small(K.GREY)
-            words(s, 8.6, 6.7, 4.1, 0.4, when, 13, color=K.NAVY, bold=True, align=PP_ALIGN.RIGHT)
-        else:  # card
-            picture(s, pic, 0, 0, 13.333, 7.5)
-            K.shape(s, MSO_SHAPE.RECTANGLE, 0.7, 0.9, 6.0, 5.7, fill=WHITE)
-            K.shape(s, MSO_SHAPE.RECTANGLE, 0.7, 0.9, 6.0, 0.08, fill=K.BLUE)
-            if plan.get("brand_line"):
-                words(s, 1.15, 1.3, 5, 0.4, plan["brand_line"], 12, color=K.BLUE, bold=True)
-            words(s, 1.15, 1.8, 5.1, 2.6, title, 40, color=K.NAVY, serif=True, anchor=MSO_ANCHOR.BOTTOM, floor=26)
-            if sub:
-                words(s, 1.17, 4.55, 5.0, 1.1, sub, 16, color=K.GREY, floor=12)
-            words(s, 1.17, 5.85, 5, 0.4, when, 13, color=K.NAVY, bold=True)
-            words(s, 1.17, 6.15, 5, 0.35, conf, 11, color=K.GREY)
+        else:
+            K.shape(s, MSO_SHAPE.RECTANGLE, 0, 0, 13.333, 7.5, fill="FFFFFF")
+        name_date = " | ".join(x for x in (plan.get("brand_line"), when) if x) if not closing else ""
+        col = WHITE if pic else INKD
+        blocks = [(title, 44, True, True, 1.7), (sub, 18, False, False, 0.9), (name_date, 13, True, False, 0.45)]
+        if not closing:
+            blocks.append((conf, 11, False, False, 0.4))
+        if pic:
+            frame_text(s, pic, blocks)
+        else:
+            y = 2.3
+            for text, pt, bold, serif, h in blocks:
+                if text:
+                    words(s, LEFT, y, 8.5, h, text, pt, color=col, bold=bold, serif=serif, floor=pt)
+                y += h
 
     if not plan.get("template_cover", TEMPLATE_COVER):
         draw_cover(slides[0], plan["title"], plan.get("subtitle", ""))
     i = 1
 
-    def section_list(s, x, y, w, lit, on_photo):
-        """The running list of sections, the current one lit."""
-        row = min(0.6, 4.4 / max(1, len(sections)))
-        for k, (n, name, _) in enumerate(sections):
-            yy = y + k * row
-            on = k == lit
-            if on:
-                K.shape(s, MSO_SHAPE.RECTANGLE, x, yy + 0.08, 0.06, row - 0.16, fill=WHITE if on_photo else K.BLUE)
-            col = WHITE if on_photo else (K.NAVY if on else K.GREY)
-            words(s, x + 0.2, yy, 0.6, row, n, 15 if on else 13, color=col, bold=on, anchor=MSO_ANCHOR.MIDDLE,
-                  alpha=None if on else (70 if on_photo else None))
-            words(s, x + 0.75, yy, w - 0.75, row, name, 15 if on else 13, color=col, bold=on, anchor=MSO_ANCHOR.MIDDLE,
-                  alpha=None if on else (70 if on_photo else None))
-
-    def tracker_page(s, lit, d=None):
-        """A dark page with 'Contents' running up the left side and the sections across the page as large serif
-        numbers over a rule; on a divider the current section is lit, and its question and answer sit below."""
-        clear(s)
-        K.shape(s, MSO_SHAPE.RECTANGLE, 0, 0, 13.333, 7.5, fill=K.NAVY)
-        K.shape(s, MSO_SHAPE.RECTANGLE, 0, 0, 1.55, 7.5, fill=WHITE)
-        tb = words(s, -2.35, 3.2, 6.5, 1.1, plan.get("agenda_title", "Contents"), 60, color=K.NAVY, serif=True,
-                   bold=True, anchor=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER, floor=40)
-        tb.rotation = 270
-        x0, x1 = 2.1, 12.85
-        cw = (x1 - x0) / max(1, len(sections))
-        for k, (n, name, ans) in enumerate(sections):
-            x = x0 + k * cw
-            on = k == lit
-            words(s, x, 1.6, cw - 0.2, 1.0, n or str(k + 1), 44, color=(K.MID if on else WHITE), serif=True,
-                  bold=on, alpha=None if (on or lit is None) else 45, floor=28)
-            K.shape(s, MSO_SHAPE.RECTANGLE, x + 0.04, 2.75, cw - 0.3, 0.07 if on else 0.03,
-                    fill=K.MID if on else WHITE)
-            words(s, x, 2.95, cw - 0.25, 1.6, name, 16, color=WHITE, bold=on,
-                  alpha=None if (on or lit is None) else 55, floor=11)
-            if lit is None and ans:
-                words(s, x, 4.15, cw - 0.3, 2.2, ans, 12, color=WHITE, alpha=70, floor=10)
-        if d is not None:
-            words(s, 2.1, 4.75, 4, 0.4, f"PART {sections[lit][0] or lit + 1}", 13, color=K.MID, bold=True)
-            words(s, 2.1, 5.15, 10.6, 0.9, d.get("question") or sections[lit][1], 28, serif=True, floor=18)
-            if sections[lit][2]:
-                words(s, 2.1, 6.05, 10.6, 0.9, sections[lit][2], 16, alpha=85, floor=11)
-
-    # ---- contents
+    # ---- contents: a white page, the sections in rows (number, name, answer); no photo strip, no labels
     if plan.get("agenda", True) and dividers:
         s = slides[i]
         i += 1
-        if contents_style == "tracker":
-            tracker_page(s, None)
-        else:
-            clear(s)
-            strip = ph(photos.get("strip") or photos.get("cover"))
-            words(s, 0.6, 0.45, 8, 0.8, plan.get("agenda_title", "Contents"), 34, color=K.NAVY, serif=True)
-            top, bottom = 1.55, (5.45 if strip else 6.85)
-            row = (bottom - top) / max(1, len(sections))
-            for k, (n, name, ans) in enumerate(sections):
-                y = top + k * row
-                K.shape(s, MSO_SHAPE.RECTANGLE, 0.6, y, 12.13, 0.015, fill=K.LGREY)
-                words(s, 0.6, y + 0.08, 1.3, row - 0.12, n, 34 if row > 0.9 else 26, color=K.BLUE, serif=True, floor=18)
-                words(s, 2.0, y + 0.16, 3.9, row - 0.2, name, 19, color=K.NAVY, bold=True, floor=12)
-                if ans:
-                    words(s, 6.1, y + 0.18, 6.6, row - 0.22, ans, 14, color=K.GREY, floor=11)
-            if strip:
-                picture(s, strip, 0, 5.75, 13.333, 1.75)
+        clear(s)
+        words(s, LEFT, 0.45, 8, 0.8, plan.get("agenda_title", "Contents"), 32, color=K.NAVY, serif=True, floor=32)
+        K.shape(s, MSO_SHAPE.RECTANGLE, LEFT, 1.25, 13.333 - 2 * LEFT, 0.012, fill=K.LGREY)
+        top, bottom = 1.55, 6.85
+        row = (bottom - top) / max(1, len(sections))
+        for k, (n, name, ans) in enumerate(sections):
+            y = top + k * row
+            if k:
+                K.shape(s, MSO_SHAPE.RECTANGLE, LEFT, y, 13.333 - 2 * LEFT, 0.01, fill=K.LGREY)
+            pt_n = 30 if row > 0.9 else 24
+            words(s, LEFT, y + 0.08, 1.3, row - 0.12, n, pt_n, color=K.NAVY, serif=True, floor=pt_n)
+            words(s, LEFT + 1.45, y + 0.16, 3.9, row - 0.2, name, 18, color=K.NAVY, bold=True, floor=18)
+            if ans:
+                words(s, LEFT + 5.6, y + 0.18, 13.333 - 2 * LEFT - 5.6, row - 0.22, ans, 13, color=K.INK, floor=13)
 
-    def stats_box(s, x, y, w, stats):
-        """Three big numbers in a dark box over the photo, each with its line."""
-        h = 1.55
-        K.shape(s, MSO_SHAPE.RECTANGLE, x, y, w, h, fill="000000")
-        cw = w / len(stats)
-        for j, (v, lab) in enumerate(stats):
-            words(s, x + j * cw + 0.2, y + 0.12, cw - 0.3, 0.6, v, 26, bold=True, floor=16)
-            words(s, x + j * cw + 0.2, y + 0.72, cw - 0.3, 0.75, lab, 12, alpha=85, floor=10)
-            if j:
-                K.shape(s, MSO_SHAPE.RECTANGLE, x + j * cw, y + 0.2, 0.01, h - 0.4, fill="7F7F7F")
-
-    # ---- dividers
+    # ---- dividers: the photo fills the slide; the big section number, the question and the answer on its
+    # plainest side; no PART label (the number says it), no box, no running list
     for k, d in enumerate(dividers):
         s = slides[i]
         i += 1
-        if divider_style == "tracker":
-            tracker_page(s, k, d)
-            continue
         clear(s)
         n, name, ans = sections[k]
         pic = ph(d.get("photo"))
-        word = d.get("word") or name
-        big = 110 if len(word) <= 12 else 80
         q = d.get("question") or name
         stats = d.get("stats")
-        st = style if pic else "photo"
-        if st == "photo":
-            if pic:
-                picture(s, pic, 0, 0, 13.333, 7.5)
-                veil(s, 0, 0, 13.333, 7.5, [(0, 86), (55, 70), (100, 55)])
-            else:
-                K.shape(s, MSO_SHAPE.RECTANGLE, 0, 0, 13.333, 7.5, fill=K.NAVY)
-            words(s, 0.45, 0.25, 12.4, 2.2, word, big, serif=True, alpha=38, floor=48)
-            words(s, 0.72, 3.55, 4, 0.4, f"PART {n or k + 1}", 13, bold=True)
-            words(s, 0.7, 3.95, 7.6, 1.3, q, 30, serif=True, floor=20)
-            if ans:
-                words(s, 0.72, 5.3, 7.4, 1.3, ans, 17, alpha=88, floor=12)
-            if stats:
-                stats_box(s, 6.9, 5.55, 6.0, stats)
-            else:
-                section_list(s, 9.3, 3.55, 3.6, k, True)
-        elif st == "navy":
-            K.shape(s, MSO_SHAPE.RECTANGLE, 0, 0, 13.333, 7.5, fill=K.NAVY)
-            picture(s, pic, 5.6, 0, 7.733, 7.5)
-            veil(s, 5.6, 0, 7.733, 7.5, [(0, 100), (30, 70), (65, 15), (100, 0)])
-            words(s, 0.55, 0.3, 5.5, 2.0, n or str(k + 1), 110, color=K.MID, serif=True, floor=60)
-            words(s, 0.72, 2.75, 4, 0.4, f"PART {n or k + 1}", 13, bold=True)
-            words(s, 0.7, 3.15, 6.0, 1.6, q, 32, serif=True, floor=20)
-            if ans:
-                words(s, 0.72, 4.85, 5.8, 1.3, ans, 16, alpha=85, floor=12)
-            if stats:
-                stats_box(s, 0.7, 5.75, 6.2, stats)
-        elif st == "chevron":
+        if pic:
+            need_4k(pic)
             picture(s, pic, 0, 0, 13.333, 7.5)
-            veil(s, 0, 0, 13.333, 7.5, [(0, 25), (100, 25)])
-            poly(s, [(1.0, -0.01), (7.6, -0.01), (11.4, 3.75), (7.6, 7.51), (1.0, 7.51), (4.8, 3.75)], K.NAVY, 62, "Arrow")
-            words(s, 3.6, 1.7, 5.8, 0.4, f"PART {n or k + 1}", 14, bold=True, align=PP_ALIGN.CENTER)
-            words(s, 3.0, 2.15, 7.0, 1.7, q, 34, serif=True, anchor=MSO_ANCHOR.MIDDLE, align=PP_ALIGN.CENTER, floor=20)
-            if ans:
-                words(s, 3.6, 4.0, 5.8, 1.3, ans, 15, alpha=85, align=PP_ALIGN.CENTER, floor=11)
-            if stats:
-                stats_box(s, 3.4, 5.55, 6.5, stats)
-        elif st == "diagonal":
-            picture(s, pic, 0, 0, 13.333, 7.5)
-            poly(s, [(0, 0), (7.0, 0), (5.0, 7.5), (0, 7.5)], K.BLUE, 92, "Panel")
-            poly(s, [(7.25, 0), (7.7, 0), (5.7, 7.5), (5.25, 7.5)], K.MID, 70, "Stripe")
-            words(s, 0.7, 2.2, 5.0, 0.8, f"/ PART {n or k + 1}", 30, bold=True, floor=18)
-            words(s, 0.7, 3.05, 4.8, 1.5, q, 28, serif=True, floor=18)
-            if ans:
-                words(s, 0.72, 4.6, 4.3, 1.5, ans, 15, alpha=90, floor=11)
-        elif st == "split":
-            picture(s, pic, 6.2, 0, 7.133, 7.5)
-            K.shape(s, MSO_SHAPE.RECTANGLE, 6.2, 0, 0.08, 7.5, fill=K.BLUE)
-            words(s, 0.55, 0.3, 5.6, 2.0, n or str(k + 1), 120, color=K.PALE2, serif=True, floor=60)
-            words(s, 0.72, 2.55, 4, 0.4, f"PART {n or k + 1}", 13, color=K.BLUE, bold=True)
-            words(s, 0.7, 2.95, 5.2, 1.6, q, 30, color=K.NAVY, serif=True, floor=20)
-            if ans:
-                words(s, 0.72, 4.55, 5.1, 1.2, ans, 16, color=K.INK, floor=12)
-            if len(sections) <= 3:                   # a longer list would crowd the white half
-                section_list(s, 0.72, 5.75, 5.2, k, False)
-        elif st == "band":
-            picture(s, pic, 0, 0, 13.333, 4.3)
-            veil(s, 0, 0, 13.333, 4.3, [(0, 70), (60, 35), (100, 15)])
-            words(s, 0.45, 1.75, 12.4, 2.4, word, big, serif=True, alpha=85, floor=48)
-            words(s, 0.72, 4.55, 4, 0.4, f"PART {n or k + 1}", 13, color=K.BLUE, bold=True)
-            words(s, 0.7, 4.95, 8.0, 1.0, q, 28, color=K.NAVY, serif=True, floor=18)
-            if ans:
-                words(s, 0.72, 5.95, 8.0, 1.0, ans, 15, color=K.INK, floor=11)
-            section_list(s, 9.4, 4.6, 3.5, k, False)
-        else:  # card
-            picture(s, pic, 0, 0, 13.333, 7.5)
-            K.shape(s, MSO_SHAPE.RECTANGLE, 0.7, 0.9, 6.0, 5.7, fill=WHITE)
-            K.shape(s, MSO_SHAPE.RECTANGLE, 0.7, 0.9, 6.0, 0.08, fill=K.BLUE)
-            words(s, 1.1, 1.15, 5.2, 1.6, word, 60 if len(word) <= 10 else 44, color=K.PALE2, serif=True, floor=32)
-            words(s, 1.17, 2.85, 4, 0.4, f"PART {n or k + 1}", 13, color=K.BLUE, bold=True)
-            words(s, 1.15, 3.25, 5.1, 1.5, q, 28, color=K.NAVY, serif=True, floor=18)
-            if ans:
-                words(s, 1.17, 4.8, 5.0, 1.5, ans, 15, color=K.INK, floor=11)
+        else:
+            K.shape(s, MSO_SHAPE.RECTANGLE, 0, 0, 13.333, 7.5, fill="FFFFFF")
+        blocks = [(n or str(k + 1), 96, False, True, 1.6), (q, 30, False, True, 1.3), (ans, 17, False, False, 1.2)]
+        if stats:
+            blocks.append(("   ".join(f"{v} {lab}" for v, lab in stats), 15, True, False, 0.6))
+        if pic:
+            frame_text(s, pic, blocks)
+        else:
+            y = 1.5
+            for text, pt, bold, serif, h in blocks:
+                if text:
+                    words(s, LEFT, y, 8.5, h, text, pt, color=K.NAVY if serif else INKD, bold=bold, serif=serif, floor=pt)
+                y += h
 
     # ---- closing page: a thank-you page that mirrors the cover
     if plan.get("thank_you"):
@@ -459,7 +339,7 @@ def furniture(plan, dividers, brand, out, base):
     if plan.get("disclaimer"):
         s = slides[i]
         clear(s)
-        words(s, 0.6, 2.9, 3.9, 1.2, "Disclaimer", 40, color=K.NAVY, serif=True, anchor=MSO_ANCHOR.MIDDLE, floor=28)
+        words(s, K.L, 2.9, 3.9, 1.2, "Disclaimer", 40, color=K.NAVY, serif=True, anchor=MSO_ANCHOR.MIDDLE, floor=40)
         K.shape(s, MSO_SHAPE.RECTANGLE, 4.55, 1.0, 0.02, 5.5, fill=K.LGREY)
         K.text(s, 5.0, 1.0, 7.7, 5.5, [(p, 1, False) for p in plan["disclaimer"].split("\n") if p.strip()],
                pt=12, color=K.INK, anchor=MSO_ANCHOR.MIDDLE, floor=10)
@@ -642,6 +522,116 @@ def native_chart(s, it, brand, base, work, band):
             if not (shp.name or "").startswith("gen_") and shp.top < Inches(1.2) and shp.left < Inches(panel_l)                     and shp.left + shp.width > Inches(panel_l - 0.25):
                 shp.width = Inches(panel_l - 0.25) - shp.left
     return panel_l, []
+
+
+def lighten_panels(path):
+    """No large dark panels on content slides: a chart page's own panel (insight, statement or side panel, 10% of
+    the slide or more, dark) takes a pale solid tint of its hue (no gradient), and the words, rules and icons on it
+    turn dark so they read. Bars, marks and every other shape stay exactly as drawn."""
+    import re as _re
+    from pptx import Presentation
+    from pptx.oxml.ns import qn
+    from lxml import etree
+    sys.path.insert(0, gen_dir())
+    import chart_style as CS
+    prs = Presentation(path)
+    area = prs.slide_width * prs.slide_height
+    for s in prs.slides:
+        panels = []
+        for sh in s.shapes:
+            if not _re.match(r"gen_(fill|seg)_(panel|side|navy|kpanel|field|statement)(_\d+)?$", sh.name or "")                     or sh.width * sh.height < 0.10 * area:
+                continue
+            spPr = sh._element.spPr
+            c = spPr.find(".//" + qn("a:srgbClr"))
+            if c is None or CS.lum(c.get("val")) > 0.30:
+                continue
+            for tag in ("a:solidFill", "a:gradFill"):
+                for old in spPr.findall(qn(tag)):
+                    spPr.remove(old)
+            sf = etree.Element(qn("a:solidFill"))
+            etree.SubElement(sf, qn("a:srgbClr"), val=CS.shift_to_lum(c.get("val"), 0.88))
+            geom = spPr.find(qn("a:prstGeom"))
+            if geom is None:
+                geom = spPr.find(qn("a:custGeom"))
+            geom.addnext(sf)
+            panels.append(sh)
+        for p_ in panels:
+            for sh in s.shapes:
+                if sh is p_ or not (sh.name or "").startswith("gen_"):
+                    continue
+                cx, cy = sh.left + sh.width / 2, sh.top + sh.height / 2
+                if not (p_.left <= cx <= p_.left + p_.width and p_.top <= cy <= p_.top + p_.height):
+                    continue
+                small = sh.width * sh.height < 0.02 * area
+                for c in sh._element.iter(qn("a:srgbClr")):
+                    holder = c.getparent().getparent().tag
+                    if CS.lum(c.get("val")) <= 0.35:
+                        continue
+                    if holder == qn("a:rPr"):                        # light words drawn for the dark panel
+                        c.set("val", "1E1C1F")
+                    elif holder == qn("a:ln") or small:              # its rules and small icons
+                        c.set("val", "595959")
+    prs.save(path)
+
+
+TITLE_TOP, TITLE_H, RULE_GAP = 0.28, 0.86, 0.05      # one title height on every content slide, a rule under it
+
+
+def house_rules(path, kinds):
+    """The deck-wide rules on the assembled file, slide by slide (kinds: 'cover', 'agenda', 'divider', 'form',
+    'chart', 'closing', 'disclaimer' per slide):
+    - every content slide's title sits at one height and one left edge, with one thin rule under it (no shadow);
+    - no letter spacing anywhere; 'Rs' and currency signs stay with their numbers (a non-breaking space);
+    - the source line sits on the page number's baseline, and a shape that would cover the page number stops
+      above it."""
+    import re as _re
+    from pptx import Presentation
+    from pptx.util import Inches, Emu
+    from pptx.oxml.ns import qn
+    from pptx.enum.shapes import MSO_SHAPE
+    import kit as K
+    prs = Presentation(path)
+    for s, kind in zip(prs.slides, kinds):
+        for r in s._element.iter(qn("a:rPr"), qn("a:defRPr"), qn("a:endParaRPr")):
+            if r.get("spc"):
+                del r.attrib["spc"]
+        for t in s._element.iter(qn("a:t")):
+            if t.text and _re.search(r"(Rs\.?|US\$|\$|€|£|₹) (?=\d)", t.text):
+                t.text = _re.sub(r"(Rs\.?|US\$|\$|€|£|₹) (?=\d)", "\\1\u00a0", t.text)
+        if kind not in ("form", "chart"):
+            continue
+        title = next((sh for sh in s.shapes if sh.is_placeholder and sh.placeholder_format.type == 1), None)
+        if title is not None:
+            right = title.left + title.width
+            title.left, title.top, title.height = Inches(K.L), Inches(TITLE_TOP), Inches(TITLE_H)
+            title.width = max(Inches(4), right - Inches(K.L))
+            if not any((sh.name or "") == "Title rule" for sh in s.shapes):
+                ln = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(K.L), Inches(TITLE_TOP + TITLE_H + RULE_GAP),
+                                        title.width, Inches(0.012))
+                ln.fill.solid()
+                ln.fill.fore_color.rgb = K.rgb(K.LGREY)
+                ln.line.fill.background()
+                ln.shadow.inherit = False
+                ln.name = "Title rule"
+        num = next((sh for sh in s.shapes if sh.is_placeholder and sh.placeholder_format.type == 13), None)
+        if num is None:
+            for sh in s.slide_layout.placeholders:
+                if sh.placeholder_format.type == 13:
+                    num = sh
+        if num is not None:
+            for sh in s.shapes:                       # the source line on the page number's baseline
+                if sh.has_text_frame and sh.text_frame.text.strip().lower().startswith("source"):
+                    sh.top, sh.height = num.top, num.height
+            for sh in s.shapes:                       # nothing covers the page number
+                if sh is num or sh.is_placeholder or not (sh.name or "").startswith(("gen_", "Photo")):
+                    continue
+                if sh.left < num.left + num.width and sh.left + sh.width > num.left and sh.top < num.top + num.height \
+                        and sh.top + sh.height > num.top:
+                    if sh.top < num.top:                 # a panel running down past it stops above it
+                        sh.height = max(Emu(0), num.top - Inches(0.04) - sh.top)
+                    else:                                # a line or mark inside its strip moves up above it
+                        sh.top = num.top - Inches(0.04) - sh.height
+    prs.save(path)
 
 
 def chart_pages(plan, items, brand, out, base):
@@ -1156,10 +1146,7 @@ def frames_options(plan, dividers, brand, base, work):
         font = ImageFont.truetype("arial.ttf", 22)
     except Exception:
         font = ImageFont.load_default()
-    names = {"photo": "Full photo with a dark wash", "navy": "Navy field, picture fading in from the right",
-             "chevron": "Full photo with a see-through arrow", "diagonal": "Colour panel with a slanted edge over a photo",
-             "split": "White half and photo half",
-             "band": "Photo band over a white page", "card": "White card on a full photo"}
+    names = {"photo": "Full photo, sharp, the words on its plainest side"}
     for r, (letter, style, pngs) in enumerate(rows):
         y = pad + r * (h + head + pad)
         dr.text((pad, y + 8), f"{letter}   {names[style]}   (frame_style: {style})", fill=(11, 34, 57), font=font)
@@ -1217,7 +1204,8 @@ def main():
     charts = [s for s in slides if "chart" in s or "spec" in s]
     chartfile = os.path.join(work, "_build", "charts.pptx")
     chart_faults = chart_pages(plan, charts, a.brand, chartfile, base) if charts else []
-    if charts:                                       # the page furniture (title, tracker) in the brand's colours
+    if charts:                                       # no large dark panels on content slides, then the brand
+        lighten_panels(chartfile)                    # big dark panels go pale; bars, marks and charts stay as drawn
         from rebrand import rebrand_pptx
         rebrand_pptx(chartfile, a.brand)
     c_i = 0
@@ -1264,6 +1252,8 @@ def main():
         order.append((furn, d_i + 1))
         report.append(dict(slide=n, kind="disclaimer", title="Disclaimer", status="CLEAN"))
     count = assemble(order, out)
+    kinds = ["cover"] + [x["kind"] for x in report if x["kind"] != "frame"]
+    house_rules(out, kinds)
 
     # picture of every slide, one PDF, and the overview sheet
     r = subprocess.run([sys.executable, os.path.join(HERE, "render_check.py"), "--pptx", out, "--dpi", "80"],
@@ -1295,6 +1285,17 @@ def main():
             if g:
                 x.setdefault("faults", []).extend(g)
                 x["status"] = "NOT CLEAN"
+    from geocheck import house_faults               # the 'Never do these' rules a script can see, deck-wide
+    hf = house_faults(_P(out), kinds)
+    for x in report:
+        if x["slide"] in hf:
+            x.setdefault("faults", []).extend(hf[x["slide"]])
+            x["status"] = "NOT CLEAN"
+    if hf.get(1):
+        FRAME_FAULTS.extend(hf[1])
+    if FRAME_FAULTS:                                 # photo faults on the cover, openers or closing page
+        report.insert(0, dict(slide=1, kind="frame", title="cover, openers, closing", status="NOT CLEAN",
+                              faults=list(dict.fromkeys(FRAME_FAULTS))))
     json.dump(dict(deck=out, slides=report, warnings=warn), open(os.path.splitext(out)[0] + "_report.json", "w",
               encoding="utf-8"), indent=1, ensure_ascii=False)
 

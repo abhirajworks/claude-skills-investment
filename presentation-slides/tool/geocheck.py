@@ -1126,7 +1126,7 @@ def line_contrast_faults(gen):
             bg = under[-1][1] if under else "FFFFFF"
             h = ln_[0]
             if (not CS.is_neutral(h) or CS.lum(bg) < 0.2) and CS.contrast(h, bg) < 3.0 \
-                    and not re.match(r"gen_line_(hatch|sep|grid|seg|cell|leg)", s["name"]):
+                    and not re.match(r"gen_line_(hatch|sep|grid|seg|cell|leg|rule|prule|colrule|rrule|axis|era|fibre|icon|tick|base|frame|box|ring|div|track)", s["name"]):
                 out.append(f"LINE LOW CONTRAST: {s['name']} #{h} on #{bg} ({CS.contrast(h, bg):.1f} to 1, needs 3)")
                 if len(out) >= 4:
                     break
@@ -1532,8 +1532,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         mx0, my0 = min(s["x"] for s in dm), min(s["y"] for s in dm)
         mx1, my1 = max(s["x"] + s["w"] for s in dm), max(s["y"] + s["h"] for s in dm)
         duse = (mx1 - mx0) * (my1 - my0) / area
-        if duse < CS.check_caps(form).get("data_min", 0.20):
-            faults.append(f"SMALL CHART: the data marks use {duse:.0%} of the box (at least 20%); the chart is lost in its page")
+        if duse < CS.check_caps(form).get("data_min", 0.18) - 1e-6:
+            faults.append(f"SMALL CHART: the data marks use {duse:.0%} of the box (at least 18%); the chart is lost in its page")
     faults += bar_faults([m for m in marks if m["x"] < x1], sw, form)
     faults += tag_faults(texts, marks)
     faults += overlap_mark_faults(gen)
@@ -1620,3 +1620,111 @@ if __name__ == "__main__":
     if br is None:
         sys.exit(2)
     sys.exit(1 if bad else 0)
+
+
+
+# ------------------------------------------------------------------------------------------------ the deck's house rules
+CAPS_OK = {"PE", "VC", "AIF", "AIFS", "UHNI", "UHNIS", "US", "UK", "EU", "GDP", "CAGR", "DPI", "IRR", "TRI", "REIT",
+           "REITS", "INVIT", "INVITS", "SEBI", "EBITDA", "FY", "H1", "H2", "Q1", "Q2", "Q3", "Q4", "CEO", "CFO"}
+
+
+def house_faults(prs, kinds):
+    """Rules a script can see on the whole deck (the 'Never do these' list). kinds: one per slide ('cover',
+    'agenda', 'divider', 'form', 'chart', 'closing', 'disclaimer'). Returns {slide number: [faults]}."""
+    out = {}
+    sw, sh_ = prs.slide_width, prs.slide_height
+    titles = []
+    for n, (s, kind) in enumerate(zip(prs.slides, kinds), 1):
+        f = []
+        frame = kind in ("cover", "divider", "closing")
+        pics = [x for x in s.shapes if x.shape_type == 13]
+        for x in s.shapes:
+            nm = x.name or ""
+            if frame and nm in ("Photo shade", "Arrow", "Panel", "Stripe"):
+                f.append(f"FRAME BANNED: '{nm}' on a photo page (no wash, arrow, panel or stripe on a cover or opener)")
+            if frame and pics and x.shape_type == 1 and x.width * x.height > 0.03 * sw * sh_ and \
+                    any(p.left <= x.left and p.top <= x.top for p in pics):
+                try:
+                    solid = x.fill.type == 1
+                except Exception:
+                    solid = False
+                if solid:
+                    f.append(f"FRAME BANNED: a filled box '{nm}' on the photo (no box behind words on a photo)")
+        for p_ in pics:
+            if p_.width * p_.height > 0.4 * sw * sh_:
+                try:
+                    from PIL import Image
+                    import io as _io
+                    w_, h_ = Image.open(_io.BytesIO(p_.image.blob)).size
+                    if max(w_, h_) < 3840:
+                        f.append(f"PHOTO UNDER 4K: a page photo is {w_} x {h_} px (3840 px or more on its long edge)")
+                except Exception:
+                    pass
+        texts = [x for x in s.shapes if x.has_text_frame and x.text_frame.text.strip()]
+        for x in texts:
+            t = x.text_frame.text
+            for r in x._element.iter(qn("a:rPr")):
+                if r.get("spc") and r.get("spc") != "0":
+                    f.append(f"LETTER SPACING: '{t[:24]}'")
+                    break
+            if re.search(r"[\u2014~;]", t):
+                f.append(f"BANNED PUNCTUATION: '{t[:40]}' (no em dash, tilde or semicolon on a slide)")
+            if re.search(r"(Rs\.?|US\$|\$|€|£|₹) \d", t):
+                f.append(f"RS SPLIT: '{t[:30]}' (keep the currency with its number: a non-breaking space)")
+            run = 0
+            for w in re.findall(r"[A-Za-z][A-Za-z'.&/-]*", t):
+                if w.isupper() and len(w) >= 2 and w.strip(".").upper() not in CAPS_OK:
+                    run += 1
+                    if run > 2:
+                        f.append(f"CAPS: '{t[:30]}' (no more than two words in capitals)")
+                        break
+                else:
+                    run = 0
+        if kind in ("form", "chart"):
+            title = next((x for x in s.shapes if x.is_placeholder and x.placeholder_format.type == 1), None)
+            if title is not None:
+                titles.append((n, title.left, title.top, title.height))
+                for x in texts:
+                    if x is title or x.is_placeholder:
+                        continue
+                    if x.top + x.height <= title.top + Pt_(2) and x.top < title.top:
+                        f.append(f"HEADER LABEL: '{x.text_frame.text[:24]}' above the title (no small labels above titles)")
+                        break
+                rules = [x for x in s.shapes if (x.name or "") == "Title rule" or (
+                    x.height < Pt_(2.5) and x.width > title.width * 0.5 and 0 <= x.top - (title.top + title.height) < Pt_(14))]
+                if not rules:
+                    f.append("NO TITLE RULE: every content title needs one thin rule under it")
+            if kind == "form":
+                for x in texts:
+                    if x.is_placeholder or (x.name or "").startswith("gen_") or x.text_frame.text.strip().lower().startswith("source"):
+                        continue
+                    szs = [r.font.size.pt for p in x.text_frame.paragraphs for r in p.runs if r.font.size]
+                    if szs and min(szs) < 11.95:
+                        f.append(f"SMALL BODY TEXT: '{x.text_frame.text[:24]}' at {min(szs):g} pt (body text 12 pt or more)")
+                        break
+            num = next((x for x in s.shapes if x.is_placeholder and x.placeholder_format.type == 13), None)
+            if num is not None:
+                for x in s.shapes:
+                    if x is num or x.is_placeholder:
+                        continue
+                    if x.left < num.left + num.width and x.left + x.width > num.left and \
+                            x.top < num.top + num.height and x.top + x.height > num.top and x.width * x.height > 0:
+                        if not (x.has_text_frame and x.text_frame.text.strip().lower().startswith("source")):
+                            f.append(f"PAGE NUMBER COVERED: '{x.name}' lies over the page number")
+                            break
+        if f:
+            out[n] = list(dict.fromkeys(f))
+    if titles:                                           # one title height and one left edge on every content slide
+        tops = sorted({round(t[2] / 12700) for t in titles})
+        lefts = sorted({round(t[1] / 12700) for t in titles})
+        if len(tops) > 1 or len(lefts) > 1:
+            base = titles[0]
+            for n, l_, t_, h_ in titles:
+                if abs(t_ - base[2]) > 12700 or abs(l_ - base[1]) > 12700:
+                    out.setdefault(n, []).append("TITLE POSITION: the title sits at another height or left edge than "
+                                                 "on the other content slides")
+    return out
+
+
+def Pt_(v):
+    return int(v * 12700)

@@ -133,7 +133,7 @@ def lines_needed(text, pt, bold, width):
 
 def fit_pt(paras, width, height, want, floor=10):
     """Largest size from want down to floor where paras fit. paras: list of (text, rel_size, bold)."""
-    if FONT == "Aptos":      # Aptos runs 4 to 8% wider than Calibri and has taller small letters: it may be set up to
+    if FONT == "Aptos" and floor < want:      # Aptos runs 4 to 8% wider than Calibri and has taller small letters: it may be set up to
         floor = max(min(floor, 11), floor * 0.92)      # 8% smaller, never under 11 pt, so the same words fit the same box
     pt = want
     while pt >= floor:
@@ -179,10 +179,11 @@ def text(s, x, y, w, h, paras, pt=12, color=INK, align=PP_ALIGN.LEFT, anchor=MSO
     tf.margin_left = tf.margin_right = Inches(inset)
     tf.margin_top = tf.margin_bottom = Inches(0.02)
     tf.vertical_anchor = anchor
-    use = fit_pt(paras, w - 2 * inset, h - 0.04, pt, floor)
+    use = fit_pt(paras, w - 2 * inset, h - 0.04, pt, pt)     # never shrink to fit: the layout must make room
     if use is None:
-        use = floor
-        STATE["warn"].append(f"FIT slide {STATE['slide']}: text too long for its box: {paras[0][0][:50]}")
+        use = pt
+        STATE["warn"].append(f"FIT slide {STATE['slide']}: text too long for its box at {pt:g} pt (fix the layout, "
+                             f"never shrink the type): {paras[0][0][:50]}")
     fill_tf(tf, paras, use, color, align)
     return tb
 
@@ -930,8 +931,8 @@ def set_title(s, title):
 
 
 def tracker(s, label):
-    """Section tracker above the title, for example: 02 | THE MARKET"""
-    return text(s, L, 0.02, 8, 0.24, [(label.upper(), 1, True)], pt=9, color=GREY, floor=8)
+    """Retired: the user's rule forbids small header labels above titles. Kept so old plans still run."""
+    return None
 
 
 def source(s, line):
