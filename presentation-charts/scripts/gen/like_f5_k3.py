@@ -423,39 +423,47 @@ def draw_wheel(job, spec):
             iy = min(iy, ly - lh / 2 - isz * 0.6)
         # the label must sit inside its own segment: if the form's place does not hold it, the label moves to the
         # place in the segment (and the wrap width) that does, keeping clear of the white gaps
-        def _inside(lines_, lx_, ly_, al_):
-            w_ = max(C.text_width(l_, s_seg) for l_ in lines_)
-            h_ = len(lines_) * C.line_pitch(s_seg)
+        def _inside(lines_, lx_, ly_, al_, st_=s_seg):
+            w_ = max(C.text_width(l_, st_) for l_ in lines_)
+            h_ = len(lines_) * C.line_pitch(st_)
             x0_ = lx_ - w_ / 2 if al_ == 'c' else (lx_ if al_ == 'l' else lx_ - w_)
             lo_, hi_ = min(b0, b1), max(b0, b1)
-            for px_ in (x0_, x0_ + w_ / 2, x0_ + w_):
-                for py_ in (ly_ - h_ / 2, ly_, ly_ + h_ / 2):
+            for fx_ in (0, 0.25, 0.5, 0.75, 1):
+                for fy_ in (0, 0.25, 0.5, 0.75, 1):
+                    px_, py_ = x0_ + w_ * fx_, ly_ - h_ / 2 + h_ * fy_
                     rr_ = ((px_ - cx) ** 2 + (py_ - ccy) ** 2) ** 0.5
                     an_ = math.degrees(math.atan2(py_ - ccy, px_ - cx)) % 360
                     if ccy == cy_t and an_ < 90:
                         an_ += 360
-                    marg = math.degrees((seg_gap / 2 + 3) / max(rr_, 1))
-                    if not (r + 3 <= rr_ <= R - 3 and lo_ + marg <= an_ <= hi_ - marg):
+                    marg = math.degrees((seg_gap / 2 + 2) / max(rr_, 1))
+                    if not (r + 2 <= rr_ <= R - 2 and lo_ + marg <= an_ <= hi_ - marg):
                         return False
             return True
+        st_lab = s_seg
         if not _inside(lines, lx, ly, al):
             found = None
             chord = lambda rad: 2 * rad * math.sin(math.radians(abs(b1 - b0) / 2)) * 0.8
-            for fr in (0.5, 0.42, 0.58, 0.35, 0.66):
-                rad = r + (R - r) * fr
-                for ww in sorted({(R - r) * 0.95, chord(rad), (R - r) * 0.75, (R - r) * 0.6}, reverse=True):
-                    ls_ = U.wrap_lines(sg['name'], s_seg, max(ww, 30))
-                    qx, qy = ept(ccy, rad, mid)
-                    if _inside(ls_, qx, qy, 'c'):
-                        found = (ls_, qx, qy)
+            for z_ in (s_seg.size, 9.5, 9.0):     # wrap first, then shrink to the 9 pt floor
+                st_ = s_seg.but(size=z_)
+                for fr in (0.5, 0.42, 0.58, 0.35, 0.66, 0.72, 0.78):
+                    rad = r + (R - r) * fr
+                    for ww in sorted({(R - r) * 0.95, chord(rad), (R - r) * 0.75, (R - r) * 0.6, (R - r) * 0.5}, reverse=True):
+                        ls_ = U.wrap_lines(sg['name'], st_, max(ww, 30))
+                        qx, qy = ept(ccy, rad, mid)
+                        if _inside(ls_, qx, qy, 'c', st_):
+                            found = (ls_, qx, qy, st_)
+                            break
+                    if found:
                         break
                 if found:
                     break
-            if found:
-                lines, lx, ly, al = found[0], found[1], found[2], 'c'
-                lh = len(lines) * C.line_pitch(s_seg)
+            if not found:
+                raise ValueError('wheel: the segment name %r does not fit its segment even at 9 pt; shorten it '
+                                 '(or use fewer segments in that half)' % sg['name'])
+            lines, lx, ly, al, st_lab = found[0], found[1], found[2], 'c', found[3]
+            lh = len(lines) * C.line_pitch(st_lab)
         # the icon never sits on its label: it steps away from the label (and shrinks a little) until 3 pt clear
-        lw_ = max(C.text_width(l_, s_seg) for l_ in lines) if lines else 0
+        lw_ = max(C.text_width(l_, st_lab) for l_ in lines) if lines else 0
         lx0 = lx - lw_ / 2 if al == 'c' else (lx if al == 'l' else lx - lw_)
         lrect = (lx0 - 3, ly - lh / 2 - 3, lx0 + lw_ + 3, ly + lh / 2 + 3)
         slabs.append(lrect)
@@ -487,7 +495,7 @@ def draw_wheel(job, spec):
                     break
         if best:
             U.icon2(job, sg.get('icon', 'plus'), best[0], best[1], best[2], WHITE, col, key='sicon')
-        C.text_lines(job, lines, lx, ly, s_seg, align=al, valign='middle', key='slab')
+        C.text_lines(job, lines, lx, ly, st_lab, align=al, valign='middle', key='slab')
     _hub(job, spec.get('hub', 'drop'), cx + R * 0.02, cy_t - r * 0.62, cy_b + r * 0.72, 'B1B2B1')
     # callouts
     bw, bh2 = W * 0.238, H * 0.155
