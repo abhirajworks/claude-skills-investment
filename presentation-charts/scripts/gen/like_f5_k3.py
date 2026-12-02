@@ -411,7 +411,7 @@ def draw_wheel(job, spec):
         nseg = max(len(top['segments']), len(bot['segments']))
         chord_ = 2 * (Rm + rm) / 2 * math.sin(math.radians(180.0 / nseg / 2)) * 0.8
         need_ = len(U.wrap_lines(bad, s_seg, chord_)) if bad else 0
-        holds_ = int((Rm - rm - 8) / C.line_pitch(s_seg))
+        holds_ = int((Rm - rm - 8) * 0.55 / C.line_pitch(s_seg))   # the wedge narrows inwards: about half its depth holds full lines
         raise ValueError('wheel: %r needs %d lines in its segment, and the segment holds %d at the form type size '
                          'even with the largest ring the box allows; shorten it or use fewer segments in that half'
                          % (bad, need_, holds_))
