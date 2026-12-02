@@ -364,7 +364,10 @@ def draw_wheel(job, spec):
     an italic note for each half that run from the page edge to the ring edge; grey callout boxes, each with its own
     partner mark, joined by dashed leaders to their segments.
     halves [{name, note, segments [{name, icon}], color?, head?}], hub, callouts [{text, segment, slot, logo}]."""
-    job = U.frame(job, spec.get('aspect', 1.73), stretch=spec.get('stretch', 1.0))
+    # many callouts (more than five) take the whole width of a wide box, so each gets its own place at the sides
+    asp_ = spec.get('aspect') or (max(1.73, min(2.5, job.w_pt / max(job.h_pt, 1))) if len(spec.get('callouts', [])) > 5
+                                  else 1.73)
+    job = U.frame(job, asp_, stretch=spec.get('stretch', 1.0))
     W, H = job.w_pt, job.h_pt
     top, bot = spec['halves'][0], spec['halves'][1]
     c_top, c_bot = top.get('color', '8EC5A0'), bot.get('color', '79A1B3')
@@ -583,53 +586,73 @@ def draw_wheel(job, spec):
         C.text_lines(job, lines, lx, ly, st_lab, align=al, valign='middle', key='slab')
     _hub(job, spec.get('hub', 'drop'), cx + R * 0.02, cy_t - r * 0.62, cy_b + r * 0.72, 'B1B2B1')
     # callouts
-    bw, bh2 = W * 0.238, H * 0.155
+    bw, bh2 = min(W * 0.238, H * 0.41), H * 0.155          # boxes sized to the box height, not stretched
     slots = {'tr': (cx + R * 0.57, cy_t - R * 1.2), 'r': (W - bw, cy_t - R * 0.6), 'l': (0, cy_t - bh2 * 0.15),
              'bl': (cx - R * 1.82, H - bh2), 'br': (cx + R * 0.76, H - bh2), 'tl': (0, 0)}
     cos = [dict(c_) for c_ in spec.get('callouts', [])]
-    if 1 < len(cos) <= 6:
-        # the callouts take the slots they were given, but in the order that puts each box nearest its segment,
-        # so no leader has to cross the wheel
-        import itertools
-        given = [c_.get('slot', 'tr') for c_ in cos]
+    # every callout gets its own place: the named slots first, then more places round the page edge (a second tier
+    # top and bottom, side-middle places), none on the ring, the header bars, the notes or another callout
+    cym_ = (cy_t + cy_b) / 2
 
-        def rim(c_):
-            sg_, ccy_, b0_, b1_, _ = segs[c_['segment']]
-            return ept(ccy_, R, (b0_ + b1_) / 2)
+    def ang(x_, y_):
+        return math.degrees(math.atan2(y_ - cym_, x_ - cx)) % 360
 
-        cym_ = (cy_t + cy_b) / 2
+    def rim(c_):
+        sg_, ccy_, b0_, b1_, _ = segs[c_['segment']]
+        return ept(ccy_, R, (b0_ + b1_) / 2)
+    keep_out = list(notes_) + [(0, ht0, cx, ht0 + bh), (cx, hb0, W, hb0 + bh)]
 
-        def ang(x_, y_):
-            return math.degrees(math.atan2(y_ - cym_, x_ - cx)) % 360
+    # each callout's own height: its words wrapped at the box width (type keeps its size)
+    need_h = [max(bh2, len(U.wrap_lines(c_.get('text', ''), s_co, bw - 19 - bh2 * 0.62)) * C.line_pitch(s_co) + 8)
+              for c_ in cos]
 
-        def cost(order):
-            # slots are matched to segments by angle round the wheel: a left segment takes a left slot
-            t_ = 0.0
-            for c_, sl in zip(cos, order):
-                bx_, by_ = slots[sl]
-                qx, qy = rim(c_)
-                da_ = abs(ang(bx_ + bw / 2, by_ + bh2 / 2) - ang(qx, qy)) % 360
-                t_ += min(da_, 360 - da_) * 50
-                t_ += ((bx_ + bw / 2 - qx) ** 2 + (by_ + bh2 / 2 - qy) ** 2) ** 0.5
-                if (bx_ + bw / 2 - cx) * (qx - cx) < 0:   # a box on the far side of the wheel from its segment
-                    t_ += 1e4
-                if (by_ + bh2 / 2 - (cy_t + cy_b) / 2) * (qy - (cy_t + cy_b) / 2) < 0:   # or the other half
-                    t_ += 5e3
-                # a leader whose straight run would cross the ring
-                ax_, ay_ = bx_ + bw / 2, by_ + bh2 / 2
-                for cc_ in (cy_t, cy_b):
-                    dx_, dy_ = qx - ax_, qy - ay_
-                    L2 = dx_ * dx_ + dy_ * dy_ or 1.0
-                    t0 = max(0.0, min(0.9, ((cx - ax_) * dx_ + (cc_ - ay_) * dy_) / L2))
-                    if ((ax_ + t0 * dx_ - cx) ** 2 + (ay_ + t0 * dy_ - cc_) ** 2) ** 0.5 < R * 0.9:
-                        t_ += 1e4
-            return t_
-        best_o = min(itertools.permutations(given), key=cost)
-        for c_, sl in zip(cos, best_o):
-            c_['slot'] = sl
+    def free(x_, y_, taken, h_=None):
+        r_ = (x_, y_, x_ + bw, y_ + (h_ or bh2))
+        if r_[3] > H:
+            return False
+        for cc_ in (cy_t, cy_b):                  # clear of the ring by 6 pt
+            nx_, ny_ = min(max(cx, r_[0]), r_[2]), min(max(cc_, r_[1]), r_[3])
+            if (nx_ - cx) ** 2 + (ny_ - cc_) ** 2 < (R + 6) ** 2:
+                return False
+        for q in keep_out + taken:
+            if r_[0] < q[2] + 3 and r_[2] > q[0] - 3 and r_[1] < q[3] + 3 and r_[3] > q[1] - 3:
+                return False
+        return True
+    named = [slots[k_] for k_ in ('tr', 'r', 'l', 'bl', 'br', 'tl')]
+    grid = [(0.0, y_) for y_ in [k_ * (H - bh2) / 12 for k_ in range(13)]] +            [(W - bw, y_) for y_ in [k_ * (H - bh2) / 12 for k_ in range(13)]] +            [(x_, 0.0) for x_ in [k_ * (W - bw) / 12 for k_ in range(13)]] +            [(x_, H - bh2) for x_ in [k_ * (W - bw) / 12 for k_ in range(13)]]
+    cands = [(max(0.0, min(W - bw, x_)), max(0.0, min(H - bh2, y_))) for x_, y_ in named + grid]
+    order_c = sorted(range(len(cos)), key=lambda i_: abs(ang(*rim(cos[i_])) - 270) % 360)
+    taken, placed_xy = [], {}
+
+    def place_cost(c_, xy):
+        qx, qy = rim(c_)
+        bx_, by_ = xy[0] + bw / 2, xy[1] + bh2 / 2
+        da_ = abs(ang(bx_, by_) - ang(qx, qy)) % 360
+        return min(da_, 360 - da_) * 50 + ((bx_ - qx) ** 2 + (by_ - qy) ** 2) ** 0.5 + (0 if xy in named[:5] else 40)
+    for i_ in order_c:
+        c_ = cos[i_]
+        opts = [xy for xy in cands if free(xy[0], xy[1], taken, need_h[i_])]
+        if not opts:
+            raise ValueError('wheel: no free place for the callout %r (%d callouts round one wheel); use fewer callouts '
+                             'or shorter ones' % (c_.get('text', '')[:40], len(cos)))
+        xy = min(opts, key=lambda q: place_cost(c_, q))
+        placed_xy[i_] = xy
+        taken.append((xy[0], xy[1], xy[0] + bw, xy[1] + need_h[i_]))
+    # two callouts on one side swap places when that brings each nearer its own segment
+    for _ in range(3):
+        for a_ in range(len(cos)):
+            for b_ in range(a_ + 1, len(cos)):
+                ca, cb = placed_xy[a_], placed_xy[b_]
+                if place_cost(cos[a_], cb) + place_cost(cos[b_], ca) < place_cost(cos[a_], ca) + place_cost(cos[b_], cb) - 1:
+                    rest = [(placed_xy[k_][0], placed_xy[k_][1], placed_xy[k_][0] + bw, placed_xy[k_][1] + need_h[k_])
+                            for k_ in range(len(cos)) if k_ not in (a_, b_)]
+                    if free(cb[0], cb[1], rest, need_h[a_]) and free(ca[0], ca[1], rest, need_h[b_]):
+                        placed_xy[a_], placed_xy[b_] = cb, ca
+    for i_, c_ in enumerate(cos):
+        c_['_xy'] = placed_xy[i_]
     boxes_ = []
     for co in cos:
-        sx, sy = slots.get(co.get('slot', 'tr'))
+        sx, sy = co['_xy']
         sx, sy = max(0.0, min(W - bw, sx)), max(0.0, min(H - bh2, sy))
         # a callout never sits on the ring: it moves out sideways until its nearest corner clears the ring by 6 pt
         side = -1 if sx + bw / 2 < cx else 1
@@ -649,12 +672,19 @@ def draw_wheel(job, spec):
         tx0 = sx + 14 + ls
         lines, lst = U.wrap_lines(co['text'], s_co, sx + bw - 5 - tx0), s_co   # type keeps its size: the box grows
         bw_old = bw
-        if len(lines) > 3:                        # a long note widens its box first (towards the page edge)
-            bw = min(W * 0.32, bw * 1.3)
-            if sx + bw > W:
-                sx = W - bw
-            tx0 = sx + 14 + ls
-            lines = U.wrap_lines(co['text'], s_co, sx + bw - 5 - tx0)
+        if len(lines) > 3:                        # a long note widens its box first (towards the page edge),
+            nbw = min(W * 0.32, bw * 1.3)         # when the wider box stays clear of the ring and everything else
+            nsx = sx if sx + bw / 2 > cx else max(0.0, sx - (nbw - bw))
+            nsx = min(nsx, W - nbw)
+            r_ = (nsx, sy, nsx + nbw, sy + bh2)
+            ok_ = all((min(max(cx, r_[0]), r_[2]) - cx) ** 2 + (min(max(cc_, r_[1]), r_[3]) - cc_) ** 2 >= (R + 6) ** 2
+                      for cc_ in (cy_t, cy_b))
+            ok_ = ok_ and not any(r_[0] < q[2] + 3 and r_[2] > q[0] - 3 and r_[1] < q[3] + 3 and r_[3] > q[1] - 3
+                                  for q in keep_out + [t_ for t_ in taken if abs(t_[0] - co['_xy'][0]) > 0.5 or abs(t_[1] - co['_xy'][1]) > 0.5])
+            if ok_:
+                bw, sx = nbw, nsx
+                tx0 = sx + 14 + ls
+                lines = U.wrap_lines(co['text'], s_co, sx + bw - 5 - tx0)
         bh_ = max(bh2, len(lines) * C.line_pitch(lst) + 8)
         sy = max(0.0, min(sy, H - bh_))
         U.rbox(job, (sx, sy, bw, bh_), 'E3E3E3', None, 0, key='co')
