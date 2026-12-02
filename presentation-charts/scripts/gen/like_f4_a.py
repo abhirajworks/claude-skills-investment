@@ -199,9 +199,19 @@ def draw_trend_line_table(job, spec):
     co_box = None
     if co:
         i_, (a_, b_) = co['row'], co['cols']
-        w_ = max((b_ - a_) * cwid + 12, tw(co['text'], 9) + 14)
+        w_ = max((b_ - a_) * cwid + 12, tw(co['text'], 9) + 22)
         cx_ = tx0 + (a_ + b_ + 1) / 2 * cwid
         y_ = ry0 + (i_ + 1) * rp - 9
+        # the pill sits low in its row, or high when a value of the columns it spans would sit under it
+        vals_ = rows[i_]['values']
+        mean_ = sum(vals_) / len(vals_)
+        lo_, hi_ = min(v for r in rows for v in r['values']), max(v for r in rows for v in r['values'])
+        span_ = (hi_ - lo_) or 1
+        labs_ = [ry0 + i_ * rp + rp * max(0.36, min(0.84, 0.6 + (mean_ - vals_[j] ) / span_ * 0.42)) - 9
+                 for j in range(a_, min(b_ + 1, len(vals_)))]
+        cands_ = [y_, ry0 + i_ * rp + 10]
+        y_ = max(cands_, key=lambda c_: min([abs(ly_ - c_) for ly_ in labs_] or [99]))
+        co_y = y_
         co_box = (cx_ - w_ / 2 - 2, y_ - 9, cx_ + w_ / 2 + 2, y_ + 10)
     for j in range(1, nc):
         x = tx0 + j * cwid
@@ -237,10 +247,11 @@ def draw_trend_line_table(job, spec):
         x = tx0 + (a + 0.5) * cwid - 6
         w = (b - a) * cwid + 12
         wt = tw(co['text'], 9)
-        w = max(w, wt + 14)
+        w = max(w, wt + 22)
         cx = tx0 + (a + b + 1) / 2 * cwid
-        y = ry0 + (i + 1) * rp - 9
-        U.line(job, [(tx0 + (a + 0.5) * cwid, y - 4), (tx0 + (a + 0.5) * cwid, y - 13)], 'F5A623', 1.0)
+        y = co_y
+        if y > ry0 + i * rp + rp / 2:
+            U.line(job, [(tx0 + (a + 0.5) * cwid, y - 4), (tx0 + (a + 0.5) * cwid, y - 13)], 'F5A623', 1.0)
         U.rrect(job, (cx - w / 2, y - 7, w, 15), 'FAC35E', radius=0.5, key='callout')
         T(job, co['text'], cx, y + 0.5, 9, color='1A1A1A', align='c', key='callout')
     if notes:
