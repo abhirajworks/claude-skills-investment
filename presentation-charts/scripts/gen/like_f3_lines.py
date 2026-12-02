@@ -84,27 +84,7 @@ def _panel(job, p, x0, pw, H, plot_bottom, green, y0=0):
         ys = _spread([sy(s['values'][-1]) for s in ser], 12)
         for s, yy in zip(ser, ys):
             tx(job, s['name'], x + w + 8, yy, 9, INK, key='end')
-    if p.get('legend'):
-        lx, ly = x + w * p['legend'][0], y + h * p['legend'][1]
-        # the legend takes the first corner (its own place first) where no line runs under it
-        lw_ = 32 + max(tw(job, s['name'], 9) for s in ser) + 4
-        lh_ = 14 * len(ser)
-        allp = [(sx(i), sy(v)) for s in ser for i, v in enumerate(s['values'])]
-
-        def _free(ax_, ay_):
-            return all(not (ax_ - 6 <= px_ <= ax_ + lw_ + 6 and ay_ - 10 <= py_ <= ay_ + lh_ + 2) for px_, py_ in allp)
-        for fx_, fy_ in ((p['legend'][0], p['legend'][1]), (0.62, 0.06), (0.62, 0.78), (0.04, 0.78), (0.04, 0.06)):
-            cx_, cy_ = x + w * fx_, y + h * fy_
-            cx_ = min(cx_, x + w - lw_)
-            if _free(cx_, cy_):
-                lx, ly = cx_, cy_
-                break
-        for k, s in enumerate(ser):
-            yy = ly + k * 14
-            C.line(job, [(lx, yy), (lx + 26, yy)], pen(s.get('color', green), s.get('width', 1.0)), 'leg')
-            if s.get('marker') == 'tri':
-                tri(job, lx + 13, yy - 2.4, 4.4, 4.0, s.get('color', green), down=False, key='leg')
-            tx(job, s['name'], lx + 32, yy, 9, INK, key='leg')
+    cbox = None
     co = p.get('callout')
     if co:
         ls = co['lines']
@@ -138,6 +118,30 @@ def _panel(job, p, x0, pw, H, plot_bottom, green, y0=0):
         poly(job, [(bxm - 6, by + bh - 0.5), (bxm + 6, by + bh - 0.5), (px, py)] if py > by + bh else
              [(bxm - 6, by + 0.5), (bxm + 6, by + 0.5), (px, py)], 'D9D9D9', key='call')
         lines(job, ls, bx + bwid / 2, by + bh / 2, 7.5, INK, align='c', valign='middle', key='call')
+        cbox = (bx, by, bx + bwid, by + bh)
+    if p.get('legend'):
+        lx, ly = x + w * p['legend'][0], y + h * p['legend'][1]
+        # the legend takes the first corner (its own place first) where no line runs under it
+        lw_ = 32 + max(tw(job, s['name'], 9) for s in ser) + 4
+        lh_ = 14 * len(ser)
+        allp = [(sx(i), sy(v)) for s in ser for i, v in enumerate(s['values'])]
+
+        def _free(ax_, ay_):
+            if cbox and not (ax_ + lw_ + 4 < cbox[0] or ax_ - 4 > cbox[2] or ay_ + lh_ + 4 < cbox[1] or ay_ - 12 > cbox[3]):
+                return False                      # never under the callout bubble
+            return all(not (ax_ - 6 <= px_ <= ax_ + lw_ + 6 and ay_ - 10 <= py_ <= ay_ + lh_ + 2) for px_, py_ in allp)
+        for fx_, fy_ in ((p['legend'][0], p['legend'][1]), (0.62, 0.06), (0.62, 0.78), (0.04, 0.78), (0.04, 0.06)):
+            cx_, cy_ = x + w * fx_, y + h * fy_
+            cx_ = min(cx_, x + w - lw_)
+            if _free(cx_, cy_):
+                lx, ly = cx_, cy_
+                break
+        for k, s in enumerate(ser):
+            yy = ly + k * 14
+            C.line(job, [(lx, yy), (lx + 26, yy)], pen(s.get('color', green), s.get('width', 1.0)), 'leg')
+            if s.get('marker') == 'tri':
+                tri(job, lx + 13, yy - 2.4, 4.4, 4.0, s.get('color', green), down=False, key='leg')
+            tx(job, s['name'], lx + 32, yy, 9, INK, key='leg')
 
 
 def draw_twin_line_panels(job, spec):
