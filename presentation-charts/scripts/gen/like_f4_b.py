@@ -290,6 +290,9 @@ def draw_bubble_grid(job, spec):
     fx0 = W * 0.262
     fx1 = W * (0.808 if bar else 0.99)
     fy0 = H * 0.215
+    if bar:                                            # the bar heading sits under the colour key, never on its scale
+        _bl = wrap(bar['name'] + (', ' + bar['unit'] if bar.get('unit') else ''), 8.5, W - W * 0.836 - 2, True)
+        fy0 = max(fy0, 40 + len(_bl) * pitch(8.5) + 6 + max(8.0, 10))
     fy1 = H - 1
     pit = (fy1 - fy0) / (nr + 0.95)
     ry = lambda i: fy0 + pit * (0.48 + i)
@@ -297,12 +300,12 @@ def draw_bubble_grid(job, spec):
     U.outline(job, (fx0, fy0, fx1 - fx0, fy1 - fy0), '8C8C8C', 0.9)
     # the colour scale: the liked page's blue to red ramp; in a brand, the brand's own light to dark ramp, so the
     # order of the shades still reads as low to high
-    ramp = C.CS.ramp(10) if C.CS.ACTIVE.get('brand') else _RAMP10
-    s = min(9.5, pit * 0.62)
-    while s > 6 and max(tw(r, s) for r in rows) > fx0 - lx - 6:
-        s -= 0.25
-    for i, r in enumerate(rows):
-        T(job, r, lx, ry(i) + pit * 0.02, s, False, '111111', key='row')
+    ramp = _RAMP10
+    C.CS.declare(ramp, 'ordinal')                 # ten levels, lowest first: any brand keeps them in order
+    s = min(9.5, max(9.0, pit * 0.62))
+    for i, r in enumerate(rows):                       # a name too long for the row column wraps (9 pt at least)
+        rl = wrap(r, s, fx0 - lx - 8)
+        TL(job, rl[:2], lx, ry(i) + pit * 0.02, s, False, '111111', 'l', key='row', pitch=min(pitch(s), pit * 0.5))
         U.line(job, [(fx0 - 3.5, ry(i)), (fx0, ry(i))], '999999', 0.5, key='tick')
     for g, a, b in grp:
         y_a = ry(a) - pit / 2 + (1.2 if a else -2)
@@ -319,11 +322,11 @@ def draw_bubble_grid(job, spec):
     # mid-size bubbles touch down a column as on the liked page
     flat = sorted(v for r in sizes for v in r if v > 0) or [1.0]
     med = flat[len(flat) // 2]
-    k_ = pit * spec.get('median_fill', 1.05) / math.sqrt(med)
-    dmax = min(cwid * 0.95, pit * 2.8)
+    k_ = pit * spec.get('median_fill', 0.85) / math.sqrt(med)
+    dmax = min(cwid * 0.95, pit * 1.0)                   # a bubble never wider than its row: it stays in its row
     for i in range(nr):
         for j in range(nc):
-            d = max(pit * 0.5, min(dmax, k_ * math.sqrt(max(sizes[i][j], 0))))
+            d = max(pit * 0.25, min(dmax, k_ * math.sqrt(max(sizes[i][j], 0))))
             col = ramp[max(0, min(9, int(vals[i][j] // 10)))]
             U.circle(job, fx0 + (j + 0.5) * cwid, ry(i), d / 2, col, 'FFFFFF', 0.5, 'bub')
     if bar:
@@ -332,8 +335,8 @@ def draw_bubble_grid(job, spec):
         vmax = max(bar['values']) or 1
         bname = bar['name'] + (', ' + bar['unit'] if bar.get('unit') else '')   # the unit on the heading's line
         bl = wrap(bname, hs, W - bx0 - 2, True)
-        TL(job, bl, bx0, hb, hs, True, '111111', 'l', 'bottom', key='barh')
-        bh = pit * 0.72
+        TL(job, bl, bx0, max(hb, 42 + len(bl) * pitch(hs)), hs, True, '111111', 'l', 'bottom', key='barh')   # under the key
+        bh = min(pit * 0.72, 21.6)
         dec = bar.get('format', {}).get('decimals', 0)
         for i, v in enumerate(bar['values']):
             w = (bxm - bx0) * v / vmax
