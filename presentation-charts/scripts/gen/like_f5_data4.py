@@ -22,7 +22,7 @@ LIKES[28] = dict(
                              'tags, watch time, and share counts by city', **{'from': 1, 'to': 3})])
 
 LIKES[29] = dict(
-    type='journey_matrix', title='Event apps and podcasts run from awareness to repeat', subtitle='Content tools at each step',
+    type='journey_matrix', title='Event apps and podcasts run from awareness to choice', subtitle='Content tools at each step',
     source=S, stages=_STAGES, lanes=['Morning news app', 'Live events', 'Podcast app', 'Game tie-ins', 'Smart TV'],
     items=[dict(lane=0, badge=0, text='*City Desk Studio/ Partner Newsrooms:* co-write and run sponsored, in-feed '
                                       'stories', **{'from': 0, 'to': 1}),
