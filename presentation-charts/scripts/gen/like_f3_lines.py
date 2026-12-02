@@ -710,7 +710,7 @@ def draw_labelled_scatter(job, spec):
         C.line(job, [(sx(t), y + h), (sx(t), y + h + 2.5)], pen('A6A6A6', 0.5), 'mt')
     C.line(job, [(x, y), (x, y + h)], pen('A6A6A6', 0.6), 'axis')
     C.line(job, [(x, y + h), (x + w, y + h)], pen('A6A6A6', 0.6), 'axis')
-    r = spec.get('dot', 2.5)
+    r = spec.get('dot', 3.2)                         # about 0.09 in across, as on the liked page
     for px, py in spec['points']:
         circle(job, sx(px), sy(py), r, acc, key='pt')
     for hl in spec.get('highlights', []):
@@ -729,7 +729,7 @@ def draw_labelled_scatter(job, spec):
     tx(job, spec.get('x_title', ''), x + w, y + h + 27, 9, acc, True, align='r', key='xt')
     tx(job, spec.get('x_sub', ''), x + w, y + h + 40, 8.5, '7F7F7F', align='r', key='xt')
     if nb:
-        bx, by, bw_, bh_ = nx, 14, W - nx - 4, y + h - 10
+        bx, by, bw_, bh_ = nx, 14, W - nx - 4, y + h - 18     # ends above the x axis and its ticks
         box(job, (bx, by, bw_, bh_), 'FFFFFF', frame, 1.3, key='note')
         # the text is sized to fill the box, as on a page where the note runs the plot's full height
         bl = nb['bullets']
