@@ -91,8 +91,9 @@ def draw_shaded_map(job, spec):
             tx(job, spec['tag'], r_ - (r_ - px0) * 0.3, Y(0.045), 7, '404040', align='r', key='tag')
         items = sorted(spec['values'].items(), key=lambda kv: -kv[1])[:spec.get('list_n', 27)]
         y0, y1 = max(Y(0.17), (Y(0.045) + 12) if spec.get('tag') else 0), Y(0.88)
-        p = min(14.0, (y1 - y0) / max(1, len(items)))
-        size = min(9, p / 1.3)
+        # a short list spreads over the band in larger type (up to 11 pt) instead of leaving it two-thirds empty
+        p = min(22.0, (y1 - y0) / max(1, len(items)))
+        size = max(9.0, min(11.0, p / 1.6))
         for k, (nm, v) in enumerate(items):
             tx(job, '%s (%s)' % (nm, _fmt(v, f).replace(',', '')), px0 + (r_ - px0) * 0.18, y0 + (k + 0.5) * p, size,
                '404040', key='list')
