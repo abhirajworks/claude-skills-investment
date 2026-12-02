@@ -671,6 +671,9 @@ def chart_pages(plan, items, brand, out, base):
             slimmed, band_r = [], Inches((panel_l - 0.3) if panel_l is not None else 13.12)
         else:
             path = it["chart"] if os.path.isabs(it["chart"]) else os.path.join(base, it["chart"])
+            print(f"USE A SPEC: chart page '{os.path.basename(path)}' is an old \"chart\" entry, so it is a scaled "
+                  f"copy that cannot pass the check; give this page a \"spec\" entry (the form's data) instead and "
+                  f"it is drawn for this slide")
             if not os.path.isfile(path):
                 die(f"no chart file {path}")
             src = Presentation(path)

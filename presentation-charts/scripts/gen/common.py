@@ -340,8 +340,27 @@ def _face(st):
     return (st.face or 'ARIAL').upper()
 
 
+DEADLINE = [None]                                  # a wall-clock limit for one form's build (set by extra_make)
+
+
+class FormTimeout(Exception):
+    pass
+
+
+def _check_deadline():
+    import time as _t
+    if DEADLINE[0] is not None and _t.time() > DEADLINE[0]:
+        import traceback as _tb
+        frames = [f for f in _tb.extract_stack()[:-2] if 'common.py' not in f.filename]
+        where = ' < '.join('%s:%s %s()' % (os.path.basename(f.filename), f.lineno, f.name) for f in reversed(frames[-3:]))
+        DEADLINE[0] = None
+        raise FormTimeout('stopped after its time budget in ' + (where or 'an unknown loop'))
+
+
 def text_width(s, st):
-    """GDI+ advance of s in pt (fonts.advance; the drawn PowerPoint width is corrected by the per-font spc fit)."""
+    """GDI+ advance of s in pt (fonts.advance; the drawn PowerPoint width is corrected by the per-font spc fit).
+    Every fit or placement loop measures text, so this is where a form's time budget is checked."""
+    _check_deadline()
     try:
         return F.advance(s, _face(st), _sz(st), st.bold, st.italic)
     except Exception:

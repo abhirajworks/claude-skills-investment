@@ -119,6 +119,9 @@ def page_for(spec):
 WIDE_X = 12192000 / 9144000                    # 16:9 slide (13.33 x 7.5 in) against the gallery's 4:3 (10 x 7.5 in)
 
 
+FORM_SECONDS = float(os.environ.get("FORM_SECONDS", 60))   # the wall-clock budget of one form's drawing
+
+
 def recolour(slide, kind=''):
     """every colour the form drew, in the brand (chart_style.colour): greys stay, hues become brand shades. The main
     data colour becomes the brand colour itself. When the data marks carry three or more colours (a stack, a scale),
@@ -424,12 +427,20 @@ def build_deck(specs, out, wide=False, box_in=None):
                     shp.left, shp.top, shp.width, shp.height = Inches(0.29), Inches(box_in[3] + 0.08), Inches(12.8), Inches(0.3)
                 else:
                     shp._element.getparent().remove(shp._element)
+        import time as _time
+        C.DEADLINE[0] = _time.time() + FORM_SECONDS        # no form may run past its budget
         C.CS.KIND['name'] = spec['type']
         if C.CS.ACTIVE['brand']:                  # each slide starts with no declared colours
             C.CS.ACTIVE['brand'].update(cache={}, declared=False)
         C.CS.ACTIVE['fixed'] = set()
         n0 = len(sl.shapes)
-        K.DRAW[spec['type']](C.Job(slide=sl, box_emu=C.chart_box(chart), chart=chart, page=page), spec)
+        try:
+            K.DRAW[spec['type']](C.Job(slide=sl, box_emu=C.chart_box(chart), chart=chart, page=page), spec)
+        except C.FormTimeout as e:
+            raise SystemExit('FORM TIMEOUT: %s %s (limit %g s); a fit or placement loop did not finish'
+                             % (spec['type'], e, FORM_SECONDS))
+        finally:
+            C.DEADLINE[0] = None
         for shp in list(sl.shapes)[n0:]:       # the form's name travels with its shapes, for the checker's caps
             cn = shp._element.find('.//{http://schemas.openxmlformats.org/presentationml/2006/main}cNvPr')
             if cn is not None and (shp.name or '').startswith('gen_'):
