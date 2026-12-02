@@ -641,6 +641,13 @@ def draw_stacked_area_legend(job, spec):
     ser = spec['series']
     D = spec['dates']
     n = len(D)
+    mx_ = spec.get('max_series', 7)
+    if len(ser) > mx_:                     # more layers than shades can tell apart: the smallest go into one grey band
+        keep = sorted(range(len(ser)), key=lambda k: -ser[k]['values'][-1])[:mx_ - 1]
+        rest = [s for k, s in enumerate(ser) if k not in keep]
+        ser = [s for k, s in enumerate(ser) if k in keep] + [dict(
+            name=spec.get('other_name', 'Other %d groups' % len(rest)), color='BFBFBF',
+            values=[sum(s['values'][i] for s in rest) for i in range(n)])]
     cum = []
     acc = [0.0] * n
     for s in ser:
@@ -649,7 +656,7 @@ def draw_stacked_area_legend(job, spec):
     ticks = spec.get('ticks') or C.nice_ticks(0, max(cum[-1]), 8)
     f = spec.get('format', {})
     aw = max(tw(job, _f(t, f), 9) for t in ticks) + 8
-    lgw = max(tw(job, s['name'], 8) for s in ser) + 24
+    lgw = min(max(tw(job, s['name'], 8) for s in ser), 115) + 24      # legend at most about 1.6 in wide
     x, top, bot = aw, 54, H - spec.get('plot_bottom_pad', 70)
     xr = cw - lgw - 14
     sy = C.Scale(ticks[0], ticks[-1], bot, top)
@@ -663,13 +670,15 @@ def draw_stacked_area_legend(job, spec):
         poly(job, pts, s['color'], key='area')
         lower = cum[k]
     for i, d in enumerate(D):
-        tx(job, d, sx(i), bot + 10, 9, INK, align='c', key='xl')
-    tx(job, spec.get('x_title', ''), (x + xr) / 2, bot + 27, 9.5, INK, True, align='c', key='xt')
+        tx(job, d, sx(i), bot + 14, 9, INK, align='c', key='xl')     # clear of the 0 tick
+    tx(job, spec.get('x_title', ''), (x + xr) / 2, bot + 31, 9.5, INK, True, align='c', key='xt')
     lx = xr + 14
+    yy = top + 8
     for k, s in enumerate(reversed(ser)):
-        yy = top + 8 + k * 12.5
+        ls_ = U.wrap(job, s['name'], lgw - 24, 8)
         C.rect(job, (lx, yy - 4, 8, 8), s['color'], 'leg', kind='fill')
-        tx(job, s['name'], lx + 14, yy, 8, INK, key='leg')
+        lines(job, ls_, lx + 14, yy, 8, INK, valign='top' if False else 'middle', key='leg') if len(ls_) == 1 else             lines(job, ls_, lx + 14, yy - U.pitch(job, 8) / 2, 8, INK, valign='top', key='leg')
+        yy += len(ls_) * U.pitch(job, 8) + 3
 
 
 # ================================================================================================ labelled_scatter (65)

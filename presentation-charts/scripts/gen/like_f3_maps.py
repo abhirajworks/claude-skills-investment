@@ -200,9 +200,9 @@ INK = '000000'
 def _trend_icon(job, cx, cy, up, bg):
     circle(job, cx, cy, 12, bg, 'C8CDD5', 0.75, key='trend')
     if up:
-        arrow(job, (cx - 6, cy + 5), (cx + 6, cy - 6), 'E5546E', 2.4, 6.5, 'trend')
+        arrow(job, (cx - 6, cy + 5), (cx + 6, cy - 6), 'FFFFFF', 2.4, 6.5, 'trend')     # white on the dark disc: direction, not colour
     else:
-        arrow(job, (cx - 6, cy - 5), (cx + 6, cy + 6), '19A88A', 2.4, 6.5, 'trend')
+        arrow(job, (cx - 6, cy - 5), (cx + 6, cy + 6), 'FFFFFF', 2.4, 6.5, 'trend')
 
 
 def draw_callout_map(job, spec):
