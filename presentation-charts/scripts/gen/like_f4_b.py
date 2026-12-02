@@ -239,13 +239,15 @@ def draw_icon_matrix(job, spec):
             U.rect(job, (x, y, tw_, th), f, 'tile')
             ink = U.ink_on(f, '1A1A1A')
             gs = th * 0.52
-            U.glyph(job, info.get('icon', 'star'), x + th * 0.5, y + th / 2, gs, ink, 0.9)
             tx = x + th * 0.95
-            s = 8.5 if pic else 9
+            s = 9
             ls = wrap(rs, s, x + tw_ - 7 - tx)
             if len(ls) > 2 or any(tw(l, s) > x + tw_ - 5 - tx for l in ls):
-                s = 7.5
-                ls = wrap(rs, s, x + tw_ - 6 - tx)[:2]
+                # a narrow tile: a smaller icon nearer the edge gives the words room (type stays at 9 pt)
+                gs = th * 0.4
+                tx = x + th * 0.72
+                ls = wrap(rs, s, x + tw_ - 5 - tx)[:3]
+            U.glyph(job, info.get('icon', 'star'), x + (tx - x) / 2 + 1, y + th / 2, gs, ink, 0.9)
             if len(ls) == 1:
                 tx = max(tx, x + tw_ * 0.37)
             TL(job, ls, tx, y + th / 2, s, False, ink, 'l', key='tile', pitch=pitch(s) * 0.95)
