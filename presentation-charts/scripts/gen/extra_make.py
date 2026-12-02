@@ -231,6 +231,43 @@ def recolour(slide, kind=''):
                         c.set('val', moved[c.get('val').upper()])
 
 
+ACRONYMS = {'EUR', 'USD', 'INR', 'US', 'UK', 'KPI', 'GDP', 'CAGR', 'EBITDA', 'REIT', 'REITS', 'AIF', 'AIFS', 'PE', 'VC',
+            'ETF', 'ETFS', 'IPO', 'YOY', 'HNI', 'UHNI', 'HNIS', 'UHNIS', 'FO', 'FOS', 'ESG', 'AI', 'IT', 'GL', 'EU', 'UAE',
+            'SME', 'SMES', 'NBFC', 'RBI', 'SEBI', 'AUM', 'NAV', 'IRR', 'ROE', 'ROI', 'P&L', 'CEO', 'CFO'}
+
+
+def sentence_case(slide):
+    """never-rule 20: no label with more than two words in capitals (typed caps or the all-caps font style); such
+    labels are set in sentence case, keeping acronyms."""
+    import re as _re
+    from pptx.oxml.ns import qn
+    for sh in slide.shapes:
+        if not (sh.name or '').startswith('gen_text') or not sh.has_text_frame:
+            continue
+        caps_style = any(r.get('cap') == 'all' for r in sh._element.iter(qn('a:rPr')))
+        txt = sh.text_frame.text
+        words = _re.findall(r"[A-Za-z][A-Za-z'&]*", txt)
+        shown = [w.upper() if caps_style else w for w in words]
+        if sum(1 for w in shown if w.isupper() and len(w) >= 3 and w not in ACRONYMS) <= 2:
+            continue
+        for r in sh._element.iter(qn('a:rPr')):
+            if r.get('cap') == 'all':
+                del r.attrib['cap']
+        first = [True]
+        for t in sh._element.iter(qn('a:t')):
+            def fix(m):
+                w = m.group(0)
+                if w.upper() in ACRONYMS:
+                    out = w.upper()
+                elif first[0]:
+                    out = w[:1].upper() + w[1:].lower()
+                else:
+                    out = w.lower()
+                first[0] = False
+                return out
+            t.text = _re.sub(r"[A-Za-z][A-Za-z'&]*", fix, t.text or '')
+
+
 def fit_labels(slide):
     """value labels that do not fit inside their bar or segment: moved just beside it (right, then left) when that
     room is free, else left out, the way a consulting chart drops the label of a sliver. Returns the labels moved
@@ -466,6 +503,7 @@ def build_deck(specs, out, wide=False, box_in=None):
             recolour(sl, spec['type'])
         fix_contrast(sl)
         sync_legend_lines(sl, orig)
+        sentence_case(sl)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     prs.save(out)
 

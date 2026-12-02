@@ -525,12 +525,16 @@ def native_chart(s, it, brand, base, work, band):
 
 
 def lighten_panels(path):
-    """No large dark panels on content slides: a chart page's own panel (insight, statement or side panel, 10% of
-    the slide or more, dark) takes a pale solid tint of its hue (no gradient), and the words, rules and icons on it
-    turn dark so they read. Bars, marks and every other shape stay exactly as drawn."""
+    """No coloured panels or takeaway boxes on content slides (never-rules 13): a chart page's own panel, banner
+    or statement box (5% of the slide or more, any fill that is not white) loses its fill and gets one thin grey rule
+    along its top; the words on it turn dark, its rules and small icons grey. Bars, marks and every other shape stay
+    exactly as drawn."""
     import re as _re
     from pptx import Presentation
     from pptx.oxml.ns import qn
+    from pptx.util import Pt
+    from pptx.dml.color import RGBColor
+    from pptx.enum.shapes import MSO_CONNECTOR
     from lxml import etree
     sys.path.insert(0, gen_dir())
     import chart_style as CS
@@ -538,26 +542,36 @@ def lighten_panels(path):
     area = prs.slide_width * prs.slide_height
     for s in prs.slides:
         panels = []
-        for sh in s.shapes:
-            if not _re.match(r"gen_(fill|seg)_(panel|side|navy|kpanel|field|statement)(_\d+)?$", sh.name or "")                     or sh.width * sh.height < 0.10 * area:
+        for sh in list(s.shapes):
+            if not _re.match(r"gen_(fill|seg)_(panel|side|navy|kpanel|field|statement|banner|takeaway|sowhat|insight|"
+                             r"bigchev|chevpanel)(_\d+)?$", sh.name or "") or sh.width * sh.height < 0.05 * area:
                 continue
             spPr = sh._element.spPr
-            c = spPr.find(".//" + qn("a:srgbClr"))
-            if c is None or CS.lum(c.get("val")) > 0.30:
+            c = spPr.find(qn("a:solidFill") + "/" + qn("a:srgbClr"))
+            if c is None:
+                c = spPr.find(qn("a:gradFill") + "//" + qn("a:srgbClr"))
+            if c is None or c.get("val").upper() in ("FFFFFF",):
                 continue
             for tag in ("a:solidFill", "a:gradFill"):
                 for old in spPr.findall(qn(tag)):
                     spPr.remove(old)
-            sf = etree.Element(qn("a:solidFill"))
-            etree.SubElement(sf, qn("a:srgbClr"), val=CS.shift_to_lum(c.get("val"), 0.88))
             geom = spPr.find(qn("a:prstGeom"))
             if geom is None:
                 geom = spPr.find(qn("a:custGeom"))
-            geom.addnext(sf)
+            geom.addnext(etree.Element(qn("a:noFill")))
+            ln = spPr.find(qn("a:ln"))
+            if ln is not None:
+                spPr.remove(ln)
+            ln = etree.SubElement(spPr, qn("a:ln"))
+            etree.SubElement(ln, qn("a:noFill"))
+            r = s.shapes.add_connector(MSO_CONNECTOR.STRAIGHT, sh.left, sh.top, sh.left + sh.width, sh.top)
+            r.line.color.rgb = RGBColor(0xBF, 0xBF, 0xBF)
+            r.line.width = Pt(0.75)
+            r.name = "gen_line_prule"
             panels.append(sh)
         for p_ in panels:
             for sh in s.shapes:
-                if sh is p_ or not (sh.name or "").startswith("gen_"):
+                if sh is p_ or not (sh.name or "").startswith("gen_") or sh.name == "gen_line_prule":
                     continue
                 cx, cy = sh.left + sh.width / 2, sh.top + sh.height / 2
                 if not (p_.left <= cx <= p_.left + p_.width and p_.top <= cy <= p_.top + p_.height):
@@ -565,12 +579,11 @@ def lighten_panels(path):
                 small = sh.width * sh.height < 0.02 * area
                 for c in sh._element.iter(qn("a:srgbClr")):
                     holder = c.getparent().getparent().tag
-                    if CS.lum(c.get("val")) <= 0.35:
-                        continue
-                    if holder == qn("a:rPr"):                        # light words drawn for the dark panel
-                        c.set("val", "1E1C1F")
-                    elif holder == qn("a:ln") or small:              # its rules and small icons
-                        c.set("val", "595959")
+                    if holder == qn("a:rPr"):                        # words drawn for the coloured panel
+                        if CS.lum(c.get("val")) > 0.18:
+                            c.set("val", "1E1C1F")
+                    elif (holder == qn("a:ln") or small) and CS.lum(c.get("val")) > 0.6:
+                        c.set("val", "595959")                      # its pale rules and small icons
     prs.save(path)
 
 
@@ -605,9 +618,21 @@ def house_rules(path, kinds):
             right = title.left + title.width
             title.left, title.top, title.height = Inches(K.L), Inches(TITLE_TOP), Inches(TITLE_H)
             title.width = max(Inches(4), right - Inches(K.L))
-            if not any((sh.name or "") == "Title rule" for sh in s.shapes):
-                ln = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(K.L), Inches(TITLE_TOP + TITLE_H + RULE_GAP),
-                                        title.width, Inches(0.012))
+            ry = Inches(TITLE_TOP + TITLE_H + RULE_GAP)
+            for sh in list(s.shapes):                 # one title rule only: any other thin rule at that height goes
+                if sh.is_placeholder or (sh.name or "") == "Title rule":
+                    continue
+                thin = sh.height <= Inches(0.04) and sh.width >= prs.slide_width * 0.4
+                if thin and abs(sh.top - ry) <= Inches(0.3):
+                    sh._element.getparent().remove(sh._element)
+            for sh in [x for x in s.shapes if (x.name or "") == "Title rule"][1:]:
+                sh._element.getparent().remove(sh._element)
+            old = [x for x in s.shapes if (x.name or "") == "Title rule"]
+            if old:                                   # the rule runs the full content width
+                old[0].left, old[0].top, old[0].width = Inches(K.L), ry, prs.slide_width - 2 * Inches(K.L)
+            if not old:
+                ln = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(K.L), ry,
+                                        prs.slide_width - 2 * Inches(K.L), Inches(0.012))
                 ln.fill.solid()
                 ln.fill.fore_color.rgb = K.rgb(K.LGREY)
                 ln.line.fill.background()

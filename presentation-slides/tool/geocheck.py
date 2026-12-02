@@ -412,8 +412,6 @@ def bar_faults(marks, slide_w, form=""):
     rects = [m for m in marks if m["el"].find(".//" + qn("a:prstGeom")) is not None
              and m["el"].find(".//" + qn("a:prstGeom")).get("prst") == "rect" and m["w"] > 1 and m["h"] > 1
              and not re.search(r"circle|bub|wedge|slice|pie|area|curve|tile|cost|flag|stripe|icon", m["name"])]
-    if not rects:
-        return out
     CK = CS.check_caps(form)
     lo, hi = CK["col_share"], CK["col_in"]
     # upright: columns = rects stacked at one x and width
@@ -464,8 +462,25 @@ def bar_faults(marks, slide_w, form=""):
         elif len(g) >= 3 and (inch < hi[0] or (share < lo[0] and pitch > 40)):
             out.append(f"THIN BAR: {len(g)} columns {inch:.2f} in wide, {share:.0%} of their slot (floors {hi[0]} in, "
                        f"{lo[0]:.0%}); draw them with chart_style.slots")
+    base = []                                           # bars on one base line: none much wider than the rest
+    bars_any = [m for m in marks if re.match(r"gen_(fill|seg)_(bar|bars|col|cols)(_\d+)?$", m["name"]) and m["w"] > 1]
+    for r in sorted((r for r in bars_any if r["h"] >= r["w"] * 0.3),
+                    key=lambda r: r["y"] + r["h"]):
+        if base and abs(r["y"] + r["h"] - (base[-1][-1]["y"] + base[-1][-1]["h"])) <= 3:
+            base[-1].append(r)
+        else:
+            base.append([r])
+    for g in base:
+        if len(g) < 3 or len(g) > 15:                   # over 15: a distribution with its own marks
+            continue
+        ws = sorted(q["w"] for q in g)
+        med = ws[len(ws) // 2]
+        odd = [q for q in g if q["w"] > 1.5 * med]
+        if odd:
+            out.append(f"FAT BAR: {odd[0]['name']} is {odd[0]['w'] / 72:.2f} in wide beside bars of {med / 72:.2f} in; "
+                       f"one width for bars of one chart")
     for m in upright:                                   # one lone column wider than the cap
-        if (m[1] - m[0]) / 72 > hi[1] * 1.15 and m[2] > 72 and not seen_up:
+        if (m[1] - m[0]) / 72 > hi[1] * 1.15 and m[2] > 72 and (not seen_up or not form):
             out.append(f"FAT BAR: a column {(m[1] - m[0]) / 72:.2f} in wide (cap {hi[1]} in)")
             break
     # sideways: bars of one height that start at one left edge
@@ -1506,6 +1521,54 @@ def tick_row_faults(texts):
     return out
 
 
+def legend_order_faults(gen):
+    """LEGEND MATCH (order): when the legend's colours are exactly the colours of a stack, the legend must name them
+    in the stack's order (top down or bottom up); a swapped pair means two names sit on the wrong colours."""
+    sw = sorted([q for q in gen if re.match(r"gen_(fill|seg)_(leg|legend|lg|key)(_\d+)?$", q["name"])],
+                key=lambda q: (round(q["y"] / 6), q["x"]))
+    leg = []
+    for q in sw:
+        f = [h.upper() for where, h in fills(q["el"]) if where == "fill"]
+        if f and f[0] not in leg:
+            leg.append(f[0])
+    if len(leg) < 3:
+        return []
+    stacks = {}
+    for q in gen:
+        if re.match(r"gen_(fill|seg)_(seg|stack|s\d+)(_\d+)?$", q["name"]):
+            f = [h.upper() for where, h in fills(q["el"]) if where == "fill"]
+            if f:
+                stacks.setdefault(round(q["x"] / 3), []).append((q["y"], f[0]))
+    for v in stacks.values():
+        seq = [h for y, h in sorted(v, reverse=True)]   # bottom to top
+        if sorted(set(seq)) == sorted(leg) and len(seq) == len(leg):
+            if leg != seq and leg != seq[::-1]:
+                return [f"LEGEND MATCH: the legend's colours are the stack's colours in another order; two names "
+                        f"sit on the wrong colours"]
+            return []
+    return []
+
+
+CAPS_OK = {'EUR', 'USD', 'INR', 'KPI', 'GDP', 'CAGR', 'EBITDA', 'REIT', 'REITS', 'AIF', 'AIFS', 'ETF', 'ETFS', 'IPO',
+           'YOY', 'HNI', 'UHNI', 'HNIS', 'UHNIS', 'FOS', 'ESG', 'UAE', 'SME', 'SMES', 'NBFC', 'RBI', 'SEBI', 'AUM',
+           'NAV', 'IRR', 'ROE', 'ROI', 'P&L', 'CEO', 'CFO'}
+
+
+def caps_faults(texts):
+    """CAPS (never-rule 20): a label with more than two words in capitals ("ALL REGIONS SURVEY 2025"); write it in
+    sentence case. Short codes (EUR, US, KPI) are fine."""
+    out = []
+    for t, b in texts:
+        if not t["name"].startswith("gen_text"):
+            continue
+        style = any(r.get("cap") == "all" for r in t["el"].iter(qn("a:rPr")))
+        words = [w.upper() if style else w for w in re.findall(r"[A-Za-z][A-Za-z'&-]*", text_of(t["el"])) if len(w) >= 2]
+        caps = [w for w in words if w.isupper() and len(w) >= 3 and w not in CAPS_OK]
+        if len(caps) > 2:
+            out.append(f"CAPS: '{text_of(t['el'])[:30]}' has {len(caps)} words in capitals; use sentence case")
+    return out[:3]
+
+
 def legend_repeat_faults(gen):
     """LEGEND REPEATS: two or more swatches of one legend share a fill, so their names cannot be told apart (three
     grey swatches for four segment colours; two bins in one colour)."""
@@ -1983,7 +2046,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     # SMALL CHART
     x0, y0, x1, y1 = (v * 72 for v in band)
     bleed = [s for s in gen if s["h"] > sh * 0.8 or BACKGROUND.match(s["name"]) and s["w"] * s["h"] > 0.25 * (x1 - x0) * (y1 - y0)]
-    panel = [s for s in bleed if s["x"] > (x0 + x1) / 2 and s["x"] + s["w"] >= sw - 2]
+    panel = [s for s in bleed if s["x"] > (x0 + x1) / 2 and s["x"] + s["w"] >= sw - 2      # a side panel, not the
+             and not any(s["x"] <= m["x"] and m["x"] + m["w"] <= s["x"] + s["w"] + 1 for m in marks)]  # field under bars
     if panel:
         x1 = min(x1, min(s["x"] for s in panel) - 6)
     left = [s for s in bleed if s["x"] <= x0 + 2 and s["h"] >= (y1 - y0) * 0.8 and s["w"] < (x1 - x0) * 0.6
@@ -2031,6 +2095,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     faults += dropped_faults(texts)
     faults += callout_faults(gen, marks)
     faults += legend_repeat_faults(gen)
+    faults += legend_order_faults(gen)
+    faults += caps_faults(texts)
     faults += empty_half_faults(gen, texts, band)
     faults += mixed_size_faults(texts)
     faults += value_scale_faults(texts, marks)
