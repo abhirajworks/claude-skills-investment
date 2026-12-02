@@ -201,11 +201,12 @@ def recolour(slide, kind=''):
                 if not C.CS.is_neutral(v):
                     ink[v] = ink.get(v, 0) + max(sh.width * sh.height, sh.width + sh.height)
     cols = sorted(ink, key=ink.get, reverse=True)
+    scale = C.CS.ACTIVE['brand'].get('scale') or set()
     moved = {}
     for i, a_ in enumerate(cols):
         for b_ in cols[:i]:
             b2 = moved.get(b_, b_)
-            if C.CS.delta_e(moved.get(a_, a_), b2) < 12:
+            if C.CS.delta_e(moved.get(a_, a_), b2) < 12 and a_ not in scale:   # a declared scale keeps its steps
                 base = moved.get(a_, a_)
                 best, best_d = None, -1
                 for d in (-0.10, 0.18, -0.16, 0.30, 0.45, 0.60):
@@ -244,9 +245,11 @@ def fit_labels(slide):
 
     def hit(a, b, pad=1.0):
         return min(a[2], b[2]) - max(a[0], b[0]) > pad and min(a[3], b[3]) - max(a[1], b[1]) > pad
-    marks, texts = [], []
+    marks, texts, tops = [], [], []
     for sh in slide.shapes:
         nm = sh.name or ''
+        if nm.startswith(('gen_fill', 'gen_seg')) and sh._element.find(qn('p:spPr') + '/' + qn('a:solidFill')) is not None:
+            tops.append((box(sh), sh))                   # every filled shape, in drawing order
         if _re.match(r'gen_(seg|fill)_(seg|bar|col|stack|step|cost|s\d)', nm) and                 sh._element.find(qn('p:spPr') + '/' + qn('a:solidFill')) is not None:
             marks.append((box(sh), sh))
         elif nm.startswith('gen_text') and sh.has_text_frame and sh.rotation == 0:
@@ -260,6 +263,9 @@ def fit_labels(slide):
         own = [m for m, sh in marks if m[0] <= cx <= m[2] and m[1] <= cy <= m[3]]
         if not own:
             continue
+        top = [sh for m_, sh in tops if m_[0] <= cx <= m_[2] and m_[1] <= cy <= m_[3]]
+        if top and not any(top[-1] is sh for m_, sh in marks):
+            continue                                  # it sits on a disc or tag drawn over the bars: that is its shape
         m = own[-1]
         if b[0] >= m[0] - 0.5 and b[2] <= m[2] + 0.5 and b[1] >= m[1] - 0.5 and b[3] <= m[3] + 0.5:
             continue                                  # it fits
@@ -431,7 +437,7 @@ def build_deck(specs, out, wide=False, box_in=None):
         C.DEADLINE[0] = _time.time() + FORM_SECONDS        # no form may run past its budget
         C.CS.KIND['name'] = spec['type']
         if C.CS.ACTIVE['brand']:                  # each slide starts with no declared colours
-            C.CS.ACTIVE['brand'].update(cache={}, declared=False)
+            C.CS.ACTIVE['brand'].update(cache={}, declared=False, scale=set())
         C.CS.ACTIVE['fixed'] = set()
         n0 = len(sl.shapes)
         try:

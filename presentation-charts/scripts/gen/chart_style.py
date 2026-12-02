@@ -432,6 +432,8 @@ def declare(orig, kind='series', key=None, accent=()):
     m = dict(zip(orig, new))
     b['cache'].update(m)
     b['declared'] = True
+    if kind in ('ordinal', 'diverging'):           # a scale's steps are set in order; nothing may move them later
+        b.setdefault('scale', set()).update(h.upper() for h in new)
     return m
 
 

@@ -306,14 +306,14 @@ _POLY = {}
 
 def _poly(m):
     """the outline of a freeform mark (an area) as points, or None (read once per shape)."""
-    k = id(m["el"])
-    if k not in _POLY:
+    k = id(m["el"])                                       # the element is held in the cache, so its id stays its own
+    if k not in _POLY or _POLY[k][0] is not m["el"]:
         segs = segments(m) if m["el"].find(".//" + qn("a:custGeom")) is not None else []
         pts = [a for a, b in segs] if len(segs) >= 3 else None
         if pts and len(pts) > 400:                         # a long outline (a country): every k-th point is enough
             pts = pts[::max(1, len(pts) // 400)]
-        _POLY[k] = pts
-    return _POLY[k]
+        _POLY[k] = (m["el"], pts)
+    return _POLY[k][1]
 
 
 def _inside_poly(pt, poly):
@@ -359,8 +359,18 @@ def overlap(a, b):
     return max(0.0, min(a[2], b[2]) - max(a[0], b[0])), max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
 
 
+_MEMO = {}                                          # per-slide caches of fills and is_filled (cleared by check_slide)
+
+
 def fills(el):
     """every explicit colour of a shape: (where, hex)."""
+    k = ("f", id(el))
+    if k not in _MEMO:
+        _MEMO[k] = (el, _fills(el))
+    return list(_MEMO[k][1])
+
+
+def _fills(el):
     out = []
     sp = el.find(qn("p:spPr"))
     if sp is not None:
@@ -383,6 +393,13 @@ def fills(el):
 
 
 def is_filled(el):
+    k = ("i", id(el))
+    if k not in _MEMO:
+        _MEMO[k] = (el, _is_filled(el))
+    return _MEMO[k][1]
+
+
+def _is_filled(el):
     sp = el.find(qn("p:spPr"))
     return sp is not None and (sp.find(qn("a:solidFill")) is not None or sp.find(qn("a:gradFill")) is not None)
 
@@ -457,10 +474,13 @@ def bar_faults(marks, slide_w, form=""):
         if r["w"] > r["h"] * 1.5:
             rows.setdefault((round(r["x"] / 3), round(r["h"])), []).append(r)
     rlo, rhi = CK["row_share"], CK["row_in"]
-    for (_, hh), g in rows.items():
+    per_h = {}                                          # bars of one thickness across the chart (a distribution's
+    for (_, hk), g in rows.items():                     # positive and negative sides start at different x)
+        per_h[hk] = per_h.get(hk, 0) + len(g)
+    for (xk, hh), g in rows.items():
         ys = sorted({round(q["y"]) for q in g})
-        if len(ys) < 3:
-            continue
+        if len(ys) < 3 or per_h[hh] > 15:
+            continue                                    # over 15 sideways bars: a distribution, drawn as fine lines
         g.sort(key=lambda q: q["y"])
         cen = sorted({round(q["y"] + q["h"] / 2, 1) for q in g})
         pitches = sorted(b - a for a, b in zip(cen, cen[1:]))
@@ -1176,6 +1196,29 @@ def line_contrast_faults(gen):
 
 
 def scale_kind_faults(gen, texts):
+    """each legend on its own: swatches split where the column breaks (a new x, or a gap over twice the pitch)."""
+    sw = [s for s in gen if re.match(r"gen_(fill|seg)_(leg|legend|lg|key)(_\d+)?$", s["name"])]
+    sw.sort(key=lambda q: (round(q["x"] / 6), q["y"]))
+    groups, out = [], []
+    for q in sw:
+        if groups:
+            g = groups[-1]
+            gaps = [b["y"] - a["y"] for a, b in zip(g, g[1:])]
+            pitch = sorted(gaps)[len(gaps) // 2] if gaps else q["h"] * 1.6
+            if abs(q["x"] - g[-1]["x"]) < 6 and q["y"] - g[-1]["y"] <= max(2.2 * pitch, q["h"] * 2.5):
+                g.append(q)
+                continue
+        groups.append([q])
+    if len(groups) <= 1 or all(abs(g[0]["y"] - groups[0][0]["y"]) < 3 for g in groups):
+        return _scale_kind_faults(gen, texts)            # one legend (or one row of swatches)
+    for g in groups:
+        ids = {id(q["el"]) for q in g}
+        out += _scale_kind_faults([q for q in gen if not re.match(r"gen_(fill|seg)_(leg|legend|lg|key)(_\d+)?$", q["name"])
+                                   or id(q["el"]) in ids], texts)
+    return list(dict.fromkeys(out))
+
+
+def _scale_kind_faults(gen, texts):
     """ORDINAL NOT MONOTONIC: a legend whose words give an order (low to high, weak to strong, bands of numbers)
     must step steadily in lightness. CATEGORIES TOO CLOSE: two swatches of a category legend that read as one."""
     sw = []
@@ -1192,6 +1235,8 @@ def scale_kind_faults(gen, texts):
         near = [(b[0], text_of(t["el"])) for t, b in texts if abs((b[1] + b[3]) / 2 - (s["y"] + s["h"] / 2)) < 12
                 and 0 <= b[0] - s["x"] < 220]
         labels.append(min(near)[1] if near else "")
+    if sum(CS.is_neutral(h) for s, h in sw) >= 2 and sum(not CS.is_neutral(h) for s, h in sw) >= 2:
+        return []                                        # greys on one side, a hue on the other: a two-sided scale
     seen, rows = set(), []
     for (s, h), l in zip(sw, labels):
         if h not in seen and not CS.is_neutral(h):       # a grey 'does not apply' swatch or key box is not a level
@@ -1200,6 +1245,10 @@ def scale_kind_faults(gen, texts):
     kind = CS.scale_kind([l for h, l in rows]) if any(l for h, l in rows) else "series"
     out = []
     ls = [CS.lum(h) for h, l in rows]
+    if len(ls) >= 3:                                     # two-sided: darkest at both ends, lightest inside
+        k_ = ls.index(max(ls))
+        if 0 < k_ < len(ls) - 1 and all(b > a for a, b in zip(ls[:k_], ls[1:k_ + 1]))                 and all(b < a for a, b in zip(ls[k_:], ls[k_ + 1:])):
+            kind = "diverging"
     ranks = [CS.level_rank(l) for h, l in rows]
     if kind == "ordinal" and sum(r is not None for r in ranks) >= 3:
         pairs = sorted((r, CS.lum(h)) for (h, l), r in zip(rows, ranks) if r is not None)
@@ -1292,7 +1341,79 @@ def claim_faults(slide, texts):
                 out.append(f"CLAIM NOT FROM DATA: '{txt[:24]}' is not a value on the slide or a sum, share, change or "
                            f"CAGR of the values drawn")
                 break
+    out += word_claim_faults(slide, texts, title, keys, tot_sets)
     return out[:4]
+
+
+SHARE_WORDS = [(r"\btwo[- ]thirds\b", 2 / 3), (r"\bthree[- ]quarters\b", 0.75), (r"\bhalf\b", 0.5),
+               (r"\b(a|one) third\b", 1 / 3), (r"\b(a|one) quarter\b", 0.25), (r"\b(a|one) fifth\b", 0.2),
+               (r"\b(a|one) tenth\b", 0.1)]
+MULT_WORDS = [(r"\bdoubl(e|es|ed|ing)\b", 2.0), (r"\btripl(e|es|ed|ing)\b", 3.0), (r"\bquadrupl(e|es|ed|ing)\b", 4.0),
+              (r"\bhalv(e|es|ed|ing)\b", 0.5)]
+GROW_RE = re.compile(r"\b(grow|grows|grew|growing|rise|rises|rose|up|climb|climbs|climbed|gain|gains|jump|jumps|"
+                     r"increase|increases|fall|falls|fell|down|drop|drops|cut|shrink|shrinks)\b[^%]{0,24}?"
+                     r"(\d+(?:\.\d+)?)\s?%", re.I)
+
+
+def word_claim_faults(slide, texts, title, keys, tot_sets):
+    """CLAIM NOT FROM DATA in words: "half", "a third", "a fifth", "double", "triple", and "grow N%" in the title or
+    any sentence must match the values printed. A share word is checked against the printed percents (within 5
+    points) or else a value over its series total; a multiple against each series' last over first value; a growth
+    figure against each series' change from first to last (within 3 points, or its CAGR when the text says a year)."""
+    sents = []
+    if title is not None:
+        sents.append(title.text_frame.text)
+    for t, b in texts:
+        tx = text_of(t["el"])
+        if t["name"].startswith("gen_text") and len(tx.split()) >= 4:
+            sents.append(tx)
+    pcts = []
+    for t, b in texts:
+        tx = text_of(t["el"])
+        if t["el"] is (title._element if title is not None else None):
+            continue
+        pcts += [float(m) for m in re.findall(r"(\d+(?:\.\d+)?)\s?%", tx) if len(tx.split()) <= 3]
+    series = [v for v in keys.values() if len(v) >= 2]
+    shares = [a / tot for v in series for a in v for tot in [sum(v), max(v)] if tot]
+    shares += [a / tot for tot in tot_sets for v in series for a in v if tot]
+    for v in series:                                   # one value against another in its series (1.85 vs 31.50)
+        shares += [a / b_ for a in v for b_ in v if b_ and a <= b_]
+    out = []
+    for tx in sents:
+        low = tx.lower()
+        for rx, f in SHARE_WORDS:
+            if re.search(rx, low) and not re.search(rx + r"\s+(of\s+)?(the\s+)?(year|decade|century|time)", low):
+                ok = any(abs(p - 100 * f) <= 5 for p in pcts) if pcts else any(abs(x - f) <= 0.05 for x in shares)
+                if not ok:
+                    out.append(f"CLAIM NOT FROM DATA: '{tx[:30]}' says {re.search(rx, low).group(0)}, but no printed "
+                               f"share is near {100 * f:.0f}%")
+                break
+        for rx, f in MULT_WORDS:
+            if re.search(rx, low):
+                ratios = [v[-1] / v[0] for v in series if v[0]] + [max(v) / min(v) for v in series if min(v)]
+                if f < 1:
+                    ratios = [1 / r for r in ratios if r]
+                if ratios and not any(abs(r - f) <= 0.2 * f for r in ratios):
+                    out.append(f"CLAIM NOT FROM DATA: '{tx[:30]}' says {re.search(rx, low).group(0)}, but no series "
+                               f"changes about {f:g} times")
+                break
+        for m in GROW_RE.finditer(tx):
+            if re.search(r"\b(above|below|over|under|than|least|most|to)\b", m.group(0), re.I):
+                continue                                  # a threshold or a level ("gain above 5%", "fell to 3%")
+            c = float(m.group(2))
+            yearly = re.search(r"a year|per year|yearly|annual|cagr|p\.a\.", low)
+            ch = []
+            for v in series:
+                a, z = v[0], v[-1]
+                if a and z:
+                    ch.append(abs(100 * (z - a) / a))
+                    for n in range(1, 21):
+                        if yearly:
+                            ch.append(abs(100 * ((max(z, a) / min(z, a)) ** (1 / n) - 1)))
+            if ch and not any(abs(x - c) <= 3 for x in ch) and not any(abs(p - c) <= 0.5 for p in pcts):
+                out.append(f"CLAIM NOT FROM DATA: '{tx[:30]}' says {m.group(0)[-12:]}, but no series changes by that much")
+            break
+    return list(dict.fromkeys(out))[:3]
 
 
 def invisible_faults(gen, texts, marks):
@@ -1309,7 +1430,7 @@ def invisible_faults(gen, texts, marks):
         under = [q for q in filled if q[0]["x"] <= cx <= q[0]["x"] + q[0]["w"] and q[0]["y"] <= cy <= q[0]["y"] + q[0]["h"]]
         bg = under[-1][1] if under else "FFFFFF"
         nm = s_["name"]
-        if s_ in marks and f and not _ellipse(s_) and not CS.is_neutral(f[0]) and CS.contrast(f[0], bg) < 1.3 and CS.delta_e(f[0], bg) < 20                 and s_["w"] * s_["h"] > 30:                 # neither lighter nor a different colour: it does not show
+        if s_ in marks and f and not _ellipse(s_) and not CS.is_neutral(f[0]) and not (under and under[-1][0] in marks) and CS.contrast(f[0], bg) < 1.3 and CS.delta_e(f[0], bg) < 20                 and s_["w"] * s_["h"] > 30:                 # neither lighter nor a different colour: it does not show
             out.append(f"DATA MARK INVISIBLE: {nm} #{f[0]} on #{bg} ({CS.contrast(f[0], bg):.2f} to 1)")
         if re.match(ICON_RE, nm):
             icons.append(s_)
@@ -1317,7 +1438,9 @@ def invisible_faults(gen, texts, marks):
                 and not f:                                 # an outline on cells; a filled tag with a border is a tag
             if CS.contrast(ln_[0], bg) < 1.5 and CS.delta_e(ln_[0], bg) < 20:
                 out.append(f"ZONE OUTLINE: {nm} outline #{ln_[0]} does not show on #{bg}")
-        if re.match(r"gen_(fill|seg)_(photo|pic|img|image|slot)(_\d+)?$", nm) and f and CS.is_neutral(f[0]):
+        if re.match(r"gen_(fill|seg)_(photo|pic|img|image|slot)(_\d+)?$", nm) and f and CS.is_neutral(f[0])                 and not any(o is not s_ and gen.index(o) > gen.index(s_) and not o["name"].startswith("gen_text")
+                            and s_["x"] - 1 <= o["x"] and o["x"] + o["w"] <= s_["x"] + s_["w"] + 1
+                            and s_["y"] - 1 <= o["y"] and o["y"] + o["h"] <= s_["y"] + s_["h"] + 1 for o in gen):
             out.append(f"EMPTY PLACEHOLDER PANEL: {nm} is a grey picture slot with no picture")
         if f and not nm.startswith("gen_text"):
             filled.append((s_, f[0]))
@@ -1580,6 +1703,8 @@ CHECK_SECONDS = 90                                       # one slide never holds
 
 def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     import time as _time
+    _MEMO.clear()
+    _POLY.clear()
     t_end = _time.time() + CHECK_SECONDS
     faults = []
     shapes = flatten(slide.shapes._spTree)
@@ -1682,7 +1807,7 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
                     if f_["x"] <= q[0] <= f_["x"] + f_["w"] and f_["y"] <= q[1] <= f_["y"] + f_["h"]:
                         g_ = f_["el"].find(".//" + qn("a:prstGeom"))
                         if (g_ is None and _poly(f_)) or (g_ is not None and g_.get("prst") == "ellipse"):
-                            if not mark_has(q, f_, 0.0):
+                            if not mark_has(q, f_, 0.0) and not mark_has(((b[0] + b[2]) / 2, (b[1] + b[3]) / 2), f_, 0.0):
                                 continue
                         top = h_
                 bgs.append(top or "FFFFFF")
