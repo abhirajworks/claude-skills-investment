@@ -1119,6 +1119,7 @@ def hidden_text_faults(shapes, texts):
         for q in shapes:
             if not q["name"].startswith(("gen_fill", "gen_seg")) or not is_filled(q["el"]) or q is t \
                     or MARK.match(q["name"]) or PLATE.match(q["name"]) or _ellipse(q) \
+                    or re.search(r"_(brush|arrow|ribbon)(_\d+)?$", q["name"]) \
                     or re.search(r"_(country|cty|prov|region|state|land)(_\d+)?$", q["name"]) \
                     or q["w"] * q["h"] < 2 * (b[2] - b[0]) * (b[3] - b[1]):
                 continue                                  # any box of any key big enough to hold the text
@@ -1365,7 +1366,7 @@ def word_claim_faults(slide, texts, title, keys, tot_sets):
         sents.append(title.text_frame.text)
     for t, b in texts:
         tx = text_of(t["el"])
-        if t["name"].startswith("gen_text") and len(tx.split()) >= 4:
+        if t["name"].startswith("gen_text") and 4 <= len(tx.split()) <= 14:   # a title-like line; long notes cite sources
             sents.append(tx)
     pcts = []
     for t, b in texts:
@@ -1505,6 +1506,64 @@ def tick_row_faults(texts):
     return out
 
 
+def legend_repeat_faults(gen):
+    """LEGEND REPEATS: two or more swatches of one legend share a fill, so their names cannot be told apart (three
+    grey swatches for four segment colours; two bins in one colour)."""
+    sw = [q for q in gen if re.match(r"gen_(fill|seg)_(leg|legend|lg|key)(_\d+)?$", q["name"])]
+    out = []
+    groups = []                                          # one legend: swatches within reach of each other
+    for q in sw:
+        f = [h.upper() for where, h in fills(q["el"]) if where == "fill"]
+        if not f or _ellipse(q):                         # round keys carry a glyph that tells them apart
+            continue
+        near = [g for g in groups if any(abs(q["x"] - o["x"]) <= 220 and abs(q["y"] - o["y"]) <= 30 for o, _ in g)]
+        merged = [(q, f[0])]
+        for g in near:
+            merged += g
+            groups.remove(g)
+        groups.append(merged)
+    for g in groups:
+        hs = [h for _, h in g]
+        dup = sorted({h for h in hs if hs.count(h) > 1})
+        if len(hs) >= 2 and dup:
+            out.append(f"LEGEND REPEATS: {sum(hs.count(h) for h in dup)} legend swatches share #{dup[0]}; "
+                       f"each name needs its own colour")
+    return out[:2]
+
+
+def empty_half_faults(gen, texts, band):
+    """EMPTY HALF: the left or right half (or top or bottom half) of the chart band holds no mark and no text."""
+    x0, y0, x1, y1 = band[0] * 72, band[1] * 72, band[2] * 72, band[3] * 72
+    items = [(q["x"], q["y"], q["x"] + q["w"], q["y"] + q["h"]) for q in gen
+             if not BACKGROUND.match(q["name"]) and q["w"] * q["h"] < 0.5 * (x1 - x0) * (y1 - y0)]
+    items += [tuple(b) for t, b in texts if t["name"].startswith("gen_text")]
+    if len(items) < 4:
+        return []
+    out = []
+    xm, ym = (x0 + x1) / 2, (y0 + y1) / 2
+    for nm, r in (("left", (x0, y0, xm - 0.1 * (x1 - x0), y1)), ("right", (xm + 0.1 * (x1 - x0), y0, x1, y1))):
+        if not any(i[0] < r[2] and i[2] > r[0] and i[1] < r[3] and i[3] > r[1] for i in items):
+            out.append(f"EMPTY HALF: the {nm} part of the chart area holds nothing; spread the chart or add its pair")
+    return out
+
+
+def mixed_size_faults(texts):
+    """MIXED SIZES: sibling boxes in one row (one key, one top) set in different type sizes (11 pt beside 12 pt)."""
+    rows = {}
+    for t, b in texts:
+        if not t["name"].startswith("gen_text"):
+            continue
+        k = CS.key_of(t["name"])
+        pts = [pt for tx, pt, bold, _ in runs(t["el"]) if tx.strip() and pt]
+        if pts and len(text_of(t["el"]).split()) >= 2:
+            rows.setdefault((k, round(b[1] / 4)), []).append(max(pts))
+    out = []
+    for (k, _), ps in rows.items():
+        if len(ps) >= 3 and max(ps) - min(ps) >= 0.9:
+            out.append(f"MIXED SIZES: '{k}' boxes in one row are set at {min(ps):g} and {max(ps):g} pt; use one size")
+    return out[:2]
+
+
 def dropped_faults(texts):
     """TEXT DROPPED: a wrapped text whose lines need more height than its box gives (its last line is cut or runs
     out under the box)."""
@@ -1594,8 +1653,9 @@ def title_size_faults(slide, texts):
                                                           "badge", "uplift", "phead", "pbul", "bub", "corner"):
             continue
         t = text_of(s["el"])
-        if CS.is_value(k, t):
-            continue
+        caps_disp = t.isupper() and all(pt and pt >= 16 for tx_, pt, _, _ in runs(s["el"]) if tx_.strip())
+        if CS.is_value(k, t) or CS.is_number(t.strip()) or caps_disp:
+            continue                                       # a display number is not chart text
         big = max([big] + [pt for _, pt, _, _ in runs(s["el"]) if pt and pt < 20])   # 20 pt and up: display figures
     if big and min(ts) < 1.5 * big - 0.05:
         return [f"TITLE SIZE: the title is {min(ts):g} pt, under 1.5 times the largest chart text ({big:g} pt)"]
@@ -1819,7 +1879,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
         worst = uniq[0]
         on_page = all(c == "FFFFFF" for c in uniq)
         if on_page:
-            grey_small = CS.is_neutral(h) and small and CS.contrast(h, "FFFFFF") < 4.5 - 1e-6
+            caps = text_of(s["el"]).isupper()               # a caps tag (BASED ON TOOLS) reads at 3 to 1
+            grey_small = CS.is_neutral(h) and small and CS.contrast(h, "FFFFFF") < (3.0 if caps else 4.5) - 1e-6
             if (not CS.is_neutral(h) and CS.contrast(h, "FFFFFF") < need - 1e-6) or grey_small:
                 faults.append(f"LOW CONTRAST: '{text_of(s['el'])[:24]}' (#{h}) on the white page: "
                               f"{CS.contrast(h, 'FFFFFF'):.1f} to 1")
@@ -1969,6 +2030,9 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     faults += line_legend_faults(gen)
     faults += dropped_faults(texts)
     faults += callout_faults(gen, marks)
+    faults += legend_repeat_faults(gen)
+    faults += empty_half_faults(gen, texts, band)
+    faults += mixed_size_faults(texts)
     faults += value_scale_faults(texts, marks)
     faults += past_axis_faults(gen, marks)
     faults += orphan_faults(texts)

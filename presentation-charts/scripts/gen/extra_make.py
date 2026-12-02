@@ -206,18 +206,23 @@ def recolour(slide, kind=''):
     for i, a_ in enumerate(cols):
         for b_ in cols[:i]:
             b2 = moved.get(b_, b_)
-            if C.CS.delta_e(moved.get(a_, a_), b2) < 12 and a_ not in scale:   # a declared scale keeps its steps
-                base = moved.get(a_, a_)
+            if C.CS.delta_e(moved.get(a_, a_), b2) < 12:
+                mv = a_                                    # the one with less ink moves ...
+                if a_ in scale:                            # ... but a declared scale keeps its steps: the other moves
+                    if b_ in scale:
+                        continue
+                    mv = b_
+                base = moved.get(mv, mv)
                 best, best_d = None, -1
                 for d in (-0.10, 0.18, -0.16, 0.30, 0.45, 0.60):
                     lv = max(0.01, min(0.9, C.CS.lum(base) + d))
                     cand = C.CS.shift_to_lum(base, lv)
-                    dmin = min(C.CS.delta_e(cand, moved.get(o, o)) for o in cols if o != a_)
+                    dmin = min(C.CS.delta_e(cand, moved.get(o, o)) for o in cols if o != mv)
                     if dmin > best_d:
                         best, best_d = cand, dmin
                     if dmin >= 15:
                         break
-                moved[a_] = best                           # the farthest shade when none clears 15
+                moved[mv] = best                           # the farthest shade when none clears 15
     if moved:
         for sh in slide.shapes:
             if (sh.name or '').startswith('gen_'):
