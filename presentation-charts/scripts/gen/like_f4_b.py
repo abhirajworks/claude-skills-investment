@@ -206,6 +206,17 @@ def draw_icon_matrix(job, spec):
     rows, cells, reasons = spec['rows'], spec['cells'], spec['reasons']
     nr, nc = len(rows), max(len(r) for r in cells)
     pic = spec.get('picture_panel')
+    if pic and not pic.get('image'):
+        pic = None                                     # no picture to show: no empty grey block, the grid takes the box
+    # the categories are series: declared, so the ink of each tile's words and icon is set on its final colour
+    used = {}
+    for r_ in cells:
+        for c_ in r_:
+            k_ = reasons.get(c_, {}).get('cat')
+            used[k_] = used.get(k_, 0) + 1
+    cat_cols = [c['color'] for c in spec['categories']]
+    main_i = max(range(len(cat_cols)), key=lambda i: used.get(spec['categories'][i]['name'], 0))
+    C.CS.declare(cat_cols, 'series', key=main_i)
     s = 9
     top = 0.0
     pt_lines = wrap(spec['panel_title'], 10, W * 0.45) if spec.get('panel_title') else []
@@ -226,7 +237,8 @@ def draw_icon_matrix(job, spec):
             w_ += 3
         need = max(need, w_)
     need_tw = need + th * 0.72 + 8
-    tw_ = max(min(th * 2.6, (W - labw - gw * (nc - 1)) / nc), min(need_tw, (W - labw - gw * (nc - 1)) / nc))
+    full = (W - labw - gw * (nc - 1)) / nc
+    tw_ = max(min(th * 2.6, full), min(need_tw, full)) if pic else full   # with no picture the tiles span the box
     mat_w = labw + nc * tw_ + (nc - 1) * gw
     MW = W
     if pic:
@@ -258,7 +270,8 @@ def draw_icon_matrix(job, spec):
             f = cats.get(info.get('cat'), 'C8D3EE')
             x = labw + j * (tw_ + gw)
             U.rect(job, (x, y, tw_, th), f, 'tile')
-            ink = U.ink_on(f, '1A1A1A')
+            shown = C.CS.colour(f) if C.CS.ACTIVE.get('brand') else f
+            ink = U.ink_on(shown, '1A1A1A')                # dark ink on a pale tile, white on a strong one
             gs = th * 0.52
             tx = x + th * 0.95
             ls = wrap(rs, s, x + tw_ - 7 - tx)
