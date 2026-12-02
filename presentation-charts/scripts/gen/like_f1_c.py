@@ -423,7 +423,6 @@ def draw_stack_demand_lines(job, spec):
         T(job, cats[i], xs[i] + bw / 2, y_base + 4, sz + 1.5, False, INK, valign='top', key='cat')
     for k_, l_ in enumerate(Lns):
         pts_ = [(xs[i] + bw / 2, sc(v)) for i, v in enumerate(l_['values'])]
-        C.line(job, pts_, B.pen('FFFFFF', 4.2), 'series')
         C.line(job, pts_, B.pen(l_['color'], 2.2, LSTY[k_ % 3]), 'series')
     g = spec.get('gaps')
     if g:

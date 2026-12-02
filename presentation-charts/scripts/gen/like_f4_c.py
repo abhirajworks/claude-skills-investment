@@ -319,9 +319,10 @@ def draw_bar_table(job, spec):
     groups, lv = spec['groups'], spec['levels']
     # capture levels are a scale in the legend's order: most captured lightest, little captured (the open saving
     # the page is about) darkest; the 'rule does not apply' level stays grey
-    # two unused light steps first: little captured is a mid shade (no level lighter than about CAABEA), some
-    # darker, most captured darkest
-    C.CS.declare(['FEFDFB', 'FEFDFA'] + [lv[c][0] for c in spec.get('levels_order', ['R', 'O', 'G']) if c in lv],
+    # one mapping with the cost curve (71) and the liked pages, where little captured is the red that points:
+    # most captured a mid shade, some darker, little captured darkest (two unused light steps first, so no level
+    # is lighter than about CAABEA)
+    C.CS.declare(['FEFDFB', 'FEFDFA'] + [lv[c][0] for c in spec.get('levels_order', ['G', 'O', 'R']) if c in lv],
                  'ordinal')
     ccols = spec['cell_cols']
     ncc = len(ccols)
