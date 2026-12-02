@@ -546,10 +546,16 @@ def draw_pnl_bridge(job, spec):
     s_leg = sty(job, 9.5)
     s_row = sty(job, 10.5, color='FFFFFF')
     rows = spec.get('rows', [])
+    # the cost parts are one set of series and the funding steps another: each keeps its own brand shade
+    C.CS.declare(list(blues[:len(spec['cost']['segments'])]) + [teal], 'series', key=len(spec['cost']['segments'][:4]))
     lw = spec.get('label_width', Wd * 0.165)
     icons = spec.get('icons')
     tile = spec.get('tile', 34) if icons else 0
     cost, steps, sur = spec['cost'], spec['steps'], spec['surplus']
+    # the surplus is worked out from the bridge: the solid part is what the steps bring less the costs, the dashed
+    # part is what their extras add (the spec's own surplus figure is not used)
+    sur = dict(sur, value=max(sum(st_['value'] for st_ in steps) - sum(cost['segments']), 0))
+    sur['extra'] = sum(st_['value'] + st_.get('extra', 0) for st_ in steps) - sum(cost['segments']) - sur['value']
     ncol = len(steps) + 2
     x0 = lw + (tile / 2 + 10 if icons else 8)
     cw = (Wd - x0) / ncol
@@ -615,7 +621,7 @@ def draw_pnl_bridge(job, spec):
     spans.append((y0, max(Y(-sur['value']), Y(lv_))))
     xa = cxs[0] - bw / 2
     for i, (ya_, yb2) in enumerate(spans):
-        meets = min(ya_, yb2) - 1 <= y0 <= max(ya_, yb2) + 1
+        meets = min(ya_, yb2) - 2.5 * lh(s) <= y0 <= max(ya_, yb2) + 1    # the column, or the labels over it
         if meets:
             if cxs[i] - bw / 2 > xa + 0.5:
                 ln(job, [(xa, y0), (cxs[i] - bw / 2, y0)], pen('A6A6A6', 0.9), 'zero')
@@ -662,10 +668,10 @@ def draw_pnl_bridge(job, spec):
             if ya - ytop_ >= 11:
                 T(job, fmt(ex, f), cxs[i], (ytop_ + ya) / 2, s, align='c', valign='middle', key='extra')
             else:
-                # a thin extra box: its tag stands over the box's right end, clear of the link out of the step
-                ey = ytop_ - 11 if abs(ytop_ - y0) > 16 else min(ytop_, y0) - 12     # and clear of the zero line
-                T(job, fmt(ex, f), cxs[i] + bw / 2 + 3, ey, sty(job, 9), align='l', valign='middle',
-                  key='extra')
+                # a thin extra box: its tag sits on the box's top edge, centred; the step's total goes above it
+                ey = min(ytop_, y0 - 1 if abs(ytop_ - y0) < lh(s) else ytop_) - 2 - lh(s) / 2   # above the zero line too
+                T(job, fmt(ex, f), cxs[i], ey, s, align='c', valign='middle', key='extra')
+                t_y = ey - lh(s) / 2 - 1
         box(job, (cxs[i] - bw / 2, ya, bw, max(yb_ - ya, 1.6)), teal, None, 'step')
         lab = fmt(v, f)
         if yb_ - ya >= 12.5:
@@ -682,12 +688,15 @@ def draw_pnl_bridge(job, spec):
     j = ncol - 1
     sv = sur['value']
     ya, yb_ = Y(0), Y(-sv)
-    box(job, (cxs[j] - bw / 2, ya, bw, yb_ - ya), teal, None, 'surplus')
-    T(job, fmt(sv, f), cxs[j], (ya + yb_) / 2, s_tag, align='c', valign='middle', key='val')
+    box(job, (cxs[j] - bw / 2, ya, bw, max(yb_ - ya, 1.6)), teal, None, 'surplus')
+    if yb_ - ya >= 12.5:
+        T(job, fmt(sv, f), cxs[j], (ya + yb_) / 2, s_tag, align='c', valign='middle', key='val')
+    else:                                             # a thin surplus: its value over the bar, above the zero line
+        T(job, fmt(sv, f), cxs[j], ya - 4, s, align='c', valign='baseline', key='val')
     if F < -sv:
         yf = Y(F)
         outline(job, (cxs[j] - bw / 2, yb_ + 2, bw, yf - yb_ - 2), dp, 'extra')
-        T(job, fmt(sur.get('extra', -F - sv), f), cxs[j], (yb_ + yf) / 2 + 1, s, align='c', valign='middle', key='extra')
+        T(job, fmt(-F - sv, f), cxs[j], (yb_ + yf) / 2 + 1, s, align='c', valign='middle', key='extra')
     ln(job, [(cxs[j - 1] + bw / 2, Y(F)), (cxs[j] - bw / 2, Y(F))], cp, 'conn')
     # names and rows
     yn = ybot + name_gap

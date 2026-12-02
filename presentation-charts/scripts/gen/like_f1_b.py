@@ -640,7 +640,7 @@ EXAMPLES = {
         takeaways=['Web routes are used often but for smaller tickets, now near 1/3 of all orders',
                    'Stores at home stay the main route and bring the biggest share of value']),
     'pie_breakout_columns': dict(
-        title='Chat apps lead alternative shopping', subtitle='Share of web spend by platform and player type, %', source=S,
+        title='Social apps lead chat and live selling', subtitle='Share of web spend by platform and player type, %', source=S,
         heading='Chat and social apps take most of the other web spend',
         note='% of web spend by platform (left) and by player type (right)',
         pie=[dict(name='Web market-places', value=47), dict(name='Alternative shopping', value=25),

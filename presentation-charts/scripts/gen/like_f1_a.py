@@ -43,7 +43,7 @@ def draw_profile_columns(job, spec):
     lit = spec.get('lit')
     ns = max(len(v) for v in V)
     dark = [G_DARK, G_MID, G_BRIGHT, '7FCFA5'][:ns]
-    litc = [G_OLIVE, G_LIME, 'E6EC8A', 'F0F3C0'][:ns]
+    litc = dark                                  # the lit column keeps the series colours and gets a strong frame
     sz = 10.5
     # horizontal frame first (bar width sets the column height, as on the page: height about 3.4 x width)
     lab_w = 150.0
@@ -57,6 +57,11 @@ def draw_profile_columns(job, spec):
     x1 = W_ - 4
     xs, bw, pt = B.slots(x0, x1 - x0, len(cats), spec.get('gap', 0.42))
     if ref:
+        # the reference column is as wide as the others: the chevron and the columns move right to clear it
+        for _ in range(3):
+            chev_x = ref_x + bw + 34
+            x0 = chev_x + 40
+            xs, bw, pt = B.slots(x0, x1 - x0, len(cats), spec.get('gap', 0.42))
         rbw = bw
     hdr_h = 2 * B.pitch(job, sz) + 10
     r_ring = min(24.0, bw * 0.58)
@@ -104,6 +109,9 @@ def draw_profile_columns(job, spec):
         cols = litc if i == lit else dark
         rs = column(xs[i], V[i], cols, bw)
         tops.append(rs)
+        if i == lit:                             # the highlight: a full frame in the darkest ink of the page
+            hi_ = (C.CS.ACTIVE.get('brand') or {}).get('dark', '5E6A0A')
+            rect(job, (xs[i] - 2.5, y_top - 2.5, bw + 5, colh + 5), None, line=hi_, lw=2.5)
         TL(job, W(job, c, bw + 34, sz, True), xs[i] + bw / 2, y_top - 10, sz, True, G_OLIVE if i == lit else G_TEXT,
            valign='bottom', key='hdr')
     # dashed links between the top edges of segments (each boundary above the bottom segment) and along the top
@@ -131,9 +139,10 @@ def draw_profile_columns(job, spec):
             items.append((xs[i] + bw / 2, v, i == lit))
         for cx, v, is_lit in items:
             if is_lit:
-                oval(job, cx, yr, r_ring, 'FFFFFF', 'E6E619', 3.2, key='ring')
-                C.line(job, B.arc_pts(cx, yr, r_ring, 110, 250), dict(color='F0F08C', width_pt=3.2), 'ring')
-                T(job, B.fmtv(v, rf), cx, yr, sz + 0.5, True, G_OLIVE, key='ring')
+                # the lit ring is one full, strong ring: the darkest ink of the page (the brand's dark in a brand)
+                hi_ = (C.CS.ACTIVE.get('brand') or {}).get('dark', '5E6A0A')
+                oval(job, cx, yr, r_ring, 'FFFFFF', hi_, 3.6, key='ring')
+                T(job, B.fmtv(v, rf), cx, yr, sz + 0.5, True, hi_, key='ring')
             else:
                 oval(job, cx, yr, r_ring, 'FFFFFF', G_MID, 3.2, key='ring')
                 C.line(job, B.arc_pts(cx, yr, r_ring, 100, 260), dict(color=G_BRIGHT, width_pt=3.2), 'ring')
