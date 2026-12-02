@@ -215,6 +215,10 @@ def draw_callout_map(job, spec):
     bg = spec.get('bg', '0B1A2C')
     C.rect(job, (l_, 0, r_ - l_, H), bg, 'bg', kind='fill')       # the dark field runs to both slide edges
     bins, cols = spec['bins'], spec['colors']
+    # the bins are a scale, lowest first; a white bin is told apart from the page's white ink (arrows, text) so
+    # declaring the scale does not repaint them
+    cols = [c if c.upper() != 'FFFFFF' else 'FCFCFC' for c in cols]
+    C.CS.declare(list(cols), 'ordinal')
     vals = {U.canon(k): v for k, v in spec['values'].items()}
     fill = lambda v: cols[sum(v >= b for b in bins)]
     mb = spec.get('map_box', (l_ + 40, 4, r_ - l_ - 44, H - 8))
@@ -223,7 +227,7 @@ def draw_callout_map(job, spec):
     # legend (bottom left, over the ocean)
     lx = l_ + 22
     ly = H - 16 - 15.5 * len(cols)
-    arrow(job, (lx, ly + 5), (lx + 8, ly - 4), 'FFFFFF', 1.6, 4.5, 'leg')
+    arrow(job, (lx, ly + 5), (lx + 8, ly - 4), 'FFFFFF', 1.6, 4.5, 'glyph')     # the trend sign, not a colour swatch
     tx(job, spec.get('trend_label', 'Trend'), lx + 16, ly, 8.5, 'FFFFFF', key='leg')
     order = list(range(len(cols)))[::-1]
     for k, i in enumerate(order):
@@ -248,14 +252,14 @@ def draw_callout_map(job, spec):
         # leader first, so the box covers its end
         if bx - 4 <= ax <= bx + rw + 4:
             sx, sy = ax, (by + bh_ if ay > by else by)
-            polyline(job, [(sx, sy), (ax, ay)], 'B8BEC8', 0.6, key='lead')
+            polyline(job, [(sx, sy), (ax, ay)], 'D9D9D9', 0.6, key='lead')
         elif ay > by + bh_ or ay < by:
             sx = bx + rw * 0.35
             sy = by + bh_ if ay > by else by
-            polyline(job, [(sx, sy), (sx, ay), (ax, ay)], 'B8BEC8', 0.6, key='lead')
+            polyline(job, [(sx, sy), (sx, ay), (ax, ay)], 'D9D9D9', 0.6, key='lead')
         else:
             sx = bx + rw if ax > bx + rw else bx
-            polyline(job, [(sx, ay), (ax, ay)], 'B8BEC8', 0.6, key='lead')
+            polyline(job, [(sx, ay), (ax, ay)], 'D9D9D9', 0.6, key='lead')
         C.rect(job, (bx, by, rw, bh_), bg, 'callout', kind='fill')
         box(job, (bx, by, rw, bh_), None, 'C8CDD5', 0.6, key='callout')
         tx(job, rg['name'], bx + 12, by + 12, 10.5, 'FFFFFF', True, key='callout')

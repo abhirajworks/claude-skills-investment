@@ -178,6 +178,7 @@ def draw_stacked_dual_axis(job, spec):
     cats, Ser, Ln = spec['categories'], spec['series'], spec['line']
     cols = spec.get('colors', ['C8C8C8', '19B5F0', '0565C0'])
     red = 'FF2A12'
+    C.CS.declare(cols + [red], 'series', key=len(cols) - 1)     # the line gets its own ink, apart from the columns
     sz = 9.5
     n = len(cats)
     tots = [sum(s['values'][i] for s in Ser) for i in range(n)]
@@ -371,6 +372,7 @@ def draw_stack_demand_lines(job, spec):
     W_, H_ = job.w_pt, job.h_pt
     cats, Ser, Lns = spec['categories'], spec['series'], spec.get('lines', [])
     cols = spec.get('colors', ['0B1F33', 'AFC2FF', 'A6E4EF', '3A93B3'])
+    C.CS.declare(cols[:len(spec['series'])] + [l_['color'] for l_ in spec.get('lines', [])], 'series', key=1)
     sz = 9.5
     n = len(cats)
     # the demand lines read apart by style as well as colour (solid, dash, dot) and each runs on a white casing,
@@ -459,6 +461,7 @@ def draw_stack_line_inset(job, spec):
     cats, Ser, Ln = spec['categories'], spec['series'], spec['line']
     cols = spec.get('colors', ['0A6AA6', '0B6577', '99DDF7'])
     teal = '1BA0A8'
+    C.CS.declare(cols[:len(spec['series'])] + [teal], 'series')     # the line gets its own ink
     sz = 8.0
     n = len(cats)
     tots = [sum(s['values'][i] for s in Ser) for i in range(n)]

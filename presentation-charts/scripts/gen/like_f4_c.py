@@ -117,6 +117,7 @@ def draw_heat_grid(job, spec):
     at: [row, col]?}], notes [{n, text}], legend {low, high, dot}."""
     W, H = job.w_pt, job.h_pt
     cols, rows, vals = spec['cols'], spec['rows'], spec['values']
+    C.CS.declare(_HEAT, 'ordinal')        # low to high
     nc, nr = len(cols), len(rows)
     notes = spec.get('notes')
     labw = W * (0.14 if notes else 0.26)
@@ -225,6 +226,9 @@ def draw_barrier_matrix(job, spec):
     label, light label], title}."""
     W, H = job.w_pt, job.h_pt
     groups, cols, lv = spec['groups'], spec['cols'], spec['levels']
+    # the hurdle levels are a scale, weakest first (codes in spec['levels_order'], else M then H); the neutral
+    # 'no hurdle' level stays grey
+    C.CS.declare([lv[c][0] for c in spec.get('levels_order', ['M', 'H']) if c in lv], 'ordinal')
     nc = len(cols)
     rows = _group_rows(groups)
     nr = len(rows)
@@ -308,6 +312,9 @@ def draw_bar_table(job, spec):
     totals {name, total, a, b, cells, merged}, row_header, format {decimals}."""
     W, H = job.w_pt, job.h_pt
     groups, lv = spec['groups'], spec['levels']
+    # capture levels are a scale in the legend's order: most captured lightest, little captured (the open saving
+    # the page is about) darkest; the 'rule does not apply' level stays grey
+    C.CS.declare([lv[c][0] for c in spec.get('levels_order', ['G', 'O', 'R']) if c in lv], 'ordinal')
     ccols = spec['cell_cols']
     ncc = len(ccols)
     rows = _group_rows(groups)
@@ -436,7 +443,7 @@ def draw_bar_table(job, spec):
     lx = W * 0.505
     for k, code in enumerate(codes):
         c, lab = lv[code][0], lv[code][1]
-        xx = lx + (k // 2) * W * 0.25
-        yy = 8 + (k % 2) * 17
+        xx = lx + (k % 2) * W * 0.25            # read across, then down: the levels in their order
+        yy = 8 + (k // 2) * 17
         U.rect(job, (xx, yy - 6, 12, 12), c, 'lg')
         T(job, lab, xx + 18, yy, 7, False, '1A1A1A', key='lg')

@@ -498,6 +498,7 @@ def draw_dot_timeline(job, spec):
     nr = len(rows)
     hd = spec.get('header', {})
     bcol = spec.get('bar_colors', ['0B1E33', '1CA4E9'])
+    C.CS.declare(bcol, 'ordinal')         # the bar parts and the matching markers keep one order
     mcol = spec.get('marker_colors', ['0A0A0A', '1CA4E9'])
     fs = 8.5 if pn else 9.5
     nx = W * 0.075
