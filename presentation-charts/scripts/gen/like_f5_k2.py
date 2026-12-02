@@ -185,6 +185,13 @@ def draw_org_chart(job, spec):
                         continue
                     ss = s_sm if d.get('small') else (s_big if d.get('big') else s_box)
                     lines, ss = U.fit_lines(d['name'], ss, n.w * unit - 4)
+                    w_ = n.w * unit - 4                 # no single word left alone on the last line
+                    while len(lines) > 1 and len(lines[-1].split()) == 1 and w_ > 30:
+                        w_ -= 4
+                        t = U.wrap_lines(d['name'], ss, w_)
+                        if len(t) > len(lines) or any(C.text_width(q, ss) > n.w * unit - 4 for q in t):
+                            break
+                        lines = t
                     hh = len(lines) * C.line_pitch(ss) + (min(5, pad) if d.get('small') else pad)
                     hs.append((d, lines, max(hh, d.get('min_h', 0)), ss))
                 info[n.id] = hs

@@ -183,7 +183,14 @@ def draw_funnel_steps(job, spec):
             sv = s_big if s.get('big') else s_val
             vy = base - h * spec.get('label_at', 0.5)
             C.text(job, '%g%%' % s['value'], bx + bw / 2, vy, sv, align='c', valign='middle', key='val')
-            U.rich(job, s['label'], bx + bw / 2, base + 4, slot - 2, s_lab, s_key, align='c', valign='top', key='lab')
+            lw_ = slot - 2                        # no single word alone on the question's last line
+            rl = U.rich_wrap(U.runs_from_marks(s['label'], s_lab, s_key), lw_)
+            while len(rl) > 1 and len(rl[-1]) == 1 and lw_ > 30:
+                t = U.rich_wrap(U.runs_from_marks(s['label'], s_lab, s_key), lw_ - 4)
+                if len(t) > len(rl):
+                    break
+                lw_, rl = lw_ - 4, t
+            U.rich(job, s['label'], bx + bw / 2, base + 4, lw_, s_lab, s_key, align='c', valign='top', key='lab')
         # the 'no' cap and its dark tag, drawn after the bars so the tag sits on top
         s0 = steps[0]
         if g.get('no') is not None or (spec.get('no_cap', True) and vmax - s0['value'] > 0):

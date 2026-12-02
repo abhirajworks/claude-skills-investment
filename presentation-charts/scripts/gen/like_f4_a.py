@@ -301,7 +301,18 @@ def draw_check_table(job, spec):
     cs = 11.0
     while cs > 8.5 and any(tw(w_, cs, True) > cwid - 16 for c in cols for w_ in c.split()):
         cs -= 0.5
-    hl = [wrap(c, cs, cwid - 16, True) for c in cols]
+    def _balc(c):
+        # a column head wraps without one word alone on its last line, when a narrower wrap keeps the line count
+        ls = wrap(c, cs, cwid - 16, True)
+        w_ = cwid - 16
+        while len(ls) > 1 and len(ls[-1].split()) == 1 and w_ > 30:
+            w_ -= 4
+            t = wrap(c, cs, w_, True)
+            if len(t) > len(ls):
+                break
+            ls = t
+        return ls
+    hl = [_balc(c) for c in cols]
     nl = max(len(l) for l in hl)
     hbot = bh + 6 + nl * pitch(cs) + 6
     U.rect(job, (0, bh * 0.68, lw, hbot - bh * 0.68), 'B2B2B2', 'rhead')
@@ -314,7 +325,18 @@ def draw_check_table(job, spec):
     fh = 32 if spec.get('footer') else 0
     y0 = hbot + 2
     y1 = H - fh - (6 if fh else 0)
-    rlines = [wrap(r, hs, lw - 12, True) for r in rows]
+    def _bal(r):
+        # the row name wraps without leaving one word alone on its last line (narrower, same number of lines)
+        ls = wrap(r, hs, lw - 12, True)
+        w_ = lw - 12
+        while len(ls) > 1 and len(ls[-1].split()) == 1 and w_ > 40:
+            w_ -= 4
+            t = wrap(r, hs, w_, True)
+            if len(t) > len(ls):
+                break
+            ls = t
+        return ls
+    rlines = [_bal(r) for r in rows]
     wts = [len(l) + 1.3 for l in rlines]
     tot = sum(wts)
     y = y0
