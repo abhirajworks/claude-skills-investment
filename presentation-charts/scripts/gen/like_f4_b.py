@@ -506,6 +506,11 @@ def draw_dot_timeline(job, spec):
     y0 = H * 0.2
     y1 = H - 20
     rp = (y1 - y0) / nr
+    rmax = 0.30 * 72 / 0.62                # few rows: rows close up so the bars keep about 60 % of their row
+    if rp > rmax:                          # and the block sits in the middle of the height
+        rp = rmax
+        y0 += ((H - 20) - (y0 + rp * nr)) / 2
+        y1 = y0 + rp * nr
     ya, yb = spec['years']
     sx = lambda yr: tx0 + (yr - ya) / (yb - ya) * (tx1 - tx0)
     bmax = spec.get('bar_max', 100)
