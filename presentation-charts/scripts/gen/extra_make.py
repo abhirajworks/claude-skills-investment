@@ -231,7 +231,7 @@ def recolour(slide, kind=''):
                         c.set('val', moved[c.get('val').upper()])
 
 
-ACRONYMS = {'EUR', 'USD', 'INR', 'US', 'UK', 'KPI', 'GDP', 'CAGR', 'EBITDA', 'REIT', 'REITS', 'AIF', 'AIFS', 'PE', 'VC',
+ACRONYMS = {'ONE', 'EUR', 'USD', 'INR', 'US', 'UK', 'KPI', 'GDP', 'CAGR', 'EBITDA', 'REIT', 'REITS', 'AIF', 'AIFS', 'PE', 'VC',
             'ETF', 'ETFS', 'IPO', 'YOY', 'HNI', 'UHNI', 'HNIS', 'UHNIS', 'FO', 'FOS', 'ESG', 'AI', 'IT', 'GL', 'EU', 'UAE',
             'SME', 'SMES', 'NBFC', 'RBI', 'SEBI', 'AUM', 'NAV', 'IRR', 'ROE', 'ROI', 'P&L', 'CEO', 'CFO'}
 

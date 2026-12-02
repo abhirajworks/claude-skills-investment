@@ -1550,7 +1550,7 @@ def legend_order_faults(gen):
     return []
 
 
-CAPS_OK = {'EUR', 'USD', 'INR', 'KPI', 'GDP', 'CAGR', 'EBITDA', 'REIT', 'REITS', 'AIF', 'AIFS', 'ETF', 'ETFS', 'IPO',
+CAPS_WORDS_OK = {'ONE', 'EUR', 'USD', 'INR', 'KPI', 'GDP', 'CAGR', 'EBITDA', 'REIT', 'REITS', 'AIF', 'AIFS', 'ETF', 'ETFS', 'IPO',
            'YOY', 'HNI', 'UHNI', 'HNIS', 'UHNIS', 'FOS', 'ESG', 'UAE', 'SME', 'SMES', 'NBFC', 'RBI', 'SEBI', 'AUM',
            'NAV', 'IRR', 'ROE', 'ROI', 'P&L', 'CEO', 'CFO'}
 
@@ -1570,7 +1570,7 @@ def caps_faults(texts):
         whole = " ".join(text_of(t["el"]) for t in ms)
         t = ms[0]
         words = [w.upper() if style else w for w in re.findall(r"[A-Za-z][A-Za-z'&-]*", whole) if len(w) >= 2]
-        caps = [w for w in words if w.isupper() and len(w) >= 3 and w not in CAPS_OK]
+        caps = [w for w in words if w.isupper() and len(w) >= 3 and w not in CAPS_WORDS_OK | CAPS_OK]
         if len(caps) > 2:
             out.append(f"CAPS: '{whole[:30]}' has {len(caps)} words in capitals; use sentence case")
     return out[:3]
