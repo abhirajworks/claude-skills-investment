@@ -443,23 +443,28 @@ def draw_wheel(job, spec):
         if not _inside(lines, lx, ly, al):
             found = None
             chord = lambda rad: 2 * rad * math.sin(math.radians(abs(b1 - b0) / 2)) * 0.8
-            for z_ in (s_seg.size, 9.5, 9.0):     # wrap first, then shrink to the 9 pt floor
+            for z_ in (s_seg.size,):              # type never shrinks: wrap narrower, down to one word a line
                 st_ = s_seg.but(size=z_)
-                for fr in (0.5, 0.42, 0.58, 0.35, 0.66, 0.72, 0.78):
+                wmin = max(C.text_width(w_, st_) for w_ in sg['name'].split()) + 1
+                for fr in sorted([0.3 + 0.02 * k_ for k_ in range(31)], key=lambda q: abs(q - 0.5)):
                     rad = r + (R - r) * fr
-                    for ww in sorted({(R - r) * 0.95, chord(rad), (R - r) * 0.75, (R - r) * 0.6, (R - r) * 0.5}, reverse=True):
-                        ls_ = U.wrap_lines(sg['name'], st_, max(ww, 30))
-                        qx, qy = ept(ccy, rad, mid)
-                        if _inside(ls_, qx, qy, 'c', st_):
-                            found = (ls_, qx, qy, st_)
+                    for ww in sorted({(R - r) * 0.95, chord(rad), (R - r) * 0.75, (R - r) * 0.6, (R - r) * 0.5,
+                                      wmin}, reverse=True):
+                        ls_ = U.wrap_lines(sg['name'], st_, max(ww, wmin))
+                        for da in sorted([0.05 * k_ for k_ in range(-6, 7)], key=abs):   # along the arc as well
+                            qx, qy = ept(ccy, rad, mid + span * da)
+                            if _inside(ls_, qx, qy, 'c', st_):
+                                found = (ls_, qx, qy, st_)
+                                break
+                        if found:
                             break
                     if found:
                         break
                 if found:
                     break
             if not found:
-                raise ValueError('wheel: the segment name %r does not fit its segment even at 9 pt; shorten it '
-                                 '(or use fewer segments in that half)' % sg['name'])
+                raise ValueError('wheel: the segment name %r does not fit its segment even one word a line; '
+                                 'shorten its longest words (or use fewer segments in that half) [r=%.0f R=%.0f span=%.0f word=%.0f]' % (sg['name'], r, R, b1 - b0, wmin))
             lines, lx, ly, al, st_lab = found[0], found[1], found[2], 'c', found[3]
             lh = len(lines) * C.line_pitch(st_lab)
         # the icon never sits on its label: it steps away from the label (and shrinks a little) until 3 pt clear
@@ -518,6 +523,8 @@ def draw_wheel(job, spec):
                 bx_, by_ = slots[sl]
                 qx, qy = rim(c_)
                 t_ += ((bx_ + bw / 2 - qx) ** 2 + (by_ + bh2 / 2 - qy) ** 2) ** 0.5
+                if (bx_ + bw / 2 - cx) * (qx - cx) < 0:   # a box on the far side of the wheel from its segment
+                    t_ += 1e4
             return t_
         best_o = min(itertools.permutations(given), key=cost)
         for c_, sl in zip(cos, best_o):
@@ -539,12 +546,15 @@ def draw_wheel(job, spec):
             if nsx < 0 or nsx + bw > W:
                 break
             sx = nsx
-        U.rbox(job, (sx, sy, bw, bh2), 'E3E3E3', None, 0, key='co')
         ls = bh2 * 0.62
-        _logo(job, co.get('logo', {}), sx + 8 + ls / 2, sy + bh2 / 2, ls)
         tx0 = sx + 14 + ls
-        lines, lst = U.fit_lines(co['text'], s_co, sx + bw - 5 - tx0, 8, 3)
-        C.text_lines(job, lines, (tx0 + sx + bw - 4) / 2, sy + bh2 / 2, lst, align='c', valign='middle', key='co')
+        lines, lst = U.wrap_lines(co['text'], s_co, sx + bw - 5 - tx0), s_co   # type keeps its size: the box grows
+        bh_ = max(bh2, len(lines) * C.line_pitch(lst) + 8)
+        sy = max(0.0, min(sy, H - bh_))
+        U.rbox(job, (sx, sy, bw, bh_), 'E3E3E3', None, 0, key='co')
+        _logo(job, co.get('logo', {}), sx + 8 + ls / 2, sy + bh_ / 2, ls)
+        C.text_lines(job, lines, (tx0 + sx + bw - 4) / 2, sy + bh_ / 2, lst, align='c', valign='middle', key='co')
+        bh2_keep, bh2 = bh2, bh_
         sg, ccy, b0, b1, _c = segs[co['segment']]
         px, py = ept(ccy, R + 3, (b0 + b1) / 2 + co.get('turn', 0))
         # the leader lands on the part of its segment's rim nearest the box, so it never crosses the wheel
@@ -579,6 +589,7 @@ def draw_wheel(job, spec):
                     px, py = qx, qy
                     break
         U.line(job, [(ex, ey), (px, py)], '7F7F7F', 0.75, 'dash', key='leader')
+        bh2 = bh2_keep
 
 
 DRAW = {'impact_chain': draw_impact_chain, 'wheel': draw_wheel}
