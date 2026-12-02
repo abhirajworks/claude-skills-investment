@@ -548,14 +548,17 @@ def draw_pnl_bridge(job, spec):
     rows = spec.get('rows', [])
     # the cost parts are one set of series and the funding steps another: each keeps its own brand shade
     C.CS.declare(list(blues[:len(spec['cost']['segments'])]) + [teal], 'series', key=len(spec['cost']['segments'][:4]))
+
     lw = spec.get('label_width', Wd * 0.165)
     icons = spec.get('icons')
     tile = spec.get('tile', 34) if icons else 0
     cost, steps, sur = spec['cost'], spec['steps'], spec['surplus']
     # the surplus is worked out from the bridge: the solid part is what the steps bring less the costs, the dashed
     # part is what their extras add (the spec's own surplus figure is not used)
-    sur = dict(sur, value=max(sum(st_['value'] for st_ in steps) - sum(cost['segments']), 0))
+    sur = dict(sur, value=sum(st_['value'] for st_ in steps) - sum(cost['segments']))   # below zero: a deficit
     sur['extra'] = sum(st_['value'] + st_.get('extra', 0) for st_ in steps) - sum(cost['segments']) - sur['value']
+    if sur['value'] < 0 and str(sur.get('name', '')).strip().lower() == 'surplus':
+        sur['name'] = 'Deficit'                      # the column says what it shows
     ncol = len(steps) + 2
     x0 = lw + (tile / 2 + 10 if icons else 8)
     cw = (Wd - x0) / ncol
@@ -581,6 +584,7 @@ def draw_pnl_bridge(job, spec):
         lo = min(lo, lvl)
     F = lvl
     lo = min(lo, F, -sur['value'])
+    hi = max(hi, -sur['value'])
     # vertical budget: chart, names, rows
     name_lines = [_even(W(job, c['name'], cw * 0.92, s_name)) for c in [cost] + steps + [sur]]
     name_h = max(len(x) for x in name_lines) * lh(s_name)
@@ -688,15 +692,22 @@ def draw_pnl_bridge(job, spec):
     j = ncol - 1
     sv = sur['value']
     ya, yb_ = Y(0), Y(-sv)
-    box(job, (cxs[j] - bw / 2, ya, bw, max(yb_ - ya, 1.6)), teal, None, 'surplus')
-    if yb_ - ya >= 12.5:
-        T(job, fmt(sv, f), cxs[j], (ya + yb_) / 2, s_tag, align='c', valign='middle', key='val')
-    else:                                             # a thin surplus: its value over the bar, above the zero line
-        T(job, fmt(sv, f), cxs[j], ya - 4, s, align='c', valign='baseline', key='val')
-    if F < -sv:
+    lab_sv = fmt(sv, f) if sv >= 0 else '-' + fmt(-sv, f)
+    top_, h_ = min(ya, yb_), abs(yb_ - ya)
+    # a surplus hangs below the zero line in the steps' colour; a deficit (the steps alone do not cover the costs)
+    # stands above it in grey, and the extras' dashed box runs from its end to the final level
+    box(job, (cxs[j] - bw / 2, top_, bw, max(h_, 1.6)), teal if sv >= 0 else '8C8C8C', None, 'surplus')
+    if h_ >= 12.5:
+        T(job, lab_sv, cxs[j], top_ + h_ / 2, s_tag, align='c', valign='middle', key='val')
+    elif sv >= 0:                                     # a thin surplus: its value over the bar, above the zero line
+        T(job, lab_sv, cxs[j], ya - 4, s, align='c', valign='baseline', key='val')
+    else:
+        T(job, lab_sv, cxs[j], top_ - 4, s, align='c', valign='baseline', key='val')
+    if abs(F + sv) > 1e-9:
         yf = Y(F)
-        outline(job, (cxs[j] - bw / 2, yb_ + 2, bw, yf - yb_ - 2), dp, 'extra')
-        T(job, fmt(-F - sv, f), cxs[j], (yb_ + yf) / 2 + 1, s, align='c', valign='middle', key='extra')
+        e0, e1 = sorted((yb_, yf))
+        outline(job, (cxs[j] - bw / 2, e0 + 2, bw, e1 - e0 - 2), dp, 'extra')
+        T(job, fmt(abs(-F - sv), f), cxs[j], (e0 + e1) / 2 + 1, s, align='c', valign='middle', key='extra')
     ln(job, [(cxs[j - 1] + bw / 2, Y(F)), (cxs[j] - bw / 2, Y(F))], cp, 'conn')
     # names and rows
     yn = ybot + name_gap
