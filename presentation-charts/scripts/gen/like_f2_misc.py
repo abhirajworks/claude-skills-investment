@@ -32,6 +32,7 @@ def _stack_panel(job, x0, x1, yt, yb, st_, cols, pct_axis, legend_cols, s_small)
     tot = float(sum(s['value'] for s in segs)) or 1
     y = yb
     out = []
+    side_y = []
     for k, sg in enumerate(segs):
         h = (yb - yt) * sg['value'] / tot
         col = cols[k % len(cols)]
@@ -41,16 +42,28 @@ def _stack_panel(job, x0, x1, yt, yb, st_, cols, pct_axis, legend_cols, s_small)
         job._f2_labs = getattr(job, '_f2_labs', []) + [(cl + cw / 2, y - h / 2, max(tw(l, s_small) for l in lines),
                                                         len(lines) * lh(s_small))]
         bh = len(lines) * lh(s_small)
-        if h >= bh + 1:
+        if h >= bh + 4:
             TL(job, lines, cl + cw / 2, y - h / 2, s_small, align='c', valign='middle', key='seglab')
         else:
-            tw_ = max(tw(l, s_small) for l in lines) + 4
-            box(job, (cl + cw / 2 - tw_ / 2, y - h / 2 - 5.5, tw_, 11), col, None, 'tag')
-            TL(job, lines, cl + cw / 2, y - h / 2, s_small, align='c', valign='middle', key='seglab')
+            # a segment too thin for its label: the label stands beside the column on one line, left of it (the drill
+            # lines leave from the right); a tag on the segment only when there is no room beside it
+            one = ' '.join(lines)
+            if tw(one, s_small) + 6 > cl - ax - 4:
+                one = lines[0]                    # no room for both: the count alone (its share is in the heading)
+            if tw(one, s_small) + 6 <= cl - ax - 4:
+                ys_ = y - h / 2
+                if side_y:                       # labels beside the column keep one line apart
+                    ys_ = min(ys_, side_y[-1] - lh(s_small))
+                side_y.append(ys_)
+                T(job, one, cl - 4, ys_, s_small, align='r', valign='middle', key='seglab')
+            else:
+                tw_ = max(tw(l, s_small) for l in lines) + 4
+                box(job, (cl + cw / 2 - tw_ / 2, y - h / 2 - 5.5, tw_, 11), col, None, 'tag')
+                TL(job, lines, cl + cw / 2, y - h / 2, s_small, align='c', valign='middle', key='seglab')
         y -= h
     if st_.get('total_label'):
         top_h = (yb - yt) * segs[-1]['value'] / tot
-        T(job, st_['total_label'], cl + cw / 2, yt - (8 if top_h < lh(s_small) + 1 else 3), s_small, align='c',
+        T(job, st_['total_label'], cl + cw / 2, yt - 3, s_small, align='c',
           valign='baseline', key='tot')
     TL(job, W(job, st_.get('label', ''), pw * 1.0, s_small), cl + cw / 2, yb + 5, s_small, align='c', valign='top', key='cat')
     # legend under the label, reversed (top segment first), column major
@@ -142,12 +155,14 @@ def draw_drill_histogram(job, spec):
     n = len(counts)
     pitch = (axr - axl) / n
     bw = pitch * 0.62
+    bstep = max(1, int(math.ceil((max(tw(str(b_), s_ax) for b_ in bins) + 4) / pitch)))
     tot = float(sum(counts)) or 1
     cum, pts = 0, []
     for i, c in enumerate(counts):
         cx = axl + pitch * (i + 0.5)
         box(job, (cx - bw / 2, sc(c), bw, yb - sc(c)), barc, pen('5E7E90', 0.5), 'bar')
-        T(job, str(bins[i]), cx, yb + 5, s_ax, align='c', valign='top', key='bin')
+        if i % bstep == 0:                        # many bins: every second (third ...) name, so names never touch
+            T(job, str(bins[i]), cx, yb + 5, s_ax, align='c', valign='top', key='bin')
         cum += c
         pts.append((cx, sp(100.0 * cum / tot)))
     T(job, hi.get('x_title', ''), axr, yb + 5 + lh(s_ax) + 10, s_sm, align='r', valign='top', key='xtitle')
