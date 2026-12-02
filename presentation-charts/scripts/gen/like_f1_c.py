@@ -471,7 +471,7 @@ def draw_stack_line_inset(job, spec):
     ln(job, [(lx, yy + 5.5), (lx + 11, yy + 5.5)], teal, 1.6, key='leg')
     TL(job, W(job, Ln['name'], 60, sz + 0.5), lx + 17, yy, sz + 0.5, False, DG, align='l', valign='top', key='leg')
     y_base = H_ - 16
-    bar_top = H_ * 0.50
+    bar_top = H_ * (0.56 if spec.get('inset') else 0.50)     # with an inset, the line needs the room above
     sc = C.Scale(0, max(tots) or 1, y_base, bar_top)
     xs, bw, pt = B.slots(2, W_ - 4 - (26 if spec.get('drop') else 0), n, 0.25)     # room for the drop arrow
     f = spec.get('format', {'decimals': 0})
@@ -486,16 +486,26 @@ def draw_stack_line_inset(job, spec):
     lv = Ln['values']
     lmin, lmax = min(lv), max(lv)
     ltop = H_ * 0.215
-    if spec.get('inset'):                 # the line keeps under the inset box where it runs below it
+    gap_ = spec.get('line_pt', sz + 3.0) + 10
+    fr = [(v - lmin) / ((lmax - lmin) or 1) for v in lv]
+
+    def _bottom(top_):                    # the line keeps a label's height above every column it passes over
+        y_ = H_ * 0.66
+        for i, f_ in enumerate(fr):
+            cap = sc(tots[i]) - gap_
+            if f_ < 0.999:
+                y_ = min(y_, (cap - f_ * top_) / (1 - f_))
+        return max(y_, top_ + 30)
+    y0_ = _bottom(ltop)
+    if spec.get('inset'):                 # and under the inset box where it runs below it
         ib_ = 4 + H_ * 0.31 + 16 + spec.get('line_pt', sz + 3.0)
         ir_ = 2 + W_ * 0.585 + 10
-        y0_ = H_ * 0.66
-        for i, v in enumerate(lv):
-            f_ = (v - lmin) / ((lmax - lmin) or 1)
+        for i, f_ in enumerate(fr):
             if xs[i] + bw / 2 <= ir_ and f_ > 0:
                 ltop = max(ltop, y0_ - (y0_ - ib_) / f_)
         ltop = min(ltop, y0_ - 40)
-    lsc = C.Scale(lmin, lmax, H_ * 0.66, ltop)
+        y0_ = _bottom(ltop)
+    lsc = C.Scale(lmin, lmax, y0_, ltop)
     pts = [(xs[i] + bw / 2, lsc(v)) for i, v in enumerate(lv)]
     B.smooth_line(job, pts, teal, 1.6)
     curve = _sample_smooth(pts, 32)
@@ -507,6 +517,9 @@ def draw_stack_line_inset(job, spec):
         boxes.append((xs[i] + bw / 2 - w_ / 2, yb_ - tsz * 0.75, xs[i] + bw / 2 + w_ / 2, sc(0)))
     ls = spec.get('line_pt', sz + 3.0)
     nbar = len(boxes)
+    if spec.get('drop'):                  # the drop's dotted guide runs right from the peak: labels keep off it
+        d0_ = spec['drop']['from']
+        boxes.append((pts[d0_][0] + 6, lsc(lv[d0_]) - 1.5, W_ - 6, lsc(lv[d0_]) + 1.5))
     d = spec.get('drop')
     x_arrow = W_ - 6 if d else W_ + 50
     for i, v in enumerate(lv):
@@ -533,7 +546,7 @@ def draw_stack_line_inset(job, spec):
         peak = i == 0 or i == n - 1 or v >= lv[i - 1] or v >= lv[i + 1]
         order = ([(True, 6)] if peak else [(False, 6), (True, 6)]) + [(True, 6), (False, 6), (True, 9), (True, 12),
                                                                    (False, 9), (True, 15), (True, 18), (True, 22)]
-        order += [('r', 6), ('l', 6), ('r', 10), ('l', 10)]
+        order += [('r', 6), ('l', 6), ('r', 10), ('l', 10), (False, 14), ('r', 16), ('l', 16), (True, 28), (False, 20)]
         up, off = next(((u, o) for u, o in order if not hits(box_at(u, o), u is False)), (True, 6))
         if up in ('r', 'l'):
             bx_ = box_at(up, off)
@@ -550,7 +563,7 @@ def draw_stack_line_inset(job, spec):
         B.tick_arrow(job, (xr, ya), (xr, yb - 8), '0B5F6B', 2.4, 7, key='drop')
         # the label sits left of the arrow, at the first height clear of the totals, line labels and columns
         dw_, dh_ = tw(job, d['label'], sz + 2.5, True), (sz + 2.5) * 0.9
-        obst_ = boxes + [(xs[i], sc(tots[i]), xs[i] + bw, sc(0)) for i in range(n)]
+        obst_ = boxes + [(xs[i], sc(tots[i]), xs[i] + bw, sc(0)) for i in range(n)] + [(xa, ya - 1.5, xr, ya + 1.5)]
         ly_ = ya + (yb - ya) * 0.4
         for k_ in range(0, 60):
             yy_ = ya + (yb - ya) * 0.4 + (k_ // 2 + 1) * 3 * (1 if k_ % 2 else -1) if k_ else ly_
