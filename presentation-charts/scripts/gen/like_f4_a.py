@@ -591,6 +591,9 @@ def draw_rank_table(job, spec):
     W, H = job.w_pt, job.h_pt
     periods, tab = spec['periods'], spec['table']
     n, m = len(periods), len(tab)
+    import re as _re                              # 'top N' in every label is the table's own row count
+    spec = dict(spec, **{k_: _re.sub(r'([Tt]op) \d+', lambda q: '%s %d' % (q.group(1), m), spec[k_])
+                         for k_ in ('new_label', 'dropped_label', 'panel_title') if spec.get(k_)})
     gcol = spec.get('group_colors', {})
     groups = spec.get('groups', {})
     order_ = spec.get('legend_order') or list(gcol)
