@@ -111,7 +111,7 @@ def draw_drill_histogram(job, spec):
     hd = spec.get('headings', ['', '', ''])
     P = [(0, Wd * 0.235), (Wd * 0.275, Wd * 0.5), (Wd * 0.535, Wd)]
     hw = spec.get('head_wrap', [0.95, 0.95, 0.95])
-    hl = [Wbal(job, h, (b - a) * f_, s_h)[:2] for h, (a, b), f_ in zip(hd, P, hw)]
+    hl = [Wbal(job, h, (b - a) * f_, s_h)[:3] for h, (a, b), f_ in zip(hd, P, hw)]
     nh = max(len(x) for x in hl)
     for lines, (a, b) in zip(hl, P):
         TL(job, lines, (a + b) / 2, 0, s_h, align='c', valign='top', key='head')
