@@ -160,11 +160,13 @@ def draw_funnel_steps(job, spec):
                     for g in groups for s in g['steps'])
     leg_h = 18 if spec.get('legend') else 0
     base = H - leg_h - 8 - lab_lines * C.line_pitch(s_lab) - 5
-    for g in groups:                              # a funnel never grows: each step is at most the one before
-        vs = [s['value'] for s in g['steps']]
-        for a_, b_ in zip(vs, vs[1:]):
-            if b_ > a_:
-                raise ValueError('funnel_steps: in %r a step (%g) is larger than the step before it (%g)' % (g['name'], b_, a_))
+    if spec.get('strict_funnel'):                 # data that must shrink: a growing step is an error in the data
+        for g in groups:                          # (by default a growing step is drawn as it is, ratio over 100%)
+            vs = [s['value'] for s in g['steps']]
+            for a_, b_ in zip(vs, vs[1:]):
+                if b_ > a_:
+                    raise ValueError('funnel_steps: in %r a step (%g) is larger than the step before it (%g)'
+                                     % (g['name'], b_, a_))
     gnl = [U.wrap_lines(g['name'], s_name, pw - 6) for g in groups]   # group names wrap to their own panel
     fh = 11.0
     name_y = fh + 6 + C.line_pitch(s_name) * (0.8 + max(len(l) for l in gnl) - 1)
