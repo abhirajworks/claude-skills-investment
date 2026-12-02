@@ -20,7 +20,7 @@ def draw_nested_circles(job, spec):
     hb_ = 22.0
     if spec.get('heading'):
         ls = wrap(spec['heading'], 12.5, min(W * 0.36, W * 0.3 - 12), True)
-        TL(job, ls, 0, 22, 12.5, True, ORANGE, 'l', 'top', key='heading', pitch=14.5)
+        TL(job, ls, 0, 22, 12.5, True, '0B2A5B', 'l', 'top', key='heading', pitch=14.5)     # headings dark
         hb_ = 22 + len(ls) * 14.5
     # the circle sits right under its heading, centred in the left part
     rx0 = W * 0.5
@@ -48,14 +48,14 @@ def draw_nested_circles(job, spec):
             dx = x - tw(txt, 19, True) / 2 - 10
             U.circle(job, dx, vy, 3.2, '8A8A8A', key='ldot')
             U.line(job, [(dx, vy), (W * 0.095, vy)], '7F7F7F', 1.5, key='leader')
-            T(job, c.get('label', txt), 0, vy - 0.5, 13, True, ORANGE, 'l', key='clab')
+            T(job, c.get('label', txt), 0, vy - 0.5, 13, True, '0B2A5B', 'l', key='clab')
             # the caption keeps left of the outer circle and runs at its drawn line pitch
             cap_w = min(W * 0.2, cx - R - 8)
             ls = wrap(c.get('caption', ''), 7.8, max(cap_w, 50))
             TL(job, ls[:3], 0, vy + 8, 7.8, False, '111111', 'l', 'top', key='ccap', pitch=pitch(7.8))
     bh_ = spec.get('bars_heading')
     if bh_:
-        T(job, bh_[0], rx0, 7, 13, True, ORANGE, 'l', key='bhead')
+        T(job, bh_[0], rx0, 7, 13, True, '0B2A5B', 'l', key='bhead')
         T(job, bh_[1], rx0 + tw(bh_[0], 13, True) + 4, 7, 12, False, '111111', 'l', key='bhead')
     bars = spec.get('bars', [])
     if not bars:
@@ -169,8 +169,11 @@ def draw_heat_grid(job, spec):
             continue
         x, y = gx0 + ca * cwid, ry0 + ra * rp
         zr = (x, y, (cb - ca + 1) * cwid, (rb - ra + 1) * rp)
-        U.outline(job, zr, '262626', 3.6, key='zone')      # a 2 pt white band edged by a thin dark keyline:
-        U.outline(job, zr, 'FFFFFF', 2.0, key='zone')      # it reads on dark and light cells alike
+        br_ = C.CS.ACTIVE.get('brand')
+        zc = br_['accent'] if br_ else '00AEEF'           # a 2 pt outline in the accent: reads on dark and light cells
+        if br_:
+            C.CS._fix([zc])
+        U.outline(job, zr, zc, 2.0, key='zone')
         at = z.get('at')
         if at:
             at = (min(max(at[0], ra), rb), min(max(at[1], ca), cb))

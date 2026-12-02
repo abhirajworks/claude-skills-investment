@@ -744,12 +744,12 @@ def draw_labelled_scatter(job, spec):
     boxed labels, and an outlined text box laid over the right of the plot."""
     W, H = job.w_pt, job.h_pt
     acc, frame = spec.get('color', 'F28C00'), spec.get('frame', 'B7B78A')
-    tx(job, spec.get('heading', ''), 9, 12, 9.5, acc, True, key='head')
+    tx(job, spec.get('heading', ''), 9, 12, 9.5, '0B2A5B', True, key='head')     # small headings dark; the accent is for marks
     nb = spec.get('note')
     nx = W - 172 if nb else W
     C.line(job, [(9, 21), (nx, 21)], pen('8C8C8C', 0.6), 'rule')
-    tx(job, spec.get('y_title', ''), 14, 34, 9, acc, True, key='yt')
-    tx(job, spec.get('y_sub', ''), 14, 47, 8.5, '7F7F7F', key='yt')
+    tx(job, spec.get('y_title', ''), 14, 34, 9, '0B2A5B', True, key='yt')
+    tx(job, spec.get('y_sub', ''), 14, 47, 8.5, '595959', key='yt')
     xt, yt = spec['xticks'], spec['yticks']
     x, y, w = 36, 64, W - 36 - 14
     h = min(H - 64 - 60, w / spec.get('aspect', 2.2))
@@ -782,8 +782,8 @@ def draw_labelled_scatter(job, spec):
         box(job, (bx, by, bw_, bh_), 'FFFFFF', '595959', 0.6, key='hl')
         lines(job, hl['lines'], bx + 4, by + 3, 8.5, INK, key='hl')
         C.rect(job, (px - 2.6, py - 2.6, 5.2, 5.2), spec.get('hi_color', '00A9E0'), 'hi', kind='fill')
-    tx(job, spec.get('x_title', ''), x + w, y + h + 27, 9, acc, True, align='r', key='xt')
-    tx(job, spec.get('x_sub', ''), x + w, y + h + 40, 8.5, '7F7F7F', align='r', key='xt')
+    tx(job, spec.get('x_title', ''), x + w, y + h + 27, 9, '0B2A5B', True, align='r', key='xt')
+    tx(job, spec.get('x_sub', ''), x + w, y + h + 40, 8.5, '595959', align='r', key='xt')
     if nb:
         bx, by, bw_, bh_ = nx, 14, W - nx - 4, y + h - 18     # ends above the x axis and its ticks
         box(job, (bx, by, bw_, bh_), 'FFFFFF', frame, 1.3, key='note')

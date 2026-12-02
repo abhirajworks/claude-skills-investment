@@ -102,7 +102,7 @@ def draw_cost_curve(job, spec):
     sx = C.Scale(0, xmax, ax + 1, xe)
     y0 = sy(0)
     tx(job, spec.get('y_title', ''), 4, frame_top + 9, 6.5, blue, True, key='yt')
-    tx(job, spec.get('y_unit', ''), 4, frame_top + 17, 6.5, '7F7F7F', key='yt')
+    tx(job, spec.get('y_unit', ''), 4, frame_top + 17, 6.5, '595959', key='yt')
     C.line(job, [(ax, sy(ticks[0])), (ax, sy(ticks[-1]))], pen('404040', 0.6), 'axis')
     every = 1
     while abs(sy(ticks[0]) - sy(ticks[min(every, len(ticks) - 1)])) < U.pitch(job, 9.5) + 2 and every < len(ticks):
@@ -140,9 +140,11 @@ def draw_cost_curve(job, spec):
         yy, col = row_y, '262626'
         up = [b for b in bars if b['top'] < y0 - 0.5 and b['x0'] - 0.3 < xl + nw and b['x1'] + 0.3 > xl]
         under = [q for q in up if q['x0'] <= xx <= q['x1'] and q['bot'] - q['top'] >= 10]
-        if under:                          # on a step that rises above the line: same row, ink that reads on it
-            col = C.text_color(under[0]['c'])
-            col = '262626' if col == '000000' else col
+        if under:                          # a tall step rising through the row: the number moves just beside it
+            q = under[0]
+            left, right = q['x0'] - 2 - nw / 2, q['x1'] + 2 + nw / 2
+            xx = left if abs(left - xx) <= abs(right - xx) else right
+            xl = xx - nw / 2
         nums.append((t, xx, xl, nw, yy, col, (xl, yy - 4.5, xl + nw, yy + 4.5)))
         t += xs_
     numr = [n_[6] for n_ in nums]
@@ -310,13 +312,13 @@ def draw_cost_curve(job, spec):
     if rl:
         for k, l in enumerate(rl):
             last = k == len(rl) - 1 and len(rl) > 1
-            tx(job, l, W - 4, rlr[1] + 6 + k * rlp, 7.5, '7F7F7F' if last else blue, not last, align='r', key='rl')
+            tx(job, l, W - 4, rlr[1] + 6 + k * rlp, 7.5, '595959' if last else blue, not last, align='r', key='rl')
     if spec.get('key'):
         for k, l in enumerate(spec['key']):
             tx(job, l, W - 6 - kw_, ky0 + 5 + k * kp, 6.5, INK, key='key')
     if spec.get('corner'):
         box(job, (W - 44, frame_top + 3, 40, 15), None, 'A6A6A6', 0.6, key='corner')
-        tx(job, spec['corner'], W - 24, frame_top + 10.5, 11, '7F7F7F', align='c', key='corner')
+        tx(job, spec['corner'], W - 24, frame_top + 10.5, 11, '595959', align='c', key='corner')
     if cm:
         x0, y0_, x1, y1 = cmr
         C.rect(job, (x0, y0_, x1 - x0, 14), '00A0E3', 'cm', kind='fill')
