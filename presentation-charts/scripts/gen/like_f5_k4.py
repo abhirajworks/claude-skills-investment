@@ -522,41 +522,36 @@ def draw_journey_line(job, spec):
         else:
             rr = 3.3
             C.oval(job, (x - rr, y - rr, 2 * rr, 2 * rr), col, 'dot')
-        best_ = None
-        # the asked side first, then the others: the first spot clear of the curve and of every label already set;
-        # each side also tries a wider, shorter wrap
+        # every side, three gaps and four wrap widths are tried; the spot with the least trouble wins: none is
+        # best (clear of the curve, the column rules, the other labels and the page edge), else the fewest hits
         order = [d.get('pos', 'r')] + [q for q in ('r', 'l', 'br', 'tr', 'bl', 'tl', 'b', 't') if q != d.get('pos', 'r')]
         w0 = d.get('w', 62) * grow
-        for g, ww_ in ((rr + 5, max(w0, W * 0.1)), (rr + 5, W * 0.13), (rr + 5, w0), (rr + 12, max(w0, W * 0.1)),
-                       (rr + 12, W * 0.13)):
+        best_, best_cost = None, 1e9
+        for ww_ in (max(w0, W * 0.1), W * 0.13, w0, W * 0.08, W * 0.16):
             lines = U.wrap_lines(d.get('text', ''), s_pt, ww_)
             if not lines or not lines[0]:
                 break
             bw = max(C.text_width(l, s_pt) for l in lines)
             bh = len(lines) * C.line_pitch(s_pt)
-            for j, ps in enumerate(order):
-                lx = {'r': x + g, 'l': x - g - bw, 't': x - bw / 2, 'b': x - bw / 2, 'tl': x - g - bw, 'tr': x + g,
-                      'bl': x - g - bw, 'br': x + g}[ps]
-                ly = {'r': y - bh / 2, 'l': y - bh / 2, 't': y - g - bh, 'b': y + g, 'tl': y - g - bh, 'tr': y - g - bh,
-                      'bl': y + g, 'br': y + g}[ps]
-                if j == 0:
-                    lx, ly = lx + d.get('dx', 0), ly + d.get('dy', 0)
-                r_ = (lx, ly, lx + bw, ly + bh)
-                if free(r_):
-                    best_ = (lines, lx, ly, r_)
-                    break
-            if best_:
-                break
-        if not best_:                                 # no clear spot: the asked side at the drawn width
-            g = rr + 5
-            lines = U.wrap_lines(d.get('text', ''), s_pt, d.get('w', 62) * grow)
-            if not lines or not lines[0]:
-                continue
-            bw = max(C.text_width(l, s_pt) for l in lines)
-            bh = len(lines) * C.line_pitch(s_pt)
-            lx, ly = x + g + d.get('dx', 0), y - bh / 2 + d.get('dy', 0)
-            lx = max(lab_w + 2, min(W - bw - 1, lx))
-            best_ = (lines, lx, ly, (lx, ly, lx + bw, ly + bh))
+            for g in (rr + 5, rr + 12, rr + 22):
+                for j, ps in enumerate(order):
+                    lx = {'r': x + g, 'l': x - g - bw, 't': x - bw / 2, 'b': x - bw / 2, 'tl': x - g - bw, 'tr': x + g,
+                          'bl': x - g - bw, 'br': x + g}[ps]
+                    ly = {'r': y - bh / 2, 'l': y - bh / 2, 't': y - g - bh, 'b': y + g, 'tl': y - g - bh,
+                          'tr': y - g - bh, 'bl': y + g, 'br': y + g}[ps]
+                    x0_, y0_, x1_, y1_ = lx, ly, lx + bw, ly + bh
+                    cost = 0.0
+                    if x0_ < lab_w + 1 or x1_ > W or y0_ < lane_top - 2 or y1_ > H:
+                        cost += 1000
+                    cost += 40 * sum(1 for px, py in curve_pts if x0_ - 5 <= px <= x1_ + 5 and y0_ - 5 <= py <= y1_ + 5)
+                    cost += 200 * sum(1 for kk in range(1, ns) if x0_ - 3 < lab_w + cw * kk < x1_ + 3)
+                    cost += 500 * sum(1 for q in placed if x0_ < q[2] + 3 and q[0] < x1_ + 3 and y0_ < q[3] + 2
+                                      and q[1] < y1_ + 2)
+                    cost += j * 2 + (g - rr) * 0.5               # a small preference for the asked side, close in
+                    if cost < best_cost:
+                        best_cost, best_ = cost, (lines, lx, ly, (x0_, y0_, x1_, y1_))
+        if not best_:
+            continue
         lines, lx, ly, r_ = best_
         placed.append(r_)
         C.text_lines(job, lines, lx, ly, s_pt, align='l', valign='top', key='plab')
