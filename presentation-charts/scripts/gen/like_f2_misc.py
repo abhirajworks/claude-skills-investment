@@ -555,7 +555,19 @@ def draw_strip_columns(job, spec):
     chevron and two big numbers."""
     Wd, H = job.w_pt, job.h_pt
     cats, V, shares = spec['categories'], spec['values'], spec['shares']
-    cols = spec.get('colors') or ['C8C8C8', '5FCCF5', '00A9E8', '00A9E8', '0067C0', '0067C0', '002D80']
+    cols = spec.get('colors')
+    if not cols:
+        # the lowest column grey, the rest one light-to-dark ramp in the order of their heights (any count)
+        n_ = len(spec['values'])
+        def _mx(c0, c1, t):
+            a_, b_ = [int(c0[i:i + 2], 16) for i in (0, 2, 4)], [int(c1[i:i + 2], 16) for i in (0, 2, 4)]
+            return '%02X%02X%02X' % tuple(int(round(x + (y - x) * t)) for x, y in zip(a_, b_))
+        rk = sorted(range(1, n_), key=lambda i: spec['values'][i])
+        ramp_ = [_mx('5FCCF5', '002D80', k / max(n_ - 2, 1)) for k in range(n_ - 1)]
+        cols = ['C8C8C8'] + [None] * (n_ - 1)
+        for k, i in enumerate(rk):
+            cols[i] = ramp_[k]
+        C.CS.declare(ramp_, 'ordinal')
     orange = spec.get('accent', 'F08000')
     f = spec.get('format', {'decimals': 0})
     fs = spec.get('font_size', 11.5)
