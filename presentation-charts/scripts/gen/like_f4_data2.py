@@ -43,7 +43,6 @@ L42 = dict(
     reasons={'Face-to-face help': dict(cat='Service', icon='hand'), 'Feels safer': dict(cat='Other', icon='smile'),
              'Fast answers': dict(cat='Cost', icon='clock'), 'Home visits': dict(cat='Cost', icon='truck'),
              'Better loan terms': dict(cat='Product', icon='star')},
-    picture_panel={'from': 0.52, 'color': 'E3E3E3'},
     type='icon_matrix')
 
 # ------------------------------------------------------------------------------------------------- like 46
@@ -316,7 +315,7 @@ VARIANTS2['pyramid_table'] = _v
 _v = copy.deepcopy(L42)
 _v['rows'] = _v['rows'][:5]
 _v['cells'] = [r[:2] for r in _v['cells'][:5]]
-_v.pop('picture_panel')
+_v.pop('picture_panel', None)
 VARIANTS2['icon_matrix'] = _v
 _v = copy.deepcopy(L46)
 _v['rows'] = _v['rows'][:12]

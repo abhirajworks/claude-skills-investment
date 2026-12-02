@@ -191,44 +191,59 @@ def draw_pyramid_table(job, spec):
 
 # ================================================================================================= like 42
 def draw_icon_matrix(job, spec):
-    """panel_title, categories: [{name, color}], rows: [label], cells: [[reason]], reasons: {reason: {cat, icon}}."""
+    """panel_title, categories: [{name, color}], rows: [label], cells: [[reason]], reasons: {reason: {cat, icon}},
+    picture_panel {from, color} (a plain block where a photo goes). The tiles are as wide as their words need at 9 pt
+    in the lines a tile holds; the picture block takes only what is left, sits behind the page title, and is left
+    out when less than a fifth of the box would remain for it."""
     W, H = job.w_pt, job.h_pt
     cats = {c['name']: c['color'] for c in spec['categories']}
     rows, cells, reasons = spec['rows'], spec['cells'], spec['reasons']
     nr, nc = len(rows), max(len(r) for r in cells)
     pic = spec.get('picture_panel')
-    MW = W
-    if pic:                                            # the matrix's own width at the liked tile shape (2.6 : 1)
-        _pit = (H - 40) / nr
-        _th = _pit * 0.76
-        _mw = 50.0 + nc * _th * 2.6 + (nc - 1) * 8.0
-    if pic:
-        # picture panel: a plain tone block that bleeds off the top, right and bottom of the slide from a fraction
-        # of the slide width (no glyph); the page title stays short enough to sit left of it
-        l_, t_, r_, b_ = U.edges(job)
-        px0 = min(U.slide_x(job, pic.get('from', 0.52)), _mw + 40)   # no wide gap between matrix and picture
-        sh = U.rect(job, (px0, t_, r_ - px0, b_ - t_), pic.get('color', 'B7C4CC'), 'picture')
-        if pic.get('color2'):
-            U.grad(sh, [(0, pic['color']), (1, pic['color2'])], 90)
-        MW = px0 - 14
+    s = 9
     top = 0.0
-    if spec.get('panel_title'):
-        ls = wrap(spec['panel_title'], 10, MW - 4)
-        TL(job, ls, 2, 7, 10, False, '1A1A1A', 'l', key='ptitle')
-        top = 7 + len(ls) * pitch(10) + 2
+    pt_lines = wrap(spec['panel_title'], 10, W * 0.45) if spec.get('panel_title') else []
+    if pt_lines:
+        top = 7 + len(pt_lines) * pitch(10) + 2
     ly = top + 9
+    y0 = ly + 17
+    pit = (H - y0) / nr
+    th = pit * (0.76 if pic else 0.82)
+    labw = 50.0 if pic else 56.0
+    gw = 8.0 if pic else th * 0.27
+    # the narrowest tile that holds every reason in the lines its height allows, after an icon of 0.4 x height
+    fit_n = max(1, int((th - 3) / (pitch(s) * 0.95)))
+    need = 0.0
+    for rs in {c for r in cells for c in r}:
+        w_ = max(tw(x_, s) for x_ in rs.split()) + 2
+        while len(wrap(rs, s, w_)) > fit_n and w_ < W:
+            w_ += 3
+        need = max(need, w_)
+    need_tw = need + th * 0.72 + 8
+    tw_ = max(min(th * 2.6, (W - labw - gw * (nc - 1)) / nc), min(need_tw, (W - labw - gw * (nc - 1)) / nc))
+    mat_w = labw + nc * tw_ + (nc - 1) * gw
+    MW = W
+    if pic:
+        l_, t_, r_, b_ = U.edges(job)
+        px0 = max(min(U.slide_x(job, pic.get('from', 0.52)), mat_w + 40), mat_w + 24)
+        if r_ - px0 < (r_ - l_) * 0.2:
+            pic = None                                 # no room for a picture worth the name: the grid takes the box
+        else:
+            sh = U.rect(job, (px0, t_, r_ - px0, b_ - t_), pic.get('color', 'B7C4CC'), 'picture')
+            if pic.get('color2'):
+                U.grad(sh, [(0, pic['color']), (1, pic['color2'])], 90)
+            tree = sh._element.getparent()             # behind everything, the page title included
+            tree.remove(sh._element)
+            tree.insert(2, sh._element)
+            MW = px0 - 14
+    if pt_lines:
+        TL(job, wrap(spec['panel_title'], 10, MW - 4), 2, 7, 10, False, '1A1A1A', 'l', key='ptitle')
     x = 2.0
     ls_ = 9.0 if pic else 10.0
     for c in spec['categories']:
         U.rect(job, (x, ly - 6, 12, 12), c['color'], 'lg')
         T(job, c['name'], x + 17, ly, ls_, False, '1A1A1A', key='lg')
         x += 17 + tw(c['name'], ls_) + (14 if pic else 26)
-    y0 = ly + 17
-    pit = (H - y0) / nr
-    th = pit * (0.76 if pic else 0.82)
-    labw = 50.0 if pic else 56.0
-    gw = th * 0.27 if not pic else 8.0
-    tw_ = min(th * 2.6, (MW - labw - gw * (nc - 1)) / nc)
     for i, r in enumerate(rows):
         y = y0 + i * pit
         T(job, r, 4, y + th / 2, 11.5, False, '1A1A1A', key='row')
@@ -240,16 +255,15 @@ def draw_icon_matrix(job, spec):
             ink = U.ink_on(f, '1A1A1A')
             gs = th * 0.52
             tx = x + th * 0.95
-            s = 9
             ls = wrap(rs, s, x + tw_ - 7 - tx)
-            if len(ls) > 2 or any(tw(l, s) > x + tw_ - 5 - tx for l in ls):
+            if len(ls) > fit_n or any(tw(l, s) > x + tw_ - 5 - tx for l in ls):
                 # a narrow tile: a smaller icon nearer the edge gives the words room (type stays at 9 pt)
                 gs = th * 0.4
                 tx = x + th * 0.72
-                ls = wrap(rs, s, x + tw_ - 5 - tx)[:3]
+                ls = wrap(rs, s, x + tw_ - 5 - tx)
             U.glyph(job, info.get('icon', 'star'), x + (tx - x) / 2 + 1, y + th / 2, gs, ink, 0.9)
             if len(ls) == 1:
-                tx = max(tx, x + tw_ * 0.37)
+                tx = max(tx, min(x + tw_ * 0.37, x + tw_ - 6 - tw(ls[0], s)))
             TL(job, ls, tx, y + th / 2, s, False, ink, 'l', key='tile', pitch=pitch(s) * 0.95)
 
 
