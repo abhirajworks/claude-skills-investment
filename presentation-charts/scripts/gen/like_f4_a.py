@@ -638,9 +638,17 @@ def draw_rank_table(job, spec):
     order_ = spec.get('legend_order') or list(gcol)
     C.CS.declare([gcol[g] for g in order_ if g in gcol], 'series')   # regions are categories: one distinct hue each
     fut = spec.get('future')
-    ncol = n + (1 if fut else 0)
     x0 = 46.0
+    # the open future column is narrower when the names need the room (it only holds a short note)
+    fw_f = 1.0
+    if fut:
+        for f_ in (1.0, 0.6, 0.4):
+            fw_f = f_
+            if max(len(wrap(nm_, 10.5, (W - x0) / (n + f_) - 10)) for row_ in spec['table'] for nm_ in row_) <= 3:
+                break
+    ncol = n + (fw_f if fut else 0)
     cwid = (W - x0) / ncol
+    fwid = cwid * fw_f
     GREEN = '22B259'
     # rows keep a wide, short cell; half of any spare height goes above the table
     _drop = [[p for p in [tab[i][j - 1] for i in range(m)] if p not in [tab[i][j] for i in range(m)]] for j in range(1, n)]
@@ -660,7 +668,8 @@ def draw_rank_table(job, spec):
         _small_caps(job, spec['panel_title'], 8, 22 + off, 12.5, '333333')
     hy = 42 + off
     for j, p in enumerate(periods + ([fut] if fut else [])):
-        T(job, p, x0 + (j + 0.5) * cwid, hy, 11.5, True, '3A3A3A', 'c', key='period')
+        xc_ = x0 + (j + 0.5) * cwid if j < n else x0 + n * cwid + fwid / 2
+        T(job, p, xc_, hy, 11.5, True, '3A3A3A', 'c', key='period')
     ry0 = hy + 9
     U.line(job, [(0, ry0), (W, ry0)], '9A9A9A', 1.0)
     dropped = [[] for _ in range(n)]
@@ -672,6 +681,9 @@ def draw_rank_table(job, spec):
     lg_items = spec.get('legend_order') or list(gcol)
     bottom = max(maxd * 11.5, ((len(lg_items) + 1) // 2) * 21) + 10
     rp = min((H - ry0 - 1 - bottom) / m, cwid / 3.6)
+    # rows grow (as far as the box allows) so the longest name can take up to three lines at its own size
+    need_l = max(len(wrap(nm_, 10.5, cwid - 42)) for row_ in tab for nm_ in row_)
+    rp = max(rp, min((H - ry0 - 1 - bottom) / m, min(need_l, 3) * pitch(10.5) * 0.98 + 2))
     for i in range(m):
         y = ry0 + 1 + i * rp
         cy = y + rp / 2
@@ -686,14 +698,26 @@ def draw_rank_table(job, spec):
             ink = _ink(f, '333333')
             new = j > 0 and name not in [tab[k][j - 1] for k in range(m)] and spec.get('stars', True)
             s = 10.5                              # type keeps its size: a long name wraps to two lines in its cell
-            room = cwid - (42 if new else 10)
+            room = cwid - (42 if new else 16)
             nl_ = wrap(name, s, room)
-            pz_ = min(pitch(s), (rp - 2) / len(nl_))   # two lines close up (never under the type's own size)
-            if len(nl_) > 2 or pz_ < s * 1.02:
-                raise ValueError('rank_table: the name %r needs more than two lines in its cell; shorten it' % name)
-            cx = x + cwid / 2 + (8 if new and max(tw(q, s) for q in nl_) > cwid - 58 else 0)
+            corner = False
+            if new and (len(nl_) > 3 or len(nl_) * s * 1.02 > rp - 2):
+                corner = True                     # a long new name: its star moves to the cell's corner for room
+                room = cwid - 12
+                nl_ = wrap(name, s, room)
+            pz_ = min(pitch(s), (rp - 2) / len(nl_))   # lines close up (never under the type's own size)
+            if len(nl_) > 3 or pz_ < s * 1.02:
+                raise ValueError('rank_table: the name %r needs %d lines and the rows can only grow to %.0f pt in this '
+                                 'box; shorten it' % (name, len(nl_), rp))
+            if corner:
+                cx = x + cwid / 2 + 4
+            else:
+                cx = x + cwid / 2 + (8 if new and max(tw(q, s) for q in nl_) > cwid - 58 else 0)
             TL(job, nl_, cx, cy, s, color=ink, align='c', key='name', pitch=pz_)
-            if new:
+            if new and corner:
+                U.circle(job, x + 7, y + 7, 5.0, '6B6B6B', key='star')
+                U.star(job, x + 7, y + 7.2, 3.1, None, 'FFFFFF', 0.8)
+            elif new:
                 U.circle(job, x + 13, cy, min(8.5, rp * 0.32), '6B6B6B', key='star')
                 U.star(job, x + 13, cy + 0.3, min(5.2, rp * 0.2), None, 'FFFFFF', 0.9)
         if i:
@@ -701,9 +725,9 @@ def draw_rank_table(job, spec):
     yb = ry0 + 1 + m * rp
     if fut:
         x = x0 + n * cwid
-        U.rect(job, (x, ry0 + 1, cwid, m * rp), 'D9D9D9', 'future')
-        ls = wrap(spec.get('future_note', ''), 11, cwid - 24)
-        TL(job, ls, x + cwid / 2, ry0 + 1 + m * rp * 0.45, 11, False, '444444', 'c', italic=True, key='future')
+        U.rect(job, (x, ry0 + 1, fwid, m * rp), 'D9D9D9', 'future')
+        ls = wrap(spec.get('future_note', ''), 11, fwid - 16)
+        TL(job, ls, x + fwid / 2, ry0 + 1 + m * rp * 0.45, 11, False, '444444', 'c', italic=True, key='future')
     # dropped out
     if spec.get('dropped_label') is not None and n > 1:
         ls = wrap(spec['dropped_label'], 10, cwid * 0.8)
@@ -712,7 +736,7 @@ def draw_rank_table(job, spec):
             yy = yb + 10
             for k, nm in enumerate(dropped[j]):  # a long name wraps inside its column, the next one below it
                 x = x0 + j * cwid + 10
-                dl_ = wrap(nm, 9.5, cwid - 18)
+                dl_ = wrap(nm, 9.5, cwid - 26)
                 U.circle(job, x, yy, 1.6, GREEN, key='bul')
                 TL(job, dl_, x + 6, yy, 9.5, color='333333', align='l', valign='middle', key='drop')
                 yy += 11.5 * len(dl_)
