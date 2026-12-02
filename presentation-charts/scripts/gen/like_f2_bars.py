@@ -85,7 +85,7 @@ def draw_likert_panels(job, spec):
                 box(job, (x, cy - bh / 2, w, bh), col, pen('FFFFFF', 0.5) if w > 1.5 else None, 'seg')
                 lab = '%g' % v
                 need = tw(lab, s) + 4
-                if w >= need or (kk < len(vals) - 1 and v > 0 and w >= tw(lab, s) * 0.8):
+                if w >= need or (kk < len(vals) - 1 and v > 0 and w >= tw(lab, s.but(bold=True)) + 6):   # a value only inside a segment it fits
                     T(job, lab, x + w / 2, cy, s.but(color=_ink(col)), align='c', valign='middle', key='val')
                 elif kk == len(vals) - 1:
                     # a sliver at the end (N/A): its value stands just past the 100 line, clear of the bar
