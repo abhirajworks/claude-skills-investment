@@ -30,6 +30,14 @@ def draw_bump_chart(job, spec):
     notes: [[(text, bold, color)...] per note] (optional right panel)."""
     W, H = job.w_pt, job.h_pt
     periods, ranks, colors = spec['periods'], spec['ranks'], spec.get('colors', {})
+    if C.CS.ACTIVE.get('brand'):
+        # every tracked item gets its own shade (series, in the order items first appear), so no two share a fill
+        items = []
+        for col_ in ranks:
+            for nm_ in col_:
+                if nm_ not in items:
+                    items.append(nm_)
+        colors = dict(zip(items, C.CS.series_colours(len(items))))
     notes = spec.get('notes')
     n, m = len(periods), max(len(r) for r in ranks)
     cw = W * 0.655 if notes else W
@@ -444,6 +452,7 @@ def draw_quartile_heat_table(job, spec):
     dec = spec.get('format', {}).get('decimals', 1)
     br = spec.get('breaks', [3.4, 3.55, 3.8])
     cl = spec.get('colors', ['C00000', 'FFC000', 'FFFF00', '33CC33'])
+    C.CS.declare(cl, 'ordinal')                   # the bands are levels: lowest band lightest, top band darkest
     GRID = 'A6A6A6'
     s = 7.4
 
@@ -569,6 +578,8 @@ def draw_rank_table(job, spec):
     n, m = len(periods), len(tab)
     gcol = spec.get('group_colors', {})
     groups = spec.get('groups', {})
+    order_ = spec.get('legend_order') or list(gcol)
+    C.CS.declare([gcol[g] for g in order_ if g in gcol], 'series')   # regions are categories: one distinct hue each
     fut = spec.get('future')
     ncol = n + (1 if fut else 0)
     x0 = 46.0

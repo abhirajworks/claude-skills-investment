@@ -20,6 +20,9 @@ def draw_likert_panels(job, spec):
     Wd, H = job.w_pt, job.h_pt
     panels, qs, ans, V = spec['panels'], spec['questions'], spec['answers'], spec['values']
     cols = spec.get('colors', ['9B2D25', 'B3706A', 'E4E4E4', 'C3E5CA', '8EC69E', '7F7F7F'])
+    # the answers are a diverging scale (against, neutral, in favour); a trailing N/A stays outside it in grey
+    n_scale = len(spec['answers']) - (1 if spec['answers'][-1].strip().lower() in ('n/a', 'na', "don't know", 'no answer') else 0)
+    C.CS.declare(cols[:n_scale], 'diverging')
     acc = spec.get('accent', '1E7B55')
     s_h, s_q, s, s_ax, s_leg = (sty(job, spec.get('head_size', 12.5), bold=True), sty(job, spec.get('q_size', 10.5), italic=True),
                                 sty(job, spec.get('val_size', 9.5)), sty(job, spec.get('ax_size', 10)), sty(job, spec.get('leg_size', 9.5)))

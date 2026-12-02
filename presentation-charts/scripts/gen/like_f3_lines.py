@@ -85,6 +85,19 @@ def _panel(job, p, x0, pw, H, plot_bottom, green, y0=0):
             tx(job, s['name'], x + w + 8, yy, 9, INK, key='end')
     if p.get('legend'):
         lx, ly = x + w * p['legend'][0], y + h * p['legend'][1]
+        # the legend takes the first corner (its own place first) where no line runs under it
+        lw_ = 32 + max(tw(job, s['name'], 9) for s in ser) + 4
+        lh_ = 14 * len(ser)
+        allp = [(sx(i), sy(v)) for s in ser for i, v in enumerate(s['values'])]
+
+        def _free(ax_, ay_):
+            return all(not (ax_ - 6 <= px_ <= ax_ + lw_ + 6 and ay_ - 10 <= py_ <= ay_ + lh_ + 2) for px_, py_ in allp)
+        for fx_, fy_ in ((p['legend'][0], p['legend'][1]), (0.62, 0.06), (0.62, 0.78), (0.04, 0.78), (0.04, 0.06)):
+            cx_, cy_ = x + w * fx_, y + h * fy_
+            cx_ = min(cx_, x + w - lw_)
+            if _free(cx_, cy_):
+                lx, ly = cx_, cy_
+                break
         for k, s in enumerate(ser):
             yy = ly + k * 14
             C.line(job, [(lx, yy), (lx + 26, yy)], pen(s.get('color', green), s.get('width', 1.0)), 'leg')
@@ -137,7 +150,15 @@ def draw_twin_line_panels(job, spec):
     pw = (W - gap * (len(ps) - 1)) / len(ps)
     green = spec.get('color', '1F7A4D')
     note = spec.get('note')
-    y0 = spec.get('top', 24)
+    # the panels hang from the top of the chart box (no empty band over them when drawn for a deck box)
+    y0 = 0 if C.CS.ACTIVE['scale'] else spec.get('top', 24)
+    sc_ = []
+    for p_ in ps:
+        for s_ in p_['series']:
+            c_ = s_.get('color', green).upper()
+            if c_ not in sc_:
+                sc_.append(c_)
+    C.CS.declare(sc_, 'series')                   # the lines are categories: each keeps its own distinct shade
     ph = (pw - 80) / spec.get('aspect', 1.27)
     pb = min(y0 + 60 + ph, H - (78 if note else 34))
     for i, p in enumerate(ps):
