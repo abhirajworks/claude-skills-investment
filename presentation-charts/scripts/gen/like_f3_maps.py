@@ -463,7 +463,8 @@ def _signs(job, ks, cx, cy, s, col='FFFFFF'):
     type set inside the bubble): it is the bubble's own label, so it sits inside it like the region name."""
     t = ''.join(SIGN[g] for g in ks)
     size = s * 1.3
-    tx(job, t, cx, cy, size, col, True, align='c', key='sign')
+    # a heavy face for the signs, so the arrows read as strong as the liked page's marks
+    C.text(job, t, cx, cy, U.sty(job, size, col, True, face='Arial Black'), align='c', valign='middle', key='sign')
 
 
 def house(job, x, y, s):
@@ -562,16 +563,23 @@ def draw_bubble_map(job, spec):
         circle(job, cx, cy, r + 2.2, 'D9D9D9', key='bub')
         circle(job, cx, cy, r, red, 'FFFFFF', 2.6, key='bub')
         size = b.get('size', 19 if r > 56 else 17)
-        while tw(job, b['name'], size, True) > r * 1.75 and size > 9:
+        while tw(job, b['name'], size, True) > r * 1.75 and size > 12:
             size -= 0.5
         name_lines = [b['name']]
+        if tw(job, b['name'], size, True) > r * 1.75:   # still too wide: two balanced lines, inside the bubble
+            nl2, size = _name_lines(job, b['name'], size, r)
+            name_lines = nl2 or [b['name']]
         sub = U.wrap(job, b['sub'], r * 1.3, 8) if b.get('sub') else []
-        tx(job, b['name'], cx, cy - (r * 0.2 if sub else 0), size, 'FFFFFF', True, align='c', key='bub')
+        lines(job, name_lines, cx, cy - (r * 0.2 if sub else 0), size, 'FFFFFF', True, align='c', valign='middle', key='bub')
         if sub:
             lines(job, sub, cx, cy - r * 0.2 + size * 0.55, 8, 'FFFFFF', align='c', valign='top', key='bub')
         gs = r * 0.4
         ty = cy - r * 0.56 if not sub else cy - r * 0.6
         by = cy + r * 0.5 if not sub else cy + r * 0.66
+        nh = len(name_lines) * U.pitch(job, size)       # the signs keep clear of a name on two or three lines
+        ty = min(ty, cy - nh / 2 - gs * 0.75)
+        if not sub:
+            by = max(by, cy + nh / 2 + gs * 0.75)
         if sub:                                       # the bottom signs sit clear under the sub lines
             by = max(by, cy - r * 0.2 + size * 0.55 + len(sub) * U.pitch(job, 8) + gs * 0.75)
         if b.get('top'):
@@ -625,21 +633,31 @@ def _place_bubbles(P, W, H, top, gap, keep=()):
 
 
 def _name_lines(job, name, size, r):
-    """the bubble's name as one or two lines that fit inside it (above its value), or None when it does not fit."""
+    """the bubble's name as one to three balanced lines that fit inside it (above its value), at the given size or
+    down to 10 pt; (lines, size), or (None, size) when it does not fit."""
     if r < 30:
-        return None
-    if tw(job, name, size, True) <= r * 1.6:
-        return [name]
+        return None, size
     ws = name.split()
-    if len(ws) < 2:
-        return None
-    best = None
-    for k in range(1, len(ws)):
-        a, b = ' '.join(ws[:k]), ' '.join(ws[k:])
-        w = max(tw(job, a, size, True), tw(job, b, size, True))
-        if best is None or w < best[0]:
-            best = (w, [a, b])
-    return best[1] if best[0] <= r * 1.45 else None
+    import itertools
+    for n in range(1, min(3, len(ws)) + 1):          # fewest lines first, each tried from the given size down to 10
+      z = size
+      while z >= 10:
+            lim = r * (1.6, 1.45, 1.25)[n - 1]
+            if (n * U.pitch(job, z) + 0.5 * size) > r * 1.3:
+                z -= 1
+                continue
+            best = None
+            # every split of the words into n lines; keep the one whose widest line is narrowest
+            for cut in itertools.combinations(range(1, len(ws)), n - 1):
+                ix = (0,) + cut + (len(ws),)
+                ls = [' '.join(ws[ix[k]:ix[k + 1]]) for k in range(n)]
+                w = max(tw(job, l, z, True) for l in ls)
+                if best is None or w < best[0]:
+                    best = (w, ls)
+            if best and best[0] <= lim:
+                return best[1], z
+            z -= 1
+    return None, size
 
 
 def _clear_dots(job, rect, pad=3):
@@ -696,7 +714,7 @@ def _value_bubbles(job, spec, W, H, red):
         v = '%s%s%s' % (f.get('prefix', ''), ('{:,.%df}' % f.get('decimals', 0)).format(b['value']), f.get('suffix', ''))
         vs = max(12, min(24, r * 0.42))
         ns = 12 if r < 50 else 13
-        nl = _name_lines(job, b['name'], ns, r)
+        nl, ns = _name_lines(job, b['name'], ns, r)
         if nl:                                       # the name over the value, both inside, as the liked page
             inside.add(id(b))
             pz = U.pitch(job, ns)
@@ -713,10 +731,17 @@ def _value_bubbles(job, spec, W, H, red):
         size = 12
         wd = tw(job, nm, size, True)
         hp = U.pitch(job, size) / 2
-        right = cx + r + 6 + wd < W - 2 and not any(abs(q[1] - cy) < q[2] + 8 and cx + r < q[0] - q[2] < cx + r + 10 + wd
-                                                     for q in P if q[3] is not b)
-        left_free = cx - r - 6 - wd > 2 and not any(kx0 < cx - r - 6 and cx - r - 6 - wd < kx1 and ky0 < cy + 8 and cy - 8 < ky1
-                                                    for kx0, ky0, kx1, ky1 in keep)
+        def clear(r_):                                 # a label box clear of every bubble, the keep squares and the box
+            x0_, y0_, x1_, y1_ = r_
+            if x0_ < 2 or x1_ > W - 2 or y1_ > H - 2:
+                return False
+            for q in P:
+                nx_, ny_ = min(max(q[0], x0_), x1_), min(max(q[1], y0_), y1_)
+                if math.hypot(nx_ - q[0], ny_ - q[1]) < q[2] + 3:
+                    return False
+            return not any(x0_ < kx1 and kx0 < x1_ and y0_ < ky1 and ky0 < y1_ for kx0, ky0, kx1, ky1 in keep)
+        right = clear((cx + r + 6, cy - hp, cx + r + 6 + wd, cy + hp))
+        left_free = clear((cx - r - 6 - wd, cy - hp, cx - r - 6, cy + hp))
         if right:
             tx(job, nm, cx + r + 6, cy, size, INK, True, align='l', key='bname')
             rb = (cx + r + 6, cy - hp, cx + r + 6 + wd, cy + hp)
