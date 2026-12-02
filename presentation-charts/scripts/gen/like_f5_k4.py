@@ -369,11 +369,8 @@ def draw_process_numbers(job, spec):
             U.rbox(job, (X(x), Y(top), X(w), Y(bot - top)), red, None, X(5), key='box')
             # the words shrink (9 pt at least) until they fit inside the box
             gp = X(5)
-            while U.bullets_height(items, X(w - 26), st, gap=gp, alt=sb) > Y(bot - top) - 8 and (st.size > 9 or gp > X(1.5)):
-                if st.size > 9:
-                    st, sb = st.but(size=st.size - 0.5), sb.but(size=sb.size - 0.5)
-                else:
-                    gp -= X(0.5)                     # at 9 pt the gaps between the bullets close up next
+            while U.bullets_height(items, X(w - 26), st, gap=gp, alt=sb) > Y(bot - top) - 8 and gp > X(1.5):
+                gp -= X(0.5)                         # one type size on the page: only the gaps between bullets close up
             hgt = U.bullets_height(items, X(w - 26), st, gap=gp, alt=sb)
             U.bullets(job, items, X(x + 9), Y(top) + max(0.0, (Y(bot - top) - hgt) / 2), X(w - 18), st, gap=gp, alt=sb,
                       key='bul')
@@ -388,11 +385,7 @@ def draw_process_numbers(job, spec):
             # the boxes share the height by what their words need (each keeps 60% of an even share); the words
             # shrink to 9 pt at least until every box holds them, clear of the cycle badges between the boxes
             room = Y(bot - top - g * (m - 1))
-            while True:
-                need = [_need(it, X(ws[j] - 16), st, sb) + Y(10) for j, it in enumerate(items)]
-                if sum(max(nd, room / m * 0.6) for nd in need) <= room or st.size <= 9:
-                    break
-                st, sb = st.but(size=st.size - 0.5), sb.but(size=sb.size - 0.5)
+            need = [_need(it, X(ws[j] - 16), st, sb) + Y(10) for j, it in enumerate(items)]   # one type size
             base = [max(nd, room / m * 0.6) for nd in need]
             kq = room / sum(base)
             hs = [b_ * kq / (X(1) / 1.0 if False else 1) for b_ in base]       # in slide points
