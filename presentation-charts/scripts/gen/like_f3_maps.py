@@ -120,6 +120,7 @@ def draw_map_donut(job, spec):
     bins, cols = m['bins'], m['colors']
     vals = {U.canon(k): v for k, v in m['values'].items()}
     fill = lambda v: cols[sum(v >= b for b in bins)]
+    C.CS.declare(list(cols), 'ordinal')               # the bins are levels, lowest first: one distinct step each
     mw = W * spec.get('map_frac', 0.56)
     rx = mw + W * 0.05                                # the right block starts here
     # right top: caption, strip legend (the bins and the no data box share one width, as the liked page)
@@ -157,20 +158,18 @@ def draw_map_donut(job, spec):
     R0 = d.get('r', R0)
     cx = gx + (W - gx) / 2
     cy = top + (H - top) / 2
-    r_out, r_mid, r_in = R0, R0 * 0.75, R0 * 0.45
+    ctr_ = [str(t).format(a=sum(i_['a'] for i_ in d['items']), b=sum(i_['b'] for i_ in d['items']),
+                          b10=sum(i_['b'] for i_ in d['items']) / 10.0) for t in d.get('centre', [])]
+    cw_ = max([tw(job, t, 14, True) for t in ctr_] or [0])
+    r_out, r_mid = R0, R0 * 0.75
+    r_in = min(max(R0 * 0.45, cw_ / 2 + 6), R0 * 0.6)  # the hole holds the total at 14 pt
     for ring, (key_, c, lc, ra, rb) in enumerate((('a', c1, l1, r_mid, r_out), ('b', c2, l2, r_in, r_mid))):
         tot = sum(i[key_] for i in items)
         a = 0.0
         for k, it in enumerate(items):
             span = 360.0 * it[key_] / tot
             last = k == len(items) - 1
-            # each wedge in pieces of at most 10 degrees, so every piece's box hugs the ring (a label beside the
-            # ring, or the total in the hole, is then clear of it); the pieces overlap a little so no seam shows
-            npc = max(1, int(math.ceil(span / 10.0)))
-            for q in range(npc):
-                a0 = a + span * q / npc
-                a1 = a + span * (q + 1) / npc + (2.0 if q < npc - 1 else 0)
-                poly(job, U.sector(cx, cy, ra, rb, a0, a1), lc if last else c, key='wedge')
+            poly(job, U.sector(cx, cy, ra, rb, a, a + span), lc if last else c, key='wedge')   # one shape per wedge
             a += span
     for ring, (key_, ra, rb) in enumerate((('a', r_mid, r_out), ('b', r_in, r_mid))):
         tot = sum(i[key_] for i in items)
@@ -189,15 +188,27 @@ def draw_map_donut(job, spec):
         span = 360.0 * it['a'] / tot
         mid = math.radians(a + span / 2)
         a += span
-        lx_, ly_ = cx + (r_out + 8) * math.sin(mid), cy - (r_out + 8) * math.cos(mid)
-        right = math.sin(mid) >= 0
         ls = U.wrap(job, it['name'], W * 0.09, lab)
+        hh_ = len(ls) * U.pitch(job, lab)
+        sn, cs_ = math.sin(mid), math.cos(mid)
+        # the name stands off the ring by its own half height where the ring is above or below it
+        rr = r_out + 8 + abs(cs_) * hh_ / 2
+        lx_, ly_ = cx + rr * sn, cy - rr * cs_
+        if abs(sn) < 0.3:                                 # at the top or the bottom: centred over or under the ring
+            lines(job, ls, lx_, ly_, lab, INK, align='c', valign='middle', key='seg')
+            continue
+        right = sn >= 0
         if right:
             lx_ = min(lx_, W - max(tw(job, l, lab) for l in ls))
         lines(job, ls, lx_, ly_, lab, INK, align='l' if right else 'r', valign='middle', key='seg')
-    ctr = d.get('centre', [])
+    # the total in the hole is worked out from the items: '{a}' and '{b}' in a centre line take the sums of the two
+    # series ('{b10}' is the second sum over ten, for a series kept in tenths)
+    sa, sb = sum(i_['a'] for i_ in items), sum(i_['b'] for i_ in items)
+    ctr = [str(t).format(a=sa, b=sb, b10=sb / 10.0) for t in d.get('centre', [])]
     cc = [INK, c1, c2]
-    csz = min(14, r_in * 2 * 0.9 / max(1.0, max(tw(job, t, 1, True) for t in ctr) if ctr else 1.0))
+    csz = 14.0
+    while csz > 10 and ctr and max(tw(job, t, csz, True) for t in ctr) > r_in * 2 - 8:
+        csz -= 0.5
     pz = U.pitch(job, csz)
     for k, t in enumerate(ctr):
         tx(job, t, cx, cy + (k - (len(ctr) - 1) / 2) * pz, csz, cc[k % 3], True, align='c', key='ctr')

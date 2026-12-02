@@ -205,7 +205,7 @@ SPEC_47 = dict(
                items=[dict(name='Brazil', a=210, b=18), dict(name='Indonesia', a=160, b=14),
                       dict(name='Mexico', a=95, b=9), dict(name='Big 4 in Asia', a=120, b=22),
                       dict(name='Canada', a=45, b=6), dict(name='Other countries', a=470, b=41)],
-               centre=['100% =', '1,100M staff', '$11.0 trillion']))
+               centre=['100% =', '{a:,.0f}M staff', '${b10:.1f} trillion']))
 
 # ------------------------------------------------------------------------------------------------ like 52
 SPEC_52 = dict(
