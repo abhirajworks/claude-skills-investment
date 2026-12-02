@@ -373,6 +373,10 @@ def draw_stack_demand_lines(job, spec):
     cols = spec.get('colors', ['0B1F33', 'AFC2FF', 'A6E4EF', '3A93B3'])
     sz = 9.5
     n = len(cats)
+    # the demand lines read apart by style as well as colour (solid, dash, dot) and each runs on a white casing,
+    # so they stay visible over dark columns whatever the brand
+    LSTY = ['solid', 'dash', 'dot']
+    lnames = [l_['name'] for l_ in Lns]
     items = [(l_['name'], l_['color'], 'line') for l_ in Lns] + [(s['name'], cols[k % len(cols)], 'sq')
                                                                 for k, s in enumerate(Ser)]
     nrow = 2 if len(items) > 4 else 1
@@ -383,7 +387,7 @@ def draw_stack_demand_lines(job, spec):
             if m == 'sq':
                 rect(job, (x, 6 + r_ * 17, 10, 10), c, key='leg')
             else:
-                ln(job, [(x, 11 + r_ * 17), (x + 10, 11 + r_ * 17)], c, 2.2, key='leg')
+                ln(job, [(x - 4, 11 + r_ * 17), (x + 12, 11 + r_ * 17)], c, 2.2, LSTY[lnames.index(nm) % 3], key='leg')
             T(job, nm, x + 14, 11 + r_ * 17, sz - 0.5, False, DG, align='l', key='leg')
         x += 14 + max(tw(job, nm, sz - 0.5) for nm, _, _ in cs) + 10
     hy = 52
@@ -410,8 +414,10 @@ def draw_stack_demand_lines(job, spec):
     for i in range(n):
         _stack(job, xs[i], bw, [s['values'][i] for s in Ser], sc, cols, sep=None)
         T(job, cats[i], xs[i] + bw / 2, y_base + 4, sz + 1.5, False, INK, valign='top', key='cat')
-    for l_ in Lns:
-        C.line(job, [(xs[i] + bw / 2, sc(v)) for i, v in enumerate(l_['values'])], B.pen(l_['color'], 2.0), 'series')
+    for k_, l_ in enumerate(Lns):
+        pts_ = [(xs[i] + bw / 2, sc(v)) for i, v in enumerate(l_['values'])]
+        C.line(job, pts_, B.pen('FFFFFF', 4.2), 'series')
+        C.line(job, pts_, B.pen(l_['color'], 2.2, LSTY[k_ % 3]), 'series')
     g = spec.get('gaps')
     if g:
         li = n - 1
@@ -436,7 +442,8 @@ def draw_stack_demand_lines(job, spec):
         for lg, pw_ in zip(lgs, pws):
             l_ = Lns[lg['line']]
             ye = sc(l_['values'][li])
-            ln(job, [(cx, ye), (xg, ye)], l_['color'], 0.75, 'dot', key='lead')
+            ln(job, [(cx, ye), (xg, ye)], 'FFFFFF', 2.6, key='lead')       # casing, as the lines have
+            ln(job, [(cx, ye), (xg, ye)], l_['color'], 1.0, 'dot', key='lead')
             B.tick_arrow(job, (xg, yb), (xg, ye), l_['color'], 1.2, 4.5, key='gap')
             B.pill(job, xg + 6 + pw_ / 2, (yb + ye) / 2, lg['label'], lg.get('fill', 'FFFFFF'), sz + 1, True, INK,
                    padx=10, h=20)
