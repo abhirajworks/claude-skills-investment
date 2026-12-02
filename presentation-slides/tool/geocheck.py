@@ -143,7 +143,7 @@ def flatten(tree):
                 walk(el, lambda a, b, c, d, f=tf2: f(a, b, c, d))
                 continue
             rot = float(xf.get("rot", "0")) / 60000
-            if el.find(qn("p:txBody")) is None and 45 < rot % 180 < 135:
+            if (el.find(qn("p:txBody")) is None or not name.startswith("gen_text")) and 45 < rot % 180 < 135:
                 cx_, cy_ = x + w / 2, y + h / 2                # turned a quarter: width and height swap about the centre
                 x, y, w, h = cx_ - h / 2, cy_ - w / 2, h, w
             out.append(dict(el=el, name=name, x=x, y=y, w=w, h=h, rot=rot,
@@ -909,6 +909,14 @@ def detached_faults(texts, marks, gen_all=()):
         if any(m["x"] - 1 <= cx <= m["x"] + m["w"] + 1 and m["y"] - 1 <= cy <= m["y"] + m["h"] + 1
                for m in rects + _row_units(rects)):
             continue                                      # inside a bar or a stacked row
+        if any(o is not s and not o["name"].startswith(("gen_text", "gen_line")) and is_filled(o["el"])
+               and not BACKGROUND.match(o["name"]) and not PLATE.match(o["name"])
+               and o["x"] - 1 <= b[0] and b[2] <= o["x"] + o["w"] + 1 and o["y"] - 1 <= b[1] and b[3] <= o["y"] + o["h"] + 1
+               for o in gen_all):
+            continue                                      # inside a filled shape of any key (a final bar, a tag)
+        if any(o["name"].startswith("gen_line") and (_poly(o) or o["w"] > 40 and o["h"] > 4)
+               and any(_seg_dist((cx, cy), a_, c_) <= 16 for a_, c_ in segments(o)) for o in gen_all):
+            continue                                      # a point label of a drawn line (a share-of-GDP line)
         below = [(m["y"] - b[3], m) for m in rects if m["x"] - 1 <= cx <= m["x"] + m["w"] + 1 and m["y"] >= b[3] - 2]
         left = [(b[0] - (m["x"] + m["w"]), m) for m in rects
                 if m["y"] - 1 <= cy <= m["y"] + m["h"] + 1 and m["x"] + m["w"] <= b[0] + 2]
@@ -923,8 +931,10 @@ def detached_faults(texts, marks, gen_all=()):
         gap, m = min(cand, key=lambda q: q[0])
         if gap <= 6:
             continue
-        held = any(o is not s and not o["name"].startswith("gen_text") and o["x"] - 2 <= cx <= o["x"] + o["w"] + 2
-                   and 0 <= o["y"] - b[3] <= 6 for o in gen_all)
+        held = any(o is not s and (not o["name"].startswith("gen_text") or CS.is_number(text_of(o["el"])))
+                   and o["x"] - 2 <= cx <= o["x"] + o["w"] + 2
+                   and 0 <= o["y"] - b[3] <= 6 for o in gen_all)  # a zero-height bar, a baseline, or a stacked total
+                                                                 # over the part values right under it
         if held:
             continue                                      # a zero-height bar or a baseline right under the value
         on_line = any(o["x"] - 4 <= cx <= o["x"] + o["w"] + 4 and o["y"] - 4 <= cy + gap and o["y"] + o["h"] + 4 >= b[1]
@@ -1043,6 +1053,26 @@ FORM_NOW = [""]
 TICK_KEYS = {'axis', 'axis2', 'tick', 'xl', 'xtick', 'xnum', 'yaxis', 'icat', 'bin', 'year', 'date', 'ival', 'ilv'}
 
 
+def _seg_dist(p, a, c):
+    (px, py), (ax, ay), (bx, by) = p, a, c
+    dx, dy = bx - ax, by - ay
+    L = dx * dx + dy * dy
+    t = 0 if L == 0 else max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / L))
+    return ((px - ax - t * dx) ** 2 + (py - ay - t * dy) ** 2) ** 0.5
+
+
+def _on_badge(b, m, shapes):
+    """the text sits whole in a filled badge drawn over m (a number disc on a chevron, a ring tag on a fan)"""
+    seen = False
+    for q in shapes:
+        if q is m:
+            seen = True
+            continue
+        if seen and not q["name"].startswith(("gen_text", "gen_line")) and is_filled(q["el"])                 and q["w"] * q["h"] < m["w"] * m["h"]                 and q["x"] - 2 <= b[0] and b[2] <= q["x"] + q["w"] + 2 and q["y"] - 2 <= b[1] and b[3] <= q["y"] + q["h"] + 2:
+            return True
+    return False
+
+
 def hidden_text_faults(shapes, texts):
     """TEXT CLIPPED: a text that a filled shape drawn on top of it covers (a row label under a grid), or that runs
     out of the box it sits in."""
@@ -1076,7 +1106,7 @@ def hidden_text_faults(shapes, texts):
             if not f or CS.lum(f[0]) > 0.6:
                 continue
             if q["x"] <= cx <= q["x"] + q["w"] and q["y"] <= cy <= q["y"] + q["h"] and \
-                    (b[0] < q["x"] - 2 or b[2] > q["x"] + q["w"] + 2 or b[1] < q["y"] - 2 or b[3] > q["y"] + q["h"] + 2):
+                    (b[0] < q["x"] - 2 or b[2] > q["x"] + q["w"] + 2 or b[1] < q["y"] - 2 or b[3] > q["y"] + q["h"] + 2)                     and not _on_badge(b, q, shapes):
                 out.append(f"TEXT CLIPPED: '{text_of(t['el'])[:24]}' runs out of {q['name']}")
                 break
     return out[:8]
@@ -1698,12 +1728,12 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
                 # a round or freeform mark: count how much of the label really sits on it
                 pts = [(b[0] + (b[2] - b[0]) * i / 4, b[1] + (b[3] - b[1]) * j / 2) for i in range(5) for j in range(3)]
                 share = sum(mark_has(q, m, 0.5) for q in pts) / len(pts)
-                if 0.2 <= share <= 0.8:
+                if 0.2 <= share <= 0.8 and not _on_badge(b, m, shapes):
                     faults.append(f"TEXT ON EDGE: '{text_of(s['el'])[:24]}' half covers {m['name']}")
                     break
                 continue
             inside = b[0] >= r[0] - 1 and b[2] <= r[2] + 1 and b[1] >= r[1] - 1 and b[3] <= r[3] + 1
-            if not inside and ox * oy > 0.15 * (b[2] - b[0]) * (b[3] - b[1]):
+            if not inside and ox * oy > 0.15 * (b[2] - b[0]) * (b[3] - b[1]) and not _on_badge(b, m, shapes):
                 faults.append(f"TEXT ON EDGE: '{text_of(s['el'])[:24]}' half covers {m['name']}")
                 break
     # LINE ON MARK (annotations only), LINE ON TEXT (every line: an axis through a label is as broken as an arrow)
