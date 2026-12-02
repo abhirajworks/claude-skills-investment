@@ -923,6 +923,10 @@ def detached_faults(texts, marks, gen_all=()):
         gap, m = min(cand, key=lambda q: q[0])
         if gap <= 6:
             continue
+        held = any(o is not s and not o["name"].startswith("gen_text") and o["x"] - 2 <= cx <= o["x"] + o["w"] + 2
+                   and 0 <= o["y"] - b[3] <= 6 for o in gen_all)
+        if held:
+            continue                                      # a zero-height bar or a baseline right under the value
         on_line = any(o["x"] - 4 <= cx <= o["x"] + o["w"] + 4 and o["y"] - 4 <= cy + gap and o["y"] + o["h"] + 4 >= b[1]
                       for o in datal)
         hatched = any((re.match(r"gen_line_hatch", o["name"]) or not o["name"].startswith(("gen_text", "gen_line"))
@@ -1306,11 +1310,52 @@ def tick_row_faults(texts):
         if len(r) < 4:
             continue
         ys = sorted(y for y, _ in r)
-        med = ys[len(ys) // 2]
-        off = [txt for y, txt in r if 3 < abs(y - med) < 30]
+        clusters = []
+        for y in ys:
+            if clusters and y - clusters[-1][-1] <= 3:
+                clusters[-1].append(y)
+            else:
+                clusters.append([y])
+        lone = [c for c in clusters if len(c) == 1 and len(clusters) > 1]
+        off = [txt for y, txt in r if any(abs(y - c[0]) < 0.5 for c in lone) and
+               min(abs(y - c2[0]) for c2 in clusters if c2 not in lone) < 30]
         if off:
             out.append(f"TICK ROW: tick label '{off[0][:10]}' sits off its axis row")
     return out
+
+
+def dropped_faults(texts):
+    """TEXT DROPPED: a wrapped text whose lines need more height than its box gives (its last line is cut or runs
+    out under the box)."""
+    out = []
+    for t, b in texts:
+        if not t["name"].startswith("gen_text"):
+            continue
+        bp = t["el"].find(qn("p:txBody") + "/" + qn("a:bodyPr"))
+        if bp is None or bp.get("wrap") == "none" or bp.find(qn("a:spAutoFit")) is not None:
+            continue
+        if (b[3] - b[1]) > t["h"] * 1.25 + 4:
+            out.append(f"TEXT DROPPED: '{text_of(t['el'])[:24]}' needs more height than its box; a line is lost")
+    return out[:4]
+
+
+def callout_faults(gen, marks):
+    """CALLOUT FAR FROM TARGET: a leader or callout line that runs across the chart body (over three or more data
+    marks) to reach its label."""
+    out = []
+    for s_ in gen:
+        if not re.match(r"gen_line_(leader|lead|callout|ptr|pointer|pin)(_\d+)?$", s_["name"]):
+            continue
+        segs = segments(s_)
+        if not segs:
+            continue
+        ends = [segs[0][0], segs[-1][1]]
+        # the target, and the rings that hold it, contain an end of the leader: only marks it crosses on the way count
+        hit = sum(1 for m in marks if any(seg_hits_mark(a, c, m) for a, c in segs)
+                  and not any(mark_has(e, m, 0.0) for e in ends))
+        if hit >= 3:
+            out.append(f"CALLOUT FAR FROM TARGET: {s_['name']} crosses {hit} data marks to reach its label")
+    return out[:3]
 
 
 def line_legend_faults(gen):
@@ -1739,6 +1784,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     faults += invisible_faults(gen, texts, marks)
     faults += tick_row_faults(texts)
     faults += line_legend_faults(gen)
+    faults += dropped_faults(texts)
+    faults += callout_faults(gen, marks)
     faults += value_scale_faults(texts, marks)
     faults += past_axis_faults(gen, marks)
     faults += orphan_faults(texts)
