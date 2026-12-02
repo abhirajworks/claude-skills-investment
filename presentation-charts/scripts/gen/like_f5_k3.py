@@ -90,6 +90,8 @@ def draw_impact_chain(job, spec):
     pw = (W - px0 - pgap * (len(panels) - 1)) / len(panels)
     longest = max(C.text_width(n, s_cat) for p in panels for n in [i['name'] for i in p['items']] +
                   ([p.get('total', 'Total')] if p.get('kind') == 'waterfall' else []))
+    cap_len = (body_bot - rule_y) * 0.30        # a long column name wraps (side by side lines) rather than squash the plot
+    longest = min(longest, cap_len)
     plot_top, plot_bot = rule_y + 26, body_bot - longest - 6
     total_xy = None
     total_lab = 0.0
@@ -196,8 +198,11 @@ def draw_impact_chain(job, spec):
         U.line(job, [(ax, plot_bot), (x0 + pw, plot_bot)], '595959', 0.75, key='xax')
         for k, nm in enumerate(names):
             cx = ax + slot * (k + 0.5)
-            C.text(job, nm, cx + C.VK['ARIAL'] * s_cat.size, plot_bot + 4 + C.text_width(nm, s_cat), s_cat, align='l',
-                   valign='baseline', angle=-90, key='cat')
+            nls = U.wrap_lines(nm, s_cat, cap_len) if C.text_width(nm, s_cat) > cap_len else [nm]
+            pz = C.line_pitch(s_cat)
+            for j_, l_ in enumerate(nls):
+                C.text(job, l_, cx + C.VK['ARIAL'] * s_cat.size + (j_ - (len(nls) - 1) / 2.0) * pz,
+                       plot_bot + 4 + C.text_width(l_, s_cat), s_cat, align='l', valign='baseline', angle=-90, key='cat')
         if p.get('note'):
             lines = U.wrap_lines(p['note'], _st(job, 7.5, bold=True, italic=True, color='F09A28'), pw * 0.6)
             C.text_lines(job, lines, ax + (x0 + pw - ax) * 0.6, plot_top - 4, _st(job, 7.5, bold=True, italic=True,
