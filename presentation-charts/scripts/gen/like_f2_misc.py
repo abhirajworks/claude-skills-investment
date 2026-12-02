@@ -677,6 +677,8 @@ def draw_stacked_cost_curve(job, spec):
     lo = min(min(it[1], it[2]) for it in items)
     hi = max(max(it[1], it[2]) for it in items)
     step = spec.get('y_step') or C.nice_ticks(0, hi - min(lo, 0), 17)[1]
+    if (hi - min(lo, 0)) / step > 15:          # a given step that would crowd the axis gives way to a rounder one
+        step = C.nice_ticks(0, hi - min(lo, 0), 10)[1]
     t0 = math.floor(min(lo, 0) / step) * step
     t1 = math.ceil(hi / step) * step
     ticks = [t0 + step * i for i in range(int(round((t1 - t0) / step)) + 1)]
@@ -724,10 +726,15 @@ def draw_stacked_cost_curve(job, spec):
         cum += w
     y0 = sc(0)
     ln(job, [(ax, y0), (xr + 2, y0)], gp, 'xaxis')
+    # x numbers every 0.1 when they fit with a character's gap between them, else at a rounder step
+    xst = 0.1
+    for xst in (0.1, 0.2, 0.25, 0.5, 1.0, 2.0, 5.0):
+        if sx(xst) - sx(0) >= tw('%.1f' % xmax, s_ax) + tw('0', s_ax) + 2:
+            break
     k = 0
-    while k * 0.1 <= xmax + 1e-9:
-        xv = k * 0.1
-        lab = '0' if k == 0 else ('%.1f' % xv)
+    while k * xst <= xmax + 1e-9:
+        xv = k * xst
+        lab = '0' if k == 0 else (('%.2f' % xv).rstrip('0') if xst == 0.25 else '%.1f' % xv)
         hw_ = tw(lab, s_ax) / 2 + 1
         if not any(a_ - 1 < sx(xv) + hw_ and sx(xv) - hw_ < b_ + 1 for a_, b_ in neg):
             T(job, lab, sx(xv), y0 + 3, s_ax, align='c', valign='top', key='xtick')
