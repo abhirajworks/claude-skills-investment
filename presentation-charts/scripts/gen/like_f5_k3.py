@@ -324,6 +324,40 @@ def _logo(job, lg, cx, cy, s):
                valign='middle', key='logo')
 
 
+def _sector_fit(name, st, cx, ccy, r, R, b0, b1, seg_gap, top_half):
+    """can the name (wrapped, type kept) sit inside the ring sector b0..b1? (same test as the drawing)"""
+    import math as _m
+    lo_, hi_ = min(b0, b1), max(b0, b1)
+
+    def inside(lines_, lx_, ly_):
+        w_ = max(C.text_width(l_, st) for l_ in lines_)
+        h_ = len(lines_) * C.line_pitch(st)
+        x0_ = lx_ - w_ / 2
+        for fx_ in (0, 0.25, 0.5, 0.75, 1):
+            for fy_ in (0, 0.25, 0.5, 0.75, 1):
+                px_, py_ = x0_ + w_ * fx_, ly_ - h_ / 2 + h_ * fy_
+                rr_ = ((px_ - cx) ** 2 + (py_ - ccy) ** 2) ** 0.5
+                an_ = _m.degrees(_m.atan2(py_ - ccy, px_ - cx)) % 360
+                if top_half and an_ < 90:
+                    an_ += 360
+                marg = _m.degrees((seg_gap / 2 + 2) / max(rr_, 1))
+                if not (r + 2 <= rr_ <= R - 2 and lo_ + marg <= an_ <= hi_ - marg):
+                    return False
+        return True
+    wmin = max(C.text_width(w_, st) for w_ in name.split()) + 1
+    mid, span = (b0 + b1) / 2, b1 - b0
+    chord = lambda rad: 2 * rad * _m.sin(_m.radians(abs(span) / 2)) * 0.8
+    for fr in sorted([0.3 + 0.02 * k_ for k_ in range(31)], key=lambda q: abs(q - 0.5)):
+        rad = r + (R - r) * fr
+        for ww in sorted({(R - r) * 0.95, chord(rad), (R - r) * 0.75, (R - r) * 0.6, (R - r) * 0.5, wmin}, reverse=True):
+            ls_ = U.wrap_lines(name, st, max(ww, wmin))
+            for da in sorted([0.05 * k_ for k_ in range(-6, 7)], key=abs):
+                a = _m.radians(mid + span * da)
+                if inside(ls_, cx + rad * _m.cos(a), ccy + rad * _m.sin(a)):
+                    return True
+    return False
+
+
 def draw_wheel(job, spec):
     """A split ring: the top half (one colour) and the bottom half (another) pulled apart, each cut into segments by
     white gaps, with a large white line icon and a white label; one grey silhouette in the hub; a dark header bar and
@@ -342,6 +376,41 @@ def draw_wheel(job, spec):
     cy_t = H * 0.51 - gap / 2
     cy_b = cy_t + gap
     s_seg = _st(job, 10, color=WHITE)
+    # when a half is crowded (4+ segments) or a name does not fit its sector, the wheel is laid out again with a
+    # smaller hub and then a larger ring (as tall as the box allows); type never shrinks
+    sg_ = spec.get('seg_gap', 2.6)
+
+    def _all_fit(R_, r_, cyt_, cyb_):
+        for half, ccy_, a0_, a1_ in ((top, cyt_, 180, 360), (bot, cyb_, 0, 180)):
+            nn = len(half['segments'])
+            sp_ = (a1_ - a0_) / nn
+            order_ = range(nn) if a0_ == 180 else range(nn - 1, -1, -1)
+            for j_, k_ in enumerate(order_):
+                if not _sector_fit(half['segments'][j_]['name'], s_seg, cx, ccy_, r_, R_, a0_ + sp_ * k_,
+                                   a0_ + sp_ * (k_ + 1), sg_, ccy_ == cyt_):
+                    return half['segments'][j_]['name']
+        return None
+    crowded = max(len(top['segments']), len(bot['segments'])) >= 4
+    cands = [(spec.get('r_out', 0.41), spec.get('r_in', 0.5)), (0.41, 0.44), (0.43, 0.42), (0.445, 0.38),
+             (0.455, 0.34)]
+    if crowded:
+        cands = cands[1:] + cands[:1]
+    bad = None
+    for ro_, ri_ in cands:
+        R_ = H * ro_
+        cyt_ = max(H * 0.51 - gap / 2, R_ * 0.99 + 2)          # the ring stays inside the box
+        cyb_ = cyt_ + gap
+        if cyb_ + R_ > H - 1:
+            continue
+        bad = _all_fit(R_, R_ * ri_, cyt_, cyb_)
+        if bad is None:
+            R, r, cy_t, cy_b = R_, R_ * ri_, cyt_, cyb_
+            break
+    else:
+        w_bad = max(bad.split(), key=lambda q: C.text_width(q, s_seg)) if bad else ''
+        raise ValueError('wheel: %r (the word %r is %.0f pt at the form type size) does not fit its segment even '
+                         'with the largest ring the box holds (outer radius %.0f pt); shorten it or use fewer segments'
+                         % (bad, w_bad, C.text_width(w_bad, s_seg), H * 0.455))
     s_hd = _st(job, 11.5, bold=True, color=WHITE)
     s_co = _st(job, 11)
     seg_gap = spec.get('seg_gap', 2.6)
@@ -525,6 +594,16 @@ def draw_wheel(job, spec):
                 t_ += ((bx_ + bw / 2 - qx) ** 2 + (by_ + bh2 / 2 - qy) ** 2) ** 0.5
                 if (bx_ + bw / 2 - cx) * (qx - cx) < 0:   # a box on the far side of the wheel from its segment
                     t_ += 1e4
+                if (by_ + bh2 / 2 - (cy_t + cy_b) / 2) * (qy - (cy_t + cy_b) / 2) < 0:   # or the other half
+                    t_ += 5e3
+                # a leader whose straight run would cross the ring
+                ax_, ay_ = bx_ + bw / 2, by_ + bh2 / 2
+                for cc_ in (cy_t, cy_b):
+                    dx_, dy_ = qx - ax_, qy - ay_
+                    L2 = dx_ * dx_ + dy_ * dy_ or 1.0
+                    t0 = max(0.0, min(0.9, ((cx - ax_) * dx_ + (cc_ - ay_) * dy_) / L2))
+                    if ((ax_ + t0 * dx_ - cx) ** 2 + (ay_ + t0 * dy_ - cc_) ** 2) ** 0.5 < R * 0.9:
+                        t_ += 1e4
             return t_
         best_o = min(itertools.permutations(given), key=cost)
         for c_, sl in zip(cos, best_o):
@@ -549,6 +628,13 @@ def draw_wheel(job, spec):
         ls = bh2 * 0.62
         tx0 = sx + 14 + ls
         lines, lst = U.wrap_lines(co['text'], s_co, sx + bw - 5 - tx0), s_co   # type keeps its size: the box grows
+        bw_old = bw
+        if len(lines) > 3:                        # a long note widens its box first (towards the page edge)
+            bw = min(W * 0.32, bw * 1.3)
+            if sx + bw > W:
+                sx = W - bw
+            tx0 = sx + 14 + ls
+            lines = U.wrap_lines(co['text'], s_co, sx + bw - 5 - tx0)
         bh_ = max(bh2, len(lines) * C.line_pitch(lst) + 8)
         sy = max(0.0, min(sy, H - bh_))
         U.rbox(job, (sx, sy, bw, bh_), 'E3E3E3', None, 0, key='co')
@@ -589,7 +675,7 @@ def draw_wheel(job, spec):
                     px, py = qx, qy
                     break
         U.line(job, [(ex, ey), (px, py)], '7F7F7F', 0.75, 'dash', key='leader')
-        bh2 = bh2_keep
+        bh2, bw = bh2_keep, bw_old
 
 
 DRAW = {'impact_chain': draw_impact_chain, 'wheel': draw_wheel}
