@@ -1271,6 +1271,7 @@ def invisible_faults(gen, texts, marks):
     (a grey picture slot with no picture)."""
     out = []
     filled = []
+    icons = []
     for s_ in gen:
         f = [h for where, h in fills(s_["el"]) if where == "fill"]
         ln_ = [h for where, h in fills(s_["el"]) if where == "line"]
@@ -1280,13 +1281,8 @@ def invisible_faults(gen, texts, marks):
         nm = s_["name"]
         if s_ in marks and f and not _ellipse(s_) and not CS.is_neutral(f[0]) and CS.contrast(f[0], bg) < 1.3 and CS.delta_e(f[0], bg) < 20                 and s_["w"] * s_["h"] > 30:                 # neither lighter nor a different colour: it does not show
             out.append(f"DATA MARK INVISIBLE: {nm} #{f[0]} on #{bg} ({CS.contrast(f[0], bg):.2f} to 1)")
-        under_ico = [q for q in under if not re.match(r"gen_(fill|line)_(icon|glyph|sicon|go|disc|ring)(_\d+)?$",
-                                                       q[0]["name"])]
-        if re.match(r"gen_(fill|line)_(icon|glyph|sicon|go)(_\d+)?$", nm):
-            bg_ico = under_ico[-1][1] if under_ico else "FFFFFF"
-            for h in (f + ln_)[:1]:
-                if CS.contrast(h, bg_ico) < 1.5 and CS.delta_e(h, bg_ico) < 20:
-                    out.append(f"ICON INVISIBLE: {nm} #{h} on #{bg}")
+        if re.match(ICON_RE, nm):
+            icons.append(s_)
         if re.match(r"gen_(line|fill|seg)_(zone|hl|highlight|outline|ring)(_\d+)?$", nm) and ln_ and under \
                 and not f:                                 # an outline on cells; a filled tag with a border is a tag
             if CS.contrast(ln_[0], bg) < 1.5 and CS.delta_e(ln_[0], bg) < 20:
@@ -1295,7 +1291,39 @@ def invisible_faults(gen, texts, marks):
             out.append(f"EMPTY PLACEHOLDER PANEL: {nm} is a grey picture slot with no picture")
         if f and not nm.startswith("gen_text"):
             filled.append((s_, f[0]))
+    out += icon_faults(icons, filled)
     return list(dict.fromkeys(out))[:6]
+
+
+ICON_RE = r"gen_(fill|line)_(icon|glyph|sicon|go|disc|ring|hub)(_\d+)?$"
+
+
+def icon_faults(icons, filled):
+    """ICON INVISIBLE: one icon is all its touching parts (a glyph on its own disc, a child shape on the adult shape,
+    a hub in a ring); the parts are never tested against each other. The icon is invisible only when no part of it
+    shows against the ground under it (the top non-icon fill, or the white page)."""
+    groups = []
+    for s_ in icons:
+        bx = (s_["x"] - 1, s_["y"] - 1, s_["x"] + s_["w"] + 1, s_["y"] + s_["h"] + 1)
+        hit = [g for g in groups if any(bx[0] <= o["x"] + o["w"] and o["x"] <= bx[2] and bx[1] <= o["y"] + o["h"]
+                                        and o["y"] <= bx[3] for o in g)]
+        merged = [s_]
+        for g in hit:
+            merged += g
+            groups.remove(g)
+        groups.append(merged)
+    out = []
+    for g in groups:
+        x0 = min(o["x"] for o in g); x1 = max(o["x"] + o["w"] for o in g)
+        y0 = min(o["y"] for o in g); y1 = max(o["y"] + o["h"] for o in g)
+        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        ground = [h for q, h in filled if q not in g and not re.match(ICON_RE, q["name"])
+                  and q["x"] <= cx <= q["x"] + q["w"] and q["y"] <= cy <= q["y"] + q["h"]]
+        bg = ground[-1] if ground else "FFFFFF"
+        cols = [h for o in g for where, h in fills(o["el"]) if where in ("fill", "line")]
+        if cols and all(CS.contrast(h, bg) < 1.5 and CS.delta_e(h, bg) < 20 for h in cols):
+            out.append(f"ICON INVISIBLE: {g[0]['name']} ({len(g)} parts) #{cols[0]} on #{bg}")
+    return out[:3]
 
 
 def tick_row_faults(texts):
