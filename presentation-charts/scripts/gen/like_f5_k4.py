@@ -32,6 +32,15 @@ def _avatar(job, cx, cy, r, av):
     C.oval(job, (cx - r, cy - r, 2 * r, 2 * r), None, 'avatar', pen=dict(color='BFBFBF', width_pt=max(1.5, r * 0.16)))
 
 
+def _even(lines):
+    """a wrapped label whose last line is one lone word takes the word before it down too (no orphan line)."""
+    lines = list(lines)
+    if len(lines) >= 2 and len(lines[-1].split()) == 1 and len(lines[-2].split()) >= 2:
+        a = lines[-2].split()
+        lines[-2], lines[-1] = ' '.join(a[:-1]), a[-1] + ' ' + lines[-1]
+    return lines
+
+
 def _wrap_even(runs, width):
     """rich_wrap, but a last line of one lone word is pulled up: the width narrows (same line count) until the last
     line carries at least two words, as a typesetter would rewrap it."""
@@ -114,6 +123,7 @@ def draw_journey_matrix(job, spec):
         lane_i[ln] = i
         y = grid_top + lp * i
         lines, ls = U.fit_lines(ln, s_lane, lab_w - 4, 9, 2)
+        lines = _even(lines)
         C.text_lines(job, lines, lab_w - 4, y + lp / 2 - 1, ls, align='r', valign='middle', key='lane')
         C.rect(job, (lab_w, y, 1.5, lp - 3), green, 'lanebar', 'fill')
     for it in spec['items']:

@@ -505,6 +505,15 @@ EX_STEP = dict(
 
 
 # ============================================================================================ pnl_bridge (like 32, 33)
+def _even(lines):
+    """a wrapped label whose last line is one lone word takes the word before it down too (no orphan line)."""
+    lines = list(lines)
+    if len(lines) >= 2 and len(lines[-1].split()) == 1 and len(lines[-2].split()) >= 2:
+        a = lines[-2].split()
+        lines[-2], lines[-1] = ' '.join(a[:-1]), a[-1] + ' ' + lines[-1]
+    return lines
+
+
 def draw_pnl_bridge(job, spec):
     """legend [4 names], cost {name, segments [values, legend order, top first]}, steps [{name, value, extra?}],
     surplus {name, value}, rows: [{label, texts: [per column]}], chart_label. A P&L bridge on a zero line: a stacked cost
@@ -552,7 +561,7 @@ def draw_pnl_bridge(job, spec):
     F = lvl
     lo = min(lo, F, -sur['value'])
     # vertical budget: chart, names, rows
-    name_lines = [W(job, c['name'], cw * 0.92, s_name) for c in [cost] + steps + [sur]]
+    name_lines = [_even(W(job, c['name'], cw * 0.92, s_name)) for c in [cost] + steps + [sur]]
     name_h = max(len(x) for x in name_lines) * lh(s_name)
     row_h = []
     for r in rows:

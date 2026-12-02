@@ -227,6 +227,15 @@ def _clipped_circle(job, cx, cy, r, fill, key, rect=None):
         poly(job, cl, fill, None, key)
 
 
+def _even(lines):
+    """a wrapped label whose last line is one lone word takes the word before it down too (no orphan line)."""
+    lines = list(lines)
+    if len(lines) >= 2 and len(lines[-1].split()) == 1 and len(lines[-2].split()) >= 2:
+        a = lines[-2].split()
+        lines[-2], lines[-1] = ' '.join(a[:-1]), a[-1] + ' ' + lines[-1]
+    return lines
+
+
 def draw_era_steps(job, spec):
     """categories, values, eras [{name, from, to}], estimate (index drawn dark), estimate_label, format, stats:
     [{title, rows: [{big, note?}], dark?}], bleed (the staircase runs to the slide's left, right and bottom edges, as
@@ -366,7 +375,7 @@ def draw_era_steps(job, spec):
                 wbig = tw(big, sty(job_, rsz, bold=True)) + tw('%', sty(job_, rsz * 0.57, bold=True))
                 note = rw.get('note', '')
                 nsz = max(9, rsz * 0.24)
-                nl = W(job_, note, nsz * 7.5, sty(job_, nsz, color=tc)) if note else []
+                nl = _even(W(job_, note, nsz * 7.5, sty(job_, nsz, color=tc))) if note else []
                 wn = max([tw(l, sty(job_, nsz)) for l in nl] or [0])
                 x0 = min(vcx if bleed else cx, X1 - (wbig + 6 + wn) / 2 - 16) - (wbig + 6 + wn) / 2
                 pct_text(job_, big, x0, yy, rsz, rsz * 0.57, tc, align='l', key='sbig')
@@ -526,7 +535,10 @@ def draw_strip_columns(job, spec):
     top = 28 + tag_h
     k = (ys - 8 - top) / max(V)
     bwmax = Wd * 0.062
-    for i, v in enumerate(V):
+    # drawn from the right: the colours run light to dark left to right, and a brand recolours a column form's hues
+    # darkest first in drawing order, so the brand's shades keep the same light to dark order
+    for i in reversed(range(len(V))):
+        v = V[i]
         cx_, w = xs[i][0] + xs[i][1] / 2, xs[i][1]
         bw = min(bwmax, w)
         col = cols[i % len(cols)]
@@ -560,7 +572,7 @@ def draw_strip_columns(job, spec):
             cy0 = ys + sh_h + 6 + cat_h + 8 + 10 + lh(s) + 6
             ch_h = H - cy0 - 6
             sw_ = sty(job, 10.5, bold=True, color='FFFFFF')
-            tl = W(job, hlt.get('text', ''), 74, sw_)
+            tl = _even(W(job, hlt.get('text', ''), 74, sw_))
             cw = max(tw(l, sw_) for l in tl) + 22
             cxl = hx + 8
             poly(job, [(cxl, cy0 + ch_h * 0.12), (cxl + cw - 14, cy0 + ch_h * 0.12), (cxl + cw - 14, cy0),
