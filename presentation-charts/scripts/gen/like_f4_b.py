@@ -273,6 +273,9 @@ def draw_bubble_grid(job, spec):
     ry = lambda i: fy0 + pit * (0.48 + i)
     cwid = (fx1 - fx0) / nc
     U.outline(job, (fx0, fy0, fx1 - fx0, fy1 - fy0), '8C8C8C', 0.9)
+    # the colour scale: the liked page's blue to red ramp; in a brand, the brand's own light to dark ramp, so the
+    # order of the shades still reads as low to high
+    ramp = C.CS.ramp(10) if C.CS.ACTIVE.get('brand') else _RAMP10
     s = min(9.5, pit * 0.62)
     while s > 6 and max(tw(r, s) for r in rows) > fx0 - lx - 6:
         s -= 0.25
@@ -282,14 +285,14 @@ def draw_bubble_grid(job, spec):
     for g, a, b in grp:
         y_a = ry(a) - pit / 2 + (1.2 if a else -2)
         y_b = ry(b) + pit / 2 - 1.2
-        U.vertical_band(job, (0, y_a, bandw, y_b - y_a), '0A2A8A', g, 8.0, 'FFFFFF')
+        U.vertical_band(job, (0, y_a, bandw, y_b - y_a), '0A2A8A', g, 9.0, 'FFFFFF')
     hs = 8.5
     hb = fy0 - max(8.0, pit * 0.95)
     for j, c in enumerate(cols):
         ls = wrap(c, hs, cwid - 3, True)
         TL(job, ls, fx0 + (j + 0.5) * cwid, hb, hs, True, '111111', 'c', 'bottom', key='col')
     if spec.get('row_header'):
-        T(job, spec['row_header'], 0, hb, hs, True, '111111', 'l', 'baseline', key='rh')
+        T(job, spec['row_header'], 0, hb, hs, True, '111111', 'l', 'baseline', key='head')
     # area scale (diameter grows with the square root of size) set so the median bubble is about one row pitch, with a floor;
     # mid-size bubbles touch down a column as on the liked page
     flat = sorted(v for r in sizes for v in r if v > 0) or [1.0]
@@ -299,21 +302,21 @@ def draw_bubble_grid(job, spec):
     for i in range(nr):
         for j in range(nc):
             d = max(pit * 0.5, min(dmax, k_ * math.sqrt(max(sizes[i][j], 0))))
-            col = _RAMP10[max(0, min(9, int(vals[i][j] // 10)))]
+            col = ramp[max(0, min(9, int(vals[i][j] // 10)))]
             U.circle(job, fx0 + (j + 0.5) * cwid, ry(i), d / 2, col, 'FFFFFF', 0.5, 'bub')
     if bar:
         bx0 = W * 0.836
         bxm = W * 0.955
         vmax = max(bar['values']) or 1
-        T(job, bar['name'], bx0, hb - pitch(hs), hs, True, '111111', 'l', 'baseline', key='barh')
-        if bar.get('unit'):
-            T(job, bar['unit'], bx0, hb, hs, False, '999999', 'l', 'baseline', key='barh')
-        bh = pit * 0.66
+        bname = bar['name'] + (', ' + bar['unit'] if bar.get('unit') else '')   # the unit on the heading's line
+        bl = wrap(bname, hs, W - bx0 - 2, True)
+        TL(job, bl, bx0, hb, hs, True, '111111', 'l', 'bottom', key='barh')
+        bh = pit * 0.72
         dec = bar.get('format', {}).get('decimals', 0)
         for i, v in enumerate(bar['values']):
             w = (bxm - bx0) * v / vmax
             U.rect(job, (bx0, ry(i) - bh / 2, w, bh), 'DDD9C4', 'bar')
-            T(job, '%.*f' % (dec, v), bx0 + w + 3, ry(i), s, False, '111111', key='barv')
+            T(job, '%.*f' % (dec, v), bx0 + w + 3, ry(i), s, True, '111111', key='barv')
     cl = spec.get('color_legend')
     ly = 0.0
     if cl:
@@ -323,7 +326,7 @@ def draw_bubble_grid(job, spec):
             ts -= 0.25
         T(job, cl.get('title', ''), x0, ly + 7, ts, False, '111111', key='clg')
         sw = (x1 - x0) / 10
-        for k, c in enumerate(_RAMP10):
+        for k, c in enumerate(ramp):
             U.rect(job, (x0 + k * sw, ly + 15, sw + 0.2, 7), c, 'clg')
         labs = cl.get('labels', ['0', '50', '100'])
         for k, lab in enumerate(labs):
@@ -370,13 +373,19 @@ def draw_element_tile_grid(job, spec):
     for t in tiles:
         x, y = xy(t['r'], t['c'])
         f = cls.get(t.get('cls'), 'FFFFFF')
+        ink = '1A1A1A'
         if isinstance(f, (list, tuple)):
             sh = U.rect(job, (x, y, tw_, th), f[0], 'tile', line='1A1A1A', lw=0.75)
             U.grad(sh, [(0.15, f[0]), (0.85, f[1])], 35)
+            # a blended tile: the words take the ink that reads on its darker end (brand shades keep the order of
+            # brightness, so a dark end stays dark); a solid tile's words are set later, by the page's contrast pass
+            dk = min(f, key=C.CS.lum)
+            if C.CS.lum(dk) < 0.3:
+                ink = 'FFFFFF'
         else:
             U.rect(job, (x, y, tw_, th), f, 'tile', line='1A1A1A', lw=0.75)
-        T(job, str(t.get('num', '')), x + tw_ / 2, y + th * 0.16, ns, False, '1A1A1A', 'c', key='num')
-        T(job, t['code'], x + tw_ / 2, y + th * 0.55, fs, True, '1A1A1A', 'c', key='code')
+        T(job, str(t.get('num', '')), x + tw_ / 2, y + th * 0.16, ns, False, ink, 'c', key='num')
+        T(job, t['code'], x + tw_ / 2, y + th * 0.55, fs, True, ink, 'c', key='code')
     for p in ph:
         x, y = xy(p['r'], p['c'])
         U.rect(job, (x, y, tw_, th), 'FFFFFF', 'ph', line='555555', lw=0.6, dash='dash')
@@ -398,6 +407,28 @@ def draw_element_tile_grid(job, spec):
         x1 = max(p[0] for p in pts) + tw_ + 2.2
         y1 = max(p[1] for p in pts) + th + 2.2
         U.outline(job, (x0, y0, x1 - x0, y1 - y0), '00A6E6', 3.0, key='hl')
+    # the key of the tile colours, in the open space of the top rows (between the first and the last columns)
+    leg = spec.get('legend') or []
+    if leg:
+        cols_top = sorted(c for (rr, c) in allrc if rr == 0)
+        xl = xy(0, (cols_top[0] if cols_top else 0) + 2)[0]
+        xr = xy(0, (cols_top[-1] if cols_top else nc - 1) - 1)[0] + tw_
+        ls_ = max(9.0, min(11.0, fs * 0.95))
+        sq = ls_ * 1.05
+        widths = [sq + 5 + tw(lab, ls_) for _, lab in leg]
+        gap = 18
+        tot = sum(widths) + gap * (len(leg) - 1)
+        x = (xl + xr) / 2 - tot / 2
+        yl = xy(0, 0)[1] + th * 0.5
+        for (c_, lab), w_ in zip(leg, widths):
+            f = cls.get(c_, 'FFFFFF')
+            if isinstance(f, (list, tuple)):
+                sh = U.rect(job, (x, yl - sq / 2, sq, sq), f[0], 'leg', line='1A1A1A', lw=0.75)
+                U.grad(sh, [(0.15, f[0]), (0.85, f[1])], 35)
+            else:
+                U.rect(job, (x, yl - sq / 2, sq, sq), f, 'leg', line='1A1A1A', lw=0.75)
+            T(job, lab, x + sq + 5, yl, ls_, False, '1A1A1A', 'l', key='leg')
+            x += w_ + gap
 
 
 # ================================================================================================= like 55

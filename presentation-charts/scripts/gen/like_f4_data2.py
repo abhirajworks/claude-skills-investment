@@ -61,7 +61,7 @@ for (_i, _j), _v in {(2, 6): 16, (5, 3): 14, (10, 5): 13, (3, 2): 11, (17, 1): 1
                      (12, 3): 12, (7, 4): 9}.items():
     _siz46[_i][_j] = _v
 L46 = dict(
-    title='Back-office tasks suit software', subtitle='Share of hours by task type and function',
+    title='Invoice and payment desk tops automation share', subtitle='Share of hours by task type and function',
     source=S,
     row_header='Functions by task type',
     cols=['Plan', 'Advise', 'Liaise', 'Varied manual', 'Collect data', 'Process data', 'Repeat manual'],
@@ -121,10 +121,11 @@ for _t in _tiles48:
     if (_t['r'], _t['c']) in ((4, 4), (4, 5), (4, 6)):
         _t['cls'] = 'high'
 L48 = dict(
-    title='Three inputs carry the most risk', subtitle='Supply risk by material', source=S,
+    title='Qx, Qy and Qz are high risk', subtitle='Supply risk by material', source=S,
     tiles=_tiles48,
-    classes={'none': 'FFFFFF', 'low': '7DBB5A', 'mid': 'FFC000', 'high': 'FF0000', 'midlow': ['FFC000', '7DBB5A'],
-             'midhigh': ['FF0000', 'FFC000']},
+    legend=[['high', 'High risk'], ['mid', 'Medium risk'], ['low', 'Low risk'], ['none', 'Not rated']],
+    classes={'none': 'FFFFFF', 'low': 'A9D18E', 'mid': 'F4A300', 'high': 'FF0000', 'midlow': ['F4A300', 'A9D18E'],
+             'midhigh': ['FF0000', 'F4A300']},   # brightness rises from high to low risk, so a brand's shades keep the order
     placeholders=_ph48,
     row_labels={7: 'Group F1 :', 8: 'Group F2 :'},
     highlight=[[[2, 1]], [[4, 4], [4, 5], [4, 6]]],
