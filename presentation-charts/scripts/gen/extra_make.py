@@ -287,6 +287,7 @@ def fix_contrast(slide):
     import re as _re
     from pptx.oxml.ns import qn as _qn
     series_ink = []
+    moved_ink = {}
     for sh_ in slide.shapes:
         if _re.match(r'gen_line_(line|ser|series|s\d+|trend|curve|smooth|spline|data)', sh_.name or '') or                 _re.match(r'gen_(seg|fill)_(seg|bar|col|stack|area|band|gap|cost)', sh_.name or ''):
             for c_ in sh_._element.iter(_qn('a:srgbClr')):
@@ -320,6 +321,7 @@ def fix_contrast(slide):
                                 break
                         c.set('val', cand)
                         series_ink.append(cand)
+                        moved_ink[v.upper()] = cand          # its legend swatch follows it
                         continue
                     if C.CS.contrast(v, bg) < 3.0 and (not C.CS.is_neutral(v) or C.CS.lum(bg) < 0.2):
                         c.set('val', C.CS.readable_on(v, bg, 3.0))      # an arrow on a dark panel, a pale line
@@ -342,6 +344,45 @@ def fix_contrast(slide):
                 if c.getparent().tag == qn('a:solidFill') and rp.tag == qn('a:rPr'):
                     z = int(rp.get('sz', '1000')) / 100.0       # large text needs 3 to 1, small text 4.5 to 1
                     c.set('val', C.CS.ink_for(fill, c.get('val'), z, rp.get('b') in ('1', 'true')))
+    if moved_ink:                                   # a legend line or swatch keeps the colour of the series it names
+        for sh in slide.shapes:
+            if _re.search(r'_(leg|legend|lg|key)(_\d+)?$', sh.name or ''):
+                for c in sh._element.iter(qn('a:srgbClr')):
+                    if c.get('val').upper() in moved_ink:
+                        c.set('val', moved_ink[c.get('val').upper()])
+
+
+def _line_inks(slide):
+    """{shape element id: line colour as drawn} for every line of the chart."""
+    from pptx.oxml.ns import qn
+    out = {}
+    for sh in slide.shapes:
+        if (sh.name or '').startswith('gen_line'):
+            c = sh._element.find('.//' + qn('a:ln') + '//' + qn('a:srgbClr'))
+            if c is not None:
+                out[sh.name] = c.get('val').upper()
+    return out
+
+
+def sync_legend_lines(slide, orig):
+    """a legend line swatch ends in the final colour of the series line it was drawn to match (same colour when
+    drawn), whatever recolouring or contrast step moved that line afterwards."""
+    import re as _re
+    from pptx.oxml.ns import qn
+    final = {}
+    for sh in slide.shapes:
+        nm = sh.name or ''
+        if nm.startswith('gen_line') and not _re.search(r'_(leg|legend|lg|key)(_\d+)?$', nm):
+            c = sh._element.find('.//' + qn('a:ln') + '//' + qn('a:srgbClr'))
+            o = orig.get(sh.name)
+            if c is not None and o and _re.match(r'gen_line_(line|ser|series|s\d+|trend|curve|smooth|spline|data)', nm):
+                final.setdefault(o, c.get('val'))
+    for sh in slide.shapes:
+        if _re.match(r'gen_line_(leg|legend|lg|key)(_\d+)?$', sh.name or ''):
+            o = orig.get(sh.name)
+            c = sh._element.find('.//' + qn('a:ln') + '//' + qn('a:srgbClr'))
+            if o in final and c is not None:
+                c.set('val', final[o])
 
 
 def build_deck(specs, out, wide=False, box_in=None):
@@ -398,9 +439,11 @@ def build_deck(specs, out, wide=False, box_in=None):
             if dr:
                 print('note: %s: %d value label(s) too big for their sliver were left out: %s'
                       % (spec['type'], len(dr), ', '.join(dr[:6])))
+        orig = _line_inks(sl)                     # each line's colour as the form drew it
         if C.CS.ACTIVE['brand']:
             recolour(sl, spec['type'])
         fix_contrast(sl)
+        sync_legend_lines(sl, orig)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     prs.save(out)
 

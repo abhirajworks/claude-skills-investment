@@ -1169,8 +1169,8 @@ def scale_kind_faults(gen, texts):
     ranks = [CS.level_rank(l) for h, l in rows]
     if kind == "ordinal" and sum(r is not None for r in ranks) >= 3:
         pairs = sorted((r, CS.lum(h)) for (h, l), r in zip(rows, ranks) if r is not None)
-        lums = [q[1] for q in pairs]                     # weakest first: each next level darker
-        if any(b >= a - 0.005 for a, b in zip(lums, lums[1:])):
+        lums = [q[1] for q in pairs]                     # weakest to strongest: darker each step, or lighter each step
+        if not (all(b < a - 0.005 for a, b in zip(lums, lums[1:])) or all(b > a + 0.005 for a, b in zip(lums, lums[1:]))):
             out.append("ORDINAL NOT MONOTONIC: the legend's levels (by their words) do not get darker from the weakest "
                        "to the strongest")
     elif kind == "ordinal" and len(rows) >= 3:
@@ -1276,12 +1276,16 @@ def invisible_faults(gen, texts, marks):
         nm = s_["name"]
         if s_ in marks and f and not _ellipse(s_) and not CS.is_neutral(f[0]) and CS.contrast(f[0], bg) < 1.3 and CS.delta_e(f[0], bg) < 20                 and s_["w"] * s_["h"] > 30:                 # neither lighter nor a different colour: it does not show
             out.append(f"DATA MARK INVISIBLE: {nm} #{f[0]} on #{bg} ({CS.contrast(f[0], bg):.2f} to 1)")
+        under_ico = [q for q in under if not re.match(r"gen_(fill|line)_(icon|glyph|sicon|go|disc|ring)(_\d+)?$",
+                                                       q[0]["name"])]
         if re.match(r"gen_(fill|line)_(icon|glyph|sicon|go)(_\d+)?$", nm):
+            bg_ico = under_ico[-1][1] if under_ico else "FFFFFF"
             for h in (f + ln_)[:1]:
-                if CS.contrast(h, bg) < 1.5:
+                if CS.contrast(h, bg_ico) < 1.5 and CS.delta_e(h, bg_ico) < 20:
                     out.append(f"ICON INVISIBLE: {nm} #{h} on #{bg}")
-        if re.match(r"gen_(line|fill|seg)_(zone|hl|highlight|outline|ring)(_\d+)?$", nm) and ln_ and under:
-            if CS.contrast(ln_[0], bg) < 1.5:
+        if re.match(r"gen_(line|fill|seg)_(zone|hl|highlight|outline|ring)(_\d+)?$", nm) and ln_ and under \
+                and not f:                                 # an outline on cells; a filled tag with a border is a tag
+            if CS.contrast(ln_[0], bg) < 1.5 and CS.delta_e(ln_[0], bg) < 20:
                 out.append(f"ZONE OUTLINE: {nm} outline #{ln_[0]} does not show on #{bg}")
         if re.match(r"gen_(fill|seg)_(photo|pic|img|image|slot)(_\d+)?$", nm) and f and CS.is_neutral(f[0]):
             out.append(f"EMPTY PLACEHOLDER PANEL: {nm} is a grey picture slot with no picture")
@@ -1537,40 +1541,66 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     mrect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in solid]
     drect = [(m, [m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"]]) for m in marks
              if not re.search(r"_(tile|block|cell)(_\d+)?$", m["name"])]
-    # LOW CONTRAST: text on a filled chart shape
-    filled = []
-    for s in gen:
-        if s["name"].startswith("gen_text"):
-            b = ink(s)
-            if not b:
-                continue
-            cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
-            under = [f for f in filled if f[0] <= cx <= f[2] and f[1] <= cy <= f[3]]
-            if under:
-                rr = runs(s["el"])
-                big = any(pt and (pt >= 18 or (pt >= 14 and bold)) for _, pt, bold, _ in rr if _.strip())
-                need = 3.0 if big else 4.5
-                for where, h in fills(s["el"]):
-                    if where == "text" and CS.contrast(h, under[-1][4]) < need - 1e-6:
-                        faults.append(("LEAD TEXT INVISIBLE" if CS.contrast(h, under[-1][4]) < 1.5 else "LOW CONTRAST") +
-                                      f": '{text_of(s['el'])[:24]}' (#{h}) on #{under[-1][4]}: "
-                                      f"{CS.contrast(h, under[-1][4]):.1f} to 1, needs {need:g} to 1")
-                        break
-            else:                                        # coloured text on the white page
-                rr = runs(s["el"])
-                big = any(pt and (pt >= 18 or (pt >= 14 and bold)) for _, pt, bold, _ in rr if _.strip())
-                for where, h in fills(s["el"]):
-                    if where == "text" and not CS.is_neutral(h) and CS.contrast(h, "FFFFFF") < (3.0 if big else 4.5) - 1e-6:
-                        faults.append(f"LOW CONTRAST: '{text_of(s['el'])[:24]}' (#{h}) on the white page: "
-                                      f"{CS.contrast(h, 'FFFFFF'):.1f} to 1")
-                        break
+    # LOW CONTRAST: text against every fill under it (all shapes drawn below it, any key, any fill kind); a label
+    # across two fills must read on both (LABEL ON MIXED FILL); text on the bare page reads on white
+    below = []
+    for s in shapes:
+        if s["name"].startswith("gen_text") or (s["el"].find(qn("p:txBody")) is not None and not
+                                                 s["name"].startswith("gen_")):
+            below.append(("text", s))
             continue
         sp = s["el"].find(qn("p:spPr"))
         v = sp.find(qn("a:solidFill") + "/" + qn("a:srgbClr")) if sp is not None else None
-        if v is None and sp is not None:                  # a gradient panel: the text sits on its tint
+        if v is None and sp is not None:
             v = sp.find(qn("a:gradFill") + "//" + qn("a:srgbClr"))
         if v is not None and s["w"] > 2 and s["h"] > 2:
-            filled.append((s["x"], s["y"], s["x"] + s["w"], s["y"] + s["h"], v.get("val")))
+            below.append(("fill", (s, v.get("val"))))
+    seen_fill = []
+    for kind_, item in below:
+        if kind_ == "fill":
+            seen_fill.append(item)
+            continue
+        s = item
+        if not s["name"].startswith("gen_text"):
+            continue
+        b = ink(s)
+        if not b:
+            continue
+        rr = runs(s["el"])
+        big = any(pt and (pt >= 18 or (pt >= 14 and bold)) for t_, pt, bold, _ in rr if t_.strip())
+        small = all(pt and pt < 12 for t_, pt, bold, _ in rr if t_.strip())
+        need = 3.0 if big else 4.5
+        bgs = []
+        for i in range(5):
+            for j in range(3):
+                q = (b[0] + (b[2] - b[0]) * (0.1 + 0.2 * i), b[1] + (b[3] - b[1]) * (0.25 + 0.25 * j))
+                top = None
+                for f_, h_ in seen_fill:
+                    if f_["x"] <= q[0] <= f_["x"] + f_["w"] and f_["y"] <= q[1] <= f_["y"] + f_["h"]:
+                        g_ = f_["el"].find(".//" + qn("a:prstGeom"))
+                        if (g_ is None and _poly(f_)) or (g_ is not None and g_.get("prst") == "ellipse"):
+                            if not mark_has(q, f_, 0.0):
+                                continue
+                        top = h_
+                bgs.append(top or "FFFFFF")
+        cols = [h for where, h in fills(s["el"]) if where == "text"]
+        if not cols:
+            continue
+        h = cols[0]
+        uniq = sorted(set(bgs), key=lambda c: CS.contrast(h, c))
+        worst = uniq[0]
+        on_page = all(c == "FFFFFF" for c in uniq)
+        if on_page:
+            grey_small = CS.is_neutral(h) and small and CS.contrast(h, "FFFFFF") < 4.5 - 1e-6
+            if (not CS.is_neutral(h) and CS.contrast(h, "FFFFFF") < need - 1e-6) or grey_small:
+                faults.append(f"LOW CONTRAST: '{text_of(s['el'])[:24]}' (#{h}) on the white page: "
+                              f"{CS.contrast(h, 'FFFFFF'):.1f} to 1")
+            continue
+        if CS.contrast(h, worst) < need - 1e-6:
+            tag = "LEAD TEXT INVISIBLE" if CS.contrast(h, worst) < 1.5 else (
+                "LABEL ON MIXED FILL" if len(uniq) > 1 else "LOW CONTRAST")
+            faults.append(f"{tag}: '{text_of(s['el'])[:24]}' (#{h}) on #{worst}: {CS.contrast(h, worst):.1f} to 1, "
+                          f"needs {need:g} to 1")
     # TEXT ON EDGE: a string half on a data mark or a box. A pale background ground (a light disk or field behind a
     # call-out) may run under part of a text, as on the liked pages; a dark or coloured box may not.
     def _pale_ground(m):
