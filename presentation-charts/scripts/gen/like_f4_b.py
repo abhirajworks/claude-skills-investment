@@ -439,9 +439,9 @@ def _flag(job, x, y, w, h, flag):
     n = len(cols)
     for k, c in enumerate(cols):
         if flag.get('dir', 'h') == 'h':
-            U.rect(job, (x, y + k * h / n, w, h / n + 0.1), c, 'flagtile')
+            U.rect(job, (x, y + k * h / n, w, h / n + 0.1), c, 'flag')
         else:
-            U.rect(job, (x + k * w / n, y, w / n + 0.1, h), c, 'flagtile')
+            U.rect(job, (x + k * w / n, y, w / n + 0.1, h), c, 'flag')
     if flag.get('dot'):
         U.circle(job, x + w * 0.5, y + h * 0.5, h * 0.22, flag['dot'], key='flag')
 
