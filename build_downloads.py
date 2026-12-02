@@ -46,7 +46,9 @@ def main():
                 continue
             # the packed copies of some files differ from the folder on purpose, so only files changed since the
             # last commit are carried into the zip
-            touched = set(subprocess.run(["git", "diff", "--name-only", "HEAD", "--", skill], cwd=ROOT,
+            # DL_BASE: compare with an older commit when the changes are already committed (default: HEAD)
+            base = os.environ.get("DL_BASE", "HEAD")
+            touched = set(subprocess.run(["git", "diff", "--name-only", base, "--", skill], cwd=ROOT,
                                          capture_output=True, text=True, check=True).stdout.split())
             subprocess.run(["git", "checkout", "HEAD", "--", f"downloads/{skill}.zip"], cwd=ROOT, check=True)
             old = zipfile.ZipFile(out)
@@ -63,6 +65,13 @@ def main():
                             changed += 1
                             data = new
                     z.writestr(n, data)
+                # files added since the base commit are not in the packed zip yet: add them
+                for n in sorted(touched - set(names)):
+                    src = os.path.join(ROOT, *n.split("/"))
+                    if os.path.isfile(src):
+                        z.writestr(n, read(src))
+                        names.append(n)
+                        changed += 1
             old.close()
             os.replace(tmp, out)
             if len(names) > LIMIT:
