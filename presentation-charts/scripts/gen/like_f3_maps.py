@@ -194,6 +194,12 @@ def draw_map_donut(job, spec):
         # the name stands off the ring by its own half height where the ring is above or below it
         rr = r_out + 8 + abs(cs_) * hh_ / 2
         lx_, ly_ = cx + rr * sn, cy - rr * cs_
+        if ly_ + hh_ / 2 > H - 2 or ly_ - hh_ / 2 < top - 4:
+            # no room outside the ring (the bottom of the box): the name goes on its own segment, so the largest
+            # item is always named
+            rm = (r_mid + r_out) / 2
+            lines(job, ls, cx + rm * sn, cy - rm * cs_, lab, 'FFFFFF', align='c', valign='middle', key='seg')
+            continue
         if abs(sn) < 0.3:                                 # at the top or the bottom: centred over or under the ring
             lines(job, ls, lx_, ly_, lab, INK, align='c', valign='middle', key='seg')
             continue
