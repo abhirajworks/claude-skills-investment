@@ -243,10 +243,11 @@ def _total_breakout_scaled(job, spec, top0, red, ramp, sz):
     def _mix(c0, c1, t):
         a_, b_ = [int(c0[i:i + 2], 16) for i in (0, 2, 4)], [int(c1[i:i + 2], 16) for i in (0, 2, 4)]
         return '%02X%02X%02X' % tuple(int(round(x + (y_ - x) * t)) for x, y_ in zip(a_, b_))
-    if C.CS.ACTIVE.get('brand'):
-        shades = C.CS.ramp(len(parts), light=0.82, dark=0.18)[::-1]   # the brand's own ordered ramp, dark at the base
-    else:
-        shades = [_mix(ramp[0], ramp[-1], k / max(len(parts) - 1, 1)) for k in range(len(parts))]
+    import colorsys as _cs
+    h0 = _cs.rgb_to_hls(*[int(ramp[0][i:i + 2], 16) / 255.0 for i in (0, 2, 4)])[0]
+    shades = ['%02X%02X%02X' % tuple(int(round(v * 255)) for v in _cs.hls_to_rgb(h0, 0.22 + 0.68 * k / max(len(parts) - 1, 1), 0.45))
+              for k in range(len(parts))]               # one hue, dark to light, never so grey that it reads as a grey
+    C.CS.declare(shades[::-1], 'ordinal')       # levels by size: the smallest part lightest, in any brand
     pitch_ = B.pitch(job, sz + 0.5)
     want, segs_ = [], []
     for k, p in enumerate(parts):
