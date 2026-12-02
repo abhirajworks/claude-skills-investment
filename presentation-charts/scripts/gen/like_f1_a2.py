@@ -22,6 +22,21 @@ def draw_share_braces_columns(job, spec):
     groups = spec.get('groups', [])
     sz = 9.0
     cols = spec.get('colors', ['7A9EB1', 'AEC5D3', '5BAE7F', '8CC59A', 'C3E2C8', 'DDEFE0'])
+    if C.CS.ACTIVE.get('brand') and spec.get('groups'):
+        # one colour family per brace group, so each brace covers one family: the first group in shades of the
+        # brand, the next in greys (dark to light within a group, bottom series darkest)
+        b_ = C.CS.ACTIVE['brand']
+        cols = list(cols) + ['808080'] * max(0, len(spec['series']) - len(cols))
+        for gi, g in enumerate(spec['groups']):
+            mem = list(range(g['from'], g['to'] + 1))
+            for j, k in enumerate(mem):
+                t = j / max(len(mem) - 1, 1)
+                if gi % 2 == 0:
+                    cols[k] = C.CS.shift_to_lum(b_['main'], 0.06 + 0.5 * t)
+                else:
+                    v_ = int(round(0x4A + (0xD4 - 0x4A) * t))
+                    cols[k] = '%02X%02X%02X' % (v_, v_, v_)
+        C.CS._fix(cols)
     n = len(cats)
     tots = [sum(s['values'][i] for s in S) for i in range(n)]
     f = spec.get('format', {'decimals': 0})
@@ -58,6 +73,8 @@ def draw_share_braces_columns(job, spec):
     ln(job, [(x_ax, sc(ticks[-1])), (x_ax, y_base)], '7F7F7F', 0.75, key='axis')
     ln(job, [(x_ax, y_base), (x1, y_base)], '7F7F7F', 0.75, key='base')
     xs, bw, pt = B.slots(x_ax + 6, x1 - x_ax - 6, n, 0.37)
+    pt = (x1 - x_ax - 6) / n                      # the columns spread over the whole axis (one per equal slot)
+    xs = [x_ax + 6 + pt * i_ + (pt - bw) / 2 for i_ in range(n)]
     segy = []
     for i in range(n):
         y = y_base
@@ -65,7 +82,7 @@ def draw_share_braces_columns(job, spec):
         for k, s in enumerate(S):
             v = s['values'][i]
             hh = y_base - sc(v)
-            rect(job, (xs[i], y - hh, bw, hh), cols[k % len(cols)], line='8C8C8C', lw=0.5)
+            rect(job, (xs[i], y - hh, bw, hh), cols[k % len(cols)], line='FFFFFF', lw=0.75)
             rows.append((y - hh, hh))
             y -= hh
         segy.append(rows)
@@ -127,7 +144,7 @@ def draw_share_braces_columns(job, spec):
         ly = H_ - 9 - (len(leg_rows) - 1 - ri) * leg_p
         lx = max(2, (W_ - sum(_iw(q) for _, q in row)) / 2)
         for k, s in row:
-            rect(job, (lx, ly - 4.5, 9, 9), cols[k % len(cols)], key='leg', line='8C8C8C', lw=0.5)
+            rect(job, (lx, ly - 4.5, 9, 9), cols[k % len(cols)], key='leg')
             T(job, s['name'], lx + 13, ly, sz, False, INK_, align='l', key='leg')
             lx += _iw(s)
 
