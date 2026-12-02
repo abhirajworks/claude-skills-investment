@@ -290,11 +290,13 @@ def draw_value_chain(job, spec):
     py0, py1 = hh + 3, H - 1
     cr = H * 0.077
     # the ring holds its value: the value steps down to 9 pt first, then the ring grows a little (to 0.095 H)
-    vz = fz + 2.5
-    while vz > 9 and max(C.text_width(c['value'], _st(job, vz, bold=True)) for c in cols) > 2 * cr - 10:
-        vz -= 0.5
-    s_v = _st(job, vz, color='262626')
-    cr = min(H * 0.095, max(cr, max(C.text_width(c['value'], _st(job, vz, bold=True)) for c in cols) / 2 + 5))
+    def _vsize(t_):                               # each ring's value sized on its own, down to 9 pt
+        z_ = fz + 2.5
+        while z_ > 9 and C.text_width(t_, _st(job, z_, bold=True)) > 2 * cr - 10:
+            z_ -= 0.5
+        return z_
+    vzs = [_vsize(c['value']) for c in cols]
+    cr = min(H * 0.095, max(cr, max(C.text_width(c['value'], _st(job, z_, bold=True)) for c, z_ in zip(cols, vzs)) / 2 + 5))
     cyc = H * 0.169
     ab_top = H * 0.27
     ab_bot = py1 - 4
@@ -307,7 +309,7 @@ def draw_value_chain(job, spec):
         ccx = x + cw * (0.5 if not c.get('value_label') else 0.497)
         C.oval(job, (ccx - cr, cyc - cr, 2 * cr, 2 * cr), WHITE if c.get('ring_white', False) else None, 'ring',
                pen=dict(color=c.get('ring', c['color']), width_pt=2.4))
-        C.text(job, c['value'], ccx, cyc, s_v.but(color=c.get('value_color', '262626')), align='c', valign='middle',
+        C.text(job, c['value'], ccx, cyc, _st(job, vzs[i], color=c.get('value_color', '262626')), align='c', valign='middle',
                key='val')
         if c.get('value_label'):
             lines = U.wrap_lines(c['value_label'], s_t, ccx - cr - x - 22)

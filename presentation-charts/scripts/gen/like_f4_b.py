@@ -126,7 +126,13 @@ def draw_pyramid_table(job, spec):
             yc = by[k] + (i + 0.5) * rh
             if r.get('sep_above'):
                 U.line(job, [(tx0 + (tx1 - tx0) * 0.04, by[k] + i * rh), (tx1, by[k] + i * rh)], '9CC4D8', 0.75, 'dash')
-            T(job, r['name'], nx, yc, 11.5, False, 'FFFFFF', key='name')
+            # the band name wraps to its column (and steps down to 9 pt) instead of running over the cells
+            nz = 11.5
+            nl_ = wrap(r['name'], nz, namew - (nx - tx0) - 6)
+            while nz > 9 and len(nl_) * pitch(nz) > rh - 2:
+                nz -= 0.5
+                nl_ = wrap(r['name'], nz, namew - (nx - tx0) - 6)
+            TL(job, nl_, nx, yc, nz, False, 'FFFFFF', key='name')
             for j, v in enumerate(r['cells']):
                 T(job, v, cx(j), yc, 11.5, False, 'FFFFFF', 'c', key='val')
     for bd in spec.get('badges', []):
