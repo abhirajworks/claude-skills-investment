@@ -444,10 +444,22 @@ def draw_channel_shift_columns(job, spec):
     T(job, sl.get('year', ''), sbx + sbw / 2, y_base + 10, sz, False, DG, key='cat')
     prev = 1e9
     pch = B.pitch(job, sz + 1) * 1.05
+    ycs = []
     for k in range(len(segs)):            # bottom up, so thin bottom segments push their names apart
         yy, hh = last[k]
         yc = min(yy + hh / 2, prev - pch, y_base - pch * 0.75)
         prev = yc
+        ycs.append(yc)
+    top_ok = y_top + pch * 0.7                    # the names stay under the '(based on poll)' note
+    if ycs and min(ycs) < top_ok:
+        prev = None                               # top down now: each name at least one pitch under the one above
+        for k in range(len(ycs) - 1, -1, -1):
+            lim = top_ok if prev is None else prev + pch
+            ycs[k] = max(ycs[k], lim)
+            prev = ycs[k]
+    for k in range(len(segs)):
+        yy, hh = last[k]
+        yc = ycs[k]
         nm = segs[k]
         wv = tw(job, nm, sz + 1)
         T(job, nm, namex, yc, sz + 1, False, DG, key='name')
