@@ -368,7 +368,7 @@ or more, labels 11 to 12 pt, values 11 to 12 pt bold, notes 9 pt or more; column
 1.45 in; brand shades only.
 
 An older `"chart": "x.pptx"` entry (a chart page made elsewhere) is still placed, but it is a scaled copy: when its
-scale is off by more than 10% the slide is flagged `SCALED COPY`. Give the spec instead.
+scale is off by more than 10% the slide is flagged `SCALED COPY`. Give the spec instead. The build prints one USE A SPEC line for each such page.
 
 **The geometry check.** `deck.py` and `fill.py` run `tool/geocheck.py` on every slide's shapes. A slide is `CLEAN`,
 and the deck `DECK CLEAN`, only when it finds no text overlap, no label half on a bar, no arrow or icon on a bar,
