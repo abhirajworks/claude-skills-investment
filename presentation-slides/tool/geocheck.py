@@ -1558,14 +1558,20 @@ def caps_faults(texts):
     """CAPS (never-rule 20): a label with more than two words in capitals ("ALL REGIONS SURVEY 2025"); write it in
     sentence case. Short codes (EUR, US, KPI) are fine."""
     out = []
+    grp = {}
     for t, b in texts:
-        if not t["name"].startswith("gen_text"):
-            continue
-        style = any(r.get("cap") == "all" for r in t["el"].iter(qn("a:rPr")))
-        words = [w.upper() if style else w for w in re.findall(r"[A-Za-z][A-Za-z'&-]*", text_of(t["el"])) if len(w) >= 2]
+        if t["name"].startswith("gen_text"):
+            grp.setdefault(re.sub(r"_\d+$", "", t["name"]), []).append(t)
+    for key, ms in grp.items():
+        if len(ms) > 4 and len({round(t["y"] / 4) for t in ms}) <= 2:
+            continue                                     # a row of tick or name labels
+        style = any(r.get("cap") == "all" for t in ms for r in t["el"].iter(qn("a:rPr")))
+        whole = " ".join(text_of(t["el"]) for t in ms)
+        t = ms[0]
+        words = [w.upper() if style else w for w in re.findall(r"[A-Za-z][A-Za-z'&-]*", whole) if len(w) >= 2]
         caps = [w for w in words if w.isupper() and len(w) >= 3 and w not in CAPS_OK]
         if len(caps) > 2:
-            out.append(f"CAPS: '{text_of(t['el'])[:30]}' has {len(caps)} words in capitals; use sentence case")
+            out.append(f"CAPS: '{whole[:30]}' has {len(caps)} words in capitals; use sentence case")
     return out[:3]
 
 

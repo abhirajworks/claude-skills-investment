@@ -236,29 +236,39 @@ ACRONYMS = {'EUR', 'USD', 'INR', 'US', 'UK', 'KPI', 'GDP', 'CAGR', 'EBITDA', 'RE
             'SME', 'SMES', 'NBFC', 'RBI', 'SEBI', 'AUM', 'NAV', 'IRR', 'ROE', 'ROI', 'P&L', 'CEO', 'CFO'}
 
 
+PROPER = {'INDIA', 'INDIAN', 'INDIANS', 'ASIA', 'ASIAN', 'EUROPE', 'EUROPEAN', 'AMERICA', 'AMERICAN', 'AFRICA',
+          'CHINA', 'KOREA', 'JAPAN', 'MUMBAI', 'DELHI', 'LONDON', 'SINGAPORE', 'DUBAI', 'SWITZERLAND', 'GULF'}
+
+
 def sentence_case(slide):
     """never-rule 20: no label with more than two words in capitals (typed caps or the all-caps font style); such
     labels are set in sentence case, keeping acronyms."""
     import re as _re
     from pptx.oxml.ns import qn
+    groups = {}                                     # one label set on several lines counts as one label
     for sh in slide.shapes:
-        if not (sh.name or '').startswith('gen_text') or not sh.has_text_frame:
-            continue
-        caps_style = any(r.get('cap') == 'all' for r in sh._element.iter(qn('a:rPr')))
-        txt = sh.text_frame.text
+        if (sh.name or '').startswith('gen_text') and sh.has_text_frame:
+            groups.setdefault(_re.sub(r'_\d+$', '', sh.name), []).append(sh)
+    for key, members in groups.items():
+        caps_style = any(r.get('cap') == 'all' for m in members for r in m._element.iter(qn('a:rPr')))
+        txt = ' '.join(m.text_frame.text for m in members)
+        if len(members) > 4 and len({round(m.top / 12700 / 4) for m in members}) <= 2:
+            continue                                # a row of labels (ticks, names), not one label
         words = _re.findall(r"[A-Za-z][A-Za-z'&]*", txt)
         shown = [w.upper() if caps_style else w for w in words]
         if sum(1 for w in shown if w.isupper() and len(w) >= 3 and w not in ACRONYMS) <= 2:
             continue
-        for r in sh._element.iter(qn('a:rPr')):
+        for r in [r for m in members for r in m._element.iter(qn('a:rPr'))]:
             if r.get('cap') == 'all':
                 del r.attrib['cap']
         first = [True]
-        for t in sh._element.iter(qn('a:t')):
+        for t in [t for m in members for t in m._element.iter(qn('a:t'))]:
             def fix(m):
                 w = m.group(0)
                 if w.upper() in ACRONYMS:
                     out = w.upper()
+                elif w.upper() in PROPER:
+                    out = w[:1].upper() + w[1:].lower()
                 elif first[0]:
                     out = w[:1].upper() + w[1:].lower()
                 else:

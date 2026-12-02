@@ -544,7 +544,7 @@ def lighten_panels(path):
         panels = []
         for sh in list(s.shapes):
             if not _re.match(r"gen_(fill|seg)_(panel|side|navy|kpanel|field|statement|banner|takeaway|sowhat|insight|"
-                             r"bigchev|chevpanel)(_\d+)?$", sh.name or "") or sh.width * sh.height < 0.05 * area:
+                             r"bigchev|chevpanel|footer|takeway)(_\d+)?$", sh.name or "") or sh.width * sh.height < 0.05 * area:
                 continue
             spPr = sh._element.spPr
             c = spPr.find(qn("a:solidFill") + "/" + qn("a:srgbClr"))
