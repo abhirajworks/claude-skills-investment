@@ -306,6 +306,9 @@ def draw_mini_stack_grid(job, spec):
         g_top = top_hdr + 2 * B.pitch(job, sz + 2) + 6
         rh = (H_ - g_top) / len(cells)
         disc = '0B1F33' if hi == 0 else '19B5F0'
+        if C.CS.ACTIVE.get('brand'):       # the disc dark enough for its white glyph (4.5 to 1), in the brand
+            disc = C.CS.readable_on(C.CS.colour(disc), 'FFFFFF', 4.5)
+            C.CS._fix([disc])
         for ci, c in enumerate(cells):
             y0 = g_top + ci * rh
             if ci:
@@ -377,8 +380,8 @@ def draw_stack_demand_lines(job, spec):
     C.CS.declare(cols[:len(spec['series'])] + [l_['color'] for l_ in spec.get('lines', [])], 'series', key=1)
     sz = 9.5
     n = len(cats)
-    # the demand lines read apart by style as well as colour (solid, dash, dot) and each runs on a white casing,
-    # so they stay visible over dark columns whatever the brand
+    # the demand lines read apart by style as well as colour (solid, dash, dot); no casing, so a dotted line never
+    # reads solid over a casing of its own colour
     LSTY = ['solid', 'dash', 'dot']
     lnames = [l_['name'] for l_ in Lns]
     items = [(l_['name'], l_['color'], 'line') for l_ in Lns] + [(s['name'], cols[k % len(cols)], 'sq')
@@ -446,7 +449,6 @@ def draw_stack_demand_lines(job, spec):
         for lg, pw_ in zip(lgs, pws):
             l_ = Lns[lg['line']]
             ye = sc(l_['values'][li])
-            ln(job, [(cx, ye), (xg, ye)], 'FFFFFF', 2.6, key='lead')       # casing, as the lines have
             ln(job, [(cx, ye), (xg, ye)], l_['color'], 1.0, 'dot', key='lead')
             B.tick_arrow(job, (xg, yb), (xg, ye), l_['color'], 1.2, 4.5, key='gap')
             B.pill(job, xg + 6 + pw_ / 2, (yb + ye) / 2, lg['label'], lg.get('fill', 'FFFFFF'), sz + 1, True, INK,

@@ -169,8 +169,8 @@ def draw_heat_grid(job, spec):
             continue
         x, y = gx0 + ca * cwid, ry0 + ra * rp
         zr = (x, y, (cb - ca + 1) * cwid, (rb - ra + 1) * rp)
-        U.outline(job, zr, 'FFFFFF', 3.0, key='zone')      # a white band with a dark keyline: reads on any cell
-        U.outline(job, zr, '262626', 1.0, key='zone')
+        U.outline(job, zr, '262626', 3.6, key='zone')      # a 2 pt white band edged by a thin dark keyline:
+        U.outline(job, zr, 'FFFFFF', 2.0, key='zone')      # it reads on dark and light cells alike
         at = z.get('at')
         if at:
             at = (min(max(at[0], ra), rb), min(max(at[1], ca), cb))
@@ -178,7 +178,7 @@ def draw_heat_grid(job, spec):
         else:
             zx, zy = x + min(cwid, (cb - ca + 1) * cwid / 2), y + min(rp * 2, (rb - ra + 1) * rp / 2)
         r_ = min(8.0, rp * 0.62)
-        U.circle(job, zx, zy, r_, '00AEEF', 'FFFFFF', 0.75, 'zn')
+        U.circle(job, zx, zy, r_, '00AEEF', 'FFFFFF', 1.6, 'zn')     # white-ringed badge
         T(job, str(z['n']), zx, zy, 9, False, 'FFFFFF', 'c', key='zn')
     if notes:
         nx = gx1 + max(14.0, (W - gx1) * 0.08)

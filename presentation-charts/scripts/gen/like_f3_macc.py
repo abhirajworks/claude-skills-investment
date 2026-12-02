@@ -124,11 +124,40 @@ def draw_cost_curve(job, spec):
         # blocks), so they are not bars of a slot
         C.rect(job, (x0, top, max(x1 - x0 - 0.35, 0.3), max(bot - top, 0.4)), c, 'cost')
         bars.append(dict(it=it, x0=x0, x1=x1, top=top, bot=bot, c=c))
+    # ---------------------------------------------------------------- x numbers: one full row, never dropped
+    # every number sits on top of the zero line; over a step that rises above the line it goes white inside the
+    # step when it fits, else just above the step. Labels and leaders are then kept clear of the numbers
+    nums = []
+    # the row lifts over short steps that rise above the line (up to 24 pt), so it stays one clear row
+    lowtops = [b['top'] for b in bars if b['top'] < y0 - 0.5 and y0 - b['top'] <= 24]
+    row_y = min([y0] + lowtops) - 5.5
+    t = 0
+    while t <= xmax + 1e-9:
+        xx = sx(t)
+        s_ = '%g' % t
+        nw = tw(job, s_, 5.5) + 1
+        xl = xx + 2.5 if t == 0 else xx - nw / 2
+        yy, col = row_y, '262626'
+        up = [b for b in bars if b['top'] < y0 - 0.5 and b['x0'] - 0.3 < xl + nw and b['x1'] + 0.3 > xl]
+        under = [q for q in up if q['x0'] <= xx <= q['x1'] and q['bot'] - q['top'] >= 10]
+        if under:                          # on a step that rises above the line: same row, ink that reads on it
+            col = C.text_color(under[0]['c'])
+            col = '262626' if col == '000000' else col
+        nums.append((t, xx, xl, nw, yy, col, (xl, yy - 4.5, xl + nw, yy + 4.5)))
+        t += xs_
+    numr = [n_[6] for n_ in nums]
+
+    def end_y(lx_, yt):                    # a leader that would run through a number stops 4 pt above it
+        for q in numr:
+            if q[0] - 1 <= lx_ <= q[2] + 1 and q[1] - 1 < yt:
+                yt = min(yt, q[1] - 4)
+        return yt
+    job.f3_end_y = end_y
     # ---------------------------------------------------------------- obstacles
-    obst = []
+    obst = list(numr)
     for b in bars:
         obst.append((b['x0'], b['top'], b['x1'], b['bot']))
-    obst.append((0, y0 - 9, W, y0 - 1))            # the x numbers row, on top of the zero line
+    obst.append((0, row_y - 8, W, y0 - 1))         # the x numbers row (lifted over short steps), with room around it
     cm = spec.get('comments')
     cmr = None
     if cm:
@@ -208,13 +237,14 @@ def draw_cost_curve(job, spec):
             while any(_hit(r, q) for q in labs) or any(_vcross(L[0], L[1], L[2], r) for L in leads if L[3] == 'v'):
                 ry += lp
                 r = (col - wv, ry - lp / 2 + 0.4, col, ry - lp / 2 + hh - 0.4)
-            if r[3] > y0 - 11 or r[0] < 2:     # stacked labels stop above the row of x numbers
+            if r[3] > row_y - 7 or r[0] < 2:   # stacked labels stop above the row of x numbers
                 break
             labs.append(r)
             ly_ = ry + (len(ls_) - 1) * lp
             lines(job, ls_, col, ry - lp / 2, fs, INK, align='r', valign='top', key='lab', pitch=lp)
-            polyline(job, [(col + 1, ly_), (lx_, ly_), (lx_, b['top'] - 0.3)], '404040', 0.4, key='lead')
-            leads.append((col + 1, ly_, lx_, 'h')); leads.append((lx_, ly_, b['top'], 'v'))
+            ye_ = end_y(lx_, b['top'] - 0.3)
+            polyline(job, [(col + 1, ly_), (lx_, ly_), (lx_, ye_)], '404040', 0.4, key='lead')
+            leads.append((col + 1, ly_, lx_, 'h')); leads.append((lx_, ly_, ye_, 'v'))
             done_up.add(id(b))
             ry += hh
     job.f3_up = (len(done_up), sum(len(v) for v in clusters.values()))
@@ -265,7 +295,8 @@ def draw_cost_curve(job, spec):
                         labs.append(r)
                         leads.append((xr_ + 1, ry, lx_, 'h')); leads.append((lx_, ry, b['top'], 'v'))
                         tx(job, s, r[0] + 1, ry, fs, INK, key='lab')
-                        polyline(job, [(xr_ + 1, ry), (lx_, ry), (lx_, b['top'] - 0.3)], '404040', 0.4, key='lead')
+                        polyline(job, [(xr_ + 1, ry), (lx_, ry), (lx_, end_y(lx_, b['top'] - 0.3))], '404040', 0.4,
+                                 key='lead')
                         done = True
             if not done:
                 _place_above_vertical(job, b, s, wv, lx_, above_rows, ok_box, labs, leads, fs, lp)
@@ -273,31 +304,8 @@ def draw_cost_curve(job, spec):
         for b, s, wv, lx_ in reversed(pending_above):
             _place_above_vertical(job, b, s, wv, lx_, above_rows, ok_box, labs, leads, fs, lp)
     job.f3_unplaced = sum(1 for b in bars) - len(labs)
-    # x numbers ride on top of the zero line; a number that would sit on a step, a leader or a label drops below
-    # the line, and is left out when both spots are taken (the liked pages lose numbers the same way)
-    step = xs_
-    t = 0
-    while t <= xmax + 1e-9:
-        xx = sx(t)
-        s_ = '%g' % t
-        nw = tw(job, s_, 5.5) + 1
-        al = 'l' if t == 0 else 'c'
-        xl = xx + 2.5 if t == 0 else xx - nw / 2
-        for yy in (y0 - 5.5,):                 # one row of numbers, on top of the zero line
-            r = (xl, yy - 4.5, xl + nw, yy + 4.5)
-            if any(_hit(r, (b['x0'], b['top'], b['x1'], b['bot']), 0.3, 0.3) for b in bars):
-                continue
-            if any(_hit(r, q, 0.3, 0.5) for q in labs):
-                continue
-            if any(_vcross(L[0], L[1], L[2], r) for L in leads if L[3] == 'v'):
-                continue
-            if any(_hcross(L[1], L[0], L[2], r) for L in leads if L[3] == 'h'):
-                continue
-            if rlr and _hit(r, rlr, 0.3, 0.5):
-                continue
-            tx(job, s_, xl if t == 0 else xx, yy, 5.5, '262626', align=al, key='xnum')
-            break
-        t += step
+    for t, xx, xl, nw, yy, col, r in nums:
+        tx(job, '%g' % t, xl if t == 0 else xx, yy, 5.5, col, align='l' if t == 0 else 'c', key='xnum')
     # ---------------------------------------------------------------- furniture
     if rl:
         for k, l in enumerate(rl):
@@ -333,7 +341,7 @@ def _place_above_vertical(job, b, s, wv, lx_, rows, ok_box, labs, leads, fs, lp)
                 labs.append(r)
                 leads.append((lx_, r[3], b['top'], 'v'))
                 tx(job, s, r[0] + 1, ry, fs, INK, key='lab')
-                polyline(job, [(lx_, r[3]), (lx_, b['top'] - 0.3)], '404040', 0.4, key='lead')
+                polyline(job, [(lx_, r[3]), (lx_, job.f3_end_y(lx_, b['top'] - 0.3))], '404040', 0.4, key='lead')
                 return True
     return False
 

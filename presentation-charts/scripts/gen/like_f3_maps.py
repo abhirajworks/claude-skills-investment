@@ -243,7 +243,11 @@ def draw_callout_map(job, spec):
     br = C.CS.ACTIVE.get('brand')
     pg = C.CS.colour(spec.get('bg', '0B1A2C')) if br else None
     acc_ok = bool(br) and C.CS.contrast(br['accent'], pg) >= 3.0
-    C.CS.declare(list(reversed(cols)), 'ordinal', accent=[0] if acc_ok else ())
+    if acc_ok:
+        C.CS.declare(list(reversed(cols)), 'ordinal', accent=[0])
+    else:                                  # no readable accent: the top bin is plain white, the hot spots stand out
+        cols = cols[:-1] + ['FFFFFF']
+        C.CS.declare(list(reversed(cols[:-1])), 'ordinal')
     vals = {U.canon(k): v for k, v in spec['values'].items()}
     fill = lambda v: cols[sum(v >= b for b in bins)]
     mb = spec.get('map_box', (l_ + 40, 4, r_ - l_ - 44, H - 8))
