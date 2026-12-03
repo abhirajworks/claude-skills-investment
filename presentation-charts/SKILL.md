@@ -79,18 +79,19 @@ this list before you show it. An earlier correction still applies in every later
 26. Never let text touch or cross a box edge, a column divider or another text box. Leave a clear gap between columns.
 27. Never leave an empty band under a one-line title while the body is crammed. Share the spare space evenly.
 28. Never let a shape cover the page number. The source line and the page number sit on one baseline at the foot.
+    Only the source line (and the page number) goes under the bottom border. Nothing else sits below it.
 29. Never send a slide with overlapping text or labels.
 30. Never let rewritten text overflow its box, run into a neighbouring label, or end up smaller than the rest of
     the slide. Keep the original font, size and alignment.
 
 **Clutter**
 31. Never put small header labels above titles ("EXECUTIVE SUMMARY", "THE LENS", "CONSUMER").
-32. Never add shadows, glows or outlined cards.
+32. Never add shadows or glows. Never put a shadow under any border, line or rule, ever.
 33. Never use "Main risk", "What I take from it" or "So what" boxes or bands. Write them as plain text with a thin
     rule above.
 34. Always put a thin line, with no shadow, under every slide title. Also put the same thin line under a block
     heading (a column head, a chart head, a panel head) whenever it helps the reader. It is one thin line: never a
-    box, an outlined card, a shadow, a second colour or a thick bar. Skip it where it would crowd a short label.
+    box, a shadow, a second colour or a thick bar. Skip it where it would crowd a short label.
 
 **Words**
 35. Never write a long or AI-sounding cover subtitle. One short, relevant line.
@@ -98,7 +99,8 @@ this list before you show it. An earlier correction still applies in every later
     Short sentences are fine, but every sentence is complete and clear on one read.
 37. Never use a phrase a reader cannot decode, such as "pays a fraction of private prices". Say who pays whom,
     how much and why it matters, with the numbers next to it.
-38. Never show a number without a sentence that says what it means for the reader.
+38. Never show a number without a sentence that says what it means for the reader. A separate "What it means"
+    line is not needed on every slide. Use it only when the slide needs it, and keep it above the bottom margin.
 39. Never use jargon without one plain sentence that explains it.
 40. Never repeat a conclusion on more than two slides in the whole deck. Every other slide needs a new point or
     new wording.
