@@ -56,6 +56,80 @@
    "split": "(s, content)"
   }
  },
+ "capital_stack_returns": {
+  "name": "Capital stack as a stair of returns",
+  "parts": {
+   "warn": "(msg)",
+   "th": "(rows, w)",
+   "fmt": "A number as the page prints it: thousands commas, one decimal only when the value has one.",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts,",
+   "figures": "Every number the page prints, worked out from the layer sizes and rates.",
+   "runs": "Rewrite the first paragraph of a text box as runs of (text, bold).",
+   "line_path": "(s, pts, name, color, w, dash)",
+   "xof": "(c, v)",
+   "stack": "The layers: each a bar from the base line, as tall as its share and as long as its rate, with a pointed tip.",
+   "tip_plan": "Where each rate label goes. A layer tall enough for its label carries it at its own tip, centred on its own row.",
+   "tips": "(s, plan, bx)",
+   "place": "(laid, hs, top, bottom)",
+   "labels": "Name and amount on one line, amount nearest the stack, the terms under; a leader from the base of each layer.",
+   "captions": "Who is paid last and first: two small captions over and under the names.",
+   "axis": "(s, c)",
+   "blended": "The lit object: one dashed line in the accent through every layer at the blended cost, with its tag on top.",
+   "side": "The right column: one figure worked out from the stack, its line and two points.",
+   "close": "(s, c)"
+  }
+ },
+ "cash_cycle_loop": {
+  "name": "Cash cycle as a loop of days",
+  "parts": {
+   "warn": "(msg)",
+   "th": "(rows, w)",
+   "fmt": "(v)",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts,",
+   "money": "(c, v)",
+   "figures": "Every number from the days: the cycle, the ring's length and the cash lines.",
+   "ang": "The angle on the page for a day count: clockwise from the open top.",
+   "ring": "(s, a0, a1, r0, r1, fill, name)",
+   "at": "(a, r)",
+   "spot": "Where words at angle a would sit, and whether they would meet other words or leave the ring's space.",
+   "outside": "Words just outside the ring at angle a, set away from the ring on the side they sit.",
+   "words": "Every word round the ring, drawn under the rings so no ring sits over a label.",
+   "loop": "The two rings, the arrow over the open top, and a dot at every event.",
+   "hole": "The cycle in days, in the hole of the ring, with the cash it ties up.",
+   "equation": "The same days as one equation in a row: each number over a bar in its arc's colour, its name under it.",
+   "lever": "The one term to work on: what drives it, and the cash a day and the target free.",
+   "close": "(s, c, y)"
+  }
+ },
+ "causal_loop_map": {
+  "name": "Causal loop map: engines and brakes",
+  "parts": {
+   "warn": "(msg)",
+   "wrap": "Lines as PowerPoint breaks them, so a word's real width is known.",
+   "hub_d": "The smallest disc that holds a shared variable on two lines with no word broken.",
+   "kind": "(signs)",
+   "sign_text": "(x)",
+   "rect_hit": "(a, b)",
+   "circ_rect_hit": "(c, r)",
+   "hit": "Overlap of two shapes: ('r', x0, y0, x1, y1) or ('c', cx, cy, r).",
+   "inside": "(p, sh, pad)",
+   "ring": "Points round one loop from angle t0, clockwise on the page when d is 1, with the running length.",
+   "at": "(run, length)",
+   "chain": "Centres, half widths and shared variables of the loops, left to right.",
+   "place": "Where each variable of loop k sits. The shared variables sit on the loop's left and right ends, and the others",
+   "word_shape": "A word's box. At the map's outer left and right the box is wider and set in from the page edge, so the word keeps",
+   "loop_mark": "The loop's own mark: a turning arrow round its letter and number.",
+   "arrow": "(s, pts, name, color, w, size)",
+   "story_size": "(lp, w)",
+   "story_fit": "The widest middle block that keeps clear of the loop's own words.",
+   "story": "Mark, kind, name and line, stacked in the loop's middle.",
+   "tangent": "(pts, i)",
+   "sign": "The sign near the arrow head: inside the loop if there is room, else outside.",
+   "delay": "Two short strokes across the arrow, before its middle so the sign keeps the head. Returns the room they take.",
+   "key": "Plus, minus and the delay strokes, each with its words, on one line.",
+   "loop_map": "(s, c)"
+  }
+ },
  "chevron_from_to": {
   "name": "From and To by stage",
   "parts": {
@@ -72,6 +146,32 @@
    "item": "(t, v)",
    "cluster": "(i, n, t)",
    "heights": "(c)"
+  }
+ },
+ "cohort_ribbon": {
+  "name": "Cohort ribbons",
+  "parts": {
+   "cohort": "(k, vals)",
+   "crit_cohorts": "()",
+   "tall": "(t, pt, w, bold)",
+   "fnum": "(v)",
+   "spread": "Tops for boxes of height h, kept in order, as near their wish as the room allows.",
+   "ease": "(a, b, u)",
+   "close": "(s, c)"
+  }
+ },
+ "decision_tree_values": {
+  "name": "Decision tree with values",
+  "parts": {
+   "end": "(label, payoff)",
+   "chance": "()",
+   "decide": "()",
+   "rhu": "round half up, the same way for every value on the page (793.5 to 794, 936.5 to 937)",
+   "tall": "(t, pt, w, bold)",
+   "money": "(c, v)",
+   "solve": "expected value of a node, and the best branch at a decision",
+   "depth": "(nd)",
+   "leaves": "(nd)"
   }
  },
  "deliverable_cards": {
@@ -105,6 +205,26 @@
    "base": "()",
    "long_page": "(c)",
    "build_all": "(name, draw, label_text, main, alts, long)"
+  }
+ },
+ "ecosystem_orbit": {
+  "name": "Ecosystem orbit by tier and kind",
+  "parts": {
+   "radii": "Orbit radii for 2 or 3 tiers: two tiers use the inner and the outer orbit.",
+   "at": "Point on an orbit; a in degrees, 0 is the far right and the angle runs clockwise on the page.",
+   "arc_len": "(rx, ry, a0, a1, n)",
+   "sectors": "(start, end, label place) per kind. Four kinds take the quarters; three take sectors of 120 degrees.",
+   "on_gap": "True when the left axis is a gap between two sectors, so the tier names sit on white.",
+   "sector_pts": "One sector of the outer ellipse, with both straight edges moved in by half the gap, so every gap is parallel.",
+   "orbits": "The kinds as pale sectors cut apart by white gaps, then the orbits over them, broken where a tier is named.",
+   "tier_labels": "Each tier is named on its own orbit, where the orbit crosses the left axis, so the scale reads outward.",
+   "disc": "(s, c, n)",
+   "wrap": "The lines a text breaks into at 12 pt in this width, as the fit measure breaks them.",
+   "kind_label": "A kind's name, its count and its line at the rim of its own sector, aligned towards the sector.",
+   "hits": "(p, q, mx, my)",
+   "tier_boxes": "(c, rings)",
+   "capsules": "Place every partner on its orbit inside its sector. Each starts at equal steps along the arc; if that spot would",
+   "reading_box": "The reading line, above the orbits."
   }
  },
  "era_timeline": {
@@ -144,6 +264,29 @@
    "curve": "A curved arrow from p to q, trimmed clear of both region labels. Returns its mid point."
   }
  },
+ "flow_of_funds": {
+  "name": "Flow of funds",
+  "parts": {
+   "th": "Height a text takes at pt over width w, as the kit measures it, plus the box margin.",
+   "paras": "The words of one block as (text, size, bold, key) rows: name, amount, line.",
+   "need": "Height one block needs: its words in one text box, as the kit measures them, plus the padding.",
+   "warn": "(msg)",
+   "fmt": "(v)",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts,",
+   "amount": "(c, it, label)",
+   "prepare": "Every amount from its size, the pool from the part passed on plus the funding, and the balance checks.",
+   "use_heights": "End use blocks as tall as their share of the pool, each with a floor for its words.",
+   "band": "A band of money from the edge x0 (a0 to a1) to the edge x1 (b0 to b1): flat where it leaves and lands, an S between.",
+   "head": "A small arrow head that says which way the money runs.",
+   "block": "One block of money: name, amount and a short line in one text box, set from the top or the middle. A source or",
+   "heads": "(s, c)",
+   "scale": "One scale for every band: the widest band still sits inside its block with room to spare.",
+   "pool": "The hero: the one tall block every band runs into, with its name, total and line centred in it.",
+   "loop": "The return loop, the one lit object: it leaves the last end use, runs along the foot and climbs into the last source.",
+   "edge_key": "The key to the edge colours, in the open corner the loop wraps: only the kinds on the page.",
+   "close": "(s, c)"
+  }
+ },
  "funnel_blades": {
   "name": "Funnel blades with ring icons",
   "parts": {
@@ -162,6 +305,18 @@
    "takeaway": "The number box is a fixed slot: a range prints at 16 pt on two lines in the same box."
   }
  },
+ "horizontal_bridge": {
+  "name": "Horizontal bridge with a reason per row",
+  "parts": {
+   "warn": "(msg)",
+   "fmt": "(v, dp)",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts.",
+   "prepare": "(c)",
+   "hatch": "(sh, lit)",
+   "brk": "A white break across a bar: the scale does not start at zero.",
+   "close": "(s, c)"
+  }
+ },
  "hub_fan": {
   "name": "Hub with a fan of ribbons",
   "parts": {
@@ -178,6 +333,33 @@
    "hero_size": "One size for every number on the slide: the largest kit size that fits the longest value and the capsule.",
    "finish": "(s, c)",
    "hub_fan": "(s, d)"
+  }
+ },
+ "issue_tree_prioritised": {
+  "name": "Issue tree ranked by impact and ease",
+  "parts": {
+   "warn": "(msg)",
+   "score_int": "The one number parser: a whole number from 1 to 5, or a FIT line.",
+   "brace_pts": "A curly brace that opens to the right: its tip points left at ym, its two ends reach right at y0 and y1.",
+   "text_h": "(t, pt, w, bold)",
+   "name_split_h": "(b)",
+   "px": "(e)",
+   "py": "(i)",
+   "rank": "Which leaves to light: the top `top` by score. A tie at the cut lights only the leaves above it.",
+   "short_of": "The first words of a leaf, up to n characters, when no 'short' name is given.",
+   "disc": "(s, x, y, num, lit, name)"
+  }
+ },
+ "issue_tree_verdicts": {
+  "name": "Issue tree with verdict beads",
+  "parts": {
+   "mark": "A verdict mark: tick in a filled disc, cross in an open disc, question mark in a dashed ring.",
+   "head": "(s, c)",
+   "columns": "(n)",
+   "heights": "Height of each sub question and of its evidence, measured in the font at the column width.",
+   "branch": "One key question: its roll-up mark on the bus, its words, its spine and the beads that hang on it.",
+   "tree": "(s, c)",
+   "foot": "(s, c)"
   }
  },
  "layered_waves": {
@@ -300,6 +482,30 @@
    "flow": "Panel with heading, tiles and links, then the reading in its own blue block, level with the flow."
   }
  },
+ "operating_model_layers": {
+  "name": "Operating model layer stack with owners",
+  "parts": {
+   "mix": "(a, b, t)",
+   "warn": "(msg)",
+   "has_measure": "(ls)",
+   "amount": "The one number parser: the number in a figure or a value, commas only in groups of three. None if there is none.",
+   "bold_number": "Only the number of a figure in bold; any unit words around it stay regular, so the page keeps its bold light.",
+   "check_values": "Each strip is drawn from the number in its figure. A typed 'value' must agree with it, or the build prints FIT.",
+   "rows_of": "Lay the tags out in rows that fit the face.",
+   "purpose_h": "(ly)",
+   "needs": "The height a layer's slab needs for its words, tags and figure.",
+   "owner_h": "(role)",
+   "slab": "One layer as one object: its front face, its lighter top face and its deeper side face.",
+   "layer": "(s, c, ly, i, y, h, rows, colours, measure, vmax)",
+   "owners": "One bracket per team, spanning every neighbouring layer that team owns."
+  }
+ },
+ "option_decision_path": {
+  "name": "Option decision path",
+  "parts": {
+   "tall": "(t, pt, w, bold)"
+  }
+ },
  "orbit_flywheel": {
   "name": "Orbit flywheel",
   "parts": {
@@ -312,12 +518,39 @@
    "segment": "(s, i, sg, a, step, vpt)"
   }
  },
+ "order_anatomy": {
+  "name": "Anatomy of one order",
+  "parts": {
+   "layer": "(name, value, note)",
+   "tall": "(t, pt, w, bold)",
+   "spread": "(want, h, lo, hi, gap)",
+   "slice_pts": "a slice of the bar; the top slice has round upper corners, the foot slice round lower ones",
+   "money": "(c, v)",
+   "pct": "(v, tot)",
+   "close": "(s, c)"
+  }
+ },
  "overlap_map": {
   "name": "Overlap on two axes",
   "parts": {
    "it": "(i, hero, area, points)",
    "statement": "(s, role, x, w, t)",
    "item": "(s, k, i, x, y, w, h, fill)"
+  }
+ },
+ "peer_benchmark_strips": {
+  "name": "Peer benchmark strips",
+  "parts": {
+   "kpi": "(name, unit, values, company, lo, hi, better)",
+   "crit_kpi": "(name, notes)",
+   "tall": "(t, pt, w, bold)",
+   "pos": "(k, v)",
+   "dot": "(g, cx, cy, d, fill, name, line, lw)",
+   "hit": "(a, b, pad)",
+   "header": "(s, c)",
+   "strip": "(s, i, k, yc, lit, taken)",
+   "note": "(s, i, k, yc, rh)",
+   "close": "(s, c)"
   }
  },
  "people_map": {
@@ -345,6 +578,34 @@
    "people": "(n)",
    "person": "(s, q, x, y, w, p)",
    "column": "(s, name, x, y, h, d)"
+  }
+ },
+ "price_leakage": {
+  "name": "Price leakage as a leaking band",
+  "parts": {
+   "warn": "(msg)",
+   "fmt": "(v, dp)",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts,",
+   "prepare": "Every value from the sizes: each leak, the invoice and pocket prices and the share leaked.",
+   "th": "(rows, w)",
+   "nb": "(t)",
+   "path": "(s, pts, name, color, w, dots)",
+   "two_runs": "First paragraph as a bold lead a and a plain tail b in its own size and colour.",
+   "ribbon": "A leak: the slice [xr - t, xr] of the band turns right at y and runs out to EXIT, keeping its thickness t.",
+   "cap": "(s, it, x, y, w, name)",
+   "side": "(s, c)",
+   "close": "(s, c)"
+  }
+ },
+ "profit_pool": {
+  "name": "Profit pool",
+  "parts": {
+   "tall": "(t, pt, w, bold)",
+   "fmt": "(v)",
+   "block": "A block with softly rounded outer corners: a data mark, not a background box.",
+   "spread": "Left edges for boxes of width w, kept in order, as near their wish as the room allows.",
+   "hit": "(a, b, pad)",
+   "key": "(s, c, avg)"
   }
  },
  "quadrants": {
@@ -401,6 +662,24 @@
    "rating_rows": "(s, d)",
    "finish": "Role names for what the kit adds, names for icon strokes, and shrink on overflow on every text frame.",
    "make": "(contents, name)"
+  }
+ },
+ "region_flows": {
+  "name": "Flows between two columns of regions",
+  "parts": {
+   "warn": "(msg)",
+   "fmt": "(v, dp)",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts,",
+   "prepare": "Every number from the flow sizes: region totals, flow values, the tag and both shares.",
+   "th": "(rows, w)",
+   "see_through": "Let the shapes under a ribbon show through it.",
+   "band": "A ribbon from (x0, a0 to a1) to (x1, b0 to b1): flat where it leaves and lands, an S between.",
+   "scale": "One scale for both sides: the side with more regions (more gaps) sets it.",
+   "nodes": "Bars down one side, each as tall as its total; the gaps share out what is left, so both sides fill the height.",
+   "place": "(bars, hs)",
+   "side_names": "(s, regions, bars, left)",
+   "side": "(s, c)",
+   "close": "(s, c)"
   }
  },
  "responsibility_matrix": {
@@ -474,6 +753,19 @@
    "build_all": "(name, draw, label_text, main, alts, long)"
   }
  },
+ "risk_map_fixes": {
+  "name": "Risk map with fixes",
+  "parts": {
+   "risk": "(x, y, x2, y2, name)",
+   "tall": "(t, pt, w, bold)",
+   "zone": "(u, v)",
+   "disc": "(g, cx, cy, fill, name, hollow)",
+   "place_marks": "Each mark goes to its true spot, or to the nearest free spot a little way out, so no two marks touch.",
+   "spread": "Tops for boxes of height h, kept in order, as near their wish as the room allows.",
+   "overlap": "(a, b)",
+   "seg_hits": "(rect, segs)"
+  }
+ },
  "role_split": {
   "name": "One node splits",
   "parts": {
@@ -493,6 +785,16 @@
    "finish": "(s, c)",
    "hero_pt": "(values, room)",
    "role_split": "(s, d)"
+  }
+ },
+ "root_cause_tree": {
+  "name": "Root cause tree with share and fix",
+  "parts": {
+   "warn": "(msg)",
+   "count_num": "The one number parser: digits, with commas only in groups of three (1,040 yes, 1,0 no).",
+   "shares": "Whole-number shares that add to exactly 100 (largest remainder).",
+   "text_h": "(t, pt, w, bold)",
+   "s_link": "A soft S from (x0, y0) down to (x1, y1)."
   }
  },
  "s7_d10p16": {
@@ -1055,6 +1357,14 @@
    "number": "(g, c, role, x, y, w)"
   }
  },
+ "screening_tree": {
+  "name": "Screening tree",
+  "parts": {
+   "tall": "(t, pt, w, bold)",
+   "keep_units": "a figure keeps its unit and its currency on its own line: no-break spaces join them",
+   "pct": "(a, b)"
+  }
+ },
  "segment_lanes": {
   "name": "Items in lanes",
   "parts": {
@@ -1078,6 +1388,37 @@
    "long_page": "(c)",
    "build_all": "(name, draw, label_text, main, alts, long)",
    "arrow_end": "(c)"
+  }
+ },
+ "share_shift": {
+  "name": "Share shift ribbons",
+  "parts": {
+   "p": "(name, a, b, why)",
+   "tall": "(t, pt, w, bold)",
+   "spread": "(want, h, lo, hi, gap)",
+   "ease": "(a, b, u)",
+   "pct": "(v)",
+   "pts": "(v, unit)"
+  }
+ },
+ "sources_uses": {
+  "name": "Sources and uses as two towers",
+  "parts": {
+   "kind_of": "The kind typed, or read from the name when it is left out, so equity and debt never share a tone.",
+   "warn": "(msg)",
+   "fmt": "(v, dp)",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts,",
+   "prepare": "Every amount, share and the total from the sizes, and the check that the two towers balance.",
+   "th": "Height of a text box holding (text, pt, bold) rows, as the kit measures it.",
+   "runs": "Rewrite the first paragraph of a text box as runs of (text, bold).",
+   "tower": "One tower: blocks from the top down, each as tall as its share and each putting out a small pointer on its outer",
+   "place": "Label centres: as near each segment's centre as they can sit without touching, top to bottom.",
+   "labels": "Name and amount on one line, amount nearest the tower, the line under; a leader from the tower to each.",
+   "leader": "(s, pts, name)",
+   "arch": "The bridge: one thin arch that springs from the inner side of each tower and crowns above their tops.",
+   "centre": "The total on the crown of the arch, with its line; under the arch, the deal figures.",
+   "heads": "(s, c)",
+   "close": "(s, c)"
   }
  },
  "split_page": {
@@ -1113,6 +1454,17 @@
    "card": "Heading, line and a value slot, on the card's own fill."
   }
  },
+ "swimlane_flowchart": {
+  "name": "Swimlane flowchart drawn to time",
+  "parts": {
+   "lane": "(name, line)",
+   "st": "(lane_, name, days, wait)",
+   "fit_warn": "(msg)",
+   "runs": "Rewrite the first paragraph of a text box as runs: [(text, bold, colour)].",
+   "tw": "(t, bold)",
+   "days": "(v)"
+  }
+ },
  "system_map": {
   "name": "System landscape",
   "parts": {
@@ -1135,6 +1487,29 @@
    "counts": "A real PowerPoint table splitting the same population two ways.",
    "close": "(s, c)",
    "links": "Every link is a glued connector: drag an end on to another shape and the arrow follows."
+  }
+ },
+ "tam_sam_som": {
+  "name": "Market sizing tiles",
+  "parts": {
+   "f": "(value, label)",
+   "tall": "(t, pt, w, bold)",
+   "square": "A square on the shared bottom left corner, its top right corner rounded: a data shape, not a box.",
+   "runs": "Fill the first paragraph of a text box with runs: (text, bold, colour).",
+   "rich_lines": "lines a run of mixed bold and regular words needs, word by word",
+   "share": "(v)",
+   "num": "the shared number parser: the first figure in a string, or None when it is still a placeholder"
+  }
+ },
+ "then_now_next": {
+  "name": "Pace line: then, now, next",
+  "parts": {
+   "era": "(name, k, turn)",
+   "mark": "(at, v)",
+   "tw": "(t, pt, bold)",
+   "runs": "Rewrite the first paragraph of a text box as runs: [(text, bold, colour)]. Keeps the size it was fitted at.",
+   "para_h": "(texts, width, pt)",
+   "fit_warn": "A layout or number fault: the kit lists it as FIT, so the build and fill.py do not print CLEAN."
   }
  },
  "twin_stake": {
@@ -1160,6 +1535,61 @@
    "long_page": "(c)",
    "build_all": "(name, draw, label_text, main, alts, long)",
    "arc_arrow": "(s, name, cx, cy, rx, ry, a0, a1, fill, w)"
+  }
+ },
+ "value_creation_bridge": {
+  "name": "Value creation bridge with lever braces",
+  "parts": {
+   "nb": "Keep a currency and its unit on the same line as the number: Rs XX Cr never breaks.",
+   "warn": "(msg)",
+   "fmt": "(v, dp)",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts,",
+   "prepare": "Every value from the sizes: the steps, exit, the brace shares, the multiple and the yearly return.",
+   "th": "(rows, w)",
+   "path": "(s, pts, name, color, w, dots)",
+   "brace": "A curly brace lying on its side: ends down towards the steps, the tip up towards its name.",
+   "bars": "Every step as (kind, item, low, high), on one scale.",
+   "hatch": "A lever that took value away: hatched, with a navy edge, so it reads as a loss and is never the faintest mark.",
+   "side": "The money multiple as the display figure, what it means, and two points.",
+   "close": "(s, c)"
+  }
+ },
+ "value_driver_tree": {
+  "name": "Value driver tree with levers",
+  "parts": {
+   "warn": "(msg)",
+   "node_h": "A driver node's height: its name may take two lines.",
+   "node_centres": "Driver node centres: each starts level with the middle of its rows, and two nodes that would touch slide apart",
+   "leaf_rows": "Centre y of each sub driver row, grouped by driver, and the centre of each driver node. Every row gets the same",
+   "tri": "A small up or down mark for a change.",
+   "op_disc": "(s, cx, cy, sign, lit, name)",
+   "line": "(s, x1, y1, x2, y2, lit, name)",
+   "change": "Change mark and its words on one line.",
+   "root": "(s, c, cy)",
+   "driver_node": "Name, value and change. Returns where its words end, so the join to the next spine starts there.",
+   "wrap_lines": "(t, pt, bold, width)",
+   "bold_number": "Only the number of a figure in bold; any unit words around it stay regular, so the page keeps its bold light.",
+   "leaf": "(s, p, i, cy, lit)",
+   "lever": "The lever level with its sub driver: the size of its effect in bold, then the action. The leader runs from the",
+   "tree": "(s, c)",
+   "amount": "The one number parser for typed values: (unit before, number, unit after), commas only in groups of three.",
+   "check_sum": "A typed value that should be the sum or difference of its parts: FIT when it is not (to its last shown digit)."
+  }
+ },
+ "variance_waterfall": {
+  "name": "Plan against actual, gains then misses",
+  "parts": {
+   "warn": "(msg)",
+   "fmt": "(v, dp)",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts.",
+   "th": "(rows, w)",
+   "signed": "(c, v)",
+   "prepare": "(c)",
+   "hatch": "(sh, lit)",
+   "dot": "(s, x, y, n, name)",
+   "brk": "A white break across a bar: the scale does not start at zero.",
+   "pointers": "(s, c)",
+   "close": "(s, c)"
   }
  },
  "venn_callouts": {
@@ -1191,6 +1621,21 @@
    "venn_callouts": "(s, d)"
   }
  },
+ "waterfall_pointers": {
+  "name": "Waterfall with numbered pointers",
+  "parts": {
+   "warn": "(msg)",
+   "fmt": "(v, dp)",
+   "typed": "A figure typed with digits must match the one worked out. A minus anywhere before the first digit counts.",
+   "th": "(rows, w)",
+   "prepare": "Every bar as (kind, item, low, high, value text), worked out from the sizes.",
+   "hatch": "A loss: hatched with a navy edge, so it reads as money going out and is never the faintest mark. A lit loss keeps",
+   "dot": "(s, x, y, n, name, lit)",
+   "brk": "A white break across a bar: the scale does not start at zero.",
+   "pointers": "The net change on top, then each numbered pointer level with its dot on the chart where the room allows.",
+   "close": "(s, c)"
+  }
+ },
  "wedge_grid": {
   "name": "Panels on wedge axes",
   "parts": {
@@ -1211,6 +1656,14 @@
    "hero_pt": "(values, room)",
    "axes": "Two wedges, wide where the axis is high, each with its heading set inside and the low end named at the thin tip.",
    "wedge_grid": "(s, d)"
+  }
+ },
+ "weighted_decision_matrix": {
+  "name": "Weighted decision tracks",
+  "parts": {
+   "slots": "(cs)",
+   "ruler": "The weight bar: every criterion's name and weight over a strip as wide as its weight.",
+   "row": "(s, c, o, i, y, h, pitch, sl, wts, total_w, win, top, tied)"
   }
  },
  "zoom_resource_stack": {

@@ -2110,5 +2110,734 @@
    "flow",
    "matrix"
   ]
+ },
+ "capital_stack_returns": {
+  "main_list": "layers",
+  "items_shown": 4,
+  "items_min": 3,
+  "items_max": 6,
+  "number_slots": 1,
+  "words": 158,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "top_caption",
+   "foot_caption",
+   "layers",
+   "axis",
+   "blended",
+   "total_line",
+   "hero",
+   "points",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "parts",
+   "risk"
+  ]
+ },
+ "cash_cycle_loop": {
+  "main_list": "stages",
+  "items_shown": 2,
+  "items_min": 2,
+  "items_max": 3,
+  "number_slots": 1,
+  "words": 151,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "day",
+   "loop_label",
+   "start",
+   "stages",
+   "payables",
+   "arcs",
+   "cycle",
+   "per_day",
+   "sum_head",
+   "sum_line",
+   "lever",
+   "close"
+  ],
+  "ideas": [
+   "cycle"
+  ]
+ },
+ "flow_of_funds": {
+  "main_list": "heads",
+  "items_shown": 5,
+  "items_min": 5,
+  "items_max": 5,
+  "number_slots": 1,
+  "words": 171,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "heads",
+   "key",
+   "sources",
+   "layer",
+   "funding",
+   "pool",
+   "uses",
+   "loop",
+   "close"
+  ],
+  "ideas": [
+   "flow",
+   "hierarchy",
+   "cycle"
+  ]
+ },
+ "horizontal_bridge": {
+  "main_list": "rows",
+  "items_shown": 7,
+  "items_min": 3,
+  "items_max": 8,
+  "number_slots": 1,
+  "words": 132,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "unit",
+   "start",
+   "start_size",
+   "rows",
+   "end",
+   "net",
+   "close"
+  ],
+  "ideas": [
+   "flow",
+   "numbers",
+   "argument"
+  ]
+ },
+ "price_leakage": {
+  "main_list": "on_invoice.leaks",
+  "items_shown": 3,
+  "items_min": 2,
+  "items_max": 3,
+  "number_slots": 3,
+  "words": 158,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "unit",
+   "floor_note",
+   "list",
+   "on_invoice",
+   "invoice",
+   "off_invoice",
+   "pocket",
+   "leak",
+   "points",
+   "close"
+  ],
+  "ideas": [
+   "numbers"
+  ]
+ },
+ "region_flows": {
+  "main_list": "flows",
+  "items_shown": 10,
+  "items_min": 5,
+  "items_max": 12,
+  "number_slots": 1,
+  "words": 140,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "heads",
+   "left",
+   "right",
+   "flows",
+   "unit",
+   "unlabelled",
+   "hero",
+   "points",
+   "close"
+  ],
+  "ideas": [
+   "compare",
+   "flow",
+   "map",
+   "parts",
+   "choice"
+  ]
+ },
+ "root_cause_tree": {
+  "main_list": "causes",
+  "items_shown": 3,
+  "items_min": 2,
+  "items_max": 3,
+  "number_slots": 0,
+  "words": 200,
+  "top_keys": [
+   "title",
+   "source",
+   "problem",
+   "cases_word",
+   "causes",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "parts",
+   "argument"
+  ]
+ },
+ "sources_uses": {
+  "main_list": "sources",
+  "items_shown": 4,
+  "items_min": 2,
+  "items_max": 5,
+  "number_slots": 3,
+  "words": 193,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "heads",
+   "sources",
+   "uses",
+   "total",
+   "facts",
+   "close"
+  ],
+  "ideas": [
+   "compare",
+   "numbers",
+   "parts"
+  ]
+ },
+ "swimlane_flowchart": {
+  "main_list": "steps",
+  "items_shown": 6,
+  "items_min": 4,
+  "items_max": 7,
+  "number_slots": 0,
+  "words": 95,
+  "top_keys": [
+   "title",
+   "source",
+   "lanes",
+   "steps",
+   "bottleneck_line",
+   "close"
+  ],
+  "ideas": [
+   "flow",
+   "people"
+  ]
+ },
+ "then_now_next": {
+  "main_list": "marks",
+  "items_shown": 4,
+  "items_min": 3,
+  "items_max": 5,
+  "number_slots": 11,
+  "words": 206,
+  "top_keys": [
+   "title",
+   "source",
+   "unit",
+   "marks",
+   "eras",
+   "now",
+   "lit",
+   "close"
+  ],
+  "ideas": [
+   "time",
+   "numbers"
+  ]
+ },
+ "value_creation_bridge": {
+  "main_list": "levers",
+  "items_shown": 4,
+  "items_min": 3,
+  "items_max": 5,
+  "number_slots": 5,
+  "words": 152,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "start",
+   "levers",
+   "end",
+   "braces",
+   "hero",
+   "points",
+   "close"
+  ],
+  "ideas": [
+   "matrix",
+   "numbers",
+   "parts"
+  ]
+ },
+ "variance_waterfall": {
+  "main_list": "variances",
+  "items_shown": 6,
+  "items_min": 3,
+  "items_max": 6,
+  "number_slots": 1,
+  "words": 138,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "unit",
+   "plan",
+   "actual",
+   "plan_size",
+   "variances",
+   "groups",
+   "gap",
+   "plan_line",
+   "pointers",
+   "close"
+  ],
+  "ideas": [
+   "compare",
+   "time",
+   "parts",
+   "argument"
+  ]
+ },
+ "waterfall_pointers": {
+  "main_list": "steps",
+  "items_shown": 7,
+  "items_min": 3,
+  "items_max": 7,
+  "number_slots": 1,
+  "words": 146,
+  "top_keys": [
+   "title",
+   "source",
+   "money",
+   "unit",
+   "start",
+   "steps",
+   "end",
+   "net",
+   "pointers",
+   "close"
+  ],
+  "ideas": [
+   "flow",
+   "time",
+   "numbers"
+  ]
+ },
+ "causal_loop_map": {
+  "main_list": "key",
+  "items_shown": 3,
+  "items_min": 3,
+  "items_max": 3,
+  "number_slots": 0,
+  "words": 168,
+  "top_keys": [
+   "title",
+   "source",
+   "key",
+   "kinds",
+   "loops",
+   "close"
+  ],
+  "ideas": [
+   "compare",
+   "cycle",
+   "map",
+   "argument",
+   "system"
+  ]
+ },
+ "cohort_ribbon": {
+  "main_list": "periods",
+  "items_shown": 7,
+  "items_min": 4,
+  "items_max": 8,
+  "number_slots": 1,
+  "words": 154,
+  "top_keys": [
+   "title",
+   "source",
+   "read",
+   "periods",
+   "unit",
+   "total_label",
+   "cohorts",
+   "lit",
+   "hero",
+   "points",
+   "close"
+  ],
+  "ideas": [
+   "time"
+  ]
+ },
+ "decision_tree_values": {
+  "main_list": "tree.branches",
+  "items_shown": 3,
+  "items_min": 2,
+  "items_max": 3,
+  "number_slots": 0,
+  "words": 147,
+  "top_keys": [
+   "title",
+   "source",
+   "unit",
+   "hero_words",
+   "ev_word",
+   "read",
+   "points",
+   "tree",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "numbers",
+   "choice"
+  ]
+ },
+ "ecosystem_orbit": {
+  "main_list": "kinds",
+  "items_shown": 4,
+  "items_min": 3,
+  "items_max": 4,
+  "number_slots": 0,
+  "words": 163,
+  "top_keys": [
+   "title",
+   "source",
+   "reading",
+   "centre",
+   "count_word",
+   "tiers",
+   "kinds",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "cycle",
+   "system"
+  ]
+ },
+ "issue_tree_prioritised": {
+  "main_list": "branches",
+  "items_shown": 3,
+  "items_min": 2,
+  "items_max": 4,
+  "number_slots": 0,
+  "words": 153,
+  "top_keys": [
+   "title",
+   "source",
+   "question",
+   "top",
+   "branches",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "matrix",
+   "numbers",
+   "parts",
+   "argument"
+  ]
+ },
+ "issue_tree_verdicts": {
+  "main_list": "branches",
+  "items_shown": 3,
+  "items_min": 2,
+  "items_max": 4,
+  "number_slots": 0,
+  "words": 247,
+  "top_keys": [
+   "title",
+   "source",
+   "question",
+   "answer",
+   "marks",
+   "branches",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "argument"
+  ]
+ },
+ "operating_model_layers": {
+  "main_list": "layers",
+  "items_shown": 5,
+  "items_min": 3,
+  "items_max": 5,
+  "number_slots": 0,
+  "words": 167,
+  "top_keys": [
+   "title",
+   "source",
+   "measure",
+   "layers",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "matrix",
+   "people",
+   "system"
+  ]
+ },
+ "option_decision_path": {
+  "main_list": "options",
+  "items_shown": 4,
+  "items_min": 3,
+  "items_max": 5,
+  "number_slots": 0,
+  "words": 163,
+  "top_keys": [
+   "title",
+   "source",
+   "read",
+   "words",
+   "questions",
+   "answers",
+   "options",
+   "close"
+  ],
+  "ideas": [
+   "flow",
+   "choice"
+  ]
+ },
+ "order_anatomy": {
+  "main_list": "layers",
+  "items_shown": 7,
+  "items_min": 4,
+  "items_max": 8,
+  "number_slots": 0,
+  "words": 167,
+  "top_keys": [
+   "title",
+   "source",
+   "price",
+   "unit",
+   "price_label",
+   "layers",
+   "groups",
+   "hero_group",
+   "share_words",
+   "hero_line",
+   "points",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "numbers",
+   "parts"
+  ]
+ },
+ "peer_benchmark_strips": {
+  "main_list": "kpis",
+  "items_shown": 5,
+  "items_min": 3,
+  "items_max": 6,
+  "number_slots": 25,
+  "words": 213,
+  "top_keys": [
+   "title",
+   "source",
+   "key",
+   "scale",
+   "kpis",
+   "lit",
+   "close"
+  ],
+  "ideas": [
+   "compare",
+   "numbers"
+  ]
+ },
+ "profit_pool": {
+  "main_list": "steps",
+  "items_shown": 6,
+  "items_min": 4,
+  "items_max": 7,
+  "number_slots": 0,
+  "words": 131,
+  "top_keys": [
+   "title",
+   "source",
+   "key",
+   "read",
+   "y_axis",
+   "steps",
+   "lit",
+   "findings",
+   "close"
+  ],
+  "ideas": [
+   "compare",
+   "flow",
+   "matrix",
+   "numbers",
+   "parts"
+  ]
+ },
+ "risk_map_fixes": {
+  "main_list": "risks",
+  "items_shown": 6,
+  "items_min": 3,
+  "items_max": 7,
+  "number_slots": 0,
+  "words": 197,
+  "top_keys": [
+   "title",
+   "source",
+   "key",
+   "x_axis",
+   "y_axis",
+   "zones",
+   "risks",
+   "lit",
+   "callout_head",
+   "close"
+  ],
+  "ideas": [
+   "map",
+   "risk"
+  ]
+ },
+ "screening_tree": {
+  "main_list": "names",
+  "items_shown": 8,
+  "items_min": 3,
+  "items_max": 12,
+  "number_slots": 0,
+  "words": 157,
+  "top_keys": [
+   "title",
+   "source",
+   "read",
+   "start",
+   "tests",
+   "words",
+   "names",
+   "close"
+  ],
+  "ideas": [
+   "compare",
+   "hierarchy",
+   "argument"
+  ]
+ },
+ "share_shift": {
+  "main_list": "players",
+  "items_shown": 6,
+  "items_min": 3,
+  "items_max": 8,
+  "number_slots": 1,
+  "words": 165,
+  "top_keys": [
+   "title",
+   "source",
+   "dates",
+   "measure",
+   "unit",
+   "players",
+   "lit",
+   "hero_line",
+   "finding",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "parts"
+  ]
+ },
+ "tam_sam_som": {
+  "main_list": "levels",
+  "items_shown": 3,
+  "items_min": 3,
+  "items_max": 4,
+  "number_slots": 10,
+  "words": 161,
+  "top_keys": [
+   "title",
+   "source",
+   "basis",
+   "maths_head",
+   "times",
+   "levels",
+   "plan",
+   "close"
+  ],
+  "ideas": [
+   "time",
+   "hierarchy",
+   "numbers",
+   "parts",
+   "choice"
+  ]
+ },
+ "value_driver_tree": {
+  "main_list": "drivers",
+  "items_shown": 2,
+  "items_min": 2,
+  "items_max": 3,
+  "number_slots": 22,
+  "words": 215,
+  "top_keys": [
+   "title",
+   "source",
+   "key",
+   "root",
+   "join",
+   "drivers",
+   "lever_head",
+   "close"
+  ],
+  "ideas": [
+   "hierarchy",
+   "numbers",
+   "parts",
+   "argument"
+  ]
+ },
+ "weighted_decision_matrix": {
+  "main_list": "criteria",
+  "items_shown": 5,
+  "items_min": 3,
+  "items_max": 6,
+  "number_slots": 1,
+  "words": 144,
+  "top_keys": [
+   "title",
+   "source",
+   "ruler_head",
+   "total_head",
+   "scale",
+   "pick_word",
+   "tie_word",
+   "criteria",
+   "options",
+   "why",
+   "change"
+  ],
+  "ideas": [
+   "hierarchy",
+   "matrix",
+   "choice"
+  ]
  }
 }
