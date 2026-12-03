@@ -88,7 +88,9 @@ this list before you show it. An earlier correction still applies in every later
 32. Never add shadows, glows or outlined cards.
 33. Never use "Main risk", "What I take from it" or "So what" boxes or bands. Write them as plain text with a thin
     rule above.
-34. Always put a thin line, with no shadow, under every slide title.
+34. Always put a thin line, with no shadow, under every slide title. Also put the same thin line under a block
+    heading (a column head, a chart head, a panel head) whenever it helps the reader. It is one thin line: never a
+    box, an outlined card, a shadow, a second colour or a thick bar. Skip it where it would crowd a short label.
 
 **Words**
 35. Never write a long or AI-sounding cover subtitle. One short, relevant line.
