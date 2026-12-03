@@ -1139,7 +1139,7 @@
   "numbers": "Type sizes and rates only. Amounts, the total, each share and the blended cost (sum of size times rate over the total) are worked out. A FIT line prints when a typed amount, blend or hero differs, and when a rate label cannot find a clear spot.",
   "needs_data": "Real sizes for each slot on one scale; the page works out every total, share and balance. Never invent data.",
   "from": "New form, 2026-12-02",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "cash_cycle_loop",
@@ -1152,7 +1152,7 @@
   "numbers": "Type days and the money a day only. The cycle (stages less payables), each event day, the cash held and the cash freed are worked out. A FIT line prints when a typed cycle, day or cash differs; a negative cycle draws as suppliers' cash held, not cash tied up.",
   "needs_data": "Real sizes for each slot on one scale; the page works out every total, share and balance. Never invent data.",
   "from": "New form, 2026-12-02",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "flow_of_funds",
@@ -1165,7 +1165,7 @@
   "numbers": "Type sizes only. The page prints every amount from them and works out the pool (passed-on part plus funding). It prints a FIT line when the sources differ from the parts of the intermediate block or the uses differ from the pool, and when a typed amount differs from its size.",
   "needs_data": "Real sizes for each slot on one scale; the page works out every total, share and balance. Never invent data.",
   "from": "Form of a bank flow of funds page; no words, figures or marks taken",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "horizontal_bridge",
@@ -1178,7 +1178,7 @@
   "numbers": "Type start_size and row sizes only. Every value, the subtotal, the end and the net change are worked out; typed figures that differ print FIT.",
   "needs_data": "Real sizes on one scale and the reasons behind them. Never invent data.",
   "from": "New form, 2026-12-03",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "price_leakage",
@@ -1191,7 +1191,7 @@
   "numbers": "Type sizes only. Each leak value, the invoice price, the pocket price and the share leaked are worked out. A FIT line prints when a typed price or share differs, and when the leaks pass the list price.",
   "needs_data": "Real sizes for each slot on one scale; the page works out every total, share and balance. Never invent data.",
   "from": "New form, 2026-12-02",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "region_flows",
@@ -1204,7 +1204,7 @@
   "numbers": "Type flow sizes only. Region totals, flow values, the tag, the lit share and the share of the largest routes are worked out. A FIT line prints when a typed region total, flow value, tag or display figure differs, or a flow names a region that is not there.",
   "needs_data": "Real sizes for each slot on one scale; the page works out every total, share and balance. Never invent data.",
   "from": "New form, 2026-12-02",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "root_cause_tree",
@@ -1215,7 +1215,7 @@
   "form": "The tree runs down the page in levels, each named by a quiet label at the left: Problem, Why, Why, Root cause, Share, Fix. The problem sits across the top in bold, and the total number of cases follows its last word at 28 pt with its word beside it, added up from the roots. A short stem drops to a hub, and soft S curves fan out to 2 or 3 first causes, then to 1 or 2 deeper causes under each; short straight drops lead to one root per column. Under each root sits its share of the cases, worked out from the counts so the shares add to 100, as a bold percent, the count and a thin bar on a pale track. The fix for each root sits at the foot of its column. The root with the largest share is lit: its whole chain back to the problem and its bar are in the accent colour. A rule and a closing line close the page.",
   "slots": "problem; cases word; causes[] 2 or 3 (why, chains[] 1 or 2: why, root, count, fix); 3 to 6 roots in all; closing line; optional total_cases to check the sum",
   "needs_data": "A real count of cases per root cause, from one period and one measure. Counts are whole numbers with commas only in groups of three ('1,0' prints a FIT line). Shares and the total are worked out by the build; a tie for the largest share lights none and prints a NOTE. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in kaizenvest and empacta with test content."
+  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in two test brands with test content."
  },
  {
   "id": "sources_uses",
@@ -1228,7 +1228,7 @@
   "numbers": "Type sizes only. Amounts, shares, the total and any share fact are worked out. A FIT line prints when sources and uses do not add to the same total, when a typed amount or share differs, and when a line passes 38 characters at five blocks.",
   "needs_data": "Real sizes for each slot on one scale; the page works out every total, share and balance. Never invent data.",
   "from": "New form, 2026-12-02",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "swimlane_flowchart",
@@ -1239,7 +1239,7 @@
   "form": "Owners run as lanes. Each step is a solid bar in its owner's lane as long as its days of work; each hand-off drops to the next owner's lane and waits there as a dashed line as long as its days. The longest wait is lit as the bottleneck. A right column works out the total days, the share spent waiting and names the bottleneck with its reason.",
   "slots": "lanes[3-5] (name, line); steps[4-7] (lane, name, days, wait); bottleneck_line; close",
   "needs_data": "Real values for each slot. Never invent data. Days set every length; totals, the waiting share and the bottleneck are worked out.",
-  "gate": "Script gate 9 of 9 on 2026-12-03; fill.py CLEAN in kaizenvest and empacta; geocheck --all clean. Critic round 2 LEVEL, its fault fixed for the port."
+  "gate": "Script gate 9 of 9 on 2026-12-03; fill.py CLEAN in two test brands; geocheck --all clean. Critic round 2 LEVEL, its fault fixed for the port."
  },
  {
   "id": "then_now_next",
@@ -1250,7 +1250,7 @@
   "form": "One continuous line runs through the value at every turn on a log scale, so each era's slope is its growth rate and a shrinking era falls. Each era is a column; over it sit its name, years and its pace set large and what turned it; the value sits on the line at every turn, and its traits sit under the axis. A plan era has a light tint behind its column. Past eras grey, today's era navy, a future era dashed, the era the page is about in the accent. (A new form: neither library draws pace as slope on one log line.)",
   "slots": "unit; marks[3-5] (at, year, value, text); eras[2-4] (name, value optional, measure, turn, traits[1-3]); now; lit; close",
   "needs_data": "Real values for each slot. Never invent data. Sizes, amounts and values set the drawing; the printed words carry the numbers.",
-  "gate": "Script gate 9 of 9 on 2026-12-03; fill.py CLEAN in kaizenvest and empacta; geocheck --all clean. Critic round 3 LEVEL, its two faults fixed for the port."
+  "gate": "Script gate 9 of 9 on 2026-12-03; fill.py CLEAN in two test brands; geocheck --all clean. Critic round 3 LEVEL, its two faults fixed for the port."
  },
  {
   "id": "value_creation_bridge",
@@ -1263,7 +1263,7 @@
   "numbers": "Type sizes only. Each step value, the exit (entry plus levers), the brace shares of the net gain, the money multiple and the yearly return are worked out. A FIT line prints when a typed value, share or figure differs. A minus anywhere before the digits counts, so a typed −Rs 180 Cr reads as minus 180; a brace share typed in full is checked too.",
   "needs_data": "Real sizes for each slot on one scale; the page works out every total, share and balance. Never invent data.",
   "from": "New form, 2026-12-02",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "variance_waterfall",
@@ -1276,7 +1276,7 @@
   "numbers": "Type plan_size and variance sizes only. Gains and misses are sorted, each value, both totals, the actual and the gap with its share are worked out; typed figures that differ print FIT.",
   "needs_data": "Real sizes on one scale and the reasons behind them. Never invent data.",
   "from": "New form, 2026-12-03",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "waterfall_pointers",
@@ -1289,7 +1289,7 @@
   "numbers": "Type sizes only. Step values, subtotal, end and net change are worked out; a typed value or end size that differs prints FIT; a minus anywhere before the digits counts.",
   "needs_data": "Real sizes on one scale and the reasons behind them. Never invent data.",
   "from": "New form, 2026-12-03",
-  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in kaizenvest and empacta."
+  "gate": "Script gate 9 of 9 and geocheck --all clean (placeholder title flags only) on 2026-12-03; fill.py CLEAN in two test brands."
  },
  {
   "id": "causal_loop_map",
@@ -1300,7 +1300,7 @@
   "form": "Two or three loops sit side by side as one chain, and neighbouring loops meet at the one variable they share, drawn as a navy disc that grows a little so no word breaks. Every other variable is a plain word on its loop, with a wider box at the map's outer left and right. Curved arrows run word to word, the sign at each head says whether the next one moves the same way or the opposite way, and two short strokes across an arrow mark a late effect. The loop kind is worked out from the signs (an odd count of minus signs makes a balancing loop) and shown as an R or B mark with a turning arrow, then an optional strength figure in 20 pt, its kind, name and one line inside the loop. Neighbouring loops turn opposite ways, so the chain reads as one stroke through the shared discs. One loop is lit in the accent colour. A key line on top and a plain closing line under a thin rule.",
   "slots": "key words (3: same way, opposite way, late effect); kind words (R, B); loops[] 2 or 3 (name, line, figure optional, path 3 to 5 variables, signs one per arrow, delay arrow numbers, lit on one); neighbouring loops share exactly one variable; the middle of three holds 1 more variable on each side at most; closing line",
   "needs_data": "A real cause and effect chain for each loop, with a sign the deal team can defend on every link and real evidence for each late effect. Never invent links or signs.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in kaizenvest and empacta with test content."
+  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in two test brands with test content."
  },
  {
   "id": "cohort_ribbon",
@@ -1311,7 +1311,7 @@
   "form": "The customers won in each year form one ribbon stacked on the ribbons of earlier years, drawn to scale, so the stack is revenue and each ribbon's thickness is what that cohort still pays. One cohort is lit, and the hero heads the column of end labels. Findings sit in the open space above the early years when they clear the ribbons, else in one row under the totals. Totals and end values are worked from the data",
   "slots": "read; periods[]; unit (pre, post, short); total_label; cohorts[] (name, start, values); lit; hero (number, line); points[] (heading, text); close",
   "needs_data": "Real revenue by cohort and period from one source. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "decision_tree_values",
@@ -1322,7 +1322,7 @@
   "form": "A decision square at the root, chance circles, right-angled branches named with their probability, payoffs at the ends, each with a short bar to scale. Expected values are worked out back to the root and shown under each node, the best path is lit in the one bright colour, losing choices carry a cut mark. The root value is the hero, with the best choice named beside it",
   "slots": "hero_words; read; unit (pre, post); ev_word; tree (decision, chance, end nodes with label, p, payoff); points[] (lead | text); close",
   "needs_data": "Real probabilities that add to 1 under each chance, and real payoffs with their source. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "ecosystem_orbit",
@@ -1333,7 +1333,7 @@
   "form": "The company is a navy disc at the centre of two or three flat orbits, one per tier: the nearer the orbit, the closer the tie, and the heavier its line. Each kind of partner owns a pale sector of the orbits, cut apart by white gaps of even width (four kinds take quarters, three kinds take thirds with a gap on the left), and each kind is named at its sector's rim with a count made from the data and one line. Every partner is a capsule with its name on its tier's orbit inside its kind's sector, filled by tier: navy for the core, blue for the next orbit, white for the wider one. Each tier is named on its own orbit where the orbit crosses the left side, and the orbit breaks around the name, so the scale reads outward. A partner that would touch another slides along its orbit to a free spot. The one partner the page is about is filled in the accent colour with its name in white 14 pt bold. A reading line above and a plain closing line below end the page.",
   "slots": "reading line; centre name; count word; tiers[] 2 or 3 (name, line); kinds[] 3 or 4 (name, line, partners[]: name, tier, lit on one); 6 to 14 partners; closing line",
   "needs_data": "Real values for each slot, and a real basis for each tier. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in kaizenvest and empacta with test content."
+  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in two test brands with test content."
  },
  {
   "id": "issue_tree_prioritised",
@@ -1344,7 +1344,7 @@
   "form": "Two views of the same leaves side by side. On the left the tree reads left to right: the question, a tall navy brace to 2 to 4 branches with the cut named under each, and a second brace from each branch to its leaves, each with a numbered disc. Each lit leaf ends with its score, impact times ease, worked out by the page; unlit leaves carry no score, so no column of numbers forms. On the right the same numbered discs sit on an impact by ease plot with no grid, only two axes and ticks. A curved cut line runs through every point that scores the cut, and the area above it is a pale tint. The top leaves (3 by default) sit on or above the line, are lit in the accent colour in both views, and carry a short name beside their disc on the plot, placed clear of every other disc and name. A rule and a closing line close the page.",
   "slots": "question; top (how many to light); branches[] 2 to 4 (name, split, leaves[] 1 to 3: text, short name for the plot, impact 1 to 5, ease 1 to 5); 4 to 9 leaves in all; closing line",
   "needs_data": "Real impact and ease scores for each leaf, agreed with the team. Scores, ranks and the cut are worked out by the build. A tie at the cut lights only the leaves above it and prints a FIT line. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in kaizenvest and empacta with test content."
+  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in two test brands with test content."
  },
  {
   "id": "issue_tree_verdicts",
@@ -1355,7 +1355,7 @@
   "form": "The tree runs down the page. The question sits at the top beside a navy question disc, with the overall answer and its own verdict mark on the right. One trunk drops from the disc and a bus carries it to each key question, which carries its own verdict mark. Each key question hangs its sub questions on its spine as beads, and every bead is a verdict mark: a navy disc with a tick holds, a white disc with a cross fails, a dashed ring with a question mark is still open, so the shape reads in black and white too. Each bead carries its sub question and one evidence line, and the rows line up across the columns. The one test the answer turns on is lit: one accent path runs from the question disc down the trunk, bus and spine to its bead, and its words sit on a pale accent band. The foot counts the beads by verdict, made from the data, beside a plain closing line. A page over its limits carries an accent 'Over the limits' note at the foot.",
   "slots": "question; answer (verdict, head, line); verdict words (true, false, open); branches[] 2 or 3 with subs 1 to 3 each, or 4 with subs 1 or 2 each (question, verdict, subs[]: question, verdict, evidence, lit on one); 4 to 9 sub questions in all; closing line",
   "needs_data": "Real values for each slot. Every verdict needs a real fact behind it. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in kaizenvest and empacta with test content."
+  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in two test brands with test content."
  },
  {
   "id": "operating_model_layers",
@@ -1366,7 +1366,7 @@
   "form": "The layers are pale slabs seen a little from above, resting one on another: the layer the customer sees on top, the foundation at the foot. Each slab is one object: its name and purpose sit at its left end, its capabilities run along its face as white tags, and an optional figure (cost a year, headcount) sits at its right end, with a navy strip along the front edge drawn from the number in that figure. Owners hang on brackets at the right, one bracket per team spanning every layer it owns. The one layer the page is about stays pale with no outline and takes the accent on its name, a heavy front edge, its strip and its bracket. No column heads. A plain closing line under a thin rule ends the page.",
   "slots": "measure word (optional); layers[] 3 to 5 (name, purpose, tags[] 2 to 5, value and figure optional on all, owner, role, lit on one); closing line",
   "needs_data": "Real values for each slot. The strip is drawn from the number in each figure; a typed 'value' that disagrees prints a FIT line. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in kaizenvest and empacta with test content."
+  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in two test brands with test content."
  },
  {
   "id": "option_decision_path",
@@ -1377,7 +1377,7 @@
   "form": "Diamonds run down the left with a question and the company's answer and fact under each. One answer exits right to its own option, the other drops to the next question. The company's route is worked out from its answers and drawn in the one bright colour to the option it lands on, which carries a bright bar and the word Recommended",
   "slots": "read; words (yes, no, pick); questions[] (q, exit, why); answers[]; options[] (name, fig optional, line); close",
   "needs_data": "The real tests, the company's real answers and the fact behind each. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "order_anatomy",
@@ -1388,7 +1388,7 @@
   "form": "One tall bar is the price, cut from the top down into the cost layers that eat it until the lit layer at the foot is profit. Brackets on the left gather layers into groups with their share, and the hero is the share of the group the title is about, set on its bracket. Each layer is called out level with its slice on one running line of name, value and note, and up to two layers carry a marked finding instead",
   "slots": "price; unit (pre, post); price_label; layers[] (name, value, note); groups[] (name, first, last); hero_group; share_words; hero_line; points[] (at, text); close",
   "needs_data": "Real unit economics for one order from one period, with every layer's share of the price. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "peer_benchmark_strips",
@@ -1399,7 +1399,7 @@
   "form": "One strip per measure, turned so right is stronger. Every peer is a grey dot on the strip, overlapping with a white edge, the middle half sits in a pale capsule with the median ticked, and the company is a larger dot with its value over it. Lit measures take the bright dot and a bold value. The measure name and the company's rank sit on the left and one short note on the right",
   "slots": "key (lit, company, peers, middle, median); scale (weak, strong); kpis[] (name, unit, values, company, min, max, better, ends, company_label, median_label, rank, note); lit[]; close",
   "needs_data": "Real figures for the company and every peer on each measure; median and middle half are worked out from them. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "profit_pool",
@@ -1410,7 +1410,7 @@
   "form": "Value chain steps stand side by side on one base line, each block as wide as its share of revenue and as tall as its margin, so a block's area is its profit. One step is lit and its share of the profit pool is the hero at the top right. The average margin runs behind the blocks as a dotted line. Findings are callouts tied to their step on the chart",
   "slots": "key (lit, rest, avg); read; y_axis (title, min, max, ticks); steps[] (name, share, margin); lit; hero_line (optional); findings[] (step, text); close",
   "needs_data": "Real revenue shares and margins for every step, from one source and one year. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "risk_map_fixes",
@@ -1421,7 +1421,7 @@
   "form": "Named discs sit where likelihood meets impact on a field cut into three diagonal zones that darken to the top right. A name that cannot sit clear by its disc sits by its hollow disc instead. An arrow, bowed round the names, carries each risk to a hollow disc where its fix leaves it, so arrow length is the worth of the fix. The worst risk is lit, and the column on the right shows only the risks whose zone drops, each with its move and its fix. Where 3 or 4 risks crowd one spot their discs carry numbers and their names form one numbered list.",
   "slots": "key (now, after, move); x_axis (title, low, high); y_axis (title, low, high); zones[3]; risks[] (name, x, y, after_x, after_y, fix); lit; callout_head; close",
   "needs_data": "Real risks with an agreed rating today and after the fix, and a named fix for each. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "screening_tree",
@@ -1432,7 +1432,7 @@
   "form": "A band to scale of the count runs left to right. At each test the names that fail peel off the bottom and turn down to a count out and a reason, the biggest cut in a darker grey. Above each split, the test and the count left with its share of the long list. The short list leaves in the one bright colour, with its count as the hero and its names under it",
   "slots": "read; start (label, count, line); tests[] (name, left, why); words (out, none, left, of, hero, zoom); names[]; close",
   "needs_data": "Real counts from the screen and the real short list names. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "share_shift",
@@ -1443,7 +1443,7 @@
   "form": "Two full columns hold the market at each date, cut into the players' shares in the same order. A smooth ribbon joins each player's two shares, the company's a mid tint with bright edges, gainers pale blue and losers grey. Each row ends in one running line of new share, the change in points and a reason, and the hero change sits under the company's row. Shares and changes are worked from the data",
   "slots": "dates[2]; measure; unit; players[] (name, first, second, why); lit; hero_line; finding; close",
   "needs_data": "Real market shares at both dates from one source and one definition of the market. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "tam_sam_som",
@@ -1454,7 +1454,7 @@
   "form": "Nested squares share one bottom left corner and are drawn to scale, so each square's area is its market. Beside each square sit its value, its name with its share of the whole and the sum that makes it (the previous value times its factors) with a note. The lit level carries the hero and a plan bar showing how much of it the plan needs",
   "slots": "basis; maths_head; times; levels[] (name, size, value, factors[] (value, label), note); plan (size, value, line); close",
   "needs_data": "Real figures for every factor and every level, with their source and year. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in the kaizenvest and empacta brands with a real-looking content file."
+  "gate": "Script gate 9 of 9 on 2026-12-03 (navy test brand), library port after the last critic round. geocheck --all clean for CONTENT, ALT, STRESS and the critic cases. fill.py CLEAN in two test brands with a real-looking content file."
  },
  {
   "id": "value_driver_tree",
@@ -1465,7 +1465,7 @@
   "form": "A horizontal tree grows out of one large navy disc that holds the number. It splits twice, into drivers and then sub drivers, and a small disc on each spine carries the sign that joins the parts beside it (times, plus or minus), so the page reads as a sum. Every node carries its value and its change with an up or down mark, and driver names may take two lines. The sub drivers sit on a uniform row pitch, and driver nodes that would touch slide apart along their spine, and end on a pale lever column where each turns into the action that moves it, led by its effect in bold (for example +Rs 12 Cr), with a leader from the end of the sub driver's words. One path, from the number through its driver to the sub driver that moves it most and on to its lever, is lit in the one accent colour. A plain closing line under a thin rule ends the page.",
   "slots": "key line; number (name, value, change, dir); join sign between drivers; drivers[] 2 or 3 (name, value, change, dir, join sign, parts[] 1 to 3); parts 3 to 6 in all (name, value, change, dir, lever, effect optional, lit on one); lever column head; closing line",
   "needs_data": "Real values for each slot, and a real arithmetic link between the parts. Where a join is plus or minus and the values share one unit, the build checks each typed value against its parts and prints a FIT line when they disagree. Never invent data.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in kaizenvest and empacta with test content."
+  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in two test brands with test content."
  },
  {
   "id": "weighted_decision_matrix",
@@ -1476,6 +1476,6 @@
   "form": "Width is weight: each criterion owns a slot across the page as wide as its weight, so the ruler at the top (one tone) is the weight bar. Fill is score: in each option's row, every slot fills from the left as far as the option scored, along a thin baseline with a tick at full score, with the score at the fill's end. The computed total sits at the end of each row over a stacked bar of the points each test adds. The highest total is the pick, the one thing lit in the accent colour. A tie at the top lights nothing and both carry the tie word. Rows sit under the ruler (taller at two options, with the reasons at 16 pt), and two plain lines under a thin rule say why it wins and what would change the pick.",
   "slots": "ruler head; total head; scale; pick word; tie word; criteria[] 3 to 6 (name, weight); options[] 2 to 5 (letter, name, line, scores[]); why line; change line",
   "needs_data": "Real weights and real scores with a stated basis. Never invent data. The totals are computed, never typed.",
-  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in kaizenvest and empacta with test content."
+  "gate": "Script gate 9 of 9 on 2026-12-03 after the port. geocheck --all in navy: only placeholder title flags on main, alt and stress. fill.py CLEAN in two test brands with test content."
  }
 ]
