@@ -220,6 +220,8 @@ Rules the forms follow for any data:
   valuation chart (football field, premiums paid, peer multiples, sensitivity table), pick a form there.
 - `python scripts/gen/extra_make.py --form N --out <temp>\formN.json` gives a ready spec; replace every sample word
   and number. Steps and limits: `types/chart_forms.md`.
+- Whole report pages built around charts (a bank's sector report: several charts, icons and a key message on one page) are in the
+  `presentation-slides` library: `pick.py --look page --idea numbers`.
 
 ## Procedure
 1. Find this skill's folder (the base directory shown when the skill loads). **Run every command from that folder.**

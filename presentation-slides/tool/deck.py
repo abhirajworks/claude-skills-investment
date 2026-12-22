@@ -374,6 +374,27 @@ def furniture(plan, dividers, brand, out, base):
     rebrand_pptx(out, brand)
 
 
+def frame_forms():
+    """Ids of the library forms that are a cover, a contents page, a divider or a closing page."""
+    rows = json.load(open(os.path.join(HERE, "..", "library", "templates", "templates.json"), encoding="utf-8"))
+    return {r["id"] for r in rows if r.get("frame")}
+
+
+def page_faults(faults, slide=None, height=540.0):
+    """The checker's lines that count on a bank page. slide: to know which words stand at the foot."""
+    from fill import real_faults
+    from geocheck import flatten, text_of
+    low = [text_of(s["el"])[:30] for s in flatten(slide.shapes._spTree) if s["y"] > 0.88 * height] if slide is not None else ()
+    return real_faults(faults, low)
+
+
+def fill_all(items, base, work, brand, force):
+    """fill_one for many slides, four at a time. The order stays."""
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(4) as ex:
+        return list(ex.map(lambda it: fill_one(it, base, work, brand, force), items))
+
+
 def fill_one(item, base, work, brand, force):
     content = item["content"] if os.path.isabs(item["content"]) else os.path.join(base, item["content"])
     if not os.path.isfile(content):
@@ -381,8 +402,10 @@ def fill_one(item, base, work, brand, force):
     stem = f"{item['name']}__{item['template']}"
     pptx = os.path.join(work, stem + ".pptx")
     stamp = os.path.join(work, "_build", stem + ".stamp")
-    key = digest(content, item["template"], item.get("tracker", ""), brand,
-                 os.path.join(HERE, "..", "library", "templates", item["template"], "build.py"))
+    from fill import folder
+    key = digest(content, item["template"], item.get("tracker", ""), brand, os.path.join(folder(item["template"]), "build.py"))
+    lg = os.path.join(work, "logos", "logos.json")                      # new logos on file mean the slide is built again
+    key += digest(lg) if os.path.isfile(lg) else ""
     if not force and os.path.isfile(pptx) and os.path.isfile(stamp) and open(stamp).read() == key:
         rep = os.path.splitext(pptx)[0] + "_report.json"
         return pptx, (json.load(open(rep, encoding="utf-8")) if os.path.isfile(rep) else {}), "kept"
@@ -405,6 +428,13 @@ def copy_slide(deck, layouts, src_slide):
     new = deck.slides.add_slide(lay)
     for sh in list(new.shapes):
         sh._element.getparent().remove(sh._element)
+    P = "{http://schemas.openxmlformats.org/presentationml/2006/main}"
+    bg = src_slide._element.find(f"{P}cSld/{P}bg")                       # a page colour of its own comes along
+    if bg is not None:
+        c = new._element.find(f"{P}cSld")
+        for o in c.findall(f"{P}bg"):
+            c.remove(o)
+        c.insert(0, copy.deepcopy(bg))
     for sh in src_slide.shapes:
         el = copy.deepcopy(sh._element)
         # a picture keeps working only if its image is related to the new slide under the same id
@@ -419,9 +449,23 @@ def copy_slide(deck, layouts, src_slide):
     return new
 
 
-def assemble(order, out):
+def assemble(order, out, base=None):
+    """base: the file that gives the deck its template. A library cover brings no brand template of its own, so the deck then starts
+    from the brand's file and the cover is copied in like any other slide."""
     from pptx import Presentation
     first = order[0]
+    if base and os.path.abspath(base) != os.path.abspath(first[0]):
+        deck = Presentation(base)
+        layouts, old = {l.name: l for l in deck.slide_layouts}, list(deck.slides._sldIdLst)
+        cache = {}
+        for path, idx in order:
+            src = cache.setdefault(path, Presentation(path))
+            copy_slide(deck, layouts, src.slides[idx])
+        for sid in old:
+            deck.part.drop_rel(sid.get("{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"))
+            deck.slides._sldIdLst.remove(sid)
+        deck.save(out)
+        return len(deck.slides)
     deck = Presentation(first[0])
     ids = deck.slides._sldIdLst
     for sid in list(ids)[first[1] + 1:] + list(ids)[:first[1]]:          # keep only the first slide asked for
@@ -435,6 +479,32 @@ def assemble(order, out):
         copy_slide(deck, layouts, s)
     deck.save(out)
     return len(deck.slides)
+
+
+def page_numbers(path, kinds):
+    """Style decks: the number on each content page is the slide's own place in the deck."""
+    from pptx import Presentation
+    from pptx.oxml.ns import qn
+    from pptx.util import Inches, Pt
+    from pptx.dml.color import RGBColor
+    prs = Presentation(path)
+    for i, (s, kind) in enumerate(zip(prs.slides, kinds), 1):
+        if kind not in ("form", "chart", "page"):
+            continue
+        got = [sh for sh in s.shapes if sh.name == "Page number" and sh.has_text_frame and sh.text_frame.text.strip()]
+        for sh in got:
+            r = sh.text_frame.paragraphs[0].runs
+            r[0].text = str(i)
+        if not got and not any(f.get("type") == "slidenum" for f in s._element.iter(qn("a:fld"))):
+            tb = s.shapes.add_textbox(Inches(12.70), Inches(7.12), Inches(.45), Inches(.2))
+            tb.name = "Page number"
+            tf = tb.text_frame
+            tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
+            tf.paragraphs[0].alignment = 3                                      # right
+            r = tb.text_frame.paragraphs[0].add_run()
+            r.text, r.font.size = str(i), Pt(9)
+            r.font.color.rgb = RGBColor.from_string("6B7280")
+    prs.save(path)
 
 
 def overview(pngs, out):
@@ -643,7 +713,7 @@ def house_rules(path, kinds):
             for sh in s.slide_layout.placeholders:
                 if sh.placeholder_format.type == 13:
                     num = sh
-        if num is not None:
+        if num is not None and num.top is not None:
             for sh in s.shapes:                       # the source line on the page number's baseline
                 if sh.has_text_frame and sh.text_frame.text.strip().lower().startswith("source"):
                     sh.top, sh.height = num.top, num.height
@@ -1237,12 +1307,18 @@ def main():
         from rebrand import rebrand_pptx
         rebrand_pptx(chartfile, a.brand)
     c_i = 0
-
+    frames = frame_forms()                           # library forms that are covers, contents pages, dividers and closing pages
     order = [(furn, 0)]
     report = []
+    cover = plan.get("cover")                        # a cover from the library: {"template": id, "content": file}
+    if cover:
+        cover_pptx, cover_rep, _ = fill_one(dict(cover, name=cover.get("name", "s00_cover")), base, work, a.brand, a.force)
+        order = [(cover_pptx, 0)]
+        FRAME_FAULTS.extend(cover_rep.get("placeholders_left", []) + cover_rep.get("fit_warnings", []))
     has_agenda = bool(plan.get("agenda", True) and dividers)
     d_i = 1 if has_agenda else 0
     n = 1
+    done = iter(fill_all([s for s in slides if "template" in s], base, work, a.brand, a.force))      # every form slide at once
     for s in slides:
         if "divider" in s:
             if has_agenda and d_i == 1:                      # the contents page goes just before the first section
@@ -1264,12 +1340,12 @@ def main():
                                band=(0.29, 1.22, 13.12, 6.35 if s.get("so_what") else 6.78),
                                status="CLEAN" if not fl else "NOT CLEAN", faults=fl))
             continue
-        pptx, rep, how = fill_one(s, base, work, a.brand, a.force)
+        pptx, rep, how = next(done)
         order.append((pptx, 0))
         faults = rep.get("placeholders_left", []) + rep.get("text_under_11pt", []) + rep.get("fit_warnings", []) \
             + rep.get("fill_output", [])
-        report.append(dict(slide=n, kind="form", name=s["name"], template=s["template"], pptx=pptx, how=how,
-                           status="CLEAN" if not faults else "NOT CLEAN", faults=faults))
+        report.append(dict(slide=n, kind="form", name=s["name"], template=s["template"], pptx=pptx, how=how, page=rep.get("page_form", False),
+                           frame=s["template"] in frames, status="CLEAN" if not faults else "NOT CLEAN", faults=faults))
     if plan.get("thank_you"):
         d_i += 1
         n += 1
@@ -1279,9 +1355,12 @@ def main():
         n += 1
         order.append((furn, d_i + 1))
         report.append(dict(slide=n, kind="disclaimer", title="Disclaimer", status="CLEAN"))
-    count = assemble(order, out)
-    kinds = ["cover"] + [x["kind"] for x in report if x["kind"] != "frame"]
+    count = assemble(order, out, furn)
+    # a bank page form keeps its own title look, foot and page number, so the house rules on titles and rules pass it by
+    kinds = ["frame" if cover else "cover"] + [("frame" if x.get("frame") else "page" if x.get("page") else x["kind"])
+                                               for x in report if x["kind"] != "frame"]
     house_rules(out, kinds)
+    page_numbers(out, kinds)
 
     # picture of every slide, one PDF, and the overview sheet
     r = subprocess.run([sys.executable, os.path.join(HERE, "render_check.py"), "--pptx", out, "--dpi", "80"],
@@ -1292,7 +1371,11 @@ def main():
     from balance import faults as balance_faults     # too empty or too full reads as a pasted template
     for x in report:
         if x["kind"] in ("form", "chart") and x["slide"] <= len(pngs):
+            if x.get("frame"):
+                continue
             bad, m = balance_faults(pngs[x["slide"] - 1], hue_limit=5 if x["kind"] == "chart" else None)
+            if x.get("page"):
+                bad = [b for b in bad if not (b.startswith("SPARSE") and m["band"] < 0.20)]
             if x["kind"] == "chart":                  # a chart's shape follows its data; geocheck judges its box use
                 bad = [b for b in bad if not b.startswith(("EMPTY CORNER", "SPARSE"))]
             x["balance"] = {k: round(v, 2) for k, v in m.items()}
@@ -1310,6 +1393,8 @@ def main():
         if x["kind"] in ("form", "chart") and x["slide"] <= len(dk.slides):
             g = check_slide(dk.slides[x["slide"] - 1], sw_, sh_, tuple(x.get("band", (0.29, 1.22, 13.12, 6.78))),
                             bc if x["kind"] == "chart" else None, chart=x["kind"] == "chart")
+            if x.get("page"):
+                g = page_faults(g, dk.slides[x["slide"] - 1], sh_)
             if g:
                 x.setdefault("faults", []).extend(g)
                 x["status"] = "NOT CLEAN"

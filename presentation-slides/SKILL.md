@@ -1,6 +1,6 @@
 ---
 name: presentation-slides
-description: Turns deal data and an idea into one investor ready slide at a time, always with four other designs for the same data and an offer of a custom design. ALWAYS starts with a short interview (about five questions), which only the user can waive in words, and ONLY builds slides from its library of 96 design templates or new forms drawn from what that library teaches, never plain chart or table slides. Picks the form, fills it with the deal's facts, checks it, and returns editable PowerPoint plus an A to E options picture. Works slide by slide, and at the end of every hand over offers to turn the work into a full consulting-style deck (cover, contents, section dividers, every section) built in one run. Use when the user says make a slide for this, make a deck, investor slide, make slides for this deal, which slide design fits this data, show me slide options, or design a new slide form. The default brand is standard (navy, Calibri); users can add their own. For plain data charts use presentation-charts.
+description: Turns deal data into one investor ready slide at a time, or a full deck in one run. ALWAYS starts with a short interview (about five questions), which only the user can waive in words. Two ways to build: fill a form from its library of design templates (always with four other designs for the same data), or draw NEW pages from zero the way a firm designs them ("BCG style", "McKinsey style", "Avendus style", or a mix: the layout and structure of the pages, not colours). Never plain chart or table slides. Uses the deal's facts, adds logos of firms it names, checks each slide, and returns editable PowerPoint plus an A to E options picture. Use when the user says make a slide for this, make a deck, make it in BCG style, McKinsey style deck, mix the styles, investor slide, which slide design fits this data, show me slide options, or design a new slide form. The default brand is standard (navy, Calibri); users can add their own. For plain charts use presentation-charts.
 ---
 
 # Presentation slides
@@ -11,10 +11,36 @@ with four other designs for the same data beside it and an offer of a custom des
 **The product is slide design, not charts.** A deck of plain charts and tables looks plain. Each slide is a
 designed form built from shapes and structure. A chart can sit inside a slide; it is never the idea of one.
 
-**The library is a school, not a copy shop.** The 96 forms were built by studying strong professional consulting
+**The library is a school, not a copy shop.** Its 253 forms were built by studying strong professional consulting
 and banking decks. Use a library form when it fits. But the purpose of this skill is also to design new forms
-from what that study taught: one structural idea, one hero, the kits and the 751 drawing parts. So every hand
+from what that study taught: one structural idea, one hero, the kits and the drawing parts. So every hand
 over offers a custom design, and you build one whenever the user says yes or no library form fits.
+
+## Two kinds of library form
+
+- **Light forms (126).** White page, one structural idea, blank words such as "Heading one". All rules below hold for them.
+- **Bank pages (127).** Whole pages the way an investment bank draws them: 5 covers, 6 dividers, 5 contents pages, a closing page, team
+  pages, market pages with several charts, deal logs, valuation pages, and pictures of how a business works. In `templates.json`
+  they carry `"drawn": "page"`. `pick.py --look page` shows only these, `--look form` only the light ones.
+
+For a bank page:
+1. Its fades, soft shadows, dark head strips, small dense labels, title look and page foot **are** the design. Rules 3, 13, 14, 17, 32 and
+   the title height and title rule do not apply to it, and the tools leave it as drawn. Do not take its shadows off. Do not add them to
+   light forms.
+2. It carries a **made-up sample story**, not blank words. `fill.py` prints `SAMPLE LEFT in slot '...'` for each slot that still shows it.
+   Fill the slot from the deal, or give it `""`, `[]` or `null` if the page works without it. Never leave a sample name or figure.
+3. Keep one look through a deck: bank pages with a bank cover, or light forms with a photo cover. Mix only when the user asks.
+4. Frame pages: `pick.py --section Cover` (or `Contents`, `Divider`, `Close`). In `deck.json` the cover is
+   `"cover": {"template": "<id>", "content": "<file>"}`, and contents pages, dividers and the closing page are normal
+   `{"template": ...}` slides in their place. Set `"agenda": false` when you use a contents page from the library.
+5. A page with a `photo` slot takes the deck's own photo (a path, 3840 px or wider). With none, a plain drawn scene stands in.
+
+## "In BCG style", "McKinsey style", "Avendus style", or a mix
+
+This means the **design of the pages**: how a page is cut, its one drawing, its panels, how the chart carries its notes. It never means
+colours: those stay the user's brand. Read `STYLES.md` and draw every page **new, from zero**, with `tool/kits/firm_kit.py` (Avendus way: `bank_kit.py`): one `deck.py` for the whole deck.
+Do not pull forms from the library for it, and do not recolour library slides. For these decks `STYLES.md` wins over the rules below on frame pages, title look,
+title rule, panels and fades. All other rules stay. If a word in the request can mean two things, ask one short question before you build.
 
 ## Forced rules before any chart is built (read first, every time, also in full-deck mode)
 
@@ -90,7 +116,8 @@ this list before you show it. An earlier correction still applies in every later
 
 **Clutter**
 31. Never put small header labels above titles ("EXECUTIVE SUMMARY", "THE LENS", "CONSUMER").
-32. Never add shadows or glows. Never put a shadow under any border, line or rule, ever.
+32. Never add shadows or glows to a light form. Never put a shadow under any border, line or rule, ever. Bank pages keep
+    the soft shadows and glows they are drawn with.
 33. Never use "Main risk", "What I take from it" or "So what" boxes or bands. Write them as plain text with a thin
     rule above.
 34. Always put a thin line, with no shadow, under every slide title. Also put the same thin line under a block
@@ -166,15 +193,17 @@ this list before you show it. An earlier correction still applies in every later
 
 ## What is in this folder
 
-- `library/templates/`: **96 blank design forms.** Each folder has its script (`build.py`) and what it needs.
+- `library/templates/`: **253 design forms** (126 light forms, 127 bank pages). Each has a script, `build.py`. In the small upload
+  copy of this skill all scripts sit in one file, `forms.json`; the tools read both. `fill.py --source <id>` prints the script's path.
   Index files sit beside the folders:
   - `templates.json`: for each form, its job, when to use it, the form itself, the slots, the deck section.
   - `facets.json`: made by script. The list each form draws, how many items it takes, how many figures it shows.
-  - `parts.json`: the 751 drawing helpers inside the scripts (donut, capsule, wedge, hub, arrow ...), for new forms.
+  - `parts.json`: the drawing helpers inside the scripts (donut, capsule, wedge, hub, arrow ...), for new forms.
 - `QUESTIONS.md`: the question round. Read it first.
 - `NEW_DESIGN.md`: how to draw a form the library does not hold.
 - `tool/pick.py`: shortlists forms. `tool/peek.py`: gives the preview picture of a form.
   `tool/fill.py`: puts deal content into a form and checks it. `tool/options.py`: the A to E picture.
+  `tool/logos.py`: finds the logos of the firms on a slide and puts them in.
   `tool/join.py`: joins slides into one deck. `tool/deck.py`: builds a full deck in one run from a deck plan.
 - `tool/kits/`: the shared drawing kit and a starter file for new forms.
 - `tool/gate.py`, `tool/render_check.py`: the 9 check gate and the picture maker.
@@ -231,6 +260,23 @@ A list replaces the whole list, so the form draws as many items as you give, ins
 file names in `library/icons` (for example `bed-double`, `building`, `users`); `python -c "import icons;
 print(icons.find_icons('bed'))"` from `tool/` lists them. Where the data and a model disagree, say so on the
 slide; do not smooth it over.
+
+**Logos of the firms on the slide.** When a slide names real firms (competitors, customers, investors, lenders,
+buyers, partners), show their logos, as a bank deck does. The library holds none, so get them for each deck:
+1. List the firms the slides name. If the user gave logo files, use those first:
+   `python "<skill>/tool/logos.py" add "<Firm>" <file> --to "<work>/logos" [--also "<short name>"]`.
+2. For the rest: `python "<skill>/tool/logos.py" find "<Firm A>" "<Firm B>"`. It only looks. It prints which firm each
+   logo belongs to, its web site, size and licence. Many firms share a name, so check the line that says what the
+   firm does. No result: try `--site <the firm's web site>`, then ask the user for the file.
+3. Show the user the list and ask before you download. After the yes: `logos.py get "<Firm>" --pick <n> --to "<work>/logos"`.
+   Then show the user the picture from `logos.py sheet "<work>/logos"`, so they can see that every logo is right.
+4. Write the firm's name as the whole text of its box in the content file. `fill.py` and `deck.py` put the logo
+   there by themselves when it is in `<work>/logos`. With no logo, the name stays as words. For a deck that is
+   already built: `logos.py apply <deck>.pptx --logos "<work>/logos"`.
+Rules: only firms the slide talks about, never as decoration. Never stretch, crop, recolour or redraw a logo. Never
+take one from another firm's deck, and never guess: a wrong logo is worse than a name. Do not search online for a
+deal's code name or for a firm the user calls confidential: ask the user for that file. `credits.tsv` in the logo folder
+records each source and stays out of the deck. The web needs `www.wikidata.org`, `commons.wikimedia.org` and `upload.wikimedia.org`.
 
 **4b. Or draw a new form.** Follow `NEW_DESIGN.md`: one structural idea, parts taken from the kits and from
 `parts.json`, gate 9 of 9, then look at it. Save it as `<short name>__new_<name>.pptx` and `.png` in the work
@@ -410,8 +456,8 @@ chart library as well; the check does not replace the look.
 - No needless boxes. One hero object. No dark colour over the whole slide. White space is good.
 - No dark blue background boxes. A panel, field or card is white with a thin outline or a pale tint; blue stays
   on the shapes, diagrams, charts and small marks. `tool/lighten.py` does this, and `fill.py` runs it for you.
-- **No shadows, ever.** No drop shadow, text shadow or glow on any shape, line or text. `tool/lighten.py` removes
-  every one, and `fill.py` runs it. Never add one by hand.
+- **No shadows on light forms.** No drop shadow, text shadow or glow on any shape, line or text. `tool/lighten.py` removes
+  every one, and `fill.py` runs it. Never add one by hand. Bank pages keep theirs.
 - **No boxed takeaway strips.** Do not put "Next step" and "Main risk" (or "So what", "At stake") in two coloured
   boxes or pills at the foot: it looks machine made. Write them as plain text with a thin rule above. `lighten.py`
   does this for the library forms; in a new form, draw them that way from the start.
@@ -420,13 +466,16 @@ chart library as well; the check does not replace the look.
 - Stay inside the brand's template: its background, footer, colours and font. `fill.py --brand` sets all of it,
   and the text is measured in the brand's own font so it still fits. Never change template files, and never
   mix two brands in one deck.
-- No em dashes and no tildes on a slide. No text under 11 point, except the source line and the footer.
-- Take only the form from any source deck. Never copy art, wording, logos or numbers.
+- No em dashes and no tildes on a slide. No text under 11 point (bank pages: 9.5 point), except the source line and the footer.
+- Take only the form from any source deck. Never copy art, wording, logos or numbers. Real logos come from
+  `tool/logos.py`, for the firms the slide names.
 - Never send a slide to anyone. The user shows it.
 - No agents unless the user asks. If they ask, state the count and get a yes before each launch.
 
 ## Keeping the library right (for the maintainer)
 
 After adding or changing a form in `library/templates`, run `python facets.py` and `python parts.py` in `tool/`.
+The shared drawing code of the bank pages is in `tool/kits`: `avkit.py` (page looks), `fx_kit.py` (fades, glass, shadows), and `av_frames*`,
+`av_charts`, `av_slides`, `av_models`.
 `python tool/brand_library.py <brand> <folder>` builds all forms blank in a brand, to look at.
 Claude's skill upload takes at most 200 files and a description of at most 1,024 characters.

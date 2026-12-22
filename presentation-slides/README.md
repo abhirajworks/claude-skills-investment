@@ -1,7 +1,7 @@
 # Presentation slides
 
 A Claude skill that turns deal data and an idea into one designed, investor-ready PowerPoint slide at a time,
-picked from a library of 96 slide design forms, always with four alternative designs beside it.
+picked from a library of 253 slide design forms, always with four alternative designs beside it.
 
 Give this folder to Claude and ask it to install the skill. To use it, tell Claude: "Make investor slides for
 this deal", and share your notes, deck or deal folder.

@@ -21,6 +21,30 @@
    "arc_stats": "(s, d)"
   }
  },
+ "argument_flow_charts": {
+  "name": "Argument flow with charts",
+  "parts": {
+   "tip": "(s, pts, ang, rev)"
+  }
+ },
+ "asset_one_pager": {
+  "name": "One asset on one page",
+  "parts": {
+   "tag": "(g, x, y, head, value, hue)"
+  }
+ },
+ "assumptions_to_return_discs": {
+  "name": "Inputs lead to return discs",
+  "parts": {
+   "table": "(s, X, y, rh, head, rows_, hh)"
+  }
+ },
+ "beam_market_pyramid": {
+  "name": "Beam and market pyramid",
+  "parts": {
+   "lighthouse": "Roof, lamp room, rail, collar and a striped tower cut into the shares of the market from the top down."
+  }
+ },
  "before_after": {
   "name": "From and To diagrams",
   "parts": {
@@ -40,6 +64,27 @@
    "one_blade": "(s, i, b, y, h, last)"
   }
  },
+ "box_model_flare": {
+  "name": "Box model that flares from the site",
+  "parts": {
+   "cut": "Cut a shape with no hollows to the round window.",
+   "site": "A made-up building that fills a round window from edge to edge.",
+   "model": "One model between x0 and x1. bw: the width of a box."
+  }
+ },
+ "burden_beam_bubbles": {
+  "name": "Problem size with beam and bubbles",
+  "parts": {
+   "sky_bar": "a bar with one round shoulder: full blue at the top, light from a quarter of an inch down, so dark words can stand on it",
+   "badge": "(s, cx, y, fig, cap, ic, rk)"
+  }
+ },
+ "buy_scale_exit_cards": {
+  "name": "Three deal cases: buy, build, sell",
+  "parts": {
+   "frame_logo": "A logo in a thick pale grey frame, with a case mark at its right end."
+  }
+ },
  "calendar_grid": {
   "name": "Calendar grid",
   "parts": {
@@ -54,6 +99,13 @@
    "key": "(s, content, ww, rep, nw, rh)",
    "notes": "(s, content)",
    "split": "(s, content)"
+  }
+ },
+ "capex_story_panels": {
+  "name": "Spending story in panels",
+  "parts": {
+   "pie3d": "A flat drum cut into slices, clockwise from the top, with a shaded rim.",
+   "columns": "(g, c)"
   }
  },
  "capital_stack_returns": {
@@ -77,6 +129,35 @@
    "blended": "The lit object: one dashed line in the accent through every layer at the blended cost, with its tag on top.",
    "side": "The right column: one figure worked out from the stack, its line and two points.",
    "close": "(s, c)"
+  }
+ },
+ "care_flow_model": {
+  "name": "Drawn flow model with mix rings",
+  "parts": {
+   "clipc": "The part of a polygon inside a circle.",
+   "limb": "A round ended thick line. w in page points.",
+   "locks": "Long hair: a cap behind the head and one lock down each side. Chin and neck stay in skin colour.",
+   "head": "(g, x, y, r, skin, hair, long, side)",
+   "seated": "A person on a bench, seen from the front and turned a little. y: the seat.",
+   "standing": "A standing person in an open coat. y: the floor.",
+   "tooth": "(g, cx, cy, h, fill, name)",
+   "guitar": "A small guitar that hangs from its head. s: its height.",
+   "piano": "An upright piano whose keys face right. x, y: its back corner; d: its length.",
+   "people": "A round window on a waiting room: two people on a bench and one member of staff.",
+   "desk": "A round window on an office: a family doctor at a desk and a visitor.",
+   "campus": "A block of offices with a wing, roads, parked cars and trees, all in one blue.",
+   "tent": "A white tent on a lawn with a flag, a table and a small crowd.",
+   "exam": "An eye test: a chair with a visitor, an optician on a stool, a test chart, a lens cabinet and shelves.",
+   "room": "A clinic room with two walls: a desk with a doctor and a visitor, a treatment chair, a lamp and a wall chart.",
+   "shop": "A music shop: a tall cabinet, guitars on a wall board, a piano with someone who tries it, and a shop hand.",
+   "dental": "A large dental chair with a patient, a dentist behind it, a lamp, a tray and a screen.",
+   "studio": "A lesson room with two walls: a piano with a pupil and a teacher, and a second pupil with a guitar.",
+   "bench": "A workshop with two walls: a tool board, a shelf with parts, a work bench with an open laptop, and two people.",
+   "counter": "A front hall with two walls: a glass door, a counter with staff, a sign and rows of seats.",
+   "ward": "A bed by a window with a visitor in it, a drip stand, a cabinet and a plant. Its foot stands on the frame.",
+   "scene": "Draw a scene w wide and put its shapes in one group, so it can be moved as one.",
+   "route": "A fat line with round corners and an open head.",
+   "tag": "(g, cx, cy, text)"
   }
  },
  "cash_cycle_loop": {
@@ -130,6 +211,14 @@
    "loop_map": "(s, c)"
   }
  },
+ "chevron_deal_timeline": {
+  "name": "Chevron band with purchases above and owners below",
+  "parts": {
+   "vline": "(g, x, y0, y1)",
+   "strip_": "(g, x, y, w, t)",
+   "card": "(g, q, y0, y1, up)"
+  }
+ },
  "chevron_from_to": {
   "name": "From and To by stage",
   "parts": {
@@ -160,6 +249,27 @@
    "close": "(s, c)"
   }
  },
+ "credential_stat_rows": {
+  "name": "Record in numbers, row by row",
+  "parts": {
+   "cup": "(g, cx, cy, z, look)",
+   "glow": "(g, c)",
+   "ruled": "(g, c)"
+  }
+ },
+ "deal_log": {
+  "name": "Deal log with logo windows",
+  "parts": {
+   "who": "(g, q, x, y, w, h, pt, ms)"
+  }
+ },
+ "deal_story_tower": {
+  "name": "Deal story with a glass tower",
+  "parts": {
+   "glass_tower": "A tower of n glass blocks with a white reading panel in its face. Returns the panel box.",
+   "brace": "(s, x0, x1, y, color)"
+  }
+ },
  "decision_tree_values": {
   "name": "Decision tree with values",
   "parts": {
@@ -181,6 +291,14 @@
    "one_card": "(s, i, cd, x, y, w, h)",
    "size_for": "(v, room)",
    "statement": "The wedge and the one statement it points at."
+  }
+ },
+ "donut_bubble_bars_by_year": {
+  "name": "Donut, bubble and bars by year",
+  "parts": {
+   "f1": "(v)",
+   "bars": "(s, x, base, w, h, D, labs, top, pt, lpt)",
+   "label_place": "The ring is as wide as a share is long, so a share straight to the left or right would touch both edges. It then moves"
   }
  },
  "dot_columns": {
@@ -238,6 +356,25 @@
    "one_era": "(s, i, e, x, w, last, first, hero_pt, end, line_end, pts_y)"
   }
  },
+ "exit_reentry_chevrons": {
+  "name": "Sold and bought back",
+  "parts": {
+   "deal_card": "(g, x, w, q)"
+  }
+ },
+ "first_mover_case": {
+  "name": "First mover case",
+  "parts": {
+   "bubble": "(s, x, y, w, h, text, pt, r, lit, gap)",
+   "year_of_fy": "(t)"
+  }
+ },
+ "flip_list_metric_panel": {
+  "name": "Deal list that opens into two numbers",
+  "parts": {
+   "pair": "Two tone icon. Drawn pairs share one square, library icons put the second one in the corner."
+  }
+ },
  "flow_map": {
   "name": "Flow map",
   "parts": {
@@ -287,6 +424,26 @@
    "close": "(s, c)"
   }
  },
+ "flywheel_five_circles": {
+  "name": "Five circle flywheel",
+  "parts": {
+   "broad": "A tag split in two lines at its best place: the width of the wider line, then the words with the break in them.",
+   "fit_disc": "The word width that keeps every line inside the circle: returns lines, lift of the whole block, width."
+  }
+ },
+ "four_quarters_disc": {
+  "name": "Four quarters round a disc",
+  "parts": {
+   "grow": "A curved arrow from one column top to the next, with the yearly growth beside it.",
+   "market": "The dark headed panel on the right: two short column charts, each with two drivers in rings."
+  }
+ },
+ "fund_portfolio_grid": {
+  "name": "Fund portfolio grid",
+  "parts": {
+   "rows": "Each centre takes its number of tenants from one long list, so no name stands twice on the page."
+  }
+ },
  "funnel_blades": {
   "name": "Funnel blades with ring icons",
   "parts": {
@@ -294,6 +451,37 @@
    "shades": "Deep to light down the funnel, in clear steps. Direct values, so soften.py leaves them as they are.",
    "size_for": "(values, room)",
    "one": "(s, i, b, n, col, pitch, bh, vpt)"
+  }
+ },
+ "glass_column_pair": {
+  "name": "Glass columns with growth",
+  "parts": {
+   "fan": "(s, cx, y0, y1, w0, name)",
+   "plinth": "a clear square slab seen from above the corner; cx, cy: the middle of its top",
+   "column": "a clear square column. base: the y of its side corners on the plinth"
+  }
+ },
+ "glass_cover": {
+  "name": "Glass cover",
+  "parts": {
+   "cabinet": "(s, seed)",
+   "towers": "(s, seed)",
+   "bars": "(s, seed)"
+  }
+ },
+ "glass_divider": {
+  "name": "Glass section page",
+  "parts": {
+   "base": "(s)",
+   "orbit": "a fine tilted orbit with two balls: the far half goes behind, the near half in front",
+   "in_hoop": "(s, I, what)",
+   "ring": "(s, I)"
+  }
+ },
+ "growth_four_mini_markets": {
+  "name": "Market with its parts",
+  "parts": {
+   "ring_up": "A ring with names above and below it on upright leaders."
   }
  },
  "harvey_grid": {
@@ -333,6 +521,34 @@
    "hero_size": "One size for every number on the slide: the largest kit size that fits the longest value and the capsule.",
    "finish": "(s, c)",
    "hub_fan": "(s, d)"
+  }
+ },
+ "inflow_area_year_rings": {
+  "name": "Inflow area with year rings",
+  "parts": {
+   "f_": "(v, top)",
+   "arrow_big": "(s, x, y, w, col)"
+  }
+ },
+ "inverse_link_panels": {
+  "name": "Inverse link panels",
+  "parts": {
+   "walk": "Sample index values: straight between the anchors with small random steps on top. Real data replaces it.",
+   "pc": "(v)"
+  }
+ },
+ "investor_ledger": {
+  "name": "Investors and their first deals",
+  "parts": {
+   "badge": "(g, cx, cy)"
+  }
+ },
+ "iso_scene_divider": {
+  "name": "Corner view section page",
+  "parts": {
+   "coins_on": "(I, x, y, z, r, n)",
+   "hub": "(s, c)",
+   "door": "(s, c)"
   }
  },
  "issue_tree_prioritised": {
@@ -396,6 +612,12 @@
    "foot": "(s, c)"
   }
  },
+ "listed_growth_drivers": {
+  "name": "Listed peers with growth drivers",
+  "parts": {
+   "grid": "(s, X, y, hh, heads, rows_, rh, pt, left, hpt, tinted, dots_)"
+  }
+ },
  "loop_callouts": {
   "name": "Two node loop",
   "parts": {
@@ -444,6 +666,30 @@
    "base": "()",
    "long_page": "(c)",
    "build_all": "(name, draw, label_text, main, alts, long)"
+  }
+ },
+ "market_donuts_drivers": {
+  "name": "Market donuts and drivers",
+  "parts": {
+   "ring": "(s, cx, cy, q)"
+  }
+ },
+ "market_page_plateau_scatter": {
+  "name": "Market page with plateau scatter",
+  "parts": {
+   "place_names": "Names beside points, on the clearest side."
+  }
+ },
+ "merger_equation_rows": {
+  "name": "Merger equation rows",
+  "parts": {
+   "plus": "(s, cx, cy, z, color, name)"
+  }
+ },
+ "model_diagram_parameters": {
+  "name": "Model drawing with unit ledger",
+  "parts": {
+   "chip": "A chip in line with a word in it, or a whole line icon when the word is 'icon:name'."
   }
  },
  "mosaic_cells": {
@@ -538,6 +784,19 @@
    "item": "(s, k, i, x, y, w, h, fill)"
   }
  },
+ "partner_ecosystem": {
+  "name": "Partner network with proof and deals",
+  "parts": {
+   "glass": "A white oval with a soft rim, like a glass button."
+  }
+ },
+ "party_flow_deal_tables": {
+  "name": "Party flow over deal tables",
+  "parts": {
+   "party": "(g, x, y, q)",
+   "flow": "A line that comes out of nothing and ends in a solid head at x1."
+  }
+ },
  "peer_benchmark_strips": {
   "name": "Peer benchmark strips",
   "parts": {
@@ -578,6 +837,12 @@
    "people": "(n)",
    "person": "(s, q, x, y, w, p)",
    "column": "(s, name, x, y, h, d)"
+  }
+ },
+ "photo_row_process_loop": {
+  "name": "Photo row with process loop",
+  "parts": {
+   "scene": "A small flat drawing in a round frame, all native shapes."
   }
  },
  "price_leakage": {
@@ -662,6 +927,12 @@
    "rating_rows": "(s, d)",
    "finish": "Role names for what the kit adds, names for icon strokes, and shrink on overflow on every text frame.",
    "make": "(contents, name)"
+  }
+ },
+ "regime_line_dark_panel": {
+  "name": "Regime line with dark panel",
+  "parts": {
+   "apart": "Push marks apart so that they never overlap, keeping their order."
   }
  },
  "region_flows": {
@@ -764,6 +1035,32 @@
    "spread": "Tops for boxes of height h, kept in order, as near their wish as the room allows.",
    "overlap": "(a, b)",
    "seg_hits": "(rect, segs)"
+  }
+ },
+ "road_ribbon_cover": {
+  "name": "Road ribbon cover",
+  "parts": {
+   "floor": "(s, I)",
+   "lights": "(s, I, pts)",
+   "side_kit": "the small things that float at the right of the main object",
+   "growth": "(s, I)",
+   "city": "(s, I)"
+  }
+ },
+ "road_ribbon_divider": {
+  "name": "Road ribbon section page",
+  "parts": {
+   "coin_stack": "coins seen from the front: x is the middle",
+   "big_coin": "(s, x, y, r, mark_, name)",
+   "rising": "A flat arrow with a darker side, from foot to tip",
+   "clock": "(s, x, y, r)",
+   "cup": "a prize cup: x is its middle, base its foot",
+   "lamp": "(s, x, y, r)",
+   "leaf_plant": "(s, x, base, h, col, n, lean)",
+   "ground": "(s, x, y, w, h)",
+   "growth": "(s)",
+   "board": "(s)",
+   "gear": "(s, x, y, r, col)"
   }
  },
  "role_split": {
@@ -1346,6 +1643,12 @@
    "wedge": "A slim wedge under the line that thickens as it climbs."
   }
  },
+ "sale_metrics_quadrant": {
+  "name": "Sale metrics with quadrant",
+  "parts": {
+   "two_heads": "(s, x0, y0, x1, y1)"
+  }
+ },
  "scenario_grid": {
   "name": "Scenario grid",
   "parts": {
@@ -1388,6 +1691,21 @@
    "long_page": "(c)",
    "build_all": "(name, draw, label_text, main, alts, long)",
    "arrow_end": "(c)"
+  }
+ },
+ "segment_profile_rows": {
+  "name": "Segment profile rows",
+  "parts": {
+   "names": "(letter, k, head, word)",
+   "c_names": "(s, q, y0, y1, hue)",
+   "lead_of": "(s, q, y0)",
+   "c_cols": "(s, q, y0, y1, hue)",
+   "c_bars": "(s, q, y0, y1, hue)",
+   "c_points": "(s, q, y0, y1, hue)",
+   "c_combo": "(s, q, y0, y1, hue)",
+   "c_stack": "(s, q, y0, y1, hue)",
+   "c_share": "(s, q, y0, y1, hue)",
+   "c_ring": "(s, q, y0, y1, hue)"
   }
  },
  "share_shift": {
@@ -1446,12 +1764,39 @@
    "right_field": "The right half of the stage, square at the seam and round at the outer corners."
   }
  },
+ "stacked_growth_share_dials": {
+  "name": "Stacked growth with share dials",
+  "parts": {
+   "pc": "(v)",
+   "arrow_run": "(s, pts, color)"
+  }
+ },
  "stage_lanes": {
   "name": "Growing stages over lanes",
   "parts": {
    "ramp": "Stage colours deepen with growth.",
    "stage_block": "Plant, heading and line, then the number, all on one base line across the stages. The number box is a fixed slot:",
    "card": "Heading, line and a value slot, on the card's own fill."
+  }
+ },
+ "stair_funnel_demand": {
+  "name": "Stair funnel demand build",
+  "parts": {
+   "ramp": "(t)"
+  }
+ },
+ "stepped_rail_timeline": {
+  "name": "Rail that climbs a step each period",
+  "parts": {
+   "marks": "One mark for each firm on the page: buyers in blue and grey, the firms they pay in teal, and never the same form at both ends of an arrow.",
+   "go": "(g, x, y, down)"
+  }
+ },
+ "suitability_ledger": {
+  "name": "Pool growth and fit ledger",
+  "parts": {
+   "ladder": "(g, G, y0, y1)",
+   "band": "(g, q, y, h, y_off)"
   }
  },
  "swimlane_flowchart": {
@@ -1489,6 +1834,12 @@
    "links": "Every link is a glued connector: drag an end on to another shape and the arrow follows."
   }
  },
+ "tam_build_ledger": {
+  "name": "Market size built line by line",
+  "parts": {
+   "ribbon": "A fat arrow that comes out of nothing, with two light chevrons near its head."
+  }
+ },
  "tam_sam_som": {
   "name": "Market sizing tiles",
   "parts": {
@@ -1501,6 +1852,18 @@
    "num": "the shared number parser: the first figure in a string, or None when it is still a placeholder"
   }
  },
+ "team_page": {
+  "name": "Team page",
+  "parts": {
+   "portrait": "a neutral head and shoulders in a round or square field",
+   "skyline": "a small city and a bridge on a grey foot line that rises to a tab for the page number",
+   "teams": "(s, c)",
+   "cards": "(s, c)",
+   "glass_tower": "the clear case with drawers from the glass cover, small, and turned with the page it stands on",
+   "booklet": "a report that lies on the page. P: its corners top left, top right, bottom right, bottom left. The cover art follows the corners.",
+   "covers": "(s, c)"
+  }
+ },
  "then_now_next": {
   "name": "Pace line: then, now, next",
   "parts": {
@@ -1510,6 +1873,22 @@
    "runs": "Rewrite the first paragraph of a text box as runs: [(text, bold, colour)]. Keeps the size it was fitted at.",
    "para_h": "(texts, width, pt)",
    "fit_warn": "A layout or number fault: the kit lists it as FIT, so the build and fill.py do not print CLEAN."
+  }
+ },
+ "three_plus_columns": {
+  "name": "Joined columns with plus discs",
+  "parts": {
+   "strip_head": "(g, x, y, w, text)",
+   "columns": "(g, cols, y0, y1, lit)"
+  }
+ },
+ "tombstone_fade_cards": {
+  "name": "Deal cards in three looks",
+  "parts": {
+   "star": "(g, x, y, r)",
+   "fade": "(g, c)",
+   "grid": "(g, c)",
+   "dated": "(g, c)"
   }
  },
  "twin_stake": {
@@ -1535,6 +1914,12 @@
    "long_page": "(c)",
    "build_all": "(name, draw, label_text, main, alts, long)",
    "arc_arrow": "(s, name, cx, cy, rx, ry, a0, a1, fill, w)"
+  }
+ },
+ "value_chain_loops": {
+  "name": "Value chain layers with numbered loops",
+  "parts": {
+   "badge": "(g, cx, cy, t)"
   }
  },
  "value_creation_bridge": {
@@ -1664,6 +2049,12 @@
    "slots": "(cs)",
    "ruler": "The weight bar: every criterion's name and weight over a strip as wide as its weight.",
    "row": "(s, c, o, i, y, h, pitch, sl, wts, total_w, win, top, tied)"
+  }
+ },
+ "widening_bubbles": {
+  "name": "Widening bubbles",
+  "parts": {
+   "bars": "(s, x0, base, pitch, w, h, data, suf, tones, lpt)"
   }
  },
  "zoom_resource_stack": {

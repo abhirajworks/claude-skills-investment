@@ -6,9 +6,13 @@ Every file comes from fill.py, so all share one template and the layouts match b
 are, so everything stays editable. The first file gives the deck its template."""
 import argparse
 import copy
+import io
 import sys
 
 from pptx import Presentation
+
+A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+R = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
 
 
 def main():
@@ -28,7 +32,12 @@ def main():
             for sh in list(new.shapes):
                 sh._element.getparent().remove(sh._element)
             for sh in s.shapes:
-                new.shapes._spTree.insert_element_before(copy.deepcopy(sh._element), "p:extLst")
+                el = copy.deepcopy(sh._element)
+                for blip in el.iter(A + "blip"):                    # a logo or photo is added to this deck as its own part
+                    rid = blip.get(R + "embed")
+                    if rid and rid in s.part.rels:
+                        blip.set(R + "embed", new.part.get_or_add_image_part(io.BytesIO(s.part.rels[rid]._target.blob))[1])
+                new.shapes._spTree.insert_element_before(el, "p:extLst")
             if s.has_notes_slide and s.notes_slide.notes_text_frame.text:
                 new.notes_slide.notes_text_frame.text = s.notes_slide.notes_text_frame.text
     deck.save(a.out)

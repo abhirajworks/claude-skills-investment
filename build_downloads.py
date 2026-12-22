@@ -6,7 +6,9 @@ Each zip holds the files git tracks in that skill's folder (plus new files not y
 folder with the skill's name. Folder entries are left out, so the zip's entry count is its file count.
 claude.ai takes at most 200 files per skill: the script stops if a skill goes over.
 """
+import json
 import os
+import re
 import subprocess
 import sys
 import zipfile
@@ -14,6 +16,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SKILLS = ["presentation-slides", "presentation-charts", "research-report-builder", "research-storm"]
 LIMIT = 200
+FORM = re.compile(r"/library/templates/([^/]+)/build\.py$")
 SKIP = ("__pycache__", ".pyc", ".DS_Store", "Thumbs.db")
 
 
@@ -35,8 +38,17 @@ def files(skill):
 def main():
     os.makedirs(os.path.join(ROOT, "downloads"), exist_ok=True)
     bad = []
+    # presentation-slides also works when it is installed alone: it carries a copy of the chart rules its checker reads
+    rules = read(os.path.join(ROOT, "presentation-charts", "scripts", "gen", "chart_style.py"))
+    with open(os.path.join(ROOT, "presentation-slides", "tool", "vendor", "chart_style.py"), "wb") as f:
+        f.write(rules)
     for skill in SKILLS:
         fs = files(skill)
+        forms = {}
+        if skill == "presentation-slides":           # one script per form is more than 200 files: the zip holds them all in
+            own = [f for f in fs if FORM.search(f)]  # library/templates/forms.json, and fill.py takes a form out when it is used
+            forms = {FORM.search(f).group(1): read(os.path.join(ROOT, f)).decode("utf-8") for f in own}
+            fs = [f for f in fs if f not in own]
         out = os.path.join(ROOT, "downloads", skill + ".zip")
         if len(fs) > LIMIT:
             # a skill whose folder is larger than the limit ships a packed zip (pictures joined into sheets and
@@ -81,7 +93,10 @@ def main():
         with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
             for f in fs:
                 z.writestr(f.replace("\\", "/"), read(os.path.join(ROOT, f)))
-        print(f"{skill}.zip: {len(fs)} files, {os.path.getsize(out) / 1e6:.1f} MB")
+            if forms:
+                z.writestr(f"{skill}/library/templates/forms.json", json.dumps(forms, ensure_ascii=False, indent=0))
+        print(f"{skill}.zip: {len(fs) + bool(forms)} files, {os.path.getsize(out) / 1e6:.1f} MB"
+              + (f" ({len(forms)} form scripts in one file)" if forms else ""))
     if bad:
         print("STOP:", "; ".join(bad))
         sys.exit(1)

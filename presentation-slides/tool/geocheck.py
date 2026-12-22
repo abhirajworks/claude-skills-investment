@@ -53,7 +53,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 for _p in (os.path.join(os.path.dirname(os.path.dirname(HERE)), "presentation-charts", "scripts", "gen"),
-           os.path.join(os.path.dirname(HERE), "..", "presentation-charts", "scripts", "gen")):
+           os.path.join(os.path.dirname(HERE), "..", "presentation-charts", "scripts", "gen"),
+           os.path.join(HERE, "vendor")):        # this skill installed alone: its own copy, kept equal by build_downloads.py
     if os.path.isfile(os.path.join(_p, "chart_style.py")):
         sys.path.insert(0, os.path.abspath(_p))
         break
@@ -171,6 +172,12 @@ def runs(el):
     return out
 
 
+def _turned(s):
+    """The same shape with width and height swapped about its centre."""
+    cx, cy = s["x"] + s["w"] / 2, s["y"] + s["h"] / 2
+    return dict(s, x=cx - s["h"] / 2, y=cy - s["w"] / 2, w=s["h"], h=s["w"])
+
+
 def ink(s):
     """the box the letters of a text shape cover, in slide points (None if it has no text)."""
     el = s["el"]
@@ -178,6 +185,12 @@ def ink(s):
     if body is None or not text_of(el):
         return None
     bp = body.find(qn("a:bodyPr"))
+    turn = s["rot"]
+    if 45 < turn % 180 < 135 and not s["name"].startswith("gen_text"):      # flatten() gave the turned box: lay the text out in the
+        s = _turned(s)                                                       # upright one, and turn the result at the end
+    vert = bp.get("vert") if bp is not None else None
+    if vert in ("vert", "vert270"):                  # text that runs up or down inside its own box
+        s, turn = _turned(s), turn + (90 if vert == "vert" else 270)
     g = lambda k, d: float(bp.get(k)) / EMU_PT if bp is not None and bp.get(k) is not None else d
     li, ri, ti, bi = g("lIns", 7.2), g("rIns", 7.2), g("tIns", 3.6), g("bIns", 3.6)
     wrap = bp is None or bp.get("wrap") != "none"
@@ -228,13 +241,31 @@ def ink(s):
     # the cap height sits inside the line box: trim a little at the top and bottom so stacked lines do not 'touch'
     fz = lines[0][1] / 1.17
     box = [left, top + fz * 0.12, left + tw, top + th - fz * 0.12]
-    if abs(s["rot"]) > 1:                            # turned text: the box turns about the shape's centre
+    if abs(turn) > 1:                                # turned text: the box turns about the shape's centre
         cx, cy = s["x"] + s["w"] / 2, s["y"] + s["h"] / 2
-        a = math.radians(s["rot"])
+        a = math.radians(turn)
         pts = [(box[i], box[j]) for i in (0, 2) for j in (1, 3)]
         pts = [(cx + (px - cx) * math.cos(a) - (py - cy) * math.sin(a), cy + (px - cx) * math.sin(a) + (py - cy) * math.cos(a)) for px, py in pts]
         box = [min(p[0] for p in pts), min(p[1] for p in pts), max(p[0] for p in pts), max(p[1] for p in pts)]
+        if 5 < turn % 90 < 85:                       # slanted text: keep its true corners, the upright box around it is far too large
+            _SLANT[tuple(box)] = [pts[0], pts[1], pts[3], pts[2]]
     return box
+
+
+_SLANT = {}
+
+
+def really_touch(a, b, pad=1.0):
+    """Do two text boxes truly overlap by more than pad points? Only asked when one of them is slanted (separating axis test)."""
+    qa, qb = (_SLANT.get(tuple(q)) or [(q[0], q[1]), (q[0], q[3]), (q[2], q[3]), (q[2], q[1])] for q in (a, b))
+    for poly in (qa, qb):
+        for (x0, y0), (x1, y1) in zip(poly, poly[1:] + poly[:1]):
+            n = math.hypot(x1 - x0, y1 - y0) or 1
+            ax, ay = (y1 - y0) / n, (x0 - x1) / n
+            pa, pb = [p[0] * ax + p[1] * ay for p in qa], [p[0] * ax + p[1] * ay for p in qb]
+            if min(max(pa), max(pb)) - max(min(pa), min(pb)) <= pad:
+                return False
+    return True
 
 
 def segments(s):
@@ -1836,6 +1867,7 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
     import time as _time
     _MEMO.clear()
     _POLY.clear()
+    _SLANT.clear()
     t_end = _time.time() + CHECK_SECONDS
     faults = []
     shapes = flatten(slide.shapes._spTree)
@@ -1865,6 +1897,8 @@ def check_slide(slide, sw, sh, band=BAND, brand=None, chart=True):
             (a, ba), (c, bc) = texts[i], texts[j]
             ox, oy = overlap(ba, bc)
             if ox > 1.5 and oy > 1.5:
+                if (tuple(ba) in _SLANT or tuple(bc) in _SLANT) and not really_touch(ba, bc):
+                    continue
                 faults.append(f"TEXT OVERLAP: '{text_of(a['el'])[:24]}' and '{text_of(c['el'])[:24]}'")
     if chart:
         _PANELS[id(slide)] = [q for q in shapes if re.match(r"gen_(fill|seg)_(panel|side|kpanel|navy)(_\d+)?$", q["name"])
@@ -2253,6 +2287,8 @@ def house_faults(prs, kinds):
                     f.append("NO TITLE RULE: every content title needs one thin rule under it")
             if kind == "form":
                 for x in texts:
+                    if (x.name or "") in ("Page number", "Report name", "Section name", "Section number", "Firm name", "Source line"):
+                        continue
                     if x.is_placeholder or (x.name or "").startswith("gen_") or x.text_frame.text.strip().lower().startswith("source"):
                         continue
                     szs = [r.font.size.pt for p in x.text_frame.paragraphs for r in p.runs if r.font.size]

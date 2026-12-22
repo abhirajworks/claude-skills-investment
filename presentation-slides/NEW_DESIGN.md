@@ -1,6 +1,6 @@
 # Building a new form
 
-The library is 96 forms. It is also 96 scripts, 751 drawing helpers and one shared kit. Use them to draw a
+The library is 253 forms. It is also 253 scripts, their drawing helpers and the shared kits. Use them to draw a
 form the library does not hold. Do this when `pick.py` prints `WEAK FIT`, when the best library form would
 force the data, or when the user asks for something new.
 
@@ -73,7 +73,7 @@ From `dkit`: `ground(slide)`, a white sheet behind the content.
 
 **For any other part, search `library/templates/parts.json`.** It lists the helpers each template's script
 defines, with a line on what each does: `donut`, `capsule`, `wedge`, `ramp`, `hub`, `arrow`, `honeycomb`
-cells, tree connectors. Open that template's `build.py`, copy the helper into your file, and change it. That
+cells, tree connectors. Open that template's `build.py` (`python tool/fill.py --source <id>` prints where it is), copy the helper into your file, and change it. That
 is how the library's art becomes new art.
 
 ## The form of the file

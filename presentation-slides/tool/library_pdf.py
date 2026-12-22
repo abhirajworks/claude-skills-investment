@@ -1,6 +1,7 @@
 """One PDF of the whole library: a cover, the contents by deck section, then one page per form.
 
   python library_pdf.py <out.pdf>                         previews from the library
+  python library_pdf.py <out.pdf> --look page|form        only the bank pages, or only the light forms
   python library_pdf.py <out.pdf> <folder> "<Brand>"      pictures named <id>.png in <folder>, e.g. from brand_library.py"""
 import json
 import os
@@ -15,6 +16,9 @@ import options  # noqa: E402  for its font finder
 import peek  # noqa: E402
 
 LIB = os.path.join(os.path.dirname(HERE), "library", "templates")
+look = sys.argv.pop(sys.argv.index("--look") + 1) if "--look" in sys.argv else ""
+if look:
+    sys.argv.remove("--look")
 out = sys.argv[1]
 folder = sys.argv[2] if len(sys.argv) > 2 else None
 brand = sys.argv[3] if len(sys.argv) > 3 else "Standard"
@@ -28,7 +32,9 @@ def pic(tid):
     return os.path.join(folder, tid + ".png") if folder else peek.preview(tid)
 
 
-rows = [r for r in json.load(open(os.path.join(LIB, "templates.json"), encoding="utf-8")) if os.path.isfile(pic(r["id"]))]
+rows = [r for r in json.load(open(os.path.join(LIB, "templates.json"), encoding="utf-8")) if os.path.isfile(pic(r["id"]))
+        and (not look or (r.get("drawn") == "page") == (look == "page"))]
+bank = sum(r.get("drawn") == "page" for r in rows)
 rows.sort(key=lambda r: ((r.get("section") or "zz").split(";")[0].strip(), r.get("name") or r["id"]))
 
 
@@ -47,8 +53,12 @@ d.rectangle([0, 0, W, 320], fill=DARK)
 d.text((M, 120), f"{brand} slide template library", font=font(64, True), fill="white")
 y = wrap(d, f"{len(rows)} whole slide design forms, drawn as editable PowerPoint shapes "
             f"on the {brand} template.", font(28), M, 430, W - 2 * M, INK) + 24
-y = wrap(d, "Every form is blank. The words on every page are placeholders: the skill puts the deal's facts in. "
-            "No shadows, no dark background boxes. Any form can be drawn in any brand.", font(28), M, y, W - 2 * M, INK)
+if bank < len(rows):
+    y = wrap(d, f"{len(rows) - bank} light forms: blank words, white ground, no shadows and no dark background boxes. "
+                "They can be drawn in any brand.", font(28), M, y, W - 2 * M, INK) + 24
+if bank:
+    y = wrap(d, f"{bank} bank pages: whole pages in the look of a bank's sector report, with their own fades, soft shadows, covers "
+                "and dividers. Their words and numbers are made up: the skill puts the deal's facts in.", font(28), M, y, W - 2 * M, INK)
 pages.append(p)
 
 items, cur = [], None

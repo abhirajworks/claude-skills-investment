@@ -124,7 +124,7 @@ Character limits, spaces included. Title 110. Question 110 over two lines. Answe
 With 2 or 3 key questions: key question 52 over two lines, sub question 60, evidence 85 over two lines.
 With 3 key questions that hold 8 or 9 sub questions in all: sub question 44 and evidence 60.
 With 4 key questions: key question 34, sub question 32, evidence 60. Verdict words 12.
-Closing line 140, with 'Lead words | rest' to bold the lead. In Empacta (Aptos, a wider font) take about a tenth off
+Closing line 140, with 'Lead words | rest' to bold the lead. In a wider font such as Aptos take about a tenth off
 each sub question and evidence limit.
 How to read it. The question sits at the top beside the navy question disc, the overall answer on the right with its own
 mark. The trunk drops from the question disc and the bus carries it to 2 to 4 key questions. Each key question carries its
@@ -201,7 +201,7 @@ def columns(n):
 
 def heights(b, tw):
     """Height of each sub question and of its evidence, measured in the font at the column width."""
-    # Aptos (Empacta): the page check measures it up to 7.5% wider than kit does, so measure on a narrower column
+    # Aptos: the page check measures it up to 7.5% wider than kit does, so measure on a narrower column
     m = (tw - 0.02) / (1.075 if __import__("kit").FONT == "Aptos" else 1.0)
     return [(lines_needed(sub["question"], 12, True, m) * 0.20 + 0.08,
              lines_needed(sub["evidence"], 12, False, m) * 0.20 + 0.08) for sub in b["subs"]]

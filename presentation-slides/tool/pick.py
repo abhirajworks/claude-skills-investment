@@ -8,6 +8,8 @@
   --items    how many things the data has (segments, steps, holders, reasons ...)
   --numbers  none | few | many : how many real figures the deal has for this slide
   --avoid    forms already used on the last slides, so the deck does not repeat itself
+  --section  a deck section, or Cover, Contents, Divider or Close for the frame pages of a deck
+  --look     page: only bank pages. form: only the lighter forms. Keep one look through a deck
 
 This is a shortlist, not the verdict. Open the preview.png of each name it prints and judge by eye before you choose.
 """
@@ -87,6 +89,7 @@ def main():
     ap.add_argument("--section")
     ap.add_argument("--avoid", nargs="*", default=[])
     ap.add_argument("--top", type=int, default=10)
+    ap.add_argument("--look", choices=["page", "form"], help="page: only the bank pages (own title, fades, dense), form: only the lighter forms")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
     rows = json.load(open(os.path.join(LIB, "templates.json"), encoding="utf-8"))
@@ -94,6 +97,10 @@ def main():
     ranked = []
     for r in rows:
         if r["id"] in a.avoid or r["id"] not in fac:
+            continue
+        if r.get("frame") and r["frame"].lower() != (a.section or "").lower():      # covers, contents, dividers: only when asked for
+            continue
+        if a.look and a.look != r.get("drawn", "form"):
             continue
         s, why = score(r, fac[r["id"]], a)
         ranked.append((s, r, fac[r["id"]], why))

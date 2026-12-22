@@ -1,11 +1,15 @@
 # Slide design templates
 
-96 whole slide design forms, drawn from a study of strong professional consulting and banking decks, redrawn as
+253 whole slide design forms (126 light forms and 127 bank pages), drawn from a study of strong professional consulting and banking decks, redrawn as
 editable PowerPoint shapes and made better. They are slide designs, not charts. A chart can sit inside a slide;
 it is never the idea of a slide.
 
-**They are all blank.** Every form carries placeholder words only: "Activity one", "Group heading", "XX%",
+**The light forms are blank.** They carry placeholder words only: "Activity one", "Group heading", "XX%",
 "Short line on what this row shows". Type over them with the deal's facts.
+
+**The bank pages carry a made-up sample story**, so you can see the page at work. Every name and figure in it is invented. In
+`templates.json` they have `"drawn": "page"`, and covers, dividers, contents and closing pages also have `"frame"`. They keep their own
+fades, soft shadows, title look and small labels, so the script gate below does not apply to them.
 
 ## What is in a folder
 
@@ -44,6 +48,6 @@ The fast way: `tool/pick.py` to shortlist, `tool/fill.py --show <id>` to see the
 
 ## The check
 
-Each form passes a 9 check script gate (`tool/gate.py <id>`): no pictures, nothing off the slide, no text under
+Each light form passes a 9 check script gate (`tool/gate.py <id>`): no pictures, nothing off the slide, no text under
 11 pt, contrast at least 4.5 to 1 (3 to 1 for large text), enough words, 5 font sizes or fewer plus one display
 number, bold under 30%, every shape named for an analyst, and no broken icon groups.

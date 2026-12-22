@@ -7,6 +7,7 @@ import os
 import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LIB = os.path.join(os.path.dirname(HERE), "library", "templates")
@@ -51,6 +52,15 @@ def lists(o, path=""):
                 yield from lists(v, f"{path}[]")
 
 
+def numbers(o):
+    """How many figures (not words) the content holds."""
+    if isinstance(o, dict):
+        return sum(numbers(v) for v in o.values())
+    if isinstance(o, (list, tuple)):
+        return sum(numbers(v) for v in o)
+    return int(isinstance(o, float) or (isinstance(o, int) and not isinstance(o, bool)))
+
+
 def strings(o):
     if isinstance(o, str):
         yield o
@@ -85,11 +95,14 @@ print("@@" + json.dumps(out, default=str))
 def main():
     rows = json.load(open(os.path.join(LIB, "templates.json"), encoding="utf-8"))
     facets, bad = {}, []
-    for r in rows:
+
+    def read(r):
+        return subprocess.run([sys.executable, "-c", CODE, os.path.join(LIB, r["id"])], capture_output=True, text=True, encoding="utf-8",
+                              errors="replace", env=dict(os.environ, PYTHONPATH=os.path.join(HERE, "kits") + os.pathsep + os.environ.get("PYTHONPATH", "")))
+    with ThreadPoolExecutor(8) as pool:
+        runs = list(pool.map(read, rows))
+    for r, run in zip(rows, runs):
         tid = r["id"]
-        p = os.path.join(LIB, tid)
-        run = subprocess.run([sys.executable, "-c", CODE, p], capture_output=True, text=True, encoding="utf-8", errors="replace",
-                             env=dict(os.environ, PYTHONPATH=os.path.join(HERE, "kits") + os.pathsep + os.environ.get("PYTHONPATH", "")))
         line = [x for x in run.stdout.splitlines() if x.startswith("@@")]
         if not line:
             bad.append(tid)
@@ -109,6 +122,7 @@ def main():
         if name and not counts and main_n:
             counts.add(main_n)
         txt = list(strings(base))
+        page = r.get("drawn") == "page"               # a bank page carries sample figures, not XX
         text = " ".join(str(r.get(k) or "") for k in ("name", "job", "use_when")).lower()   # the job, not the geometry: form words like "stack" mislead
         ideas = [k for k, rx in IDEAS.items() if re.search(rx, text)]
         ideas = ideas or HAND.get(tid, [])
@@ -117,7 +131,7 @@ def main():
             items_shown=main_n,
             items_min=min(counts) if counts else main_n,
             items_max=max(counts) if counts else main_n,
-            number_slots=sum(1 for t in txt if re.search(r"\bX{1,3}\b|XX", t)),
+            number_slots=sum(1 for t in txt if re.search(r"\d" if page else r"\bX{1,3}\b|XX", t)) + (numbers(base) if page else 0),
             words=sum(len(t.split()) for t in txt),
             top_keys=list(base.keys()),
             ideas=ideas,
