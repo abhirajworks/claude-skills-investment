@@ -220,8 +220,9 @@ Rules the forms follow for any data:
   valuation chart (football field, premiums paid, peer multiples, sensitivity table), pick a form there.
 - `python scripts/gen/extra_make.py --form N --out <temp>\formN.json` gives a ready spec; replace every sample word
   and number. Steps and limits: `types/chart_forms.md`.
-- Whole report pages built around charts (a bank's sector report: several charts, icons and a key message on one page) are in the
-  `presentation-slides` library: `pick.py --look page --idea numbers`.
+- **Whole bank pages in the Avendus style (127)**, built around charts as in a bank's sector report: several charts, icons and a key
+  message on one page. `types/bank_pages.md` lists them all: id, what to use it for, what it draws and its picture. They are drawn by the
+  `presentation-slides` skill, so install it beside this one (`pick.py --look page --idea numbers` makes a short list).
 
 ## Procedure
 1. Find this skill's folder (the base directory shown when the skill loads). **Run every command from that folder.**
@@ -249,6 +250,7 @@ Rules the forms follow for any data:
 | gantt_pie_harvey | gantt, pie (pie, exploded, donut), harvey_ball_table | `python scripts/gen/gantt_pie_harvey_make.py data.json --render` | `types/gantt_pie_harvey.md` |
 | dashboard | several charts on one slide | `python scripts/gen/dashboard.py spec.json --render` | `types/dashboard.md` |
 | chart forms | 72 forms from consulting and bank decks, 6 valuation charts (16:9 slides) | `python scripts/gen/extra_make.py spec.json --out <temp>\chart.pptx --render` | `types/chart_forms.md` |
+| bank pages | 127 whole pages in the Avendus style, with several charts each | `python ../presentation-slides/tool/fill.py --show <id>` | `types/bank_pages.md` |
 | custom | a new kind written for this chart, in the library style | `python scripts/gen/extra_make.py --kinds <temp>\my_chart.py spec.json --out <temp>\chart.pptx --render` | `types/custom_charts.md` |
 
 Ready inputs: `python scripts/gen/bubble_scatter.py --example bubble_typical --out <temp>\x.json`,

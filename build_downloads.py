@@ -14,7 +14,7 @@ import sys
 import zipfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SKILLS = ["presentation-slides", "presentation-charts", "research-report-builder", "research-storm"]
+SKILLS = ["deck-builder", "presentation-slides", "presentation-charts", "research-report-builder", "research-storm"]
 LIMIT = 200
 FORM = re.compile(r"/library/templates/([^/]+)/build\.py$")
 SKIP = ("__pycache__", ".pyc", ".DS_Store", "Thumbs.db")
