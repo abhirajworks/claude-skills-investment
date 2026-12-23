@@ -191,6 +191,9 @@ this list before you show it. An earlier correction still applies in every later
    a point needs a chart, use a library form that holds a chart, or draw a new form around the chart
    (`NEW_DESIGN.md`), with a message title, a callout on the data and a so-what.
 
+**Big jobs:** for more than 10 slides or forms, a full deck, or copying the form of PDF pages, read `LOW_TOKENS.md` first.
+Scripts do the first draft and the checks, the work goes in groups of 10, and each group starts in a fresh chat.
+
 ## What is in this folder
 
 - `library/templates/`: **253 design forms** (126 light forms, 127 bank pages). Each has a script, `build.py`. In the small upload
@@ -201,6 +204,8 @@ this list before you show it. An earlier correction still applies in every later
   - `parts.json`: the drawing helpers inside the scripts (donut, capsule, wedge, hub, arrow ...), for new forms.
 - `QUESTIONS.md`: the question round. Read it first.
 - `NEW_DESIGN.md`: how to draw a form the library does not hold.
+- `LOW_TOKENS.md`: how to do a big job with few tokens. `tool/trace_page.py`: first draft of a page from a PDF.
+  `tool/pair_sheet.py`: many slides beside their real pages in one picture.
 - `tool/pick.py`: shortlists forms. `tool/peek.py`: gives the preview picture of a form.
   `tool/fill.py`: puts deal content into a form and checks it. `tool/options.py`: the A to E picture.
   `tool/logos.py`: finds the logos of the firms on a slide and puts them in.
